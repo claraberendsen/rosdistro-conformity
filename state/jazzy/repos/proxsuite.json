@@ -1,0 +1,181 @@
+{
+ "commit": "ddfa7ee92a417d959177179ef190a0251c86e8e6",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "proxsuite": {
+   "deny": [],
+   "fingerprint": "ff049cf3305fec1aa8d8",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "proxsuite": {
+   "compiles": true,
+   "include": {
+    "proxsuite": {
+     "dirs": ["helpers", "linalg", "proxqp", "serialization"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 47]],
+    "children": {
+     "author": 16,
+     "build_depend": 26,
+     "buildtool_depend": 44,
+     "depend": 31,
+     "description": 5,
+     "exec_depend": 42,
+     "export": 46,
+     "license": 13,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 38,
+     "url": 22,
+     "version": 4
+    },
+    "deps": [
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "python3-dev",
+      "$ROS_DISTRO != humble",
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "git",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "doxygen",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "graphviz",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "libcereal-dev",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "simde",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "python3-numpy",
+      "$ROS_DISTRO != humble",
+      {},
+      34
+     ],
+     [
+      "depend",
+      "python3-scipy",
+      "$ROS_DISTRO != humble",
+      {},
+      35
+     ],
+     [
+      "depend",
+      "nanobind-dev",
+      "$ROS_DISTRO != humble",
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "matio",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "catch2",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      42
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      44
+     ],
+     [
+      "build_depend",
+      "jrl_cmakemodules",
+      null,
+      {},
+      45
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "proxsuite",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-2-Clause", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Justin Carpentier", true, 7], ["Wolfgang Merkt", true, 10], ["Guilhem Saurel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["proxsuite", 3]],
+    "root": "package",
+    "url": [["website", 22], ["repository", 23], ["bugtracker", 24]],
+    "version": [["0.8.4", null, 4]]
+   },
+   "path": "proxsuite",
+   "refs": [["find_package", "Eigen3", "proxsuite/CMakeLists.txt:79", "build"], ["find_package", "Catch2", "proxsuite/CMakeLists.txt:91", "test"], ["find_package", "cereal", "proxsuite/CMakeLists.txt:143", "build"], ["find_package", "simde", "proxsuite/CMakeLists.txt:154", "build"], ["find_package", "matio", "proxsuite/CMakeLists.txt:159", "test"], ["find_package", "OpenMP", "proxsuite/CMakeLists.txt:164", "build"], ["find_package", "Doxygen", "proxsuite/CMakeLists.txt:169", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/helpers/instruction-set.cpp:5", "build"], ["include", "nanobind/stl/string.h", "proxsuite/bindings/python/helpers/instruction-set.cpp:6", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-all.cpp:6", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-all.cpp:7", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-all.cpp:8", "build"], ["include", "nanobind/stl/string.h", "proxsuite/bindings/python/src/expose-all.cpp:9", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-backward.hpp:8", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-backward.hpp:9", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-backward.hpp:10", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-helpers.hpp:5", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-helpers.hpp:6", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-helpers.hpp:7", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-model.hpp:5", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-model.hpp:6", "build"], ["include", "nanobind/operators.h", "proxsuite/bindings/python/src/expose-model.hpp:7", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-parallel.hpp:8", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-parallel.hpp:9", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-parallel.hpp:10", "build"], ["include", "nanobind/stl/bind_vector.h", "proxsuite/bindings/python/src/expose-parallel.hpp:11", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-qpobject.hpp:5", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-qpobject.hpp:6", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-qpobject.hpp:7", "build"], ["include", "nanobind/operators.h", "proxsuite/bindings/python/src/expose-qpobject.hpp:8", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-qpvector.hpp:8", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-results.hpp:5", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-results.hpp:6", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-results.hpp:7", "build"], ["include", "nanobind/operators.h", "proxsuite/bindings/python/src/expose-results.hpp:8", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-settings.hpp:4", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-settings.hpp:5", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-settings.hpp:6", "build"], ["include", "nanobind/operators.h", "proxsuite/bindings/python/src/expose-settings.hpp:7", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-solve.hpp:6", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-solve.hpp:7", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-solve.hpp:8", "build"], ["include", "nanobind/nanobind.h", "proxsuite/bindings/python/src/expose-workspace.hpp:4", "build"], ["include", "nanobind/eigen/dense.h", "proxsuite/bindings/python/src/expose-workspace.hpp:5", "build"], ["include", "nanobind/eigen/sparse.h", "proxsuite/bindings/python/src/expose-workspace.hpp:6", "build"], ["include", "Eigen/Core", "proxsuite/bindings/python/src/optional-eigen-fix.hpp:6", "build"], ["include", "nanobind/stl/optional.h", "proxsuite/bindings/python/src/optional-eigen-fix.hpp:7", "build"], ["include", "Eigen/Core", "proxsuite/examples/cpp/first_example_dense.cpp:5", "build"], ["include", "Eigen/Core", "proxsuite/examples/cpp/first_example_sparse.cpp:6", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/fwd.hpp:31", "build"], ["include", "proxsuite/config.hpp", "proxsuite/include/proxsuite/helpers/common.hpp:11", "build"], ["include", "proxsuite/helpers/tl-optional.hpp", "proxsuite/include/proxsuite/helpers/optional.hpp:16", "build"], ["include", "proxsuite/config.hpp", "proxsuite/include/proxsuite/helpers/version.hpp:11", "build"], ["include", "simde/x86/avx2.h", "proxsuite/include/proxsuite/linalg/dense/core.hpp:19", "build"], ["include", "simde/x86/fma.h", "proxsuite/include/proxsuite/linalg/dense/core.hpp:20", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/linalg/dense/core.hpp:23", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/linalg/dense/solve.hpp:9", "build"], ["include", "Eigen/SparseCore", "proxsuite/include/proxsuite/linalg/sparse/core.hpp:11", "build"], ["include", "Eigen/OrderingMethods", "proxsuite/include/proxsuite/linalg/sparse/factorize.hpp:9", "build"], ["include", "bits/move.h", "proxsuite/include/proxsuite/linalg/veg/memory/address.hpp:12", "build"], ["include", "malloc/malloc.h", "proxsuite/include/proxsuite/linalg/veg/memory/alloc.hpp:19", "build"], ["include", "bits/stl_iterator_base_types.h", "proxsuite/include/proxsuite/linalg/veg/memory/placement.hpp:33", "build"], ["include", "bits/stl_iterator_base_funcs.h", "proxsuite/include/proxsuite/linalg/veg/memory/placement.hpp:34", "build"], ["include", "bits/stl_construct.h", "proxsuite/include/proxsuite/linalg/veg/memory/placement.hpp:35", "build"], ["include", "Eigen/Sparse", "proxsuite/include/proxsuite/proxqp/dense/fwd.hpp:8", "build"], ["include", "Eigen/Eigenvalues", "proxsuite/include/proxsuite/proxqp/dense/helpers.hpp:18", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/dense/model.hpp:8", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/dense/preconditioner/ruiz.hpp:16", "build"], ["include", "Eigen/Sparse", "proxsuite/include/proxsuite/proxqp/dense/solver.hpp:17", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/dense/views.hpp:14", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/dense/workspace.hpp:10", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/dense/wrapper.hpp:28", "build"], ["include", "Eigen/Cholesky", "proxsuite/include/proxsuite/proxqp/dense/wrapper.hpp:29", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/results.hpp:12", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/settings.hpp:10", "build"], ["include", "Eigen/Sparse", "proxsuite/include/proxsuite/proxqp/sparse/fwd.hpp:8", "build"], ["include", "Eigen/Sparse", "proxsuite/include/proxsuite/proxqp/sparse/helpers.hpp:8", "build"], ["include", "Eigen/Sparse", "proxsuite/include/proxsuite/proxqp/sparse/model.hpp:8", "build"], ["include", "Eigen/IterativeLinearSolvers", "proxsuite/include/proxsuite/proxqp/sparse/solver.hpp:31", "build"], ["include", "unsupported/Eigen/IterativeSolvers", "proxsuite/include/proxsuite/proxqp/sparse/solver.hpp:32", "build"], ["include", "Eigen/IterativeLinearSolvers", "proxsuite/include/proxsuite/proxqp/sparse/utils.hpp:10", "build"], ["include", "unsupported/Eigen/IterativeSolvers", "proxsuite/include/proxsuite/proxqp/sparse/utils.hpp:11", "build"], ["include", "Eigen/IterativeLinearSolvers", "proxsuite/include/proxsuite/proxqp/sparse/views.hpp:20", "build"], ["include", "unsupported/Eigen/IterativeSolvers", "proxsuite/include/proxsuite/proxqp/sparse/views.hpp:21", "build"], ["include", "Eigen/IterativeLinearSolvers", "proxsuite/include/proxsuite/proxqp/sparse/workspace.hpp:24", "build"], ["include", "unsupported/Eigen/IterativeSolvers", "proxsuite/include/proxsuite/proxqp/sparse/workspace.hpp:25", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/sparse/wrapper.hpp:27", "build"], ["include", "Eigen/Cholesky", "proxsuite/include/proxsuite/proxqp/sparse/wrapper.hpp:28", "build"], ["include", "Eigen/Core", "proxsuite/include/proxsuite/proxqp/utils/random_qp_problems.hpp:4", "build"], ["include", "Eigen/SparseCore", "proxsuite/include/proxsuite/proxqp/utils/random_qp_problems.hpp:5", "build"], ["include", "Eigen/Cholesky", "proxsuite/include/proxsuite/proxqp/utils/random_qp_problems.hpp:6", "build"], ["include", "Eigen/Eigenvalues", "proxsuite/include/proxsuite/proxqp/utils/random_qp_problems.hpp:7", "build"], ["include", "Eigen/QR", "proxsuite/include/proxsuite/proxqp/utils/random_qp_problems.hpp:8", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/archive.hpp:14", "build"], ["include", "cereal/archives/binary.hpp", "proxsuite/include/proxsuite/serialization/archive.hpp:15", "build"], ["include", "cereal/archives/json.hpp", "proxsuite/include/proxsuite/serialization/archive.hpp:16", "build"], ["include", "cereal/archives/xml.hpp", "proxsuite/include/proxsuite/serialization/archive.hpp:17", "build"], ["include", "Eigen/Sparse", "proxsuite/include/proxsuite/serialization/eigen.hpp:11", "build"], ["include", "Eigen/Dense", "proxsuite/include/proxsuite/serialization/eigen.hpp:12", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/eigen.hpp:14", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/model.hpp:11", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/results.hpp:11", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/ruiz.hpp:11", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/settings.hpp:11", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/workspace.hpp:11", "build"], ["include", "cereal/cereal.hpp", "proxsuite/include/proxsuite/serialization/wrapper.hpp:11", "build"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/cvxpy.cpp:5", "test"], ["include", "Eigen/Core", "proxsuite/test/cpp/cvxpy.cpp:6", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_backward.cpp:5", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_maros_meszaros.cpp:4", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_primal_ldlt.cpp:7", "test"], ["include", "Eigen/LU", "proxsuite/test/cpp/dense_primal_ldlt.cpp:8", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_qp_eq.cpp:5", "test"], ["include", "Eigen/Core", "proxsuite/test/cpp/dense_qp_eq.cpp:6", "test"], ["include", "Eigen/Cholesky", "proxsuite/test/cpp/dense_qp_eq.cpp:7", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_qp_solve.cpp:5", "test"], ["include", "Eigen/Core", "proxsuite/test/cpp/dense_qp_solve.cpp:6", "test"], ["include", "Eigen/Cholesky", "proxsuite/test/cpp/dense_qp_solve.cpp:7", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_qp_with_eq_and_in.cpp:5", "test"], ["include", "Eigen/Core", "proxsuite/test/cpp/dense_qp_with_eq_and_in.cpp:6", "test"], ["include", "Eigen/Cholesky", "proxsuite/test/cpp/dense_qp_with_eq_and_in.cpp:7", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_qp_wrapper.cpp:5", "test"], ["include", "Eigen/Core", "proxsuite/test/cpp/dense_qp_wrapper.cpp:6", "test"], ["include", "Eigen/Cholesky", "proxsuite/test/cpp/dense_qp_wrapper.cpp:7", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_ruiz_equilibration.cpp:5", "test"], ["include", "Eigen/Core", "proxsuite/test/cpp/dense_ruiz_equilibration.cpp:6", "test"], ["include", "Eigen/Cholesky", "proxsuite/test/cpp/dense_ruiz_equilibration.cpp:7", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/dense_unconstrained_qp.cpp:5", "test"], ["include", "Eigen/Core", "proxsuite/test/cpp/dense_unconstrained_qp.cpp:6", "test"], ["include", "Eigen/Cholesky", "proxsuite/test/cpp/dense_unconstrained_qp.cpp:7", "test"], ["include", "Eigen/SparseCore", "proxsuite/test/cpp/maros_meszaros.hpp:1", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/parallel_qp_solve.cpp:4", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/serialization.cpp:5", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/sparse_factorization.cpp:8", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/sparse_maros_meszaros.cpp:6", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/sparse_qp.cpp:7", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/sparse_qp_solve.cpp:5", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/sparse_qp_wrapper.cpp:7", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/sparse_ruiz_equilibration.cpp:8", "test"], ["include", "catch2/catch_test_macros.hpp", "proxsuite/test/cpp/uint128.cpp:5", "test"], ["include", "utils/util_f32.hpp", "proxsuite/test/cpp/utils.hpp:3", "test"], ["include", "utils/util_f64.hpp", "proxsuite/test/cpp/utils.hpp:4", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "proxsuite",
+ "updated": "2026-12-18T12:25:34Z",
+ "url": "https://github.com/Simple-Robotics/proxsuite.git",
+ "version": "devel",
+ "warn": 0
+}

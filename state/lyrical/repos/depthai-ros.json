@@ -1,0 +1,1261 @@
+{
+ "commit": "303255b4d613cfac767aeeb23c6f86dc278bfc84",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "depthai-ros": {
+   "deny": [],
+   "fingerprint": "416d92ec5a1910f7effe",
+   "unresolved": false,
+   "warn": []
+  },
+  "depthai_bridge": {
+   "deny": [],
+   "fingerprint": "ebadae17b074915570cd",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "find_package, include", ["depthai-ros/depthai_bridge/CMakeLists.txt:13", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:10", "depthai-ros/depthai_bridge/test/DescriptionRunnerTest.cpp:5", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:5", "depthai-ros/depthai_bridge/test/TFPublisherCompatibilityTest.cpp:5"], ["camera_info_manager", "cv_bridge", "depthai_descriptions", "depthai_ros_msgs", "image_transport", "rclcpp", "robot_state_publisher", "tf2", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "geometry_msgs", "build", "include", ["depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:14", "depthai-ros/depthai_bridge/include/depthai_bridge/OutputRotation.hpp:10", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:4", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:5", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:12", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:13", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:14", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:15", "depthai-ros/depthai_bridge/src/TransformDataConverter.cpp:4"], ["camera_info_manager", "cv_bridge", "depthai_descriptions", "depthai_ros_msgs", "image_transport", "nav_msgs", "robot_state_publisher", "sensor_msgs", "stereo_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros", "vision_msgs"]]
+   ]
+  },
+  "depthai_descriptions": {
+   "deny": [],
+   "fingerprint": "34b29e0006a1a341308f",
+   "unresolved": false,
+   "warn": []
+  },
+  "depthai_examples": {
+   "deny": [],
+   "fingerprint": "30f3ac00f1d21a539cfd",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "include", ["depthai-ros/depthai_examples/src/slam.cpp:18"], ["camera_info_manager", "cv_bridge", "depth_image_proc", "depthai_bridge", "depthai_descriptions", "depthai_ros_msgs", "foxglove_msgs", "image_transport", "nav_msgs", "robot_state_publisher", "rviz_imu_plugin", "sensor_msgs", "stereo_msgs", "vision_msgs"]]
+   ]
+  },
+  "depthai_filters": {
+   "deny": [],
+   "fingerprint": "5d16ecb6d74ff0c3e624",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "include", ["depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:9", "depthai-ros/depthai_filters/src/features_3d.cpp:12", "depthai-ros/depthai_filters/src/spatial_bb.cpp:9"], ["cv_bridge", "depthai_ros_msgs", "image_transport", "sensor_msgs", "vision_msgs", "visualization_msgs"]]
+   ]
+  },
+  "depthai_ros_driver": {
+   "deny": [],
+   "fingerprint": "16f31f9ee06abb40579a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "include", ["depthai-ros/depthai_ros_driver/src/param_handlers/slam_param_handler.cpp:3", "depthai-ros/depthai_ros_driver/src/param_handlers/vio_param_handler.cpp:3"], ["camera_calibration", "camera_info_manager", "cv_bridge", "depthai_bridge", "depthai_descriptions", "depthai_ros_msgs", "diagnostic_updater", "image_pipeline", "image_transport", "image_transport_plugins", "pluginlib", "rclcpp", "rclcpp_components", "tf2_ros"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/base_param_handler.hpp:5"], ["camera_calibration", "camera_info_manager", "cv_bridge", "depthai_bridge", "depthai_descriptions", "depthai_ros_msgs", "diagnostic_updater", "image_pipeline", "image_transport", "image_transport_plugins", "rclcpp", "rclcpp_components", "tf2_ros"]],
+    ["transitive-only", "tf2", "build", "include", ["depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:26", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:27"], ["depthai_bridge", "depthai_descriptions", "image_pipeline", "tf2_ros"]]
+   ]
+  },
+  "depthai_ros_msgs": {
+   "deny": [],
+   "fingerprint": "52eb7ef42d1404b4033b",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "depthai-ros": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 14,
+     "description": 5,
+     "exec_depend": 16,
+     "export": 24,
+     "license": 13,
+     "maintainer": 11,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "depthai",
+      null,
+      {
+       "version_gte": "3.7.1"
+      },
+      16
+     ],
+     [
+      "exec_depend",
+      "depthai_ros_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "depthai_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "depthai_examples",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "depthai_ros_driver",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "depthai_descriptions",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "depthai_filters",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "depthai-ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Alja\u017e Sebastjan Ahtik", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["depthai-ros", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.5.0", null, 4]]
+   },
+   "path": "depthai-ros/depthai-ros",
+   "refs": [["find_package", "ament_cmake", "depthai-ros/depthai-ros/CMakeLists.txt:7", "build"]]
+  },
+  "depthai_bridge": {
+   "compiles": true,
+   "include": {
+    "depthai_bridge": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 44]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 5,
+     "exec_depend": 39,
+     "export": 43,
+     "license": 12,
+     "maintainer": 10,
+     "name": 3,
+     "test_depend": 20,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "libboost-dev",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "python3",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "camera_info_manager",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "depthai",
+      null,
+      {
+       "version_gte": "3.12.0"
+      },
+      23
+     ],
+     [
+      "depend",
+      "depthai_ros_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "ros_environment",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "stereo_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "vision_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "ffmpeg_image_transport_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "composition_interfaces",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "depthai_descriptions",
+      null,
+      {},
+      41
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "depthai_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Alja\u017e Sebastjan Ahtik", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["depthai_bridge", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.5.0", null, 4]]
+   },
+   "path": "depthai-ros/depthai_bridge",
+   "refs": [["find_package", "ament_index_cpp", "depthai-ros/depthai_bridge/CMakeLists.txt:13", "build"], ["find_package", "Python3", "depthai-ros/depthai_bridge/CMakeLists.txt:14", "build"], ["find_package", "camera_info_manager", "depthai-ros/depthai_bridge/CMakeLists.txt:15", "build"], ["find_package", "cv_bridge", "depthai-ros/depthai_bridge/CMakeLists.txt:16", "build"], ["find_package", "depthai_ros_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:17", "build"], ["find_package", "depthai", "depthai-ros/depthai_bridge/CMakeLists.txt:18", "build"], ["find_package", "image_transport", "depthai-ros/depthai_bridge/CMakeLists.txt:19", "build"], ["find_package", "rclcpp", "depthai-ros/depthai_bridge/CMakeLists.txt:20", "build"], ["find_package", "nav_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:21", "build"], ["find_package", "sensor_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:22", "build"], ["find_package", "stereo_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:23", "build"], ["find_package", "std_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:24", "build"], ["find_package", "vision_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:25", "build"], ["find_package", "tf2_ros", "depthai-ros/depthai_bridge/CMakeLists.txt:26", "build"], ["find_package", "tf2", "depthai-ros/depthai_bridge/CMakeLists.txt:27", "build"], ["find_package", "tf2_geometry_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:28", "build"], ["find_package", "composition_interfaces", "depthai-ros/depthai_bridge/CMakeLists.txt:29", "build"], ["find_package", "ffmpeg_image_transport_msgs", "depthai-ros/depthai_bridge/CMakeLists.txt:30", "build"], ["find_package", "ament_cmake_gtest", "depthai-ros/depthai_bridge/CMakeLists.txt:122", "test"], ["include", "depthai/common/CameraExposureOffset.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BaseConverter.hpp:6", "build"], ["include", "depthai/pipeline/datatype/Buffer.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BaseConverter.hpp:7", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BaseConverter.hpp:8", "build"], ["include", "std_msgs/msg/header.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BaseConverter.hpp:9", "build"], ["include", "rclcpp/clock.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:3", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:4", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:9", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:10", "build"], ["include", "ffmpeg_image_transport_msgs/msg/ffmpeg_packet.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:13", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:14", "build"], ["include", "image_transport/image_transport.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:15", "build"], ["include", "nav_msgs/msg/odometry.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:16", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:17", "build"], ["include", "rclcpp/qos.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:18", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:19", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:20", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/BridgePublisher.hpp:21", "build"], ["include", "sys/wait.h", "depthai-ros/depthai_bridge/include/depthai_bridge/DescriptionRunner.hpp:3", "build"], ["include", "depthai_bridge/DescriptionConfig.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/DescriptionRunner.hpp:12", "build"], ["include", "depthai/pipeline/datatype/ImgFrame.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/DisparityConverter.hpp:7", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/DisparityConverter.hpp:9", "build"], ["include", "sensor_msgs/image_encodings.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/DisparityConverter.hpp:10", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/DisparityConverter.hpp:11", "build"], ["include", "depthai/pipeline/datatype/MapData.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/GridMapConverter.hpp:7", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/GridMapConverter.hpp:9", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:8", "build"], ["include", "depthai/common/Point2f.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:9", "build"], ["include", "depthai/device/CalibrationHandler.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:10", "build"], ["include", "depthai/pipeline/datatype/EncodedFrame.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:11", "build"], ["include", "depthai/pipeline/datatype/ImgFrame.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:12", "build"], ["include", "ffmpeg_image_transport_msgs/msg/ffmpeg_packet.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:14", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:15", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:16", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImageConverter.hpp:17", "build"], ["include", "depthai/pipeline/datatype/ImgDetections.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImgDetectionConverter.hpp:7", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImgDetectionConverter.hpp:9", "build"], ["include", "vision_msgs/msg/detection2_d_array.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImgDetectionConverter.hpp:10", "build"], ["include", "depthai/pipeline/datatype/IMUData.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImuConverter.hpp:10", "build"], ["include", "depthai_ros_msgs/msg/imu_with_magnetic_field.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImuConverter.hpp:13", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImuConverter.hpp:14", "build"], ["include", "sensor_msgs/msg/imu.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImuConverter.hpp:15", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/ImuConverter.hpp:16", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/OutputRotation.hpp:10", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/OutputRotation.hpp:11", "build"], ["include", "depthai/pipeline/datatype/PointCloudData.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/PointCloudConverter.hpp:7", "build"], ["include", "depthai/pipeline/datatype/StereoDepthConfig.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/PointCloudConverter.hpp:8", "build"], ["include", "sensor_msgs//msg/point_cloud2.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/PointCloudConverter.hpp:10", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/PointCloudConverter.hpp:11", "build"], ["include", "depthai/pipeline/datatype/SpatialImgDetections.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/SpatialDetectionConverter.hpp:7", "build"], ["include", "depthai_ros_msgs/msg/spatial_detection_array.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/SpatialDetectionConverter.hpp:9", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/SpatialDetectionConverter.hpp:10", "build"], ["include", "vision_msgs/msg/detection3_d_array.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/SpatialDetectionConverter.hpp:11", "build"], ["include", "depthai/common/CameraFeatures.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:2", "build"], ["include", "depthai/device/CalibrationHandler.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:3", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:4", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:5", "build"], ["include", "nlohmann/json.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:6", "build"], ["include", "rclcpp/logger.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:7", "build"], ["include", "rclcpp/parameter_client.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:8", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "depthai-ros/depthai_bridge/include/depthai_bridge/TFPublisher.hpp:9", "build"], ["include", "depthai/pipeline/datatype/Tracklets.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackDetectionConverter.hpp:7", "build"], ["include", "depthai_ros_msgs/msg/track_detection2_d_array.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackDetectionConverter.hpp:9", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackDetectionConverter.hpp:10", "build"], ["include", "vision_msgs/msg/detection2_d_array.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackDetectionConverter.hpp:11", "build"], ["include", "depthai/pipeline/datatype/Tracklets.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackSpatialDetectionConverter.hpp:7", "build"], ["include", "depthai_ros_msgs/msg/track_detection2_d_array.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackSpatialDetectionConverter.hpp:9", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackSpatialDetectionConverter.hpp:10", "build"], ["include", "vision_msgs/msg/detection2_d_array.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackSpatialDetectionConverter.hpp:11", "build"], ["include", "depthai/pipeline/datatype/TrackedFeatures.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackedFeaturesConverter.hpp:7", "build"], ["include", "depthai_ros_msgs/msg/tracked_features.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TrackedFeaturesConverter.hpp:9", "build"], ["include", "depthai/common/Quaterniond.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:3", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:8", "build"], ["include", "depthai/device/CalibrationHandler.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:9", "build"], ["include", "depthai/pipeline/datatype/TransformData.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:10", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:12", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:13", "build"], ["include", "nav_msgs/msg/odometry.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/TransformDataConverter.hpp:14", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/depthaiUtility.hpp:6", "build"], ["include", "rclcpp/clock.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/depthaiUtility.hpp:7", "build"], ["include", "rclcpp/logging.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/depthaiUtility.hpp:8", "build"], ["include", "rclcpp/time.hpp", "depthai-ros/depthai_bridge/include/depthai_bridge/depthaiUtility.hpp:9", "build"], ["include", "depthai/common/CameraExposureOffset.hpp", "depthai-ros/depthai_bridge/src/BaseConverter.cpp:5", "build"], ["include", "depthai/pipeline/datatype/ImgFrame.hpp", "depthai-ros/depthai_bridge/src/BaseConverter.cpp:6", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "depthai-ros/depthai_bridge/src/GridMapConverter.cpp:4", "build"], ["include", "sensor_msgs/msg/point_field.hpp", "depthai-ros/depthai_bridge/src/GridMapConverter.cpp:5", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_bridge/src/ImageConverter.cpp:6", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_bridge/src/ImageConverter.cpp:8", "build"], ["include", "depthai/pipeline/datatype/EncodedFrame.hpp", "depthai-ros/depthai_bridge/src/ImageConverter.cpp:10", "build"], ["include", "ffmpeg_image_transport_msgs/msg/ffmpeg_packet.hpp", "depthai-ros/depthai_bridge/src/ImageConverter.cpp:12", "build"], ["include", "opencv2/calib3d.hpp", "depthai-ros/depthai_bridge/src/ImageConverter.cpp:13", "build"], ["include", "opencv2/imgcodecs.hpp", "depthai-ros/depthai_bridge/src/ImageConverter.cpp:14", "build"], ["include", "sensor_msgs/image_encodings.hpp", "depthai-ros/depthai_bridge/src/ImageConverter.cpp:15", "build"], ["include", "sensor_msgs/msg/point_field.hpp", "depthai-ros/depthai_bridge/src/PointCloudConverter.cpp:3", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:3", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:10", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:14", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:15", "build"], ["include", "nlohmann/json.hpp", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:16", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:17", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "depthai-ros/depthai_bridge/src/TFPublisher.cpp:18", "build"], ["include", "depthai/pipeline/datatype/Odometry.hpp", "depthai-ros/depthai_bridge/src/TransformDataConverter.cpp:3", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "depthai-ros/depthai_bridge/src/TransformDataConverter.cpp:4", "build"], ["include", "nav_msgs/msg/odometry.hpp", "depthai-ros/depthai_bridge/src/TransformDataConverter.cpp:5", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "depthai-ros/depthai_bridge/src/TransformDataConverter.cpp:6", "build"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/DepthaiUtilityTest.cpp:1", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/DescriptionRunnerTest.cpp:1", "test"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "depthai-ros/depthai_bridge/test/DescriptionRunnerTest.cpp:5", "test"], ["include", "nlohmann/json.hpp", "depthai-ros/depthai_bridge/test/DescriptionRunnerTest.cpp:8", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/DisparityConverterTest.cpp:1", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/GridMapConverterTest.cpp:2", "test"], ["include", "depthai/pipeline/datatype/MapData.hpp", "depthai-ros/depthai_bridge/test/GridMapConverterTest.cpp:7", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:1", "test"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:5", "test"], ["include", "depthai/depthai.hpp", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:6", "test"], ["include", "depthai/pipeline/datatype/ImgFrame.hpp", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:7", "test"], ["include", "ffmpeg_image_transport_msgs/msg/ffmpeg_packet.hpp", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:10", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:11", "test"], ["include", "sensor_msgs/msg/compressed_image.hpp", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:12", "test"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_bridge/test/ImageConverterTest.cpp:13", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/ImgDetectionConverterTest.cpp:1", "test"], ["include", "depthai/common/ImgTransformations.hpp", "depthai-ros/depthai_bridge/test/ImgDetectionConverterTest.cpp:3", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/ImuConverterTest.cpp:2", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/OutputRotationTest.cpp:1", "test"], ["include", "opencv2/calib3d.hpp", "depthai-ros/depthai_bridge/test/OutputRotationTest.cpp:3", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/PointCloudConverterTest.cpp:1", "test"], ["include", "depthai/common/Point3fRGBA.hpp", "depthai-ros/depthai_bridge/test/PointCloudConverterTest.cpp:3", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_bridge/test/PointCloudConverterTest.cpp:8", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/SpatialDetectionConverterTest.cpp:2", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/TFPublisherCompatibilityTest.cpp:1", "test"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "depthai-ros/depthai_bridge/test/TFPublisherCompatibilityTest.cpp:5", "test"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_bridge/test/TFPublisherCompatibilityTest.cpp:7", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/TrackDetectionConverterTest.cpp:1", "test"], ["include", "depthai_ros_msgs/msg/track_detection2_d_array.hpp", "depthai-ros/depthai_bridge/test/TrackDetectionConverterTest.cpp:4", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/TrackSpatialDetectionConverterTest.cpp:1", "test"], ["include", "depthai_ros_msgs/msg/track_detection2_d_array.hpp", "depthai-ros/depthai_bridge/test/TrackSpatialDetectionConverterTest.cpp:6", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/TrackedFeaturesConverterTest.cpp:1", "test"], ["include", "depthai_ros_msgs/msg/tracked_feature.hpp", "depthai-ros/depthai_bridge/test/TrackedFeaturesConverterTest.cpp:6", "test"], ["include", "depthai_ros_msgs/msg/tracked_features.hpp", "depthai-ros/depthai_bridge/test/TrackedFeaturesConverterTest.cpp:7", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_bridge/test/TransformDataConverterTest.cpp:1", "test"], ["include", "depthai/pipeline/datatype/Odometry.hpp", "depthai-ros/depthai_bridge/test/TransformDataConverterTest.cpp:7", "test"], ["include", "depthai/pipeline/datatype/TransformData.hpp", "depthai-ros/depthai_bridge/test/TransformDataConverterTest.cpp:8", "test"]]
+  },
+  "depthai_descriptions": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 13,
+     "description": 5,
+     "exec_depend": 15,
+     "export": 29,
+     "license": 11,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 27,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "python3-yaml",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "visualization_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "depthai_ros_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "depthai_descriptions",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Alja\u017e Sebastjan Ahtik", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["depthai_descriptions", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.5.0", null, 4]]
+   },
+   "path": "depthai-ros/depthai_descriptions",
+   "refs": [["find_package", "ament_cmake", "depthai-ros/depthai_descriptions/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_pytest", "depthai-ros/depthai_descriptions/CMakeLists.txt:23", "test"]]
+  },
+  "depthai_examples": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 5,
+     "exec_depend": 35,
+     "export": 39,
+     "license": 12,
+     "maintainer": 10,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "backward_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "camera_info_manager",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "depthai",
+      null,
+      {
+       "version_gte": "3.7.1"
+      },
+      19
+     ],
+     [
+      "depend",
+      "depthai_bridge",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "depthai_descriptions",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "depthai_ros_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "foxglove_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "ros_environment",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rviz_imu_plugin",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "stereo_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "vision_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "depth_image_proc",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "depthai_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Alja\u017e Sebastjan Ahtik", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["depthai_examples", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.5.0", null, 4]]
+   },
+   "path": "depthai-ros/depthai_examples",
+   "refs": [["find_package", "ament_cmake", "depthai-ros/depthai_examples/CMakeLists.txt:16", "build"], ["find_package", "camera_info_manager", "depthai-ros/depthai_examples/CMakeLists.txt:18", "build"], ["find_package", "cv_bridge", "depthai-ros/depthai_examples/CMakeLists.txt:19", "build"], ["find_package", "depthai", "depthai-ros/depthai_examples/CMakeLists.txt:20", "build"], ["find_package", "depthai_ros_msgs", "depthai-ros/depthai_examples/CMakeLists.txt:21", "build"], ["find_package", "depthai_bridge", "depthai-ros/depthai_examples/CMakeLists.txt:22", "build"], ["find_package", "rclcpp", "depthai-ros/depthai_examples/CMakeLists.txt:23", "build"], ["find_package", "nav_msgs", "depthai-ros/depthai_examples/CMakeLists.txt:24", "build"], ["find_package", "sensor_msgs", "depthai-ros/depthai_examples/CMakeLists.txt:25", "build"], ["find_package", "stereo_msgs", "depthai-ros/depthai_examples/CMakeLists.txt:26", "build"], ["find_package", "std_msgs", "depthai-ros/depthai_examples/CMakeLists.txt:27", "build"], ["find_package", "vision_msgs", "depthai-ros/depthai_examples/CMakeLists.txt:28", "build"], ["find_package", "backward_ros", "depthai-ros/depthai_examples/CMakeLists.txt:29", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:6", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:8", "build"], ["include", "opencv2/core/mat.hpp", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:9", "build"], ["include", "opencv2/highgui.hpp", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:10", "build"], ["include", "rclcpp/executors.hpp", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:11", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:12", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_examples/src/converter_to_cv.cpp:13", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:5", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:6", "build"], ["include", "depthai/pipeline/node/DetectionNetwork.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:7", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:8", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:9", "build"], ["include", "depthai_bridge/ImgDetectionConverter.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:10", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:11", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/detection_publisher.cpp:12", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:3", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:4", "build"], ["include", "depthai/pipeline/node/StereoDepth.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:5", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:6", "build"], ["include", "depthai_bridge/DisparityConverter.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:7", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:8", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:9", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:10", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "depthai-ros/depthai_examples/src/disparity_publisher.cpp:11", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:5", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:6", "build"], ["include", "depthai/pipeline/node/FeatureTracker.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:7", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:8", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:9", "build"], ["include", "depthai_bridge/TrackedFeaturesConverter.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:10", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:11", "build"], ["include", "depthai_ros_msgs/msg/tracked_features.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:12", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/feature_tracker_publisher.cpp:13", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:5", "build"], ["include", "depthai/pipeline/node/IMU.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:6", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:7", "build"], ["include", "depthai_bridge/ImuConverter.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:8", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:9", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:10", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:11", "build"], ["include", "sensor_msgs/msg/imu.hpp", "depthai-ros/depthai_examples/src/imu_publisher.cpp:12", "build"], ["include", "depthai/basalt/BasaltVIO.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:3", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:5", "build"], ["include", "depthai/pipeline/datatype/Odometry.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:6", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:7", "build"], ["include", "depthai/pipeline/node/IMU.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:8", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:9", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:10", "build"], ["include", "depthai_bridge/TransformDataConverter.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:11", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:12", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/odom_publisher.cpp:13", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:5", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:6", "build"], ["include", "depthai/pipeline/node/VideoEncoder.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:7", "build"], ["include", "depthai/properties/VideoEncoderProperties.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:8", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:9", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:10", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:11", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:12", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:13", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "depthai-ros/depthai_examples/src/rgb_compressed_publisher.cpp:14", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:3", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:4", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:5", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:6", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:7", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:8", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:9", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/rgb_publisher.cpp:10", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_examples/src/rgb_subscriber.cpp:7", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_examples/src/rgb_subscriber.cpp:9", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/rgb_subscriber.cpp:11", "build"], ["include", "depthai/pipeline/node/host/HostNode.hpp", "depthai-ros/depthai_examples/src/rgb_subscriber.cpp:12", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/rgb_subscriber.cpp:13", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/rgb_subscriber.cpp:14", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/rgb_subscriber.cpp:15", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:5", "build"], ["include", "depthai/pipeline/datatype/PointCloudData.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:6", "build"], ["include", "depthai/pipeline/datatype/StereoDepthConfig.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:7", "build"], ["include", "depthai/pipeline/node/host/RGBD.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:8", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:9", "build"], ["include", "depthai_bridge/PointCloudConverter.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:10", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:11", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:12", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_examples/src/rgbd_publisher.cpp:13", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:5", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:6", "build"], ["include", "depthai/pipeline/InputQueue.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:7", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:8", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:9", "build"], ["include", "depthai/pipeline/node/IMU.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:10", "build"], ["include", "depthai/pipeline/node/SpatialDetectionNetwork.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:11", "build"], ["include", "depthai/pipeline/node/StereoDepth.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:12", "build"], ["include", "depthai/pipeline/node/host/RGBD.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:13", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:14", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:15", "build"], ["include", "depthai_bridge/ImuConverter.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:16", "build"], ["include", "depthai_bridge/PointCloudConverter.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:17", "build"], ["include", "depthai_bridge/SpatialDetectionConverter.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:18", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:19", "build"], ["include", "depthai_ros_msgs/msg/spatial_detection_array.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:20", "build"], ["include", "rclcpp/logging.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:21", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:22", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:23", "build"], ["include", "sensor_msgs/msg/imu.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:24", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_examples/src/rgbd_spatial_detections.cpp:25", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_examples/src/slam.cpp:2", "build"], ["include", "depthai/pipeline/node/StereoDepth.hpp", "depthai-ros/depthai_examples/src/slam.cpp:3", "build"], ["include", "depthai/rtabmap/RTABMapSLAM.hpp", "depthai-ros/depthai_examples/src/slam.cpp:4", "build"], ["include", "depthai/basalt/BasaltVIO.hpp", "depthai-ros/depthai_examples/src/slam.cpp:6", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/slam.cpp:7", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/slam.cpp:8", "build"], ["include", "depthai/pipeline/datatype/Odometry.hpp", "depthai-ros/depthai_examples/src/slam.cpp:9", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_examples/src/slam.cpp:10", "build"], ["include", "depthai/pipeline/node/IMU.hpp", "depthai-ros/depthai_examples/src/slam.cpp:11", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/slam.cpp:12", "build"], ["include", "depthai_bridge/GridMapConverter.hpp", "depthai-ros/depthai_examples/src/slam.cpp:13", "build"], ["include", "depthai_bridge/PointCloudConverter.hpp", "depthai-ros/depthai_examples/src/slam.cpp:14", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/slam.cpp:15", "build"], ["include", "depthai_bridge/TransformDataConverter.hpp", "depthai-ros/depthai_examples/src/slam.cpp:16", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/slam.cpp:17", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_examples/src/slam.cpp:18", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/slam.cpp:19", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_examples/src/slam.cpp:20", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:5", "build"], ["include", "depthai/pipeline/node/Thermal.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:6", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:7", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:8", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:9", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:10", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/thermal_publisher.cpp:11", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:5", "build"], ["include", "depthai/pipeline/node/ToF.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:6", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:7", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:8", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:9", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:10", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/tof_publisher.cpp:11", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:5", "build"], ["include", "depthai/pipeline/datatype/PointCloudData.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:6", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:7", "build"], ["include", "depthai/pipeline/node/ImageAlign.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:8", "build"], ["include", "depthai/pipeline/node/ToF.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:9", "build"], ["include", "depthai/pipeline/node/host/RGBD.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:10", "build"], ["include", "depthai_bridge/BridgePublisher.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:11", "build"], ["include", "depthai_bridge/PointCloudConverter.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:12", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:13", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:14", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:15", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_examples/src/tof_rgbd.cpp:16", "build"]]
+  },
+  "depthai_filters": {
+   "compiles": true,
+   "include": {
+    "depthai_filters": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 6,
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 5,
+     "export": 29,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 23,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "vision_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "depthai_ros_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "python3-numpy",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "depthai_filters",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Alja\u017e Sebastjan Ahtik", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["depthai_filters", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.5.0", null, 4]]
+   },
+   "path": "depthai-ros/depthai_filters",
+   "refs": [["find_package", "ament_cmake_auto", "depthai-ros/depthai_filters/CMakeLists.txt:13", "build"], ["find_package", "launch_testing_ament_cmake", "depthai-ros/depthai_filters/CMakeLists.txt:51", "test"], ["find_package", "ament_cmake_ros", "depthai-ros/depthai_filters/CMakeLists.txt:52", "test"], ["include", "message_filters/subscriber.hpp", "depthai-ros/depthai_filters/include/depthai_filters/detection2d_overlay.hpp:3", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "depthai-ros/depthai_filters/include/depthai_filters/detection2d_overlay.hpp:4", "build"], ["include", "message_filters/synchronizer.hpp", "depthai-ros/depthai_filters/include/depthai_filters/detection2d_overlay.hpp:5", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/include/depthai_filters/detection2d_overlay.hpp:6", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/detection2d_overlay.hpp:7", "build"], ["include", "vision_msgs/msg/detection2_d_array.hpp", "depthai-ros/depthai_filters/include/depthai_filters/detection2d_overlay.hpp:8", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:6", "build"], ["include", "depthai_ros_msgs/msg/tracked_features.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:8", "build"], ["include", "geometry_msgs/msg/point.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:9", "build"], ["include", "message_filters/subscriber.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:10", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:11", "build"], ["include", "message_filters/synchronizer.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:12", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:13", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/feature_tracker_overlay.hpp:14", "build"], ["include", "depthai_ros_msgs/msg/tracked_features.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:3", "build"], ["include", "message_filters/subscriber.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:4", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:5", "build"], ["include", "message_filters/synchronizer.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:7", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:8", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:9", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:10", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "depthai-ros/depthai_filters/include/depthai_filters/features_3d.hpp:11", "build"], ["include", "message_filters/subscriber.hpp", "depthai-ros/depthai_filters/include/depthai_filters/segmentation_overlay.hpp:3", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "depthai-ros/depthai_filters/include/depthai_filters/segmentation_overlay.hpp:4", "build"], ["include", "message_filters/synchronizer.hpp", "depthai-ros/depthai_filters/include/depthai_filters/segmentation_overlay.hpp:5", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/include/depthai_filters/segmentation_overlay.hpp:6", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_filters/include/depthai_filters/segmentation_overlay.hpp:7", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/segmentation_overlay.hpp:8", "build"], ["include", "message_filters/subscriber.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:3", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:4", "build"], ["include", "message_filters/sync_policies/latest_time.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:5", "build"], ["include", "message_filters/synchronizer.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:7", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:8", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:9", "build"], ["include", "vision_msgs/msg/detection3_d_array.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:10", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "depthai-ros/depthai_filters/include/depthai_filters/spatial_bb.hpp:11", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/include/depthai_filters/thermal_temp.hpp:3", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/thermal_temp.hpp:4", "build"], ["include", "opencv2/core/mat.hpp", "depthai-ros/depthai_filters/include/depthai_filters/utils.hpp:3", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/utils.hpp:4", "build"], ["include", "image_transport/camera_publisher.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:3", "build"], ["include", "image_transport/image_transport.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:4", "build"], ["include", "message_filters/subscriber.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:5", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:6", "build"], ["include", "message_filters/synchronizer.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:7", "build"], ["include", "opencv2/ximgproc/disparity_filter.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:9", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:10", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_filters/include/depthai_filters/wls_filter.hpp:11", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/detection2d_overlay.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/detection2d_overlay.cpp:6", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_filters/src/detection2d_overlay.cpp:49", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/feature_tracker_overlay.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/feature_tracker_overlay.cpp:6", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_filters/src/feature_tracker_overlay.cpp:79", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/features_3d.cpp:7", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/features_3d.cpp:9", "build"], ["include", "geometry_msgs/msg/point32.hpp", "depthai-ros/depthai_filters/src/features_3d.cpp:12", "build"], ["include", "opencv2/opencv.hpp", "depthai-ros/depthai_filters/src/features_3d.cpp:13", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "depthai-ros/depthai_filters/src/features_3d.cpp:14", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_filters/src/features_3d.cpp:80", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/segmentation_overlay.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/segmentation_overlay.cpp:6", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_filters/src/segmentation_overlay.cpp:40", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/spatial_bb.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/spatial_bb.cpp:6", "build"], ["include", "geometry_msgs/msg/point32.hpp", "depthai-ros/depthai_filters/src/spatial_bb.cpp:9", "build"], ["include", "opencv2/opencv.hpp", "depthai-ros/depthai_filters/src/spatial_bb.cpp:10", "build"], ["include", "rclcpp/duration.hpp", "depthai-ros/depthai_filters/src/spatial_bb.cpp:11", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_filters/src/spatial_bb.cpp:112", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/thermal_temp.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/thermal_temp.cpp:6", "build"], ["include", "opencv2/highgui/highgui.hpp", "depthai-ros/depthai_filters/src/thermal_temp.cpp:9", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_filters/src/thermal_temp.cpp:65", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/utils.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/utils.cpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_filters/src/utils.cpp:8", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_filters/src/wls_filter.cpp:8", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_filters/src/wls_filter.cpp:10", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_filters/src/wls_filter.cpp:99", "build"]]
+  },
+  "depthai_ros_driver": {
+   "compiles": true,
+   "include": {
+    "depthai_ros_driver": {
+     "dirs": ["dai_nodes", "param_handlers", "pipeline"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 47]],
+    "children": {
+     "author": 6,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 5,
+     "export": 46,
+     "license": 9,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 38,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "backward_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "camera_calibration",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "camera_info_manager",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "vision_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "image_transport_plugins",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "image_pipeline",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "depthai",
+      null,
+      {
+       "version_gte": "3.12.0"
+      },
+      30
+     ],
+     [
+      "depend",
+      "depthai_bridge",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "depthai_descriptions",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "depthai_ros_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "ffmpeg_image_transport_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "composition_interfaces",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "python3-numpy",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "tf2_msgs",
+      null,
+      {},
+      45
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "depthai_ros_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Alja\u017e Sebastjan Ahtik", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["depthai_ros_driver", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.5.0", null, 4]]
+   },
+   "path": "depthai-ros/depthai_ros_driver",
+   "refs": [["find_package", "ament_cmake_auto", "depthai-ros/depthai_ros_driver/CMakeLists.txt:21", "build"], ["find_package", "backward_ros", "depthai-ros/depthai_ros_driver/CMakeLists.txt:22", "build"], ["find_package", "depthai", "depthai-ros/depthai_ros_driver/CMakeLists.txt:23", "build"], ["find_package", "ament_cmake_gtest", "depthai-ros/depthai_ros_driver/CMakeLists.txt:152", "test"], ["find_package", "ament_cmake_ros", "depthai-ros/depthai_ros_driver/CMakeLists.txt:160", "test"], ["find_package", "launch_testing_ament_cmake", "depthai-ros/depthai_ros_driver/CMakeLists.txt:161", "test"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/base_node.hpp:6", "build"], ["include", "depthai/pipeline/Node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/base_node.hpp:7", "build"], ["include", "rclcpp/logger.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/base_node.hpp:9", "build"], ["include", "depthai/modelzoo/Zoo.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:3", "build"], ["include", "depthai/nn_archive/NNArchive.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:4", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:10", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:11", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:12", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:13", "build"], ["include", "depthai/pipeline/node/DetectionNetwork.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:14", "build"], ["include", "depthai/pipeline/node/ImageManip.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:15", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:16", "build"], ["include", "depthai_bridge/ImgDetectionConverter.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:17", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/detection.hpp:24", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/nn_wrapper.hpp:7", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/rotated_input.hpp:5", "build"], ["include", "depthai/pipeline/node/NeuralNetwork.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/rotated_input.hpp:6", "build"], ["include", "depthai/pipeline/node/SpatialDetectionNetwork.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/rotated_input.hpp:7", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/segmentation.hpp:8", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/segmentation.hpp:10", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/segmentation.hpp:12", "build"], ["include", "image_transport/camera_publisher.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/segmentation.hpp:14", "build"], ["include", "image_transport/image_transport.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/segmentation.hpp:15", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/segmentation.hpp:16", "build"], ["include", "depthai/nn_archive/NNArchive.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:4", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:10", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:11", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:12", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:13", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:14", "build"], ["include", "depthai/pipeline/node/SpatialDetectionNetwork.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:15", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:16", "build"], ["include", "depthai_bridge/SpatialDetectionConverter.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:17", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_detection.hpp:27", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/nn/spatial_nn_wrapper.hpp:7", "build"], ["include", "depthai_ros_msgs/msg/tracked_features.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/feature_tracker.hpp:4", "build"], ["include", "rclcpp/publisher.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/feature_tracker.hpp:5", "build"], ["include", "depthai/pipeline/Node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/img_pub.hpp:7", "build"], ["include", "depthai/pipeline/datatype/ADatatype.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/img_pub.hpp:8", "build"], ["include", "ffmpeg_image_transport_msgs/msg/ffmpeg_packet.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/img_pub.hpp:10", "build"], ["include", "image_transport/camera_publisher.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/img_pub.hpp:11", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/img_pub.hpp:12", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/img_pub.hpp:13", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/img_pub.hpp:14", "build"], ["include", "depthai_ros_msgs/msg/imu_with_magnetic_field.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/imu.hpp:4", "build"], ["include", "rclcpp/publisher.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/imu.hpp:5", "build"], ["include", "sensor_msgs/msg/imu.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/imu.hpp:6", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/imu.hpp:7", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/output_rotation.hpp:5", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/output_rotation.hpp:6", "build"], ["include", "depthai/pipeline/node/ImageManip.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/output_rotation.hpp:7", "build"], ["include", "depthai/pipeline/node/Script.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/output_rotation.hpp:8", "build"], ["include", "depthai/utility/matrixOps.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/output_rotation.hpp:9", "build"], ["include", "depthai_bridge/OutputRotation.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/output_rotation.hpp:10", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/rgbd.hpp:6", "build"], ["include", "depthai/capabilities/ImgFrameCapability.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:6", "build"], ["include", "depthai/common/CameraSensorType.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:7", "build"], ["include", "depthai/depthai.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:8", "build"], ["include", "depthai/pipeline/Node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:9", "build"], ["include", "depthai/pipeline/datatype/ADatatype.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:10", "build"], ["include", "depthai/pipeline/datatype/CameraControl.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:11", "build"], ["include", "depthai/properties/ColorCameraProperties.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:12", "build"], ["include", "depthai/properties/MonoCameraProperties.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:13", "build"], ["include", "image_transport/camera_publisher.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:14", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:15", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_helpers.hpp:16", "build"], ["include", "depthai/common/CameraImageOrientation.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_rotation.hpp:5", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_wrapper.hpp:7", "build"], ["include", "depthai/pipeline/Node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_wrapper.hpp:8", "build"], ["include", "rclcpp/subscription.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_wrapper.hpp:11", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/sensor_wrapper.hpp:12", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/slam.hpp:3", "build"], ["include", "depthai_bridge/PointCloudConverter.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/slam.hpp:4", "build"], ["include", "depthai_ros_msgs/srv/set_local_transform.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/slam.hpp:7", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/slam.hpp:8", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/slam.hpp:9", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/slam.hpp:10", "build"], ["include", "std_srvs/srv/trigger.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/slam.hpp:11", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/stereo.hpp:7", "build"], ["include", "depthai/common/CameraFeatures.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/stereo.hpp:8", "build"], ["include", "depthai/common/CameraFeatures.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/thermal.hpp:3", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/tof.hpp:3", "build"], ["include", "nav_msgs/msg/odometry.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sensors/vio.hpp:5", "build"], ["include", "depthai/pipeline/datatype/SystemInformation.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sys_logger.hpp:1", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/dai_nodes/sys_logger.hpp:3", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/driver.hpp:8", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/driver.hpp:12", "build"], ["include", "rclcpp/callback_group.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/driver.hpp:13", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/driver.hpp:14", "build"], ["include", "std_srvs/srv/trigger.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/driver.hpp:15", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/driver.hpp:16", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/base_param_handler.hpp:2", "build"], ["include", "depthai/pipeline/datatype/CameraControl.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/base_param_handler.hpp:3", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/base_param_handler.hpp:4", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/base_param_handler.hpp:5", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/base_param_handler.hpp:6", "build"], ["include", "depthai/pipeline/datatype/FeatureTrackerConfig.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/feature_tracker_param_handler.hpp:7", "build"], ["include", "depthai/properties/IMUProperties.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/imu_param_handler.hpp:7", "build"], ["include", "depthai_bridge/ImuConverter.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/imu_param_handler.hpp:8", "build"], ["include", "depthai/pipeline/node/SpatialDetectionNetwork.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/nn_param_handler.hpp:3", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/nn_param_handler.hpp:10", "build"], ["include", "nlohmann/json.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/nn_param_handler.hpp:12", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/rgbd_param_handler.hpp:7", "build"], ["include", "depthai/capabilities/ImgFrameCapability.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/sensor_param_handler.hpp:3", "build"], ["include", "depthai/common/CameraFeatures.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/sensor_param_handler.hpp:8", "build"], ["include", "depthai/pipeline/datatype/CameraControl.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/sensor_param_handler.hpp:9", "build"], ["include", "depthai/pipeline/datatype/ImgFrame.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/sensor_param_handler.hpp:10", "build"], ["include", "depthai/common/DeviceModelZoo.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/stereo_param_handler.hpp:7", "build"], ["include", "depthai/pipeline/datatype/NeuralDepthConfig.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/stereo_param_handler.hpp:8", "build"], ["include", "depthai/pipeline/datatype/StereoDepthConfig.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/stereo_param_handler.hpp:9", "build"], ["include", "depthai/pipeline/node/StereoDepth.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/stereo_param_handler.hpp:10", "build"], ["include", "depthai/pipeline/datatype/ThermalConfig.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/thermal_param_handler.hpp:6", "build"], ["include", "depthai/pipeline/datatype/ImageFiltersConfig.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/tof_param_handler.hpp:3", "build"], ["include", "depthai/pipeline/datatype/ToFConfig.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/param_handlers/tof_param_handler.hpp:7", "build"], ["include", "pluginlib/class_loader.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/pipeline/pipeline_generator.hpp:4", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/utils.hpp:8", "build"], ["include", "depthai/common/CameraExposureOffset.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/utils.hpp:9", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/utils.hpp:10", "build"], ["include", "depthai/pipeline/datatype/ImgFrame.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/utils.hpp:11", "build"], ["include", "depthai/properties/VideoEncoderProperties.hpp", "depthai-ros/depthai_ros_driver/include/depthai_ros_driver/utils.hpp:12", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/base_node.cpp:3", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/base_node.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/base_node.cpp:5", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/base_node.cpp:6", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/base_node.cpp:10", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/nn_wrapper.cpp:3", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/nn_wrapper.cpp:4", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/nn_wrapper.cpp:8", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:5", "build"], ["include", "depthai/modelzoo/Zoo.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:6", "build"], ["include", "depthai/nn_archive/NNArchive.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:7", "build"], ["include", "depthai/nn_archive/v1/DataType.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:8", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:12", "build"], ["include", "cv_bridge/cv_bridge.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:14", "build"], ["include", "cv_bridge/cv_bridge.h", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:16", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:18", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:19", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:20", "build"], ["include", "depthai/pipeline/datatype/NNData.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:21", "build"], ["include", "depthai/pipeline/node/ImageManip.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:22", "build"], ["include", "depthai/pipeline/node/NeuralNetwork.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:23", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:24", "build"], ["include", "image_transport/camera_publisher.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:29", "build"], ["include", "image_transport/image_transport.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:30", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:32", "build"], ["include", "sensor_msgs/msg/image.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/segmentation.cpp:33", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/spatial_nn_wrapper.cpp:3", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/spatial_nn_wrapper.cpp:4", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/nn/spatial_nn_wrapper.cpp:7", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/camera.cpp:3", "build"], ["include", "depthai/pipeline/InputQueue.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/camera.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/camera.cpp:5", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/camera.cpp:6", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/camera.cpp:11", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:3", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:5", "build"], ["include", "depthai/pipeline/node/FeatureTracker.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:6", "build"], ["include", "depthai_bridge/OutputRotation.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:7", "build"], ["include", "depthai_bridge/TrackedFeaturesConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:8", "build"], ["include", "depthai_ros_msgs/msg/tracked_features.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:11", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/feature_tracker.cpp:12", "build"], ["include", "rclcpp/logging.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:5", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:8", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:9", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:10", "build"], ["include", "depthai/pipeline/node/ImageManip.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:11", "build"], ["include", "depthai/pipeline/node/Script.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:12", "build"], ["include", "depthai/pipeline/node/VideoEncoder.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:13", "build"], ["include", "depthai/properties/VideoEncoderProperties.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:14", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:15", "build"], ["include", "depthai_bridge/OutputRotation.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:16", "build"], ["include", "ffmpeg_image_transport_msgs/msg/ffmpeg_packet.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:20", "build"], ["include", "image_transport/image_transport.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:21", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/img_pub.cpp:22", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/imu.cpp:3", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/imu.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/imu.cpp:5", "build"], ["include", "depthai/pipeline/node/IMU.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/imu.cpp:6", "build"], ["include", "depthai_bridge/ImuConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/imu.cpp:7", "build"], ["include", "depthai_ros_msgs/msg/imu_with_magnetic_field.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/imu.cpp:10", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/imu.cpp:11", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:5", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:6", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:7", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:8", "build"], ["include", "depthai/pipeline/node/ImageAlign.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:9", "build"], ["include", "depthai/pipeline/node/MessageDemux.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:10", "build"], ["include", "depthai/pipeline/node/host/RGBD.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:11", "build"], ["include", "depthai_bridge/PointCloudConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:12", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:19", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/rgbd.cpp:20", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:3", "build"], ["include", "depthai/capabilities/ImgFrameCapability.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:4", "build"], ["include", "depthai/common/CameraSensorType.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:5", "build"], ["include", "depthai/depthai.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:6", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:7", "build"], ["include", "depthai/pipeline/node/VideoEncoder.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:8", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:9", "build"], ["include", "image_transport/image_transport.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:10", "build"], ["include", "rclcpp/logger.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_helpers.cpp:11", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_wrapper.cpp:3", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_wrapper.cpp:4", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_wrapper.cpp:5", "build"], ["include", "depthai/pipeline/node/ImageManip.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_wrapper.cpp:6", "build"], ["include", "depthai_bridge/ImageConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_wrapper.cpp:7", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sensor_wrapper.cpp:15", "build"], ["include", "depthai/capabilities/ImgFrameCapability.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:3", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:4", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:5", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:6", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:7", "build"], ["include", "depthai/pipeline/datatype/MapData.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:8", "build"], ["include", "depthai/pipeline/datatype/TransformData.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:9", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:10", "build"], ["include", "depthai/rtabmap/RTABMapSLAM.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:11", "build"], ["include", "depthai_bridge/GridMapConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:12", "build"], ["include", "depthai_bridge/PointCloudConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:13", "build"], ["include", "depthai_bridge/TransformDataConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:14", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:21", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:22", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:23", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:24", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:25", "build"], ["include", "tf2/exceptions.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:26", "build"], ["include", "tf2/time.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:27", "build"], ["include", "tf2_ros/buffer.h", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:28", "build"], ["include", "tf2_ros/transform_broadcaster.h", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:29", "build"], ["include", "tf2_ros/transform_listener.h", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/slam.cpp:30", "build"], ["include", "depthai/capabilities/ImgFrameCapability.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:7", "build"], ["include", "depthai/device/DeviceBase.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:8", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:9", "build"], ["include", "depthai/pipeline/datatype/ADatatype.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:10", "build"], ["include", "depthai/pipeline/datatype/ImgFrame.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:11", "build"], ["include", "depthai/pipeline/node/NeuralDepth.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:12", "build"], ["include", "depthai/pipeline/node/StereoDepth.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:13", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/stereo.cpp:25", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sync.cpp:3", "build"], ["include", "depthai/pipeline/datatype/MessageGroup.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sync.cpp:4", "build"], ["include", "depthai/pipeline/node/Sync.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/sync.cpp:5", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/thermal.cpp:7", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/thermal.cpp:8", "build"], ["include", "depthai/pipeline/node/Thermal.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/thermal.cpp:9", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/thermal.cpp:14", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/tof.cpp:3", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/tof.cpp:6", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/tof.cpp:7", "build"], ["include", "depthai/pipeline/node/ImageAlign.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/tof.cpp:8", "build"], ["include", "depthai/pipeline/node/ToF.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/tof.cpp:9", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/tof.cpp:14", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:3", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:4", "build"], ["include", "depthai/pipeline/datatype/Odometry.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:5", "build"], ["include", "depthai_bridge/TransformDataConverter.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:6", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:13", "build"], ["include", "nav_msgs/msg/odometry.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:14", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:15", "build"], ["include", "tf2_ros/transform_broadcaster.h", "depthai-ros/depthai_ros_driver/src/dai_nodes/sensors/vio.cpp:16", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sys_logger.cpp:3", "build"], ["include", "depthai/pipeline/MessageQueue.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sys_logger.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sys_logger.cpp:5", "build"], ["include", "depthai/pipeline/datatype/SystemInformation.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sys_logger.cpp:6", "build"], ["include", "depthai/pipeline/node/SystemLogger.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sys_logger.cpp:7", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/dai_nodes/sys_logger.cpp:8", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/driver.cpp:8", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/driver.cpp:9", "build"], ["include", "depthai_bridge/OutputRotation.hpp", "depthai-ros/depthai_ros_driver/src/driver.cpp:10", "build"], ["include", "depthai_bridge/TFPublisher.hpp", "depthai-ros/depthai_ros_driver/src/driver.cpp:11", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_ros_driver/src/driver.cpp:12", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "depthai-ros/depthai_ros_driver/src/driver.cpp:15", "build"], ["include", "rclcpp/version.h", "depthai-ros/depthai_ros_driver/src/driver.cpp:16", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "depthai-ros/depthai_ros_driver/src/driver.cpp:17", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "depthai-ros/depthai_ros_driver/src/driver.cpp:483", "build"], ["include", "rclcpp/executors.hpp", "depthai-ros/depthai_ros_driver/src/driver_node.cpp:2", "build"], ["include", "rclcpp/utilities.hpp", "depthai-ros/depthai_ros_driver/src/driver_node.cpp:3", "build"], ["include", "depthai/common/UsbSpeed.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/driver_param_handler.cpp:5", "build"], ["include", "rclcpp/logger.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/driver_param_handler.cpp:7", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/driver_param_handler.cpp:8", "build"], ["include", "rclcpp/parameter.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/driver_param_handler.cpp:9", "build"], ["include", "rclcpp/parameter_value.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/driver_param_handler.cpp:10", "build"], ["include", "depthai/pipeline/node/FeatureTracker.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/feature_tracker_param_handler.cpp:3", "build"], ["include", "rclcpp/logger.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/feature_tracker_param_handler.cpp:5", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/feature_tracker_param_handler.cpp:6", "build"], ["include", "depthai/device/Platform.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/imu_param_handler.cpp:3", "build"], ["include", "depthai/pipeline/node/IMU.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/imu_param_handler.cpp:5", "build"], ["include", "depthai_bridge/ImuConverter.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/imu_param_handler.cpp:6", "build"], ["include", "rclcpp/logger.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/imu_param_handler.cpp:8", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/imu_param_handler.cpp:9", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/nn_param_handler.cpp:3", "build"], ["include", "depthai/pipeline/node/DetectionNetwork.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/nn_param_handler.cpp:4", "build"], ["include", "depthai/pipeline/node/NeuralNetwork.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/nn_param_handler.cpp:5", "build"], ["include", "depthai/pipeline/node/SpatialDetectionNetwork.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/nn_param_handler.cpp:6", "build"], ["include", "nlohmann/json.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/nn_param_handler.cpp:8", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/nn_param_handler.cpp:9", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/pipeline_gen_param_handler.cpp:4", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/rgbd_param_handler.cpp:3", "build"], ["include", "depthai/pipeline/node/host/RGBD.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/rgbd_param_handler.cpp:4", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/rgbd_param_handler.cpp:6", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/sensor_param_handler.cpp:5", "build"], ["include", "depthai/pipeline/node/Camera.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/sensor_param_handler.cpp:6", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/sensor_param_handler.cpp:9", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/slam_param_handler.cpp:3", "build"], ["include", "depthai/pipeline/datatype/TransformData.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/slam_param_handler.cpp:4", "build"], ["include", "depthai/rtabmap/RTABMapSLAM.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/slam_param_handler.cpp:5", "build"], ["include", "nlohmann/json.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/slam_param_handler.cpp:7", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/slam_param_handler.cpp:8", "build"], ["include", "depthai/common/CameraFeatures.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/stereo_param_handler.cpp:3", "build"], ["include", "depthai/common/DeviceModelZoo.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/stereo_param_handler.cpp:4", "build"], ["include", "depthai/pipeline/datatype/StereoDepthConfig.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/stereo_param_handler.cpp:5", "build"], ["include", "depthai/pipeline/node/NeuralDepth.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/stereo_param_handler.cpp:6", "build"], ["include", "depthai/pipeline/node/StereoDepth.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/stereo_param_handler.cpp:7", "build"], ["include", "rclcpp/logger.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/stereo_param_handler.cpp:10", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/stereo_param_handler.cpp:11", "build"], ["include", "depthai/pipeline/node/Sync.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/sync_param_handler.cpp:3", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/sync_param_handler.cpp:4", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/thermal_param_handler.cpp:5", "build"], ["include", "depthai/pipeline/datatype/ThermalConfig.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/thermal_param_handler.cpp:6", "build"], ["include", "depthai/pipeline/node/Thermal.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/thermal_param_handler.cpp:7", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/thermal_param_handler.cpp:10", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/tof_param_handler.cpp:3", "build"], ["include", "depthai/pipeline/datatype/ToFConfig.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/tof_param_handler.cpp:4", "build"], ["include", "depthai/pipeline/node/ToF.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/tof_param_handler.cpp:5", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/tof_param_handler.cpp:8", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/vio_param_handler.cpp:3", "build"], ["include", "depthai/basalt/BasaltVIO.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/vio_param_handler.cpp:5", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/vio_param_handler.cpp:6", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/param_handlers/vio_param_handler.cpp:8", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/base_pipeline.cpp:3", "build"], ["include", "depthai/common/CameraBoardSocket.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/base_types.cpp:3", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/base_types.cpp:4", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/base_types.cpp:5", "build"], ["include", "depthai_bridge/depthaiUtility.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/base_types.cpp:6", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/base_types.cpp:21", "build"], ["include", "pluginlib/class_list_macros.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/base_types.cpp:338", "build"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/pipeline_generator.cpp:5", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/pipeline_generator.cpp:6", "build"], ["include", "pluginlib/class_loader.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/pipeline_generator.cpp:13", "build"], ["include", "rclcpp/node.hpp", "depthai-ros/depthai_ros_driver/src/pipeline/pipeline_generator.cpp:14", "build"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/src/utils.cpp:5", "build"], ["include", "gtest/gtest.h", "depthai-ros/depthai_ros_driver/test/DriverLifecycleTest.cpp:1", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "depthai-ros/depthai_ros_driver/test/DriverLifecycleTest.cpp:7", "test"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_ros_driver/test/DriverLifecycleTest.cpp:8", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:1", "test"], ["include", "opencv2/imgcodecs.hpp", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:5", "test"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:9", "test"], ["include", "depthai/pipeline/Pipeline.hpp", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:10", "test"], ["include", "depthai/pipeline/datatype/EncodedFrame.hpp", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:11", "test"], ["include", "depthai/pipeline/node/ImageManip.hpp", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:12", "test"], ["include", "depthai/pipeline/node/Script.hpp", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:13", "test"], ["include", "rclcpp/rclcpp.hpp", "depthai-ros/depthai_ros_driver/test/ImagePublisherLinkTest.cpp:15", "test"], ["include", "gtest/gtest.h", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:1", "test"], ["include", "opencv2/core.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:4", "test"], ["include", "opencv2/imgproc.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:5", "test"], ["include", "depthai/device/Device.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:8", "test"], ["include", "depthai/pipeline/datatype/PointCloudData.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:9", "test"], ["include", "depthai/pipeline/datatype/SpatialImgDetections.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:10", "test"], ["include", "depthai/pipeline/datatype/TrackedFeatures.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:11", "test"], ["include", "depthai/pipeline/node/DetectionNetwork.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:12", "test"], ["include", "depthai/pipeline/node/FeatureTracker.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:13", "test"], ["include", "depthai/pipeline/node/SpatialLocationCalculator.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:14", "test"], ["include", "depthai/pipeline/node/host/RGBD.hpp", "depthai-ros/depthai_ros_driver/test/OutputRotationDeviceTest.cpp:15", "test"]]
+  },
+  "depthai_ros_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 5,
+     "export": 26,
+     "license": 12,
+     "maintainer": 10,
+     "member_of_group": 24,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "vision_msgs",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "depthai_ros_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Alja\u017e Sebastjan Ahtik", true, 10]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["depthai_ros_msgs", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.5.0", null, 4]]
+   },
+   "path": "depthai-ros/depthai_ros_msgs",
+   "refs": [["find_package", "ament_cmake", "depthai-ros/depthai_ros_msgs/CMakeLists.txt:9", "build"], ["find_package", "geometry_msgs", "depthai-ros/depthai_ros_msgs/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "depthai-ros/depthai_ros_msgs/CMakeLists.txt:17", "build"], ["find_package", "vision_msgs", "depthai-ros/depthai_ros_msgs/CMakeLists.txt:18", "build"], ["find_package", "sensor_msgs", "depthai-ros/depthai_ros_msgs/CMakeLists.txt:19", "build"], ["find_package", "rosidl_default_generators", "depthai-ros/depthai_ros_msgs/CMakeLists.txt:21", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "depthai-ros",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/luxonis/depthai-ros.git",
+ "version": "develop",
+ "warn": 7
+}

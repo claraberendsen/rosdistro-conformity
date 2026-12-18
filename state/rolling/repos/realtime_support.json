@@ -1,0 +1,282 @@
+{
+ "commit": "9e8ed440c088e619f83cbc6deefb70046a532226",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rttest": {
+   "deny": [],
+   "fingerprint": "7d192095d9138613f80a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["realtime_support/rttest/package.xml:3"], []]
+   ]
+  },
+  "tlsf_cpp": {
+   "deny": [],
+   "fingerprint": "2de37066c251866db48a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["realtime_support/tlsf_cpp/package.xml:3"], []]
+   ]
+  }
+ },
+ "packages": {
+  "rttest": {
+   "compiles": true,
+   "include": {
+    "rttest": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "description": 6,
+     "export": 22,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rttest",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Brandon Ong", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rttest", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.2", null, 5]]
+   },
+   "path": "realtime_support/rttest",
+   "refs": [["find_package", "ament_cmake", "realtime_support/rttest/CMakeLists.txt:14", "build"], ["find_package", "ament_cmake_ros_core", "realtime_support/rttest/CMakeLists.txt:18", "build"], ["find_package", "Threads", "realtime_support/rttest/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake_gtest", "realtime_support/rttest/CMakeLists.txt:36", "test"], ["find_package", "ament_lint_auto", "realtime_support/rttest/CMakeLists.txt:37", "test"], ["find_package", "Threads", "realtime_support/rttest/CMakeLists.txt:84", "build"], ["include", "sys/mman.h", "realtime_support/rttest/src/rttest.cpp:20", "build"], ["include", "sys/resource.h", "realtime_support/rttest/src/rttest.cpp:21", "build"], ["include", "sys/resource.h", "realtime_support/rttest/test/test_api.cpp:15", "test"], ["include", "gtest/gtest.h", "realtime_support/rttest/test/test_api.cpp:18", "test"], ["include", "gtest/gtest.h", "realtime_support/rttest/test/test_math_util.cpp:17", "test"]]
+  },
+  "tlsf_cpp": {
+   "compiles": true,
+   "include": {
+    "tlsf_cpp": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 13,
+     "build_depend": 21,
+     "buildtool_depend": 16,
+     "buildtool_export_depend": 19,
+     "description": 6,
+     "exec_depend": 27,
+     "export": 39,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 33,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "rcl",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "rmw",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "tlsf",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rcl",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rmw",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "tlsf",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "rcpputils",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "rmw_implementation_cmake",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tlsf_cpp",
+    "format": "2",
+    "group_depend": [],
+    "license": [["GNU Lesser Public License 2.1", null, false, 10], ["Apache License 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Brandon Ong", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tlsf_cpp", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.2", null, 5]]
+   },
+   "path": "realtime_support/tlsf_cpp",
+   "refs": [["find_package", "ament_cmake_ros_core", "realtime_support/tlsf_cpp/CMakeLists.txt:13", "build"], ["find_package", "rcl", "realtime_support/tlsf_cpp/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "realtime_support/tlsf_cpp/CMakeLists.txt:15", "build"], ["find_package", "rmw", "realtime_support/tlsf_cpp/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "realtime_support/tlsf_cpp/CMakeLists.txt:17", "build"], ["find_package", "tlsf", "realtime_support/tlsf_cpp/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "realtime_support/tlsf_cpp/CMakeLists.txt:49", "test"], ["find_package", "ament_cmake_ros", "realtime_support/tlsf_cpp/CMakeLists.txt:52", "test"], ["find_package", "rcpputils", "realtime_support/tlsf_cpp/CMakeLists.txt:53", "test"], ["include", "rclcpp/allocator/allocator_common.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:23", "build"], ["include", "rclcpp/allocator/allocator_deleter.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:24", "build"], ["include", "rclcpp/executor_options.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:25", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:26", "build"], ["include", "rclcpp/message_memory_strategy.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:27", "build"], ["include", "rclcpp/node.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:28", "build"], ["include", "rclcpp/node_options.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:29", "build"], ["include", "rclcpp/publisher_options.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:30", "build"], ["include", "rclcpp/subscription_options.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:31", "build"], ["include", "rclcpp/utilities.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:32", "build"], ["include", "std_msgs/msg/u_int32.hpp", "realtime_support/tlsf_cpp/example/allocator_example.cpp:34", "build"], ["include", "rcl/allocator.h", "realtime_support/tlsf_cpp/include/tlsf_cpp/tlsf.hpp:24", "build"], ["include", "tlsf/tlsf.h", "realtime_support/tlsf_cpp/include/tlsf_cpp/tlsf.hpp:25", "build"], ["include", "gtest/gtest.h", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:15", "test"], ["include", "rclcpp/allocator/allocator_deleter.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:21", "test"], ["include", "rclcpp/contexts/default_context.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:22", "test"], ["include", "rclcpp/executor_options.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:23", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:24", "test"], ["include", "rclcpp/message_memory_strategy.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:25", "test"], ["include", "rclcpp/node.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:26", "test"], ["include", "rclcpp/node_options.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:27", "test"], ["include", "rclcpp/publisher.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:28", "test"], ["include", "rclcpp/publisher_options.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:29", "test"], ["include", "rclcpp/subscription_options.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:30", "test"], ["include", "rclcpp/subscription_traits.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:31", "test"], ["include", "rclcpp/utilities.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:32", "test"], ["include", "rcpputils/scope_exit.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:34", "test"], ["include", "std_msgs/msg/u_int32.hpp", "realtime_support/tlsf_cpp/test/test_tlsf.cpp:36", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "realtime_support",
+ "updated": "2026-12-16T02:52:17Z",
+ "url": "https://github.com/ros2/realtime_support.git",
+ "version": "rolling",
+ "warn": 2
+}

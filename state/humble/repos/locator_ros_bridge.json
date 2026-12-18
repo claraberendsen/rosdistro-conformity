@@ -1,0 +1,431 @@
+{
+ "commit": "6b648ec8d6e7cf76a29e14c8e8b6567e8ff5792f",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "bosch_locator_bridge": {
+   "deny": [],
+   "fingerprint": "59ed199b2ab685578291",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "tf2", "build", "include", ["locator_ros_bridge/bosch_locator_bridge/src/locator_bridge_node.cpp:24", "locator_ros_bridge/bosch_locator_bridge/src/locator_bridge_node.cpp:25", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:27", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:28"], ["tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  },
+  "bosch_locator_bridge_utils": {
+   "deny": [],
+   "fingerprint": "242ed825692e1d06ef8f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "sensor_msgs", "build", "include", ["locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/map_server.hpp:23"], ["nav2_util", "pcl_conversions"]],
+    ["transitive-only", "tf2_geometry_msgs", "build", "include", ["locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:31", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:33"], ["nav2_util"]]
+   ]
+  },
+  "bosch_navigator_bridge": {
+   "deny": [],
+   "fingerprint": "ce47010bfa725dce6849",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "bosch_locator_bridge": {
+   "compiles": true,
+   "include": {
+    "bosch_locator_bridge": {
+     "dirs": ["server"],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "build_depend": 24,
+     "buildtool_depend": 11,
+     "depend": 12,
+     "description": 5,
+     "exec_depend": 25,
+     "export": 31,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 26,
+     "name": 3,
+     "test_depend": 28,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "launch_xml",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "libpoco-dev",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "bosch_locator_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Stefan Laible", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["bosch_locator_bridge", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["2.1.16", null, 4]]
+   },
+   "path": "locator_ros_bridge/bosch_locator_bridge",
+   "refs": [["find_package", "ament_cmake", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:19", "build"], ["find_package", "geometry_msgs", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:24", "build"], ["find_package", "nav_msgs", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:25", "build"], ["find_package", "pcl_conversions", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:26", "build"], ["find_package", "rclcpp", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:27", "build"], ["find_package", "sensor_msgs", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:28", "build"], ["find_package", "std_srvs", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:29", "build"], ["find_package", "tf2_geometry_msgs", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:30", "build"], ["find_package", "tf2_ros", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:31", "build"], ["find_package", "rosidl_default_generators", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:33", "build"], ["find_package", "Poco", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:35", "build"], ["find_package", "PCL", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:71", "build"], ["find_package", "ament_lint_auto", "locator_ros_bridge/bosch_locator_bridge/CMakeLists.txt:135", "test"], ["include", "Poco/Thread.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:19", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:28", "build"], ["include", "std_srvs/srv/empty.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:29", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:30", "build"], ["include", "nav_msgs/msg/odometry.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:31", "build"], ["include", "bosch_locator_bridge/srv/client_config_get_entry.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:33", "build"], ["include", "bosch_locator_bridge/srv/client_expand_map_enable.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:34", "build"], ["include", "bosch_locator_bridge/srv/client_recording_set_current_pose.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:35", "build"], ["include", "bosch_locator_bridge/srv/client_map_list.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:36", "build"], ["include", "bosch_locator_bridge/srv/client_map_send.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:37", "build"], ["include", "bosch_locator_bridge/srv/client_map_set.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:38", "build"], ["include", "bosch_locator_bridge/srv/client_map_start.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:39", "build"], ["include", "bosch_locator_bridge/srv/start_recording.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_bridge_node.hpp:40", "build"], ["include", "Poco/JSON/Object.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_rpc_interface.hpp:19", "build"], ["include", "Poco/Net/HTTPClientSession.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/locator_rpc_interface.hpp:20", "build"], ["include", "Poco/Net/NetException.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:19", "build"], ["include", "Poco/Net/SocketNotification.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:20", "build"], ["include", "Poco/Net/SocketReactor.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:21", "build"], ["include", "Poco/Net/StreamSocket.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:22", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:27", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:28", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:30", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:31", "build"], ["include", "bosch_locator_bridge/msg/client_control_mode.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:33", "build"], ["include", "bosch_locator_bridge/msg/client_global_align_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:34", "build"], ["include", "bosch_locator_bridge/msg/client_localization_pose.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:35", "build"], ["include", "bosch_locator_bridge/msg/client_localization_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:36", "build"], ["include", "bosch_locator_bridge/msg/client_map_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:37", "build"], ["include", "bosch_locator_bridge/msg/client_recording_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:38", "build"], ["include", "bosch_locator_bridge/msg/client_expand_map_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/receiving_interface.hpp:39", "build"], ["include", "Poco/BinaryReader.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:19", "build"], ["include", "Poco/JSON/Object.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:20", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:26", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:27", "build"], ["include", "geometry_msgs/msg/pose2_d.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:28", "build"], ["include", "nav_msgs/msg/odometry.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:29", "build"], ["include", "pcl/point_cloud.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:30", "build"], ["include", "pcl/point_types.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:32", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:33", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:34", "build"], ["include", "bosch_locator_bridge/msg/client_control_mode.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:36", "build"], ["include", "bosch_locator_bridge/msg/client_global_align_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:37", "build"], ["include", "bosch_locator_bridge/msg/client_map_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:38", "build"], ["include", "bosch_locator_bridge/msg/client_expand_map_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:39", "build"], ["include", "bosch_locator_bridge/msg/client_localization_pose.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:40", "build"], ["include", "bosch_locator_bridge/msg/client_localization_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:41", "build"], ["include", "bosch_locator_bridge/msg/client_recording_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/rosmsgs_datagram_converter.hpp:42", "build"], ["include", "Poco/Net/ServerSocket.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/sending_interface.hpp:19", "build"], ["include", "Poco/Net/StreamSocket.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/sending_interface.hpp:20", "build"], ["include", "rclcpp/node.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/sending_interface.hpp:26", "build"], ["include", "Poco/Thread.h", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/server/server_bridge_node.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/server/server_bridge_node.hpp:28", "build"], ["include", "std_srvs/srv/empty.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/server/server_bridge_node.hpp:29", "build"], ["include", "bosch_locator_bridge/srv/server_map_get_image_with_resolution.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/server/server_bridge_node.hpp:31", "build"], ["include", "bosch_locator_bridge/srv/server_map_list.hpp", "locator_ros_bridge/bosch_locator_bridge/include/bosch_locator_bridge/server/server_bridge_node.hpp:32", "build"], ["include", "tf2/convert.h", "locator_ros_bridge/bosch_locator_bridge/src/locator_bridge_node.cpp:24", "build"], ["include", "tf2/LinearMath/Transform.h", "locator_ros_bridge/bosch_locator_bridge/src/locator_bridge_node.cpp:25", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.h", "locator_ros_bridge/bosch_locator_bridge/src/locator_bridge_node.cpp:28", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "locator_ros_bridge/bosch_locator_bridge/src/locator_bridge_node.cpp:30", "build"], ["include", "Poco/JSON/Parser.h", "locator_ros_bridge/bosch_locator_bridge/src/locator_rpc_interface.cpp:18", "build"], ["include", "Poco/Net/HTTPRequest.h", "locator_ros_bridge/bosch_locator_bridge/src/locator_rpc_interface.cpp:19", "build"], ["include", "Poco/Net/HTTPResponse.h", "locator_ros_bridge/bosch_locator_bridge/src/locator_rpc_interface.cpp:20", "build"], ["include", "Poco/StreamCopier.h", "locator_ros_bridge/bosch_locator_bridge/src/locator_rpc_interface.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_locator_bridge/src/main.cpp:19", "build"], ["include", "Poco/NObserver.h", "locator_ros_bridge/bosch_locator_bridge/src/receiving_interface.cpp:18", "build"], ["include", "bosch_locator_bridge/msg/client_global_align_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/src/receiving_interface.cpp:25", "build"], ["include", "bosch_locator_bridge/msg/client_localization_pose.hpp", "locator_ros_bridge/bosch_locator_bridge/src/receiving_interface.cpp:26", "build"], ["include", "bosch_locator_bridge/msg/client_localization_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/src/receiving_interface.cpp:27", "build"], ["include", "bosch_locator_bridge/msg/client_map_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/src/receiving_interface.cpp:28", "build"], ["include", "bosch_locator_bridge/msg/client_recording_visualization.hpp", "locator_ros_bridge/bosch_locator_bridge/src/receiving_interface.cpp:29", "build"], ["include", "Poco/BinaryWriter.h", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:18", "build"], ["include", "Poco/MemoryStream.h", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:19", "build"], ["include", "pcl_conversions/pcl_conversions.h", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:26", "build"], ["include", "tf2/convert.h", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:27", "build"], ["include", "tf2/LinearMath/Quaternion.h", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:28", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.h", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:31", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:33", "build"], ["include", "bosch_locator_bridge/msg/client_global_align_landmark_observation_notice.hpp", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:36", "build"], ["include", "bosch_locator_bridge/msg/client_global_align_landmark_visualization_information.hpp", "locator_ros_bridge/bosch_locator_bridge/src/rosmsgs_datagram_converter.cpp:37", "build"], ["include", "Poco/Net/NetException.h", "locator_ros_bridge/bosch_locator_bridge/src/sending_interface.cpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_locator_bridge/src/sending_interface.cpp:23", "build"], ["include", "server/server_bridge_node.hpp", "locator_ros_bridge/bosch_locator_bridge/src/server/server_bridge_node.cpp:17", "build"], ["include", "Poco/Base64Decoder.h", "locator_ros_bridge/bosch_locator_bridge/src/server/server_bridge_node.cpp:19", "build"], ["include", "server/server_bridge_node.hpp", "locator_ros_bridge/bosch_locator_bridge/src/server/server_main.cpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_locator_bridge/src/server/server_main.cpp:19", "build"]]
+  },
+  "bosch_locator_bridge_utils": {
+   "compiles": true,
+   "include": {
+    "bosch_locator_bridge_utils": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 12,
+     "description": 5,
+     "exec_depend": 15,
+     "export": 24,
+     "license": 9,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 21,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "nav2_util",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "nav2_common",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "bosch_locator_bridge_utils",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Stefan Laible", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["bosch_locator_bridge_utils", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["2.1.16", null, 4]]
+   },
+   "path": "locator_ros_bridge/bosch_locator_bridge_utils",
+   "refs": [["find_package", "ament_cmake", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:19", "build"], ["find_package", "geometry_msgs", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:24", "build"], ["find_package", "nav_msgs", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:25", "build"], ["find_package", "nav2_util", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:26", "build"], ["find_package", "pcl_conversions", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:27", "build"], ["find_package", "rclcpp", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:28", "build"], ["find_package", "std_srvs", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:29", "build"], ["find_package", "tf2_ros", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:30", "build"], ["find_package", "PCL", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:32", "build"], ["find_package", "ament_lint_auto", "locator_ros_bridge/bosch_locator_bridge_utils/CMakeLists.txt:69", "test"], ["include", "nav2_util/lifecycle_node.hpp", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:22", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:24", "build"], ["include", "std_srvs/srv/empty.hpp", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:25", "build"], ["include", "tf2_ros/buffer.h", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:26", "build"], ["include", "tf2_ros/transform_broadcaster.h", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:27", "build"], ["include", "tf2_ros/transform_listener.h", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:28", "build"], ["include", "tf2_ros/create_timer_ros.h", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:29", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.h", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:31", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/locator_node.hpp:33", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/map_server.hpp:21", "build"], ["include", "nav2_util/lifecycle_node.hpp", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/map_server.hpp:22", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "locator_ros_bridge/bosch_locator_bridge_utils/include/bosch_locator_bridge_utils/map_server.hpp:23", "build"], ["include", "pcl_conversions/pcl_conversions.h", "locator_ros_bridge/bosch_locator_bridge_utils/src/map_server.cpp:18", "build"]]
+  },
+  "bosch_navigator_bridge": {
+   "compiles": true,
+   "include": {
+    "bosch_navigator_bridge": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 9,
+     "depend": 10,
+     "description": 5,
+     "export": 24,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 21,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      9
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "launch_xml",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "libpoco-dev",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "bosch_navigator_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Fabian Koenig", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["bosch_navigator_bridge", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["2.1.16", null, 4]]
+   },
+   "path": "locator_ros_bridge/bosch_navigator_bridge",
+   "refs": [["find_package", "ament_cmake", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:10", "build"], ["find_package", "nav_msgs", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:12", "build"], ["find_package", "Poco", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:13", "build"], ["find_package", "tf2", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:14", "build"], ["find_package", "tf2_ros", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:15", "build"], ["find_package", "tf2_geometry_msgs", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "locator_ros_bridge/bosch_navigator_bridge/CMakeLists.txt:52", "test"], ["include", "Poco/Thread.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/navigator_bridge_node.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/navigator_bridge_node.hpp:28", "build"], ["include", "nav_msgs/msg/odometry.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/navigator_bridge_node.hpp:29", "build"], ["include", "Poco/JSON/Object.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/navigator_interface.hpp:19", "build"], ["include", "Poco/Net/HTTPClientSession.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/navigator_interface.hpp:20", "build"], ["include", "Poco/Net/NetException.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/receiving_interface.hpp:19", "build"], ["include", "Poco/Net/SocketNotification.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/receiving_interface.hpp:20", "build"], ["include", "Poco/Net/SocketReactor.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/receiving_interface.hpp:21", "build"], ["include", "Poco/Net/StreamSocket.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/receiving_interface.hpp:22", "build"], ["include", "geometry_msgs/msg/twist.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/receiving_interface.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/receiving_interface.hpp:29", "build"], ["include", "Poco/BinaryReader.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/rosmsgs_datagram_converter.hpp:19", "build"], ["include", "Poco/JSON/Object.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/rosmsgs_datagram_converter.hpp:20", "build"], ["include", "geometry_msgs/msg/twist.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/rosmsgs_datagram_converter.hpp:27", "build"], ["include", "nav_msgs/msg/odometry.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/rosmsgs_datagram_converter.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/rosmsgs_datagram_converter.hpp:29", "build"], ["include", "Poco/Net/ServerSocket.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/sending_interface.hpp:19", "build"], ["include", "Poco/Net/StreamSocket.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/sending_interface.hpp:20", "build"], ["include", "Poco/Buffer.h", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/sending_interface.hpp:21", "build"], ["include", "rclcpp/node.hpp", "locator_ros_bridge/bosch_navigator_bridge/include/bosch_navigator_bridge/sending_interface.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_navigator_bridge/src/main.cpp:19", "build"], ["include", "Poco/JSON/Parser.h", "locator_ros_bridge/bosch_navigator_bridge/src/navigator_interface.cpp:18", "build"], ["include", "Poco/Net/HTTPRequest.h", "locator_ros_bridge/bosch_navigator_bridge/src/navigator_interface.cpp:19", "build"], ["include", "Poco/Net/HTTPResponse.h", "locator_ros_bridge/bosch_navigator_bridge/src/navigator_interface.cpp:20", "build"], ["include", "Poco/StreamCopier.h", "locator_ros_bridge/bosch_navigator_bridge/src/navigator_interface.cpp:21", "build"], ["include", "Poco/NObserver.h", "locator_ros_bridge/bosch_navigator_bridge/src/receiving_interface.cpp:18", "build"], ["include", "Poco/BinaryWriter.h", "locator_ros_bridge/bosch_navigator_bridge/src/rosmsgs_datagram_converter.cpp:23", "build"], ["include", "Poco/MemoryStream.h", "locator_ros_bridge/bosch_navigator_bridge/src/rosmsgs_datagram_converter.cpp:24", "build"], ["include", "tf2/LinearMath/Quaternion.h", "locator_ros_bridge/bosch_navigator_bridge/src/rosmsgs_datagram_converter.cpp:25", "build"], ["include", "tf2/LinearMath/Matrix3x3.h", "locator_ros_bridge/bosch_navigator_bridge/src/rosmsgs_datagram_converter.cpp:26", "build"], ["include", "tf2/utils.h", "locator_ros_bridge/bosch_navigator_bridge/src/rosmsgs_datagram_converter.cpp:27", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "locator_ros_bridge/bosch_navigator_bridge/src/rosmsgs_datagram_converter.cpp:28", "build"], ["include", "Poco/Net/NetException.h", "locator_ros_bridge/bosch_navigator_bridge/src/sending_interface.cpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "locator_ros_bridge/bosch_navigator_bridge/src/sending_interface.cpp:23", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "locator_ros_bridge",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/boschglobal/locator_ros_bridge.git",
+ "version": "humble",
+ "warn": 3
+}

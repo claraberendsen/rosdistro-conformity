@@ -1,0 +1,1320 @@
+{
+ "commit": "76cbf97c540fd0e46e23a8aee83894fda50f933a",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "camera_calibration": {
+   "deny": [],
+   "fingerprint": "2d8a6595d68ecee06522",
+   "unresolved": false,
+   "warn": []
+  },
+  "depth_image_proc": {
+   "deny": [],
+   "fingerprint": "300e5509b0017654f25f",
+   "unresolved": false,
+   "warn": []
+  },
+  "image_pipeline": {
+   "deny": [],
+   "fingerprint": "7a94fb24871b01e42d25",
+   "unresolved": false,
+   "warn": []
+  },
+  "image_proc": {
+   "deny": [],
+   "fingerprint": "ae46a7aacb04c24f7d32",
+   "unresolved": false,
+   "warn": []
+  },
+  "image_publisher": {
+   "deny": [],
+   "fingerprint": "9f350c8f8049ab6ccc67",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "sensor_msgs", "build", "include", ["image_pipeline/image_publisher/include/image_publisher/image_publisher.hpp:38"], ["camera_info_manager", "cv_bridge", "image_transport"]]
+   ]
+  },
+  "image_rotate": {
+   "deny": [],
+   "fingerprint": "6eea78dc9a6a97015561",
+   "unresolved": false,
+   "warn": []
+  },
+  "image_view": {
+   "deny": [],
+   "fingerprint": "9c010e9acc8eca3f95ac",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "include", ["image_pipeline/image_view/src/image_view_node.cpp:66"], ["camera_calibration_parsers", "cv_bridge", "image_transport", "message_filters", "sensor_msgs", "stereo_msgs"]]
+   ]
+  },
+  "stereo_image_proc": {
+   "deny": [],
+   "fingerprint": "391cd24dfb19e083d39d",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcutils", "build", "include", ["image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:40", "image_pipeline/stereo_image_proc/src/stereo_image_proc/stereo_processor.cpp:34"], ["cv_bridge", "image_geometry", "image_proc", "image_transport", "message_filters", "rclcpp", "rclcpp_components", "sensor_msgs", "stereo_msgs"]]
+   ]
+  },
+  "tracetools_image_pipeline": {
+   "deny": [],
+   "fingerprint": "dc6167385febe07a37a0",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["image_pipeline/tracetools_image_pipeline/package.xml:3"], []]
+   ]
+  }
+ },
+ "packages": {
+  "camera_calibration": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 38]],
+    "children": {
+     "author": 19,
+     "depend": 22,
+     "description": 6,
+     "export": 37,
+     "license": 15,
+     "maintainer": 11,
+     "name": 4,
+     "test_depend": 31,
+     "url": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "python3-opencv",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "python3-semver",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "python3-requests",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "camera_calibration",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 15]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 11], ["Jacob Perron", true, 12], ["Michael Ferguson", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["camera_calibration", 4]],
+    "root": "package",
+    "url": [["website", 16], ["bugtracker", 17], ["repository", 18]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/camera_calibration",
+   "refs": []
+  },
+  "depth_image_proc": {
+   "compiles": true,
+   "include": {
+    "depth_image_proc": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 42]],
+    "children": {
+     "author": 17,
+     "build_depend": 21,
+     "buildtool_depend": 19,
+     "depend": 23,
+     "description": 6,
+     "export": 41,
+     "license": 13,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 37,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "class_loader",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "image_proc",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "stereo_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "tf2_eigen",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "depth_image_proc",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 8], ["Chris Ye", true, 9], ["Jacob Perron", true, 10], ["Michael Ferguson", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["depth_image_proc", 4]],
+    "root": "package",
+    "url": [["website", 14], ["bugtracker", 15], ["repository", 16]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/depth_image_proc",
+   "refs": [["find_package", "ament_cmake_auto", "image_pipeline/depth_image_proc/CMakeLists.txt:13", "build"], ["find_package", "Eigen3", "image_pipeline/depth_image_proc/CMakeLists.txt:16", "build"], ["find_package", "OpenCV", "image_pipeline/depth_image_proc/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "image_pipeline/depth_image_proc/CMakeLists.txt:79", "test"], ["find_package", "ament_cmake_gtest", "image_pipeline/depth_image_proc/CMakeLists.txt:82", "test"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/conversions.hpp:35", "build"], ["include", "opencv2/core/mat.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/conversions.hpp:37", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/conversions.hpp:40", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/conversions.hpp:41", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/conversions.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/convert_metric.hpp:37", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/convert_metric.hpp:38", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/convert_metric.hpp:39", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:38", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:39", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:40", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:41", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:42", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:43", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz.hpp:46", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz_radial.hpp:38", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz_radial.hpp:40", "build"], ["include", "opencv2/core/mat.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz_radial.hpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz_radial.hpp:42", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz_radial.hpp:43", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz_radial.hpp:44", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyz_radial.hpp:45", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:37", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:38", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:39", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:40", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:43", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:44", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:45", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi.hpp:46", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:39", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:40", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:41", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:43", "build"], ["include", "opencv2/core/mat.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:44", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:45", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:46", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:47", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzi_radial.hpp:48", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:37", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:38", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:39", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:40", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:41", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:43", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:44", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:45", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:46", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:47", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb.hpp:48", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:39", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:40", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:41", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:42", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:43", "build"], ["include", "opencv2/core/mat.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:46", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:47", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:48", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:49", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:50", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:51", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/include/depth_image_proc/point_cloud_xyzrgb_radial.hpp:52", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/convert_metric.cpp:40", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/convert_metric.cpp:41", "build"], ["include", "image_proc/utils.hpp", "image_pipeline/depth_image_proc/src/convert_metric.cpp:42", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/convert_metric.cpp:43", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/convert_metric.cpp:156", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/depth_image_proc/src/crop_foremost.cpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/crop_foremost.cpp:37", "build"], ["include", "image_proc/utils.hpp", "image_pipeline/depth_image_proc/src/crop_foremost.cpp:38", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/crop_foremost.cpp:39", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_pipeline/depth_image_proc/src/crop_foremost.cpp:40", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/crop_foremost.cpp:160", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:37", "build"], ["include", "message_filters/time_synchronizer.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:40", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:41", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:42", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:43", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:44", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:45", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/disparity.cpp:188", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz.cpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz.cpp:39", "build"], ["include", "image_proc/utils.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz.cpp:40", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz.cpp:41", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz.cpp:42", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz.cpp:45", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz.cpp:185", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz_radial.cpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz_radial.cpp:38", "build"], ["include", "image_proc/utils.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz_radial.cpp:39", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz_radial.cpp:40", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz_radial.cpp:41", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyz_radial.cpp:136", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:35", "build"], ["include", "image_transport/camera_common.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:37", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:38", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:40", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:41", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:42", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:43", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:46", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi.cpp:241", "build"], ["include", "image_proc/utils.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi_radial.cpp:37", "build"], ["include", "image_transport/camera_common.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi_radial.cpp:38", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi_radial.cpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi_radial.cpp:40", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi_radial.cpp:41", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi_radial.cpp:42", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzi_radial.cpp:181", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb.cpp:35", "build"], ["include", "image_transport/camera_common.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb.cpp:39", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb.cpp:40", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb.cpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb.cpp:42", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb.cpp:43", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb.cpp:404", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:35", "build"], ["include", "image_transport/camera_common.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:39", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:40", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:41", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:43", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:44", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:45", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:46", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/point_cloud_xyzrgb_radial.cpp:315", "build"], ["include", "Eigen/Geometry", "image_pipeline/depth_image_proc/src/register.cpp:35", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/depth_image_proc/src/register.cpp:37", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/depth_image_proc/src/register.cpp:38", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/depth_image_proc/src/register.cpp:39", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/depth_image_proc/src/register.cpp:40", "build"], ["include", "tf2_ros/buffer.hpp", "image_pipeline/depth_image_proc/src/register.cpp:41", "build"], ["include", "tf2_ros/transform_listener.hpp", "image_pipeline/depth_image_proc/src/register.cpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/src/register.cpp:44", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/src/register.cpp:45", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/depth_image_proc/src/register.cpp:46", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/src/register.cpp:47", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "image_pipeline/depth_image_proc/src/register.cpp:48", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/depth_image_proc/src/register.cpp:336", "build"], ["include", "gtest/gtest.h", "image_pipeline/depth_image_proc/test/test_convert_metric.cpp:30", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/test/test_convert_metric.cpp:40", "test"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/test/test_convert_metric.cpp:41", "test"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/test/test_convert_metric.cpp:42", "test"], ["include", "gtest/gtest.h", "image_pipeline/depth_image_proc/test/test_point_cloud_xyz.cpp:30", "test"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyz.cpp:40", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyz.cpp:41", "test"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyz.cpp:42", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyz.cpp:43", "test"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyz.cpp:44", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyz.cpp:45", "test"], ["include", "gtest/gtest.h", "image_pipeline/depth_image_proc/test/test_point_cloud_xyzrgb.cpp:30", "test"], ["include", "image_transport/image_transport.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyzrgb.cpp:40", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyzrgb.cpp:41", "test"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyzrgb.cpp:42", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyzrgb.cpp:43", "test"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyzrgb.cpp:44", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/depth_image_proc/test/test_point_cloud_xyzrgb.cpp:45", "test"]]
+  },
+  "image_pipeline": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 16,
+     "buildtool_depend": 19,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 34,
+     "license": 12,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 30,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "camera_calibration",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "depth_image_proc",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "image_proc",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "image_publisher",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "image_rotate",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "image_view",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "stereo_image_proc",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "image_pipeline",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 8], ["Jacob Perron", true, 9], ["Michael Ferguson", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["image_pipeline", 4]],
+    "root": "package",
+    "url": [["website", 13], ["bugtracker", 14], ["repository", 15]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/image_pipeline",
+   "refs": [["find_package", "ament_cmake", "image_pipeline/image_pipeline/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "image_pipeline/image_pipeline/CMakeLists.txt:16", "test"]]
+  },
+  "image_proc": {
+   "compiles": true,
+   "include": {
+    "image_proc": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 16,
+     "buildtool_depend": 20,
+     "depend": 22,
+     "description": 6,
+     "export": 39,
+     "license": 12,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 36,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "camera_calibration_parsers",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "tracetools_image_pipeline",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "image_proc",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 8], ["Jacob Perron", true, 9], ["Michael Ferguson", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["image_proc", 4]],
+    "root": "package",
+    "url": [["website", 13], ["bugtracker", 14], ["repository", 15]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/image_proc",
+   "refs": [["find_package", "ament_cmake_auto", "image_pipeline/image_proc/CMakeLists.txt:17", "build"], ["find_package", "OpenCV", "image_pipeline/image_proc/CMakeLists.txt:20", "build"], ["find_package", "ament_lint_auto", "image_pipeline/image_proc/CMakeLists.txt:110", "test"], ["find_package", "ament_cmake_gtest", "image_pipeline/image_proc/CMakeLists.txt:115", "test"], ["find_package", "ament_cmake_gtest", "image_pipeline/image_proc/CMakeLists.txt:118", "test"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/include/image_proc/crop_decimate.hpp:35", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/include/image_proc/crop_decimate.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/include/image_proc/crop_decimate.hpp:38", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/include/image_proc/crop_decimate.hpp:39", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/include/image_proc/crop_decimate.hpp:40", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/include/image_proc/crop_non_zero.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/include/image_proc/crop_non_zero.hpp:37", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/include/image_proc/crop_non_zero.hpp:38", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/include/image_proc/debayer.hpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/include/image_proc/debayer.hpp:35", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/include/image_proc/debayer.hpp:36", "build"], ["include", "opencv2/core/core.hpp", "image_pipeline/image_proc/include/image_proc/edge_aware.hpp:33", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/image_proc/include/image_proc/processor.hpp:35", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/include/image_proc/processor.hpp:37", "build"], ["include", "opencv2/core/core.hpp", "image_pipeline/image_proc/include/image_proc/processor.hpp:38", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/image_proc/include/image_proc/rectify.hpp:36", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/include/image_proc/rectify.hpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/include/image_proc/rectify.hpp:39", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/include/image_proc/rectify.hpp:40", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/include/image_proc/rectify.hpp:41", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/include/image_proc/resize.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/include/image_proc/resize.hpp:37", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/include/image_proc/resize.hpp:38", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/include/image_proc/resize.hpp:39", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "image_pipeline/image_proc/include/image_proc/track_marker.hpp:37", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/include/image_proc/track_marker.hpp:38", "build"], ["include", "opencv2/aruco.hpp", "image_pipeline/image_proc/include/image_proc/track_marker.hpp:39", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/include/image_proc/track_marker.hpp:40", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/include/image_proc/track_marker.hpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/include/image_proc/track_marker.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/include/image_proc/utils.hpp:35", "build"], ["include", "opencv2/imgproc.hpp", "image_pipeline/image_proc/src/crop_decimate.cpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/src/crop_decimate.cpp:39", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_proc/src/crop_decimate.cpp:40", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/src/crop_decimate.cpp:41", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/src/crop_decimate.cpp:42", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_proc/src/crop_decimate.cpp:359", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/src/crop_non_zero.cpp:36", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/src/crop_non_zero.cpp:41", "build"], ["include", "opencv2/imgproc.hpp", "image_pipeline/image_proc/src/crop_non_zero.cpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/src/crop_non_zero.cpp:43", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_proc/src/crop_non_zero.cpp:44", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/src/crop_non_zero.cpp:45", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_proc/src/crop_non_zero.cpp:148", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_pipeline/image_proc/src/debayer.cpp:34", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/src/debayer.cpp:36", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/src/debayer.cpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/src/debayer.cpp:43", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_proc/src/debayer.cpp:44", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/src/debayer.cpp:45", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_proc/src/debayer.cpp:264", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "image_pipeline/image_proc/src/image_proc/processor.cpp:32", "build"], ["include", "rcutils/logging_macros.h", "image_pipeline/image_proc/src/image_proc/processor.cpp:33", "build"], ["include", "opencv2/imgproc.hpp", "image_pipeline/image_proc/src/image_proc/processor.cpp:36", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_proc/src/image_proc/processor.cpp:37", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/src/image_proc/processor.cpp:38", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/src/rectify.cpp:34", "build"], ["include", "tracetools_image_pipeline/tracetools.h", "image_pipeline/image_proc/src/rectify.cpp:35", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/src/rectify.cpp:40", "build"], ["include", "opencv2/imgproc.hpp", "image_pipeline/image_proc/src/rectify.cpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/src/rectify.cpp:42", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/src/rectify.cpp:43", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/src/rectify.cpp:44", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_proc/src/rectify.cpp:171", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/src/resize.cpp:34", "build"], ["include", "tracetools_image_pipeline/tracetools.h", "image_pipeline/image_proc/src/resize.cpp:35", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/src/resize.cpp:40", "build"], ["include", "rclcpp/qos.hpp", "image_pipeline/image_proc/src/resize.cpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/src/resize.cpp:42", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/src/resize.cpp:43", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/src/resize.cpp:44", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_proc/src/resize.cpp:181", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/src/track_marker.cpp:36", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/src/track_marker.cpp:39", "build"], ["include", "rclcpp/qos.hpp", "image_pipeline/image_proc/src/track_marker.cpp:40", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/src/track_marker.cpp:41", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "image_pipeline/image_proc/src/track_marker.cpp:42", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "image_pipeline/image_proc/src/track_marker.cpp:43", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_proc/src/track_marker.cpp:158", "build"], ["include", "gtest/gtest.h", "image_pipeline/image_proc/test/rostest.cpp:30", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/test/rostest.cpp:36", "test"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/test/rostest.cpp:37", "test"], ["include", "camera_calibration_parsers/parse.hpp", "image_pipeline/image_proc/test/rostest.cpp:39", "test"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_proc/test/rostest.cpp:40", "test"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/test/rostest.cpp:41", "test"], ["include", "gtest/gtest.h", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:30", "test"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:38", "test"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:39", "test"], ["include", "opencv2/core.hpp", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:40", "test"], ["include", "opencv2/imgproc.hpp", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:41", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:42", "test"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:43", "test"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_proc/test/test_crop_non_zero.cpp:44", "test"], ["include", "gtest/gtest.h", "image_pipeline/image_proc/test/test_rectify.cpp:30", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_proc/test/test_rectify.cpp:37", "test"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_proc/test/test_rectify.cpp:38", "test"], ["include", "camera_calibration_parsers/parse.hpp", "image_pipeline/image_proc/test/test_rectify.cpp:40", "test"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_proc/test/test_rectify.cpp:41", "test"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_proc/test/test_rectify.cpp:42", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_proc/test/test_rectify.cpp:43", "test"], ["include", "sensor_msgs/distortion_models.hpp", "image_pipeline/image_proc/test/test_rectify.cpp:44", "test"]]
+  },
+  "image_publisher": {
+   "compiles": true,
+   "include": {
+    "image_publisher": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 19,
+     "depend": 21,
+     "description": 6,
+     "export": 31,
+     "license": 13,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 28,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "camera_info_manager",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "image_publisher",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 8], ["Chris Ye", true, 9], ["Jacob Perron", true, 10], ["Michael Ferguson", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["image_publisher", 4]],
+    "root": "package",
+    "url": [["website", 14], ["bugtracker", 15], ["repository", 16]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/image_publisher",
+   "refs": [["find_package", "ament_cmake_auto", "image_pipeline/image_publisher/CMakeLists.txt:17", "build"], ["find_package", "camera_info_manager", "image_pipeline/image_publisher/CMakeLists.txt:18", "build"], ["find_package", "OpenCV", "image_pipeline/image_publisher/CMakeLists.txt:21", "build"], ["find_package", "ament_lint_auto", "image_pipeline/image_publisher/CMakeLists.txt:59", "test"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_publisher/include/image_publisher/image_publisher.hpp:35", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_publisher/include/image_publisher/image_publisher.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_publisher/include/image_publisher/image_publisher.hpp:37", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_publisher/include/image_publisher/image_publisher.hpp:38", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_publisher/src/image_publisher.cpp:39", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "image_pipeline/image_publisher/src/image_publisher.cpp:41", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_publisher/src/image_publisher.cpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_publisher/src/image_publisher.cpp:44", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "image_pipeline/image_publisher/src/image_publisher.cpp:45", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_publisher/src/image_publisher.cpp:266", "build"]]
+  },
+  "image_rotate": {
+   "compiles": true,
+   "include": {
+    "image_rotate": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 58]],
+    "children": {
+     "author": 35,
+     "build_depend": 40,
+     "buildtool_depend": 38,
+     "depend": 42,
+     "description": 6,
+     "export": 57,
+     "license": 31,
+     "maintainer": 27,
+     "name": 4,
+     "test_depend": 54,
+     "url": 32,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      38
+     ],
+     [
+      "build_depend",
+      "class_loader",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      43
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      44
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      45
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      46
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      47
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      48
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      49
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      50
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      51
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      52
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      54
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      55
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "image_rotate",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 31]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 27], ["Jacob Perron", true, 28], ["Michael Ferguson", true, 29]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["image_rotate", 4]],
+    "root": "package",
+    "url": [["website", 32], ["bugtracker", 33], ["repository", 34]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/image_rotate",
+   "refs": [["find_package", "ament_cmake_auto", "image_pipeline/image_rotate/CMakeLists.txt:13", "build"], ["find_package", "OpenCV", "image_pipeline/image_rotate/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "image_pipeline/image_rotate/CMakeLists.txt:35", "test"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_rotate/include/image_rotate/image_flip.hpp:39", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_rotate/include/image_rotate/image_flip.hpp:40", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_rotate/include/image_rotate/image_flip.hpp:41", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "image_pipeline/image_rotate/include/image_rotate/image_flip.hpp:42", "build"], ["include", "tf2_ros/buffer.hpp", "image_pipeline/image_rotate/include/image_rotate/image_flip.hpp:44", "build"], ["include", "tf2_ros/transform_listener.hpp", "image_pipeline/image_rotate/include/image_rotate/image_flip.hpp:45", "build"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "image_pipeline/image_rotate/include/image_rotate/image_flip.hpp:46", "build"], ["include", "tf2_ros/buffer.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:36", "build"], ["include", "tf2_ros/transform_listener.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:37", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:38", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:40", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:42", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:43", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_rotate/include/image_rotate/image_rotate_node.hpp:44", "build"], ["include", "opencv2/core/core.hpp", "image_pipeline/image_rotate/src/image_flip.cpp:38", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_rotate/src/image_flip.cpp:263", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:48", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:49", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:50", "build"], ["include", "tf2_ros/buffer.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:51", "build"], ["include", "tf2_ros/transform_listener.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:52", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:53", "build"], ["include", "opencv2/core/mat.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:55", "build"], ["include", "opencv2/core/types.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:56", "build"], ["include", "opencv2/imgproc.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:57", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:59", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:60", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:61", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:62", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:63", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:64", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:65", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_rotate/src/image_rotate_node.cpp:364", "build"]]
+  },
+  "image_view": {
+   "compiles": true,
+   "include": {
+    "image_view": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 19,
+     "buildtool_depend": 21,
+     "depend": 23,
+     "description": 6,
+     "exec_depend": 33,
+     "export": 39,
+     "license": 15,
+     "maintainer": 11,
+     "name": 4,
+     "test_depend": 35,
+     "url": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "camera_calibration_parsers",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "stereo_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "image_view",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 15]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 11], ["Jacob Perron", true, 12], ["Michael Ferguson", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["image_view", 4]],
+    "root": "package",
+    "url": [["website", 16], ["bugtracker", 17], ["repository", 18]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/image_view",
+   "refs": [["find_package", "ament_cmake_auto", "image_pipeline/image_view/CMakeLists.txt:16", "build"], ["find_package", "OpenCV", "image_pipeline/image_view/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "image_pipeline/image_view/CMakeLists.txt:112", "test"], ["find_package", "ament_cmake_gtest", "image_pipeline/image_view/CMakeLists.txt:115", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/include/image_view/disparity_view_node.hpp:20", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/image_view/include/image_view/disparity_view_node.hpp:21", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/include/image_view/disparity_view_node.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/include/image_view/extract_images_node.hpp:55", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/include/image_view/extract_images_node.hpp:56", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_view/include/image_view/extract_images_node.hpp:57", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/include/image_view/image_saver_node.hpp:55", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/include/image_view/image_saver_node.hpp:56", "build"], ["include", "std_srvs/srv/empty.hpp", "image_pipeline/image_view/include/image_view/image_saver_node.hpp:57", "build"], ["include", "std_srvs/srv/trigger.hpp", "image_pipeline/image_view/include/image_view/image_saver_node.hpp:58", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_view/include/image_view/image_view_node.hpp:26", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/include/image_view/image_view_node.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/include/image_view/image_view_node.hpp:28", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_view/include/image_view/image_view_node.hpp:29", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:56", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:57", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:58", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:60", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:62", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:63", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:64", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/image_view/include/image_view/stereo_view_node.hpp:65", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/include/image_view/video_recorder_node.hpp:20", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/include/image_view/video_recorder_node.hpp:21", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/include/image_view/video_recorder_node.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/disparity_view.cpp:51", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/src/disparity_view_node.cpp:55", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/disparity_view_node.cpp:57", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_view/src/disparity_view_node.cpp:58", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_view/src/disparity_view_node.cpp:59", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/image_view/src/disparity_view_node.cpp:60", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/extract_images.cpp:53", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_view/src/extract_images_node.cpp:53", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/src/extract_images_node.cpp:55", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/extract_images_node.cpp:57", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/src/extract_images_node.cpp:58", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_view/src/extract_images_node.cpp:59", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_view/src/extract_images_node.cpp:60", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/image_saver.cpp:51", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:54", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:58", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:60", "build"], ["include", "camera_calibration_parsers/parse.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:61", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:62", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:63", "build"], ["include", "std_srvs/srv/empty.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:64", "build"], ["include", "std_srvs/srv/trigger.hpp", "image_pipeline/image_view/src/image_saver_node.cpp:65", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/image_view.cpp:51", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_view/src/image_view_node.cpp:57", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/src/image_view_node.cpp:61", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/image_view_node.cpp:63", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/src/image_view_node.cpp:64", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_view/src/image_view_node.cpp:65", "build"], ["include", "std_msgs/msg/header.hpp", "image_pipeline/image_view/src/image_view_node.cpp:66", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/stereo_view.cpp:51", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:55", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:56", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:57", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:58", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:59", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:63", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:65", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:66", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:67", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:68", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:69", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/image_view/src/stereo_view_node.cpp:70", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/video_recorder.cpp:17", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:20", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:24", "build"], ["include", "opencv2/videoio.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:27", "build"], ["include", "camera_calibration_parsers/parse.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:28", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:29", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:30", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_view/src/video_recorder_node.cpp:31", "build"], ["include", "gtest/gtest.h", "image_pipeline/image_view/test/test_image_view_node.cpp:30", "test"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/image_view/test/test_image_view_node.cpp:41", "test"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/image_view/test/test_image_view_node.cpp:42", "test"], ["include", "sensor_msgs/msg/image.hpp", "image_pipeline/image_view/test/test_image_view_node.cpp:43", "test"]]
+  },
+  "stereo_image_proc": {
+   "compiles": true,
+   "include": {
+    "stereo_image_proc": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 45]],
+    "children": {
+     "author": 16,
+     "buildtool_depend": 20,
+     "depend": 22,
+     "description": 6,
+     "export": 44,
+     "license": 12,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 32,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "image_proc",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "stereo_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "python3-opencv",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "python_cmake_module",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ros_testing",
+      null,
+      {},
+      42
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "stereo_image_proc",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Vincent Rabaud", true, 8], ["Jacob Perron", true, 9], ["Michael Ferguson", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["stereo_image_proc", 4]],
+    "root": "package",
+    "url": [["website", 13], ["bugtracker", 14], ["repository", 15]],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/stereo_image_proc",
+   "refs": [["find_package", "ament_cmake_auto", "image_pipeline/stereo_image_proc/CMakeLists.txt:12", "build"], ["find_package", "OpenCV", "image_pipeline/stereo_image_proc/CMakeLists.txt:15", "build"], ["find_package", "ament_lint_auto", "image_pipeline/stereo_image_proc/CMakeLists.txt:40", "test"], ["include", "image_geometry/stereo_camera_model.hpp", "image_pipeline/stereo_image_proc/include/stereo_image_proc/stereo_processor.hpp:35", "build"], ["include", "image_proc/processor.hpp", "image_pipeline/stereo_image_proc/include/stereo_image_proc/stereo_processor.hpp:37", "build"], ["include", "sensor_msgs/msg/point_cloud.hpp", "image_pipeline/stereo_image_proc/include/stereo_image_proc/stereo_processor.hpp:38", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/stereo_image_proc/include/stereo_image_proc/stereo_processor.hpp:39", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/stereo_image_proc/include/stereo_image_proc/stereo_processor.hpp:40", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:38", "build"], ["include", "image_geometry/stereo_camera_model.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:39", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:40", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:41", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:42", "build"], ["include", "message_filters/sync_policies/approximate_epsilon_time.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:43", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:44", "build"], ["include", "image_transport/camera_common.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:48", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:49", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:50", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:51", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:52", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:53", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:54", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/disparity_node.cpp:56", "build"], ["include", "image_geometry/stereo_camera_model.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:34", "build"], ["include", "message_filters/subscriber.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:35", "build"], ["include", "message_filters/synchronizer.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:36", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:37", "build"], ["include", "message_filters/sync_policies/approximate_epsilon_time.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:38", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:39", "build"], ["include", "rcutils/logging_macros.h", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:40", "build"], ["include", "image_transport/camera_common.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:42", "build"], ["include", "image_transport/image_transport.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:43", "build"], ["include", "image_transport/subscriber_filter.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:44", "build"], ["include", "rclcpp/rclcpp.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:45", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:46", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:47", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:48", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:49", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/point_cloud_node.cpp:50", "build"], ["include", "rcutils/logging_macros.h", "image_pipeline/stereo_image_proc/src/stereo_image_proc/stereo_processor.cpp:34", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_pipeline/stereo_image_proc/src/stereo_image_proc/stereo_processor.cpp:38", "build"]]
+  },
+  "tracetools_image_pipeline": {
+   "compiles": true,
+   "include": {
+    "tracetools_image_pipeline": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 14,
+     "description": 6,
+     "export": 20,
+     "license": 11,
+     "maintainer": 9,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tracetools_image_pipeline",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["V\u00edctor Mayoral-Vilches", true, 9], ["Michael Ferguson", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tracetools_image_pipeline", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["8.0.2", null, 5]]
+   },
+   "path": "image_pipeline/tracetools_image_pipeline",
+   "refs": [["find_package", "ament_cmake_ros", "image_pipeline/tracetools_image_pipeline/CMakeLists.txt:15", "build"], ["find_package", "PkgConfig", "image_pipeline/tracetools_image_pipeline/CMakeLists.txt:28", "build"], ["find_package", "ament_lint_auto", "image_pipeline/tracetools_image_pipeline/CMakeLists.txt:138", "test"], ["include", "lttng/tracepoint.h", "image_pipeline/tracetools_image_pipeline/include/tracetools_image_pipeline/tp_call.h:29", "build"], ["include", "lttng/tracepoint-event.h", "image_pipeline/tracetools_image_pipeline/include/tracetools_image_pipeline/tp_call.h:103", "build"], ["include", "tracetools_image_pipeline/config.h", "image_pipeline/tracetools_image_pipeline/include/tracetools_image_pipeline/tracetools.h:34", "build"], ["include", "tracetools_image_pipeline/config.h", "image_pipeline/tracetools_image_pipeline/src/utils.cpp:16", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "image_pipeline",
+ "updated": "2026-12-16T02:51:34Z",
+ "url": "https://github.com/ros-perception/image_pipeline.git",
+ "version": "rolling",
+ "warn": 4
+}

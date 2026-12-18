@@ -1,0 +1,296 @@
+{
+ "commit": "5f4d1c849f362d4ce54fd09eb732a2c696a87fba",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "dynamic_edt_3d": {
+   "deny": [],
+   "fingerprint": "5461ff3dc46b878601b1",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "dynamicEDT3D", "manifest", "folder name", ["octomap/dynamicEDT3D/package.xml:2"], []]
+   ]
+  },
+  "octomap": {
+   "deny": [],
+   "fingerprint": "24edff91d1cb323f1a86",
+   "unresolved": false,
+   "warn": []
+  },
+  "octovis": {
+   "deny": [],
+   "fingerprint": "a91a11b46a7ce374802d",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "dynamic_edt_3d": {
+   "compiles": true,
+   "include": {
+    "dynamicEDT3D": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 21]],
+    "children": {
+     "author": 6,
+     "buildtool_depend": 19,
+     "depend": 14,
+     "description": 4,
+     "exec_depend": 17,
+     "export": 20,
+     "license": 9,
+     "maintainer": 7,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "depend",
+      "octomap",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "dynamicEDT3D",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Armin Hornung", true, 7], ["Wolfgang Merkt", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["dynamic_edt_3d", 2]],
+    "root": "package",
+    "url": [["website", 11], ["bugtracker", 12]],
+    "version": [["2.0.1", null, 3]]
+   },
+   "path": "octomap/dynamicEDT3D",
+   "refs": [["find_package", "octomap", "octomap/dynamicEDT3D/CMakeLists.txt:27", "build"], ["find_package", "Doxygen", "octomap/dynamicEDT3D/CMakeLists.txt:127", "build"], ["include", "octomap/OcTree.h", "octomap/dynamicEDT3D/include/dynamicEDT3D/dynamicEDTOctomap.h:42", "build"], ["include", "octomap/OcTreeStamped.h", "octomap/dynamicEDT3D/include/dynamicEDT3D/dynamicEDTOctomap.h:43", "build"]]
+  },
+  "octomap": {
+   "compiles": true,
+   "include": {
+    "octomap": {
+     "dirs": ["math"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 21]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 19,
+     "description": 4,
+     "exec_depend": 17,
+     "export": 20,
+     "license": 11,
+     "maintainer": 9,
+     "name": 2,
+     "url": 13,
+     "version": 3
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "octomap",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 1,
+    "maintainer": [["Armin Hornung", true, 9], ["Wolfgang Merkt", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["octomap", 2]],
+    "root": "package",
+    "url": [["website", 13], ["bugtracker", 14]],
+    "version": [["2.0.1", null, 3]]
+   },
+   "path": "octomap/octomap",
+   "refs": [["find_package", "OpenMP", "octomap/octomap/CMakeLists.txt:27", "build"], ["find_package", "Doxygen", "octomap/octomap/CMakeLists.txt:208", "build"], ["include", "tr1/unordered_set", "octomap/octomap/include/octomap/OcTreeKey.h:43", "build"], ["include", "tr1/unordered_map", "octomap/octomap/include/octomap/OcTreeKey.h:44", "build"], ["include", "sys/timeb.h", "octomap/octomap/include/octomap/octomap_timing.h:39", "build"], ["include", "sys/types.h", "octomap/octomap/include/octomap/octomap_timing.h:40", "build"], ["include", "sys/time.h", "octomap/octomap/include/octomap/octomap_timing.h:50", "build"]]
+  },
+  "octovis": {
+   "compiles": true,
+   "include": {
+    "octovis": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 21]],
+    "children": {
+     "author": 7,
+     "build_depend": 24,
+     "buildtool_depend": 19,
+     "description": 4,
+     "exec_depend": 17,
+     "export": 20,
+     "license": 11,
+     "maintainer": 9,
+     "name": 2,
+     "url": 13,
+     "version": 3
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "octomap",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "opengl",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "libqglviewer-dev-qt5",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "libqt5-core",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "libqt5-opengl-dev",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "octomap",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "opengl",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "libqglviewer2-qt5",
+      null,
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "libqt5-core",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "libqt5-gui",
+      null,
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "libqt5-opengl",
+      null,
+      {},
+      44
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "octovis",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv2", null, false, 11]],
+    "line": 1,
+    "maintainer": [["Armin Hornung", true, 9], ["Wolfgang Merkt", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["octovis", 2]],
+    "root": "package",
+    "url": [["website", 13], ["bugtracker", 14]],
+    "version": [["2.0.1", null, 3]]
+   },
+   "path": "octomap/octovis",
+   "refs": [["find_package", "octomap", "octomap/octovis/CMakeLists.txt:53", "build"], ["find_package", "OpenGL", "octomap/octovis/CMakeLists.txt:55", "build"], ["find_package", "QGLViewer", "octomap/octovis/CMakeLists.txt:67", "build"], ["find_package", "QGLViewer", "octomap/octovis/CMakeLists.txt:73", "build"], ["find_package", "Qt5", "octomap/octovis/CMakeLists.txt:90", "build"], ["find_package", "Qt6", "octomap/octovis/CMakeLists.txt:103", "build"], ["include", "octomap/ColorOcTree.h", "octomap/octovis/include/octovis/ColorOcTreeDrawer.h:29", "build"], ["include", "QtCore/qt_windows.h", "octomap/octovis/include/octovis/SceneObject.h:31", "build"], ["include", "OpenGL/glu.h", "octomap/octovis/include/octovis/SceneObject.h:35", "build"], ["include", "GL/glu.h", "octomap/octovis/include/octovis/SceneObject.h:37", "build"], ["include", "octomap/octomap.h", "octomap/octovis/include/octovis/SceneObject.h:40", "build"], ["include", "octomap/AbstractOcTree.h", "octomap/octovis/include/octovis/ViewerGui.h:49", "build"], ["include", "octomap/OcTreeBase.h", "octomap/octovis/include/octovis/ViewerGui.h:50", "build"], ["include", "QtWidgets/QDialog", "octomap/octovis/include/octovis/ViewerSettings.h:30", "build"], ["include", "QtGui/QDialog", "octomap/octovis/include/octovis/ViewerSettings.h:32", "build"], ["include", "QtWidgets/QWidget", "octomap/octovis/include/octovis/ViewerSettingsPanelCamera.h:30", "build"], ["include", "QtGui/QWidget", "octomap/octovis/include/octovis/ViewerSettingsPanelCamera.h:32", "build"], ["include", "octomap/octomap.h", "octomap/octovis/include/octovis/ViewerWidget.h:30", "build"], ["include", "octomap/MapCollection.h", "octomap/octovis/src/ViewerGui.cpp:31", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "octomap",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/octomap/octomap.git",
+ "version": "devel",
+ "warn": 1
+}

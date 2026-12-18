@@ -1,0 +1,2216 @@
+{
+ "commit": "66f668f86ee3165894bf39138275893cd3f6e9a5",
+ "core": false,
+ "deny": 4,
+ "extractor": 3,
+ "findings": {
+  "clips_executive": {
+   "deny": [],
+   "fingerprint": "e2b9834f3bcd77da0e71",
+   "unresolved": false,
+   "warn": []
+  },
+  "cx_ament_index_plugin": {
+   "deny": [],
+   "fingerprint": "ceb1c9111d0f90e46635",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "ament_index_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/ament_index_plugin/package.xml:4"], []]
+   ]
+  },
+  "cx_bringup": {
+   "deny": [],
+   "fingerprint": "de894b73109e89d91cde",
+   "unresolved": false,
+   "warn": []
+  },
+  "cx_cdb_loader_plugin": {
+   "deny": [],
+   "fingerprint": "6964da35c9a5b4449366",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "cdb_loader_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/cdb_loader_plugin/package.xml:4"], []],
+    ["transitive-only", "rclcpp_lifecycle", "build", "include", ["clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/parser.hpp:26"], ["cx_plugin"]]
+   ]
+  },
+  "cx_cdb_saver_plugin": {
+   "deny": [],
+   "fingerprint": "6300d8712358a9d15732",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "cdb_saver_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/cdb_saver_plugin/package.xml:4"], []],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/cdb_saver_plugin.hpp:27", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:37"], ["cx_clips_env_manager", "cx_plugin", "cx_utils", "rclcpp"]],
+    ["transitive-only", "rclcpp_lifecycle", "build", "include", ["clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/db_handler.hpp:28"], ["cx_clips_env_manager", "cx_plugin"]]
+   ]
+  },
+  "cx_clips_cli": {
+   "deny": [],
+   "fingerprint": "21d325ca5004171023b9",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake", "build", "find_package", ["clips_executive/cx_clips_cli/CMakeLists.txt:4"], ["cx_msgs", "rclpy", "std_srvs"]],
+    ["transitive-only", "ament_cmake_pytest", "test", "find_package", ["clips_executive/cx_clips_cli/CMakeLists.txt:16"], ["cx_msgs", "rclpy", "std_srvs"]]
+   ]
+  },
+  "cx_clips_env_manager": {
+   "deny": [],
+   "fingerprint": "3ad9925fbf3ef44fe26c",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["clips_executive/cx_clips_env_manager/CMakeLists.txt:107"], ["bond", "bondcpp", "cx_msgs", "cx_plugin", "lifecycle_msgs", "pluginlib", "rclcpp", "rclcpp_components", "rclcpp_lifecycle"]],
+    ["transitive-only", "cx_utils", "build", "find_package, include", ["clips_executive/cx_clips_env_manager/CMakeLists.txt:20", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:37", "clips_executive/cx_clips_env_manager/src/clips_env_manager.cpp:25", "clips_executive/cx_clips_env_manager/src/clips_env_manager.cpp:26", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:25", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:26", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:27"], ["cx_plugin"]]
+   ]
+  },
+  "cx_config_plugin": {
+   "deny": [],
+   "fingerprint": "18fecb2102594969166e",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "config_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/config_plugin/package.xml:4"], []]
+   ]
+  },
+  "cx_example_plugin": {
+   "deny": [],
+   "fingerprint": "d4576de534347a14db07",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "example_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/example_plugin/package.xml:4"], []]
+   ]
+  },
+  "cx_executive_plugin": {
+   "deny": [],
+   "fingerprint": "62be4e5e90490846a628",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "executive_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/executive_plugin/package.xml:4"], []]
+   ]
+  },
+  "cx_file_load_plugin": {
+   "deny": [],
+   "fingerprint": "6fd4e7d118594c93e11d",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "file_load_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/file_load_plugin/package.xml:4"], []]
+   ]
+  },
+  "cx_msgs": {
+   "deny": [],
+   "fingerprint": "2507c9865383841a9e18",
+   "unresolved": false,
+   "warn": []
+  },
+  "cx_plugin": {
+   "deny": [],
+   "fingerprint": "9b131f629b77c790addd",
+   "unresolved": false,
+   "warn": []
+  },
+  "cx_protobuf_plugin": {
+   "deny": [],
+   "fingerprint": "f61276f2198aa96959cb",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "protobuf_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/protobuf_plugin/package.xml:4"], []],
+    ["transitive-only", "ament_index_cpp", "build", "include", ["clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:31", "clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:33"], ["cx_plugin", "cx_utils", "pluginlib", "rclcpp", "rclcpp_lifecycle"]],
+    ["transitive-only", "clips_vendor", "build", "find_package", ["clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:22"], ["cx_plugin", "cx_utils"]]
+   ]
+  },
+  "cx_ros_comm_gen": {
+   "deny": [],
+   "fingerprint": "2977635cb7f6cfcb4b09",
+   "unresolved": false,
+   "warn": []
+  },
+  "cx_ros_msgs_plugin": {
+   "deny": [["undeclared-dependency", "rclcpp_action", "build", "find_package", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:16"], ["undeclared-dependency", "rclcpp_action", "build", "include", "clips_executive/cx_plugins/ros_msgs_plugin/include/cx_ros_msgs_plugin/ros_msgs_plugin.hpp:38"], ["undeclared-dependency", "rclcpp_action", "build", "include", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_action_client_impl.cpp:20"], ["undeclared-dependency", "rclcpp_action", "build", "include", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:23"]],
+   "fingerprint": "e519eff01ae153bdc740",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "ros_msgs_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/ros_msgs_plugin/package.xml:4"], []],
+    ["transitive-only", "rmw", "build", "include", ["clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:25", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:26"], ["action_msgs", "cx_plugin", "cx_utils", "rclcpp"]],
+    ["transitive-only", "rosidl_typesupport_interface", "build", "find_package", ["clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:27"], ["action_msgs", "cx_plugin", "cx_utils", "rclcpp", "rosidl_typesupport_cpp", "rosidl_typesupport_introspection_cpp"]]
+   ]
+  },
+  "cx_ros_param_plugin": {
+   "deny": [],
+   "fingerprint": "3ca04fdb98062852e5e8",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "ros_param_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/ros_param_plugin/package.xml:4"], []],
+    ["transitive-only", "clips_vendor", "build", "find_package", ["clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:19"], ["cx_plugin", "cx_utils"]]
+   ]
+  },
+  "cx_tf2_pose_tracker_plugin": {
+   "deny": [],
+   "fingerprint": "b49f85d2de14a096e6e1",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "tf2_pose_tracker_plugin", "manifest", "folder name", ["clips_executive/cx_plugins/tf2_pose_tracker_plugin/package.xml:4"], []]
+   ]
+  },
+  "cx_tutorial_agents": {
+   "deny": [],
+   "fingerprint": "434d88da58a3c1fdcd8e",
+   "unresolved": false,
+   "warn": []
+  },
+  "cx_utils": {
+   "deny": [],
+   "fingerprint": "d7e08ce0f4ce656f9503",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "find_package, include", ["clips_executive/cx_utils/CMakeLists.txt:30", "clips_executive/cx_utils/src/param_utils.cpp:21", "clips_executive/cx_utils/src/param_utils.cpp:23"], ["rclcpp"]],
+    ["transitive-only", "rcl_interfaces", "test", "include", ["clips_executive/cx_utils/test/test_param_utils.cpp:18"], ["rclcpp"]],
+    ["transitive-only", "rcutils", "test", "include", ["clips_executive/cx_utils/test/test_clips_logger.cpp:17"], ["rclcpp"]]
+   ]
+  }
+ },
+ "packages": {
+  "clips_executive": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "buildtool_depend": 36,
+     "description": 6,
+     "doc_depend": 33,
+     "exec_depend": 10,
+     "export": 38,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "cx_bringup",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "cx_clips_env_manager",
+      null,
+      {},
+      11
+     ],
+     [
+      "exec_depend",
+      "cx_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "cx_plugin",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "cx_ros_comm_gen",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "cx_utils",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "cx_clips_cli",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "cx_tutorial_agents",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "cx_ament_index_plugin",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "cx_config_plugin",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "cx_example_plugin",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "cx_executive_plugin",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "cx_file_load_plugin",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "cx_protobuf_plugin",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "cx_ros_msgs_plugin",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "cx_ros_param_plugin",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "cx_cdb_loader_plugin",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "cx_cdb_saver_plugin",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "cx_tf2_pose_tracker_plugin",
+      null,
+      {},
+      30
+     ],
+     [
+      "doc_depend",
+      "python3-sphinx-copybutton",
+      null,
+      {},
+      33
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clips_executive",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clips_executive", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/clips_executive",
+   "refs": [["find_package", "ament_cmake", "clips_executive/clips_executive/CMakeLists.txt:8", "build"]]
+  },
+  "cx_ament_index_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_ament_index_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 20,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ament_index_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_ament_index_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/ament_index_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/ament_index_plugin/CMakeLists.txt:14", "build"], ["find_package", "ament_index_cpp", "clips_executive/cx_plugins/ament_index_plugin/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/ament_index_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/ament_index_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/ament_index_plugin/CMakeLists.txt:18", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/ament_index_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips", "clips_executive/cx_plugins/ament_index_plugin/CMakeLists.txt:20", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/ament_index_plugin/include/cx_ament_index_plugin/ament_index_plugin.hpp:23", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:20", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:22", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:24", "build"], ["include", "ament_index_cpp/get_packages_with_prefixes.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:26", "build"], ["include", "ament_index_cpp/get_resource.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:27", "build"], ["include", "ament_index_cpp/get_resources.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:28", "build"], ["include", "ament_index_cpp/get_search_paths.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:29", "build"], ["include", "ament_index_cpp/has_resource.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:30", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:31", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:32", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/ament_index_plugin/src/ament_index_plugin.cpp:35", "build"]]
+  },
+  "cx_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 34,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "cx_ros_comm_gen",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "example_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "cx_protobuf_plugin",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "cx_clips_env_manager",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "cx_ament_index_plugin",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "cx_config_plugin",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "cx_example_plugin",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "cx_executive_plugin",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "cx_file_load_plugin",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "cx_ros_msgs_plugin",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cx_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_bringup", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_bringup",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_bringup/CMakeLists.txt:14", "build"], ["find_package", "ament_cmake_python", "clips_executive/cx_bringup/CMakeLists.txt:15", "build"], ["find_package", "cx_ros_comm_gen", "clips_executive/cx_bringup/CMakeLists.txt:16", "build"], ["find_package", "cx_protobuf_plugin", "clips_executive/cx_bringup/CMakeLists.txt:17", "build"], ["find_package", "ament_cmake_pytest", "clips_executive/cx_bringup/CMakeLists.txt:46", "test"]]
+  },
+  "cx_cdb_loader_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_cdb_loader_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "build_depend": 13,
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "export": 23,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "libpqxx-dev",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "libpqxx",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nlohmann-json-dev",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cdb_loader_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tim Wendt", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_cdb_loader_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/cdb_loader_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:18", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:20", "build"], ["find_package", "PkgConfig", "clips_executive/cx_plugins/cdb_loader_plugin/CMakeLists.txt:21", "build"], ["include", "nlohmann/json.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/cdb_loader_plugin.hpp:23", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/cdb_loader_plugin.hpp:24", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/cdb_loader_plugin.hpp:30", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/helpers.hpp:22", "build"], ["include", "clips_ns/clips.h", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/helpers.hpp:27", "build"], ["include", "nlohmann/json.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/helpers.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/helpers.hpp:30", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/parser.hpp:22", "build"], ["include", "nlohmann/json.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/parser.hpp:23", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/parser.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/parser.hpp:25", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/parser.hpp:26", "build"], ["include", "clips_ns/clips.h", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/parser.hpp:32", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_loader_plugin/include/cx_cdb_loader_plugin/pqxx_compat.hpp:20", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:21", "build"], ["include", "clips_ns/clips.h", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:30", "build"], ["include", "clips_ns/agenda.h", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:31", "build"], ["include", "clips_ns/tmpltutl.h", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:32", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:35", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:36", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:37", "build"], ["include", "cx_cdb_loader_plugin/schema_sql.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:41", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/src/cdb_loader_plugin.cpp:44", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/cdb_loader_plugin/src/helpers.cpp:21", "build"]]
+  },
+  "cx_cdb_saver_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_cdb_saver_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "build_depend": 13,
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "libpqxx-dev",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "cx_clips_env_manager",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "libpqxx",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "nlohmann-json-dev",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cdb_saver_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tim Wendt", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_cdb_saver_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/cdb_saver_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:18", "build"], ["find_package", "cx_clips_env_manager", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:20", "build"], ["find_package", "clips", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:21", "build"], ["find_package", "PkgConfig", "clips_executive/cx_plugins/cdb_saver_plugin/CMakeLists.txt:22", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/cdb_saver_plugin.hpp:25", "build"], ["include", "nlohmann/json.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/cdb_saver_plugin.hpp:26", "build"], ["include", "rcl_interfaces/msg/list_parameters_result.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/cdb_saver_plugin.hpp:27", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/db_handler.hpp:24", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/db_handler.hpp:28", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_saver_plugin/include/cx_cdb_saver_plugin/pqxx_compat.hpp:20", "build"], ["include", "pqxx/pqxx", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:27", "build"], ["include", "clips_ns/clips.h", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:30", "build"], ["include", "clips_ns/modulpsr.h", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:31", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:33", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:34", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:35", "build"], ["include", "nlohmann/json_fwd.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:36", "build"], ["include", "rcl_interfaces/msg/list_parameters_result.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:37", "build"], ["include", "cx_clips_env_manager/clips_env_manager.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:40", "build"], ["include", "cx_clips_env_manager/clips_plugin_manager.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:41", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/cdb_saver_plugin.cpp:42", "build"], ["include", "cx_cdb_saver_plugin/schema_sql.hpp", "clips_executive/cx_plugins/cdb_saver_plugin/src/db_handler.cpp:24", "build"]]
+  },
+  "cx_clips_cli": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 18,
+     "depend": 11,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 20,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "cx_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "python3-prompt-toolkit",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "python3-pygments",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cx_clips_cli",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_clips_cli", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.0", null, 5]]
+   },
+   "path": "clips_executive/cx_clips_cli",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_clips_cli/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "clips_executive/cx_clips_cli/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_pytest", "clips_executive/cx_clips_cli/CMakeLists.txt:16", "test"]]
+  },
+  "cx_clips_env_manager": {
+   "compiles": true,
+   "include": {
+    "cx_clips_env_manager": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 26,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "bond",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "bondcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "cx_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cx_clips_env_manager",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_clips_env_manager", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_clips_env_manager",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_clips_env_manager/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_clips_env_manager/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_components", "clips_executive/cx_clips_env_manager/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_lifecycle", "clips_executive/cx_clips_env_manager/CMakeLists.txt:17", "build"], ["find_package", "lifecycle_msgs", "clips_executive/cx_clips_env_manager/CMakeLists.txt:18", "build"], ["find_package", "cx_msgs", "clips_executive/cx_clips_env_manager/CMakeLists.txt:19", "build"], ["find_package", "cx_utils", "clips_executive/cx_clips_env_manager/CMakeLists.txt:20", "build"], ["find_package", "clips_vendor", "clips_executive/cx_clips_env_manager/CMakeLists.txt:21", "build"], ["find_package", "clips", "clips_executive/cx_clips_env_manager/CMakeLists.txt:22", "build"], ["find_package", "bond", "clips_executive/cx_clips_env_manager/CMakeLists.txt:23", "build"], ["find_package", "bondcpp", "clips_executive/cx_clips_env_manager/CMakeLists.txt:24", "build"], ["find_package", "cx_plugin", "clips_executive/cx_clips_env_manager/CMakeLists.txt:27", "build"], ["find_package", "pluginlib", "clips_executive/cx_clips_env_manager/CMakeLists.txt:28", "build"], ["find_package", "ament_cmake_gtest", "clips_executive/cx_clips_env_manager/CMakeLists.txt:107", "test"], ["include", "spdlog/spdlog.h", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:19", "build"], ["include", "bond/msg/constants.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:29", "build"], ["include", "bondcpp/bond.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:30", "build"], ["include", "cx_msgs/msg/log.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:32", "build"], ["include", "cx_msgs/srv/create_clips_env.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:33", "build"], ["include", "cx_msgs/srv/destroy_clips_env.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:34", "build"], ["include", "cx_msgs/srv/list_clips_envs.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:35", "build"], ["include", "cx_msgs/srv/set_topic_logging.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:36", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:37", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:38", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:39", "build"], ["include", "rclcpp/clock.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:40", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:41", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_env_manager.hpp:42", "build"], ["include", "cx_msgs/srv/list_clips_plugins.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:25", "build"], ["include", "cx_msgs/srv/load_clips_plugin.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:26", "build"], ["include", "cx_msgs/srv/unload_clips_plugin.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:27", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:28", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:29", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:30", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:31", "build"], ["include", "pluginlib/class_loader.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:33", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "clips_executive/cx_clips_env_manager/include/cx_clips_env_manager/clips_plugin_manager.hpp:34", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_clips_env_manager/src/clips_env_manager.cpp:25", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_clips_env_manager/src/clips_env_manager.cpp:26", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "clips_executive/cx_clips_env_manager/src/clips_env_manager.cpp:27", "build"], ["include", "rclcpp/logging.hpp", "clips_executive/cx_clips_env_manager/src/clips_env_manager.cpp:28", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "clips_executive/cx_clips_env_manager/src/clips_env_manager.cpp:571", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:24", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:25", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:26", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:27", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "clips_executive/cx_clips_env_manager/src/clips_plugin_manager.cpp:28", "build"], ["include", "gtest/gtest.h", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:19", "test"], ["include", "cx_msgs/srv/create_clips_env.hpp", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:22", "test"], ["include", "cx_msgs/srv/destroy_clips_env.hpp", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:23", "test"], ["include", "cx_msgs/srv/list_clips_envs.hpp", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:24", "test"], ["include", "cx_msgs/srv/list_clips_plugins.hpp", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:25", "test"], ["include", "cx_msgs/srv/load_clips_plugin.hpp", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:26", "test"], ["include", "cx_msgs/srv/unload_clips_plugin.hpp", "clips_executive/cx_clips_env_manager/test/test_environments.cpp:27", "test"], ["include", "gtest/gtest.h", "clips_executive/cx_clips_env_manager/test/test_lifecycle.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_clips_env_manager/test/test_lifecycle.cpp:18", "test"]]
+  },
+  "cx_config_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_config_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 21,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "config_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_config_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/config_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:14", "build"], ["find_package", "ament_index_cpp", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:18", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:20", "build"], ["find_package", "yaml-cpp", "clips_executive/cx_plugins/config_plugin/CMakeLists.txt:21", "build"], ["include", "yaml-cpp/yaml.h", "clips_executive/cx_plugins/config_plugin/include/cx_config_plugin/config_plugin.hpp:19", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/config_plugin/include/cx_config_plugin/config_plugin.hpp:27", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "clips_executive/cx_plugins/config_plugin/src/config_plugin.cpp:21", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/config_plugin/src/config_plugin.cpp:22", "build"], ["include", "yaml-cpp/yaml.h", "clips_executive/cx_plugins/config_plugin/src/config_plugin.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/config_plugin/src/config_plugin.cpp:361", "build"]]
+  },
+  "cx_example_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_example_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 20,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "example_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_example_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/example_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/example_plugin/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/example_plugin/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/example_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/example_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/example_plugin/CMakeLists.txt:18", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/example_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips", "clips_executive/cx_plugins/example_plugin/CMakeLists.txt:20", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/example_plugin/include/cx_example_plugin/example_plugin.hpp:22", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/example_plugin/src/example_plugin.cpp:20", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/example_plugin/src/example_plugin.cpp:23", "build"]]
+  },
+  "cx_executive_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_executive_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 23,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "cx_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "executive_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv2+ license", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_executive_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/executive_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:17", "build"], ["find_package", "std_srvs", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:18", "build"], ["find_package", "cx_msgs", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:19", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:20", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:21", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:22", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:23", "build"], ["find_package", "clips", "clips_executive/cx_plugins/executive_plugin/CMakeLists.txt:24", "build"], ["include", "cx_msgs/srv/clips_command.hpp", "clips_executive/cx_plugins/executive_plugin/include/cx_executive_plugin/executive_plugin.hpp:23", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/executive_plugin/include/cx_executive_plugin/executive_plugin.hpp:24", "build"], ["include", "std_msgs/msg/int64.hpp", "clips_executive/cx_plugins/executive_plugin/include/cx_executive_plugin/executive_plugin.hpp:25", "build"], ["include", "std_srvs/srv/trigger.hpp", "clips_executive/cx_plugins/executive_plugin/include/cx_executive_plugin/executive_plugin.hpp:26", "build"], ["include", "clips_ns/tmpltutl.h", "clips_executive/cx_plugins/executive_plugin/src/executive_plugin.cpp:20", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/executive_plugin/src/executive_plugin.cpp:21", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/executive_plugin/src/executive_plugin.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/executive_plugin/src/executive_plugin.cpp:25", "build"]]
+  },
+  "cx_file_load_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_file_load_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 20,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "file_load_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_file_load_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/file_load_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/file_load_plugin/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/file_load_plugin/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/file_load_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/file_load_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/file_load_plugin/CMakeLists.txt:18", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/file_load_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips", "clips_executive/cx_plugins/file_load_plugin/CMakeLists.txt:20", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/file_load_plugin/include/cx_file_load_plugin/file_load_plugin.hpp:23", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/file_load_plugin/src/file_load_plugin.cpp:20", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/file_load_plugin/src/file_load_plugin.cpp:21", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/file_load_plugin/src/file_load_plugin.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/file_load_plugin/src/file_load_plugin.cpp:25", "build"]]
+  },
+  "cx_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 7,
+     "export": 23,
+     "license": 11,
+     "maintainer": 9,
+     "member_of_group": 21,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "cx_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 21]],
+    "metapackage": null,
+    "name": [["cx_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_msgs",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_msgs/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "clips_executive/cx_msgs/CMakeLists.txt:6", "build"], ["find_package", "builtin_interfaces", "clips_executive/cx_msgs/CMakeLists.txt:7", "build"]]
+  },
+  "cx_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 22,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cx_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugin/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugin/CMakeLists.txt:15", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugin/CMakeLists.txt:16", "build"], ["find_package", "clips", "clips_executive/cx_plugin/CMakeLists.txt:17", "build"], ["find_package", "rclcpp_lifecycle", "clips_executive/cx_plugin/CMakeLists.txt:18", "build"], ["include", "clips_ns/clips.h", "clips_executive/cx_plugin/include/cx_plugin/clips_plugin.hpp:23", "build"], ["include", "pluginlib/class_loader.hpp", "clips_executive/cx_plugin/include/cx_plugin/clips_plugin.hpp:24", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "clips_executive/cx_plugin/include/cx_plugin/clips_plugin.hpp:25", "build"]]
+  },
+  "cx_protobuf_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_protobuf_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 25,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "protobuf",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "protobuf-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "protobuf_comm",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "python3-jinja2",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "protobuf_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL-2.0-or-later", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_protobuf_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/protobuf_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_lifecycle", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:16", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:18", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:19", "build"], ["find_package", "Protobuf", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:20", "build"], ["find_package", "ProtobufComm", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:21", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:22", "build"], ["find_package", "clips", "clips_executive/cx_plugins/protobuf_plugin/CMakeLists.txt:23", "build"], ["include", "clips_ns/clips.h", "clips_executive/cx_plugins/protobuf_plugin/include/cx_protobuf_plugin/communicator.hpp:37", "build"], ["include", "protobuf_comm/server.h", "clips_executive/cx_plugins/protobuf_plugin/include/cx_protobuf_plugin/communicator.hpp:39", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "clips_executive/cx_plugins/protobuf_plugin/include/cx_protobuf_plugin/communicator.hpp:40", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/protobuf_plugin/include/cx_protobuf_plugin/protobuf_plugin.hpp:33", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/protobuf_plugin/src/communicator.cpp:30", "build"], ["include", "google/protobuf/descriptor.h", "clips_executive/cx_plugins/protobuf_plugin/src/communicator.cpp:31", "build"], ["include", "protobuf_comm/client.h", "clips_executive/cx_plugins/protobuf_plugin/src/communicator.cpp:32", "build"], ["include", "protobuf_comm/peer.h", "clips_executive/cx_plugins/protobuf_plugin/src/communicator.cpp:33", "build"], ["include", "protobuf_comm/server.h", "clips_executive/cx_plugins/protobuf_plugin/src/communicator.cpp:34", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:31", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:33", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:35", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:37", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:38", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/protobuf_plugin/src/protobuf_plugin.cpp:41", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/protobuf_plugin/templates/plugin.jinja.cpp:24", "build"]]
+  },
+  "cx_ros_comm_gen": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 16,
+     "depend": 13,
+     "description": 7,
+     "exec_depend": 14,
+     "export": 24,
+     "license": 11,
+     "maintainer": 9,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "python3-jinja2",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rosidl_runtime_py",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "python3",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "cx_plugin",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "cx_utils",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rclcpp_action",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "cx_ros_comm_gen",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_ros_comm_gen", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_ros_comm_gen",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_ros_comm_gen/CMakeLists.txt:4", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_ros_comm_gen/templates/action.jinja.cpp:29", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_ros_comm_gen/templates/action.jinja.cpp:31", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_ros_comm_gen/templates/action.jinja.cpp:32", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_ros_comm_gen/templates/action.jinja.cpp:35", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_ros_comm_gen/templates/action.jinja.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_ros_comm_gen/templates/action.jinja.hpp:34", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "clips_executive/cx_ros_comm_gen/templates/action.jinja.hpp:35", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_ros_comm_gen/templates/msg.jinja.cpp:27", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_ros_comm_gen/templates/msg.jinja.cpp:29", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_ros_comm_gen/templates/msg.jinja.cpp:30", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_ros_comm_gen/templates/msg.jinja.cpp:33", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_ros_comm_gen/templates/msg.jinja.hpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_ros_comm_gen/templates/msg.jinja.hpp:33", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_ros_comm_gen/templates/srv.jinja.cpp:28", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_ros_comm_gen/templates/srv.jinja.cpp:30", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_ros_comm_gen/templates/srv.jinja.cpp:31", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_ros_comm_gen/templates/srv.jinja.cpp:34", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_ros_comm_gen/templates/srv.jinja.hpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_ros_comm_gen/templates/srv.jinja.hpp:33", "build"]]
+  },
+  "cx_ros_msgs_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_ros_msgs_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 26,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_cpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "libicu-dev",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros_msgs_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_ros_msgs_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/ros_msgs_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_action", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:16", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:18", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:20", "build"], ["find_package", "clips", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:21", "build"], ["find_package", "rosidl_typesupport_cpp", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:22", "build"], ["find_package", "rosidl_typesupport_introspection_cpp", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:23", "build"], ["find_package", "rcutils", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:24", "build"], ["find_package", "ICU", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:25", "build"], ["find_package", "action_msgs", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:26", "build"], ["find_package", "rosidl_typesupport_interface", "clips_executive/cx_plugins/ros_msgs_plugin/CMakeLists.txt:27", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/include/cx_ros_msgs_plugin/ros_msgs_plugin.hpp:27", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/include/cx_ros_msgs_plugin/ros_msgs_plugin.hpp:28", "build"], ["include", "rclcpp/generic_client.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/include/cx_ros_msgs_plugin/ros_msgs_plugin.hpp:31", "build"], ["include", "rclcpp/generic_service.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/include/cx_ros_msgs_plugin/ros_msgs_plugin.hpp:34", "build"], ["include", "action_msgs/srv/cancel_goal.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/include/cx_ros_msgs_plugin/ros_msgs_plugin.hpp:37", "build"], ["include", "rclcpp_action/generic_client.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/include/cx_ros_msgs_plugin/ros_msgs_plugin.hpp:38", "build"], ["include", "action_msgs/msg/goal_status.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_action_client_impl.cpp:17", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_action_client_impl.cpp:19", "build"], ["include", "rclcpp_action/create_generic_client.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_action_client_impl.cpp:20", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_action_client_impl.cpp:21", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_client_impl.cpp:18", "build"], ["include", "rclcpp/create_generic_client.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_client_impl.cpp:19", "build"], ["include", "rosidl_typesupport_introspection_cpp/identifier.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_client_impl.cpp:20", "build"], ["include", "rosidl_typesupport_introspection_cpp/service_introspection.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_client_impl.cpp:21", "build"], ["include", "clips_ns/factmngr.h", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:18", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:22", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:23", "build"], ["include", "rcutils/types/uint8_array.h", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:24", "build"], ["include", "rmw/rmw.h", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:25", "build"], ["include", "rmw/serialized_message.h", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:26", "build"], ["include", "rosidl_typesupport_cpp/message_type_support.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:27", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:28", "build"], ["include", "rosidl_typesupport_introspection_cpp/identifier.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:29", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:30", "build"], ["include", "unicode/ucnv.h", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:31", "build"], ["include", "unicode/unistr.h", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:32", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_plugin.cpp:35", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_service_impl.cpp:18", "build"], ["include", "rclcpp/create_generic_service.hpp", "clips_executive/cx_plugins/ros_msgs_plugin/src/ros_msgs_service_impl.cpp:19", "build"]]
+  },
+  "cx_ros_param_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_ros_param_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 17,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros_param_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_ros_param_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/ros_param_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:17", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:18", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:19", "build"], ["find_package", "clips", "clips_executive/cx_plugins/ros_param_plugin/CMakeLists.txt:20", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/ros_param_plugin/include/cx_ros_param_plugin/ros_param_plugin.hpp:22", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/ros_param_plugin/src/ros_param_plugin.cpp:20", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/ros_param_plugin/src/ros_param_plugin.cpp:21", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/ros_param_plugin/src/ros_param_plugin.cpp:24", "build"]]
+  },
+  "cx_tf2_pose_tracker_plugin": {
+   "compiles": true,
+   "include": {
+    "cx_tf2_pose_tracker_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 21,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "cx_plugin",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cx_utils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tf2_pose_tracker_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_tf2_pose_tracker_plugin", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_plugins/tf2_pose_tracker_plugin",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:15", "build"], ["find_package", "cx_plugin", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:16", "build"], ["find_package", "cx_utils", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:17", "build"], ["find_package", "clips_vendor", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:18", "build"], ["find_package", "clips", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:19", "build"], ["find_package", "tf2_ros", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:20", "build"], ["find_package", "geometry_msgs", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/CMakeLists.txt:21", "build"], ["include", "cx_plugin/clips_plugin.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/include/cx_tf2_pose_tracker_plugin/tf2_pose_tracker_plugin.hpp:23", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/include/cx_tf2_pose_tracker_plugin/tf2_pose_tracker_plugin.hpp:24", "build"], ["include", "tf2_ros/buffer.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/include/cx_tf2_pose_tracker_plugin/tf2_pose_tracker_plugin.hpp:25", "build"], ["include", "tf2_ros/transform_listener.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/include/cx_tf2_pose_tracker_plugin/tf2_pose_tracker_plugin.hpp:26", "build"], ["include", "cx_utils/clips_env_context.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/src/tf2_pose_tracker_plugin.cpp:20", "build"], ["include", "cx_utils/format.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/src/tf2_pose_tracker_plugin.cpp:21", "build"], ["include", "cx_utils/param_utils.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/src/tf2_pose_tracker_plugin.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "clips_executive/cx_plugins/tf2_pose_tracker_plugin/src/tf2_pose_tracker_plugin.cpp:25", "build"]]
+  },
+  "cx_tutorial_agents": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 17,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "cx_bringup",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cx_tutorial_agents",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_tutorial_agents", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_tutorial_agents",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_tutorial_agents/CMakeLists.txt:9", "build"]]
+  },
+  "cx_utils": {
+   "compiles": true,
+   "include": {
+    "cx_utils": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 7,
+     "export": 22,
+     "license": 11,
+     "maintainer": 9,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "spdlog_vendor",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "fmt",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "clips_vendor",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "cx_utils",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Tarik Viehmann", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cx_utils", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.3", null, 5]]
+   },
+   "path": "clips_executive/cx_utils",
+   "refs": [["find_package", "ament_cmake", "clips_executive/cx_utils/CMakeLists.txt:24", "build"], ["find_package", "rclcpp", "clips_executive/cx_utils/CMakeLists.txt:25", "build"], ["find_package", "spdlog_vendor", "clips_executive/cx_utils/CMakeLists.txt:26", "build"], ["find_package", "spdlog", "clips_executive/cx_utils/CMakeLists.txt:27", "build"], ["find_package", "clips_vendor", "clips_executive/cx_utils/CMakeLists.txt:28", "build"], ["find_package", "clips", "clips_executive/cx_utils/CMakeLists.txt:29", "build"], ["find_package", "ament_index_cpp", "clips_executive/cx_utils/CMakeLists.txt:30", "build"], ["find_package", "fmt", "clips_executive/cx_utils/CMakeLists.txt:31", "build"], ["find_package", "fmt", "clips_executive/cx_utils/CMakeLists.txt:83", "build"], ["find_package", "ament_cmake_gtest", "clips_executive/cx_utils/CMakeLists.txt:119", "test"], ["include", "clips_ns/clips.h", "clips_executive/cx_utils/include/cx_utils/clips_env_context.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_utils/include/cx_utils/clips_env_context.hpp:23", "build"], ["include", "spdlog/spdlog.h", "clips_executive/cx_utils/include/cx_utils/clips_env_context.hpp:24", "build"], ["include", "spdlog/fmt/fmt.h", "clips_executive/cx_utils/include/cx_utils/format.hpp:32", "build"], ["include", "fmt/format.h", "clips_executive/cx_utils/include/cx_utils/format.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_utils/include/cx_utils/param_utils.hpp:22", "build"], ["include", "rclcpp/version.h", "clips_executive/cx_utils/src/clips_env_context.cpp:19", "build"], ["include", "spdlog/sinks/basic_file_sink.h", "clips_executive/cx_utils/src/clips_env_context.cpp:20", "build"], ["include", "spdlog/sinks/stdout_color_sinks.h", "clips_executive/cx_utils/src/clips_env_context.cpp:21", "build"], ["include", "rclcpp/log_directory.hpp", "clips_executive/cx_utils/src/clips_env_context.cpp:25", "build"], ["include", "rclcpp/logging.hpp", "clips_executive/cx_utils/src/clips_env_context.cpp:28", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "clips_executive/cx_utils/src/param_utils.cpp:21", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "clips_executive/cx_utils/src/param_utils.cpp:23", "build"], ["include", "gtest/gtest.h", "clips_executive/cx_utils/test/test_clips_logger.cpp:16", "test"], ["include", "rcutils/logging.h", "clips_executive/cx_utils/test/test_clips_logger.cpp:17", "test"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_utils/test/test_clips_logger.cpp:19", "test"], ["include", "clips_ns/clips.h", "clips_executive/cx_utils/test/test_clips_logger.cpp:24", "test"], ["include", "gtest/gtest.h", "clips_executive/cx_utils/test/test_param_utils.cpp:16", "test"], ["include", "rcl_interfaces/msg/parameter_type.hpp", "clips_executive/cx_utils/test/test_param_utils.cpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "clips_executive/cx_utils/test/test_param_utils.cpp:19", "test"], ["include", "gtest/gtest.h", "clips_executive/cx_utils/test/test_resolve_files.cpp:16", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "clips_executive",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/carologistics/clips_executive.git",
+ "version": "master",
+ "warn": 26
+}

@@ -1,0 +1,737 @@
+{
+ "commit": "a24f1244a251c72aa74e097ac4631e1c3609a5f2",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "gz_ros2_control": {
+   "deny": [],
+   "fingerprint": "fc646bed1d0379b02621",
+   "unresolved": false,
+   "warn": []
+  },
+  "gz_ros2_control_demos": {
+   "deny": [],
+   "fingerprint": "92ae0212f7a6d51f8f81",
+   "unresolved": false,
+   "warn": []
+  },
+  "gz_ros2_control_tests": {
+   "deny": [],
+   "fingerprint": "a27540fddec9631f3d7e",
+   "unresolved": false,
+   "warn": []
+  },
+  "ign_ros2_control": {
+   "deny": [],
+   "fingerprint": "6281acec2a51c7a5a2cb",
+   "unresolved": false,
+   "warn": []
+  },
+  "ign_ros2_control_demos": {
+   "deny": [],
+   "fingerprint": "08a156307acd9d8fceaa",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ign_ros2_control/ign_ros2_control_demos/package.xml:2"], []],
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["ign_ros2_control/ign_ros2_control_demos/CMakeLists.txt:67"], ["gz_ros2_control_demos", "launch_ros"]]
+   ]
+  }
+ },
+ "packages": {
+  "gz_ros2_control": {
+   "compiles": true,
+   "include": {
+    "gz_ros2_control": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 5,
+     "export": 27,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "gz-sim8",
+      "$GZ_VERSION == harmonic",
+      {},
+      13
+     ],
+     [
+      "depend",
+      "gz-plugin2",
+      "$GZ_VERSION == harmonic",
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ignition-gazebo6",
+      "$GZ_VERSION == '' or $GZ_VERSION == fortress",
+      {},
+      16
+     ],
+     [
+      "depend",
+      "ignition-plugin",
+      "$GZ_VERSION == '' or $GZ_VERSION == fortress",
+      {},
+      17
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "controller_manager",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "gz_ros2_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Alejandro Hern\u00e1ndez", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["gz_ros2_control", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.7.21", null, 4]]
+   },
+   "path": "ign_ros2_control/gz_ros2_control",
+   "refs": [["find_package", "ament_cmake", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:19", "build"], ["find_package", "ament_index_cpp", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:20", "build"], ["find_package", "controller_manager", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:21", "build"], ["find_package", "hardware_interface", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:22", "build"], ["find_package", "pluginlib", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:23", "build"], ["find_package", "rclcpp", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:24", "build"], ["find_package", "yaml_cpp_vendor", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:25", "build"], ["find_package", "gz-sim8", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:31", "build"], ["find_package", "gz-plugin2", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:34", "build"], ["find_package", "ignition-gazebo6", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:40", "build"], ["find_package", "ignition-plugin1", "ign_ros2_control/gz_ros2_control/CMakeLists.txt:43", "build"], ["include", "gz/sim/System.hh", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_ros2_control_plugin.hpp:21", "build"], ["include", "ignition/gazebo/System.hh", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_ros2_control_plugin.hpp:24", "build"], ["include", "rclcpp_lifecycle/state.hpp", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_system.hpp:25", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_system.hpp:26", "build"], ["include", "gz/sim/System.hh", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_system_interface.hpp:25", "build"], ["include", "ignition/gazebo/System.hh", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_system_interface.hpp:28", "build"], ["include", "hardware_interface/system_interface.hpp", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_system_interface.hpp:32", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_system_interface.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_ros2_control/gz_ros2_control/include/gz_ros2_control/gz_system_interface.hpp:35", "build"], ["include", "gz/sim/components/Joint.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:27", "build"], ["include", "gz/sim/components/JointType.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:28", "build"], ["include", "gz/sim/components/Name.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:29", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:30", "build"], ["include", "gz/sim/components/World.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:31", "build"], ["include", "gz/sim/Model.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:32", "build"], ["include", "gz/plugin/Register.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:33", "build"], ["include", "ignition/gazebo/components/Joint.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:35", "build"], ["include", "ignition/gazebo/components/JointType.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:36", "build"], ["include", "ignition/gazebo/components/Name.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:37", "build"], ["include", "ignition/gazebo/components/ParentEntity.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:38", "build"], ["include", "ignition/gazebo/components/World.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:39", "build"], ["include", "ignition/gazebo/Model.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:40", "build"], ["include", "ignition/plugin/Register.hh", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:41", "build"], ["include", "controller_manager/controller_manager.hpp", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:44", "build"], ["include", "hardware_interface/resource_manager.hpp", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:46", "build"], ["include", "hardware_interface/component_parser.hpp", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:47", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:48", "build"], ["include", "pluginlib/class_loader.hpp", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:50", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_ros2_control/gz_ros2_control/src/gz_ros2_control_plugin.cpp:52", "build"], ["include", "gz/msgs/imu.pb.h", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:28", "build"], ["include", "gz/msgs/wrench.pb.h", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:29", "build"], ["include", "gz/physics/Geometry.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:31", "build"], ["include", "gz/sim/components/AngularVelocity.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:32", "build"], ["include", "gz/sim/components/Imu.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:33", "build"], ["include", "gz/sim/components/ForceTorque.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:34", "build"], ["include", "gz/sim/components/JointAxis.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:35", "build"], ["include", "gz/sim/components/JointForceCmd.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:36", "build"], ["include", "gz/sim/components/JointPosition.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:37", "build"], ["include", "gz/sim/components/JointPositionReset.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:38", "build"], ["include", "gz/sim/components/JointTransmittedWrench.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:39", "build"], ["include", "gz/sim/components/JointType.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:40", "build"], ["include", "gz/sim/components/JointVelocityCmd.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:41", "build"], ["include", "gz/sim/components/JointVelocity.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:42", "build"], ["include", "gz/sim/components/JointVelocityReset.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:43", "build"], ["include", "gz/sim/components/LinearAcceleration.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:44", "build"], ["include", "gz/sim/components/Name.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:45", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:46", "build"], ["include", "gz/sim/components/Pose.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:47", "build"], ["include", "gz/sim/components/Sensor.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:48", "build"], ["include", "gz/transport/Node.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:49", "build"], ["include", "ignition/msgs/imu.pb.h", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:55", "build"], ["include", "ignition/msgs/wrench.pb.h", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:56", "build"], ["include", "ignition/math/Vector3.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:58", "build"], ["include", "ignition/gazebo/components/AngularVelocity.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:59", "build"], ["include", "ignition/gazebo/components/Imu.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:60", "build"], ["include", "ignition/gazebo/components/ForceTorque.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:61", "build"], ["include", "ignition/gazebo/components/JointAxis.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:62", "build"], ["include", "ignition/gazebo/components/JointForceCmd.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:63", "build"], ["include", "ignition/gazebo/components/JointPosition.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:64", "build"], ["include", "ignition/gazebo/components/JointPositionReset.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:65", "build"], ["include", "ignition/gazebo/components/JointTransmittedWrench.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:66", "build"], ["include", "ignition/gazebo/components/JointType.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:67", "build"], ["include", "ignition/gazebo/components/JointVelocityCmd.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:68", "build"], ["include", "ignition/gazebo/components/JointVelocity.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:69", "build"], ["include", "ignition/gazebo/components/JointVelocityReset.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:70", "build"], ["include", "ignition/gazebo/components/LinearAcceleration.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:71", "build"], ["include", "ignition/gazebo/components/Name.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:72", "build"], ["include", "ignition/gazebo/components/ParentEntity.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:73", "build"], ["include", "ignition/gazebo/components/Pose.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:74", "build"], ["include", "ignition/gazebo/components/Sensor.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:75", "build"], ["include", "ignition/transport/Node.hh", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:76", "build"], ["include", "hardware_interface/hardware_info.hpp", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:83", "build"], ["include", "pluginlib/class_list_macros.hpp", "ign_ros2_control/gz_ros2_control/src/gz_system.cpp:968", "build"]]
+  },
+  "gz_ros2_control_demos": {
+   "compiles": true,
+   "include": {
+    "gz_ros2_control_demos": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 62]],
+    "children": {
+     "author": 16,
+     "build_depend": 25,
+     "buildtool_depend": 18,
+     "depend": 21,
+     "description": 5,
+     "exec_depend": 33,
+     "export": 61,
+     "license": 9,
+     "maintainer": 7,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "gz-sim8",
+      "$GZ_VERSION == harmonic",
+      {},
+      21
+     ],
+     [
+      "depend",
+      "ignition-gazebo6",
+      "$GZ_VERSION == '' or $GZ_VERSION == fortress",
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "geometry_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "rclcpp_action",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "ros_gz_bridge",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "ros_gz_sim",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      43
+     ],
+     [
+      "depend",
+      "control_msgs",
+      null,
+      {},
+      46
+     ],
+     [
+      "depend",
+      "control_toolbox",
+      null,
+      {},
+      47
+     ],
+     [
+      "depend",
+      "gz_ros2_control",
+      null,
+      {},
+      48
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      49
+     ],
+     [
+      "exec_depend",
+      "ackermann_steering_controller",
+      null,
+      {},
+      50
+     ],
+     [
+      "exec_depend",
+      "diff_drive_controller",
+      null,
+      {},
+      51
+     ],
+     [
+      "exec_depend",
+      "force_torque_sensor_broadcaster",
+      null,
+      {},
+      52
+     ],
+     [
+      "exec_depend",
+      "forward_command_controller",
+      null,
+      {},
+      53
+     ],
+     [
+      "exec_depend",
+      "imu_sensor_broadcaster",
+      null,
+      {},
+      54
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      55
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      56
+     ],
+     [
+      "exec_depend",
+      "mecanum_drive_controller",
+      null,
+      {},
+      57
+     ],
+     [
+      "exec_depend",
+      "ros2controlcli",
+      null,
+      {},
+      58
+     ],
+     [
+      "exec_depend",
+      "tricycle_controller",
+      null,
+      {},
+      59
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "gz_ros2_control_demos",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Alejandro Hernandez", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["gz_ros2_control_demos", 3]],
+    "root": "package",
+    "url": [["website", 12], ["bugtracker", 13], ["repository", 14]],
+    "version": [["0.7.21", null, 4]]
+   },
+   "path": "ign_ros2_control/gz_ros2_control_demos",
+   "refs": [["find_package", "ament_cmake", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:18", "build"], ["find_package", "geometry_msgs", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:19", "build"], ["find_package", "pluginlib", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:20", "build"], ["find_package", "rclcpp", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:21", "build"], ["find_package", "rclcpp_action", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:22", "build"], ["find_package", "rclcpp_lifecycle", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:23", "build"], ["find_package", "std_msgs", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:24", "build"], ["find_package", "control_msgs", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:26", "build"], ["find_package", "control_toolbox", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:27", "build"], ["find_package", "gz_ros2_control", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:28", "build"], ["find_package", "hardware_interface", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:29", "build"], ["find_package", "gz-sim8", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:34", "build"], ["find_package", "ignition-gazebo6", "ign_ros2_control/gz_ros2_control_demos/CMakeLists.txt:40", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_ackermann_drive.cpp:18", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_ackermann_drive.cpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_diff_drive.cpp:17", "build"], ["include", "geometry_msgs/msg/twist.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_diff_drive.cpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_gripper.cpp:22", "build"], ["include", "std_msgs/msg/float64_multi_array.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_gripper.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_position.cpp:20", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_position.cpp:21", "build"], ["include", "control_msgs/action/follow_joint_trajectory.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_position.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_tricycle_drive.cpp:17", "build"], ["include", "geometry_msgs/msg/twist.hpp", "ign_ros2_control/gz_ros2_control_demos/examples/example_tricycle_drive.cpp:19", "build"], ["include", "gz_ros2_control/gz_system_interface.hpp", "ign_ros2_control/gz_ros2_control_demos/include/gz_ros2_control_demos/gz_custom_system.hpp:24", "build"], ["include", "rclcpp_lifecycle/state.hpp", "ign_ros2_control/gz_ros2_control_demos/include/gz_ros2_control_demos/gz_custom_system.hpp:25", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "ign_ros2_control/gz_ros2_control_demos/include/gz_ros2_control_demos/gz_custom_system.hpp:26", "build"], ["include", "gz/physics/Geometry.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:28", "build"], ["include", "gz/sim/components/AngularVelocity.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:29", "build"], ["include", "gz/sim/components/JointAxis.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:30", "build"], ["include", "gz/sim/components/JointPosition.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:31", "build"], ["include", "gz/sim/components/JointPositionReset.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:32", "build"], ["include", "gz/sim/components/JointTransmittedWrench.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:33", "build"], ["include", "gz/sim/components/JointType.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:34", "build"], ["include", "gz/sim/components/JointVelocityCmd.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:35", "build"], ["include", "gz/sim/components/JointVelocity.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:36", "build"], ["include", "gz/sim/components/JointVelocityReset.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:37", "build"], ["include", "gz/sim/components/Name.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:38", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:39", "build"], ["include", "ignition/math/Vector3.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:45", "build"], ["include", "ignition/gazebo/components/AngularVelocity.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:46", "build"], ["include", "ignition/gazebo/components/JointAxis.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:47", "build"], ["include", "ignition/gazebo/components/JointPosition.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:48", "build"], ["include", "ignition/gazebo/components/JointPositionReset.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:49", "build"], ["include", "ignition/gazebo/components/JointTransmittedWrench.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:50", "build"], ["include", "ignition/gazebo/components/JointType.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:51", "build"], ["include", "ignition/gazebo/components/JointVelocityCmd.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:52", "build"], ["include", "ignition/gazebo/components/JointVelocity.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:53", "build"], ["include", "ignition/gazebo/components/JointVelocityReset.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:54", "build"], ["include", "ignition/gazebo/components/Name.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:55", "build"], ["include", "ignition/gazebo/components/ParentEntity.hh", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:56", "build"], ["include", "control_toolbox/low_pass_filter.hpp", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:61", "build"], ["include", "hardware_interface/hardware_info.hpp", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:62", "build"], ["include", "hardware_interface/lexical_casts.hpp", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:63", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:64", "build"], ["include", "pluginlib/class_list_macros.hpp", "ign_ros2_control/gz_ros2_control_demos/src/gz_custom_system.cpp:419", "build"]]
+  },
+  "gz_ros2_control_tests": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "export": 26,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "gz_ros2_control_demos",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ign_ros2_control_demos",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "python3-psutil",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "controller_manager",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ros2launch",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rosgraph_msgs",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "gz_ros2_control_tests",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alejandro Hern\u00e1ndez", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["gz_ros2_control_tests", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.7.21", null, 5]]
+   },
+   "path": "ign_ros2_control/gz_ros2_control_tests",
+   "refs": [["find_package", "ament_cmake", "ign_ros2_control/gz_ros2_control_tests/CMakeLists.txt:4", "build"]]
+  },
+  "ign_ros2_control": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 15]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 5,
+     "export": 14,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "gz_ros2_control",
+      null,
+      {},
+      12
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ign_ros2_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Alejandro Hern\u00e1ndez", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ign_ros2_control", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.7.21", null, 4]]
+   },
+   "path": "ign_ros2_control/ign_ros2_control",
+   "refs": [["find_package", "ament_cmake", "ign_ros2_control/ign_ros2_control/CMakeLists.txt:4", "build"]]
+  },
+  "ign_ros2_control_demos": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 16,
+     "buildtool_depend": 18,
+     "depend": 20,
+     "description": 5,
+     "exec_depend": 23,
+     "export": 29,
+     "license": 9,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 26,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "gz_ros2_control_demos",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ign_ros2_control_demos",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Alejandro Hernandez", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ign_ros2_control_demos", 3]],
+    "root": "package",
+    "url": [["website", 12], ["bugtracker", 13], ["repository", 14]],
+    "version": [["0.7.21", null, 4]]
+   },
+   "path": "ign_ros2_control/ign_ros2_control_demos",
+   "refs": [["find_package", "ament_cmake", "ign_ros2_control/ign_ros2_control_demos/CMakeLists.txt:18", "build"], ["find_package", "ament_index_cpp", "ign_ros2_control/ign_ros2_control_demos/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake_gtest", "ign_ros2_control/ign_ros2_control_demos/CMakeLists.txt:67", "test"], ["find_package", "ament_lint_auto", "ign_ros2_control/ign_ros2_control_demos/CMakeLists.txt:68", "test"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_ros2_control/ign_ros2_control_demos/examples/example_ackermann_drive.cpp:23", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_ros2_control/ign_ros2_control_demos/examples/example_diff_drive.cpp:23", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_ros2_control/ign_ros2_control_demos/examples/example_gripper.cpp:26", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_ros2_control/ign_ros2_control_demos/examples/example_position.cpp:23", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_ros2_control/ign_ros2_control_demos/examples/example_tricycle_drive.cpp:23", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ign_ros2_control",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/ros-controls/gz_ros2_control.git",
+ "version": "humble",
+ "warn": 2
+}

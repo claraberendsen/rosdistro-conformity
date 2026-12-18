@@ -1,0 +1,909 @@
+{
+ "commit": "e787fea6c2d739cd80d9b31947246d603b445812",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "auto_apms_behavior_tree": {
+   "deny": [],
+   "fingerprint": "24b31dee834176a00127",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "behaviortree_cpp", "build", "include", ["autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/executor_base.hpp:25", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/state_observer.hpp:19", "autoapms/auto_apms_behavior_tree/test/integration/failure_reason.cpp:22", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_include_resource.cpp:39"], ["auto_apms_behavior_tree_core"]],
+    ["transitive-only", "pluginlib", "build", "include", ["autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler.hpp:18", "autoapms/auto_apms_behavior_tree/src/executor/generic_executor_node.cpp:26"], ["auto_apms_behavior_tree_core", "auto_apms_util", "generate_parameter_library", "rclcpp", "rclcpp_action", "rclcpp_components", "rclpy", "ros2cli", "ros2param", "tf2_geometry_msgs"]],
+    ["transitive-only", "rcutils", "build", "include", ["autoapms/auto_apms_behavior_tree/src/executor/executor_base.cpp:24", "autoapms/auto_apms_behavior_tree/src/node/composition_nodes.cpp:21", "autoapms/auto_apms_behavior_tree/src/node/composition_nodes.cpp:22", "autoapms/auto_apms_behavior_tree/src/node/logger.cpp:17", "autoapms/auto_apms_behavior_tree/src/node/logger.cpp:18"], ["auto_apms_behavior_tree_core", "auto_apms_interfaces", "auto_apms_util", "composition_interfaces", "generate_parameter_library", "geometry_msgs", "lifecycle_msgs", "rcl_interfaces", "rclcpp", "rclcpp_action", "rclcpp_components", "rclpy", "ros2cli", "ros2param", "std_srvs", "tf2_geometry_msgs"]]
+   ]
+  },
+  "auto_apms_behavior_tree_core": {
+   "deny": [],
+   "fingerprint": "543b3c48902280497f05",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "class_loader", "build", "include", ["autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model.cpp:27"], ["auto_apms_util", "behaviortree_cpp", "rclcpp", "rclcpp_action"]],
+    ["transitive-only", "pluginlib", "build", "include", ["autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node.hpp:26"], ["auto_apms_util", "behaviortree_cpp", "rclcpp", "rclcpp_action"]]
+   ]
+  },
+  "auto_apms_examples": {
+   "deny": [],
+   "fingerprint": "9d02cf97bcff0c7ef268",
+   "unresolved": false,
+   "warn": []
+  },
+  "auto_apms_interfaces": {
+   "deny": [],
+   "fingerprint": "7515b22acb066b92e604",
+   "unresolved": false,
+   "warn": []
+  },
+  "auto_apms_mission": {
+   "deny": [],
+   "fingerprint": "09b116b44d58dd2e6796",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "include", ["autoapms/auto_apms_mission/src/mission_config.cpp:19"], ["auto_apms_behavior_tree", "auto_apms_util", "rclcpp_components"]],
+    ["transitive-only", "auto_apms_behavior_tree_core", "build", "include", ["autoapms/auto_apms_mission/include/auto_apms_mission/mission_config.hpp:20", "autoapms/auto_apms_mission/include/auto_apms_mission/mission_config.hpp:21"], ["auto_apms_behavior_tree"]]
+   ]
+  },
+  "auto_apms_ros2behavior": {
+   "deny": [],
+   "fingerprint": "e7bb458be9c43c06e1d5",
+   "unresolved": false,
+   "warn": []
+  },
+  "auto_apms_util": {
+   "deny": [],
+   "fingerprint": "19469ff51ec3f58ce3e5",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "action_msgs", "build", "include", ["autoapms/auto_apms_util/include/auto_apms_util/action_client_wrapper.hpp:19"], ["generate_parameter_library", "rclcpp", "rclcpp_action"]],
+    ["transitive-only", "rcutils", "build", "include", ["autoapms/auto_apms_util/src/logging.cpp:19", "autoapms/auto_apms_util/src/logging.cpp:20"], ["generate_parameter_library", "pluginlib", "rclcpp", "rclcpp_action", "rcpputils"]]
+   ]
+  }
+ },
+ "packages": {
+  "auto_apms_behavior_tree": {
+   "compiles": true,
+   "include": {
+    "auto_apms_behavior_tree": {
+     "dirs": ["build_handler", "executor", "util"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 30,
+     "export": 38,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 34,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "ament_index_python",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "composition_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "auto_apms_util",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "auto_apms_interfaces",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "auto_apms_behavior_tree_core",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ros2cli",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ros2param",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "auto_apms_behavior_tree",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robin M\u00fcller", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["auto_apms_behavior_tree", 4]],
+    "root": "package",
+    "url": [[null, 9]],
+    "version": [["1.8.0", null, 5]]
+   },
+   "path": "autoapms/auto_apms_behavior_tree",
+   "refs": [["find_package", "ament_cmake", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_python", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:10", "build"], ["find_package", "ament_index_cpp", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:11", "build"], ["find_package", "rcl_interfaces", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:12", "build"], ["find_package", "std_srvs", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:13", "build"], ["find_package", "geometry_msgs", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:14", "build"], ["find_package", "tf2_geometry_msgs", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_action", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_components", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:17", "build"], ["find_package", "composition_interfaces", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:18", "build"], ["find_package", "lifecycle_msgs", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:19", "build"], ["find_package", "generate_parameter_library", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:20", "build"], ["find_package", "auto_apms_util", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:21", "build"], ["find_package", "auto_apms_interfaces", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:22", "build"], ["find_package", "auto_apms_behavior_tree_core", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:23", "build"], ["find_package", "ament_cmake_gtest", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:357", "test"], ["find_package", "ament_cmake_pytest", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:358", "test"], ["find_package", "ament_cmake_copyright", "autoapms/auto_apms_behavior_tree/CMakeLists.txt:359", "test"], ["include", "auto_apms_behavior_tree_core/definitions.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler.hpp:19", "build"], ["include", "auto_apms_behavior_tree_core/node/node_registration_loader.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler.hpp:20", "build"], ["include", "auto_apms_behavior_tree_core/tree/tree_document.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler.hpp:21", "build"], ["include", "rclcpp/macros.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler.hpp:22", "build"], ["include", "rclcpp/node.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler.hpp:23", "build"], ["include", "auto_apms_behavior_tree/behavior_tree_nodes.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler.hpp:26", "build"], ["include", "auto_apms_util/resource.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler_loader.hpp:18", "build"], ["include", "rclcpp/macros.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler/build_handler_loader.hpp:19", "build"], ["include", "pluginlib/class_list_macros.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/build_handler.hpp:18", "build"], ["include", "auto_apms_behavior_tree_core/tree/tree_document.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/document.hpp:17", "build"], ["include", "auto_apms_behavior_tree_core/exceptions.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/exceptions.hpp:17", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/exceptions.hpp:18", "build"], ["include", "auto_apms_util/action_context.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/action_based_executor_node.hpp:20", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/action_based_executor_node.hpp:21", "build"], ["include", "auto_apms_behavior_tree_core/definitions.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/executor_base.hpp:24", "build"], ["include", "behaviortree_cpp/loggers/groot2_publisher.h", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/executor_base.hpp:25", "build"], ["include", "rclcpp/node.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/executor_base.hpp:26", "build"], ["include", "auto_apms_interfaces/action/start_tree_executor.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/executor_node.hpp:18", "build"], ["include", "auto_apms_behavior_tree/executor_params.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:21", "build"], ["include", "auto_apms_behavior_tree_core/behavior.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:22", "build"], ["include", "auto_apms_behavior_tree_core/builder.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:23", "build"], ["include", "auto_apms_behavior_tree_core/node/node_registration_loader.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:24", "build"], ["include", "auto_apms_interfaces/action/command_tree_executor.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:25", "build"], ["include", "auto_apms_interfaces/action/start_tree_executor.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:26", "build"], ["include", "auto_apms_interfaces/srv/get_behavior_library.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:27", "build"], ["include", "auto_apms_interfaces/srv/set_behavior.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:28", "build"], ["include", "auto_apms_util/action_context.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:30", "build"], ["include", "std_srvs/srv/trigger.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/generic_executor_node.hpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/options.hpp:21", "build"], ["include", "behaviortree_cpp/loggers/abstract_logger.h", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/state_observer.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/executor/state_observer.hpp:20", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/node.hpp:17", "build"], ["include", "auto_apms_behavior_tree/behavior_tree_nodes.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/util/node.hpp:17", "build"], ["include", "auto_apms_behavior_tree_core/tree/tree_document.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/util/node.hpp:18", "build"], ["include", "auto_apms_behavior_tree_core/tree/tree_resource.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/util/node.hpp:19", "build"], ["include", "auto_apms_behavior_tree_core/convert.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/util/parameter.hpp:17", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/include/auto_apms_behavior_tree/util/parameter.hpp:18", "build"], ["include", "auto_apms_behavior_tree_core/tree/tree_resource.hpp", "autoapms/auto_apms_behavior_tree/src/build_handler/impl/tree_from_resource.cpp:16", "build"], ["include", "auto_apms_behavior_tree_core/exceptions.hpp", "autoapms/auto_apms_behavior_tree/src/build_handler/impl/tree_from_string.cpp:16", "build"], ["include", "auto_apms_behavior_tree/behavior_tree_nodes.hpp", "autoapms/auto_apms_behavior_tree/src/cli/new_tree.cpp:19", "build"], ["include", "auto_apms_behavior_tree_core/builder.hpp", "autoapms/auto_apms_behavior_tree/src/cli/new_tree.cpp:22", "build"], ["include", "auto_apms_util/filesystem.hpp", "autoapms/auto_apms_behavior_tree/src/cli/new_tree.cpp:23", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree/src/cli/new_tree.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/src/cli/new_tree.cpp:25", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_behavior.cpp:20", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_behavior.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_behavior.cpp:22", "build"], ["include", "auto_apms_behavior_tree_core/builder.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_tree_node.cpp:20", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_tree_node.cpp:21", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_tree_node.cpp:22", "build"], ["include", "auto_apms_util/yaml.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_tree_node.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/src/cli/run_tree_node.cpp:24", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree/src/executor/executor_base.cpp:22", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree/src/executor/executor_base.cpp:23", "build"], ["include", "rcutils/logging.h", "autoapms/auto_apms_behavior_tree/src/executor/executor_base.cpp:24", "build"], ["include", "auto_apms_behavior_tree_core/definitions.hpp", "autoapms/auto_apms_behavior_tree/src/executor/executor_node.cpp:20", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree/src/executor/executor_node.cpp:21", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree/src/executor/executor_node.cpp:22", "build"], ["include", "rclcpp/utilities.hpp", "autoapms/auto_apms_behavior_tree/src/executor/executor_node.cpp:23", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "autoapms/auto_apms_behavior_tree/src/executor/executor_node_components.cpp:82", "build"], ["include", "auto_apms_behavior_tree_core/definitions.hpp", "autoapms/auto_apms_behavior_tree/src/executor/generic_executor_node.cpp:23", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree/src/executor/generic_executor_node.cpp:24", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree/src/executor/generic_executor_node.cpp:25", "build"], ["include", "pluginlib/exceptions.hpp", "autoapms/auto_apms_behavior_tree/src/executor/generic_executor_node.cpp:26", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/command_executor.cpp:15", "build"], ["include", "auto_apms_interfaces/action/command_tree_executor.hpp", "autoapms/auto_apms_behavior_tree/src/node/command_executor.cpp:16", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/composition_nodes.cpp:18", "build"], ["include", "composition_interfaces/srv/load_node.hpp", "autoapms/auto_apms_behavior_tree/src/node/composition_nodes.cpp:19", "build"], ["include", "composition_interfaces/srv/unload_node.hpp", "autoapms/auto_apms_behavior_tree/src/node/composition_nodes.cpp:20", "build"], ["include", "rcutils/error_handling.h", "autoapms/auto_apms_behavior_tree/src/node/composition_nodes.cpp:21", "build"], ["include", "rcutils/logging.h", "autoapms/auto_apms_behavior_tree/src/node/composition_nodes.cpp:22", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/get_parameter.cpp:18", "build"], ["include", "rcl_interfaces/msg/parameter_value.hpp", "autoapms/auto_apms_behavior_tree/src/node/get_parameter.cpp:19", "build"], ["include", "rcl_interfaces/srv/get_parameters.hpp", "autoapms/auto_apms_behavior_tree/src/node/get_parameter.cpp:20", "build"], ["include", "rclcpp/parameter_value.hpp", "autoapms/auto_apms_behavior_tree/src/node/get_parameter.cpp:21", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/has_parameter.cpp:18", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree/src/node/has_parameter.cpp:19", "build"], ["include", "rcl_interfaces/srv/list_parameters.hpp", "autoapms/auto_apms_behavior_tree/src/node/has_parameter.cpp:20", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/lifecycle_nodes.cpp:15", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "autoapms/auto_apms_behavior_tree/src/node/lifecycle_nodes.cpp:16", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "autoapms/auto_apms_behavior_tree/src/node/lifecycle_nodes.cpp:17", "build"], ["include", "lifecycle_msgs/srv/change_state.hpp", "autoapms/auto_apms_behavior_tree/src/node/lifecycle_nodes.cpp:18", "build"], ["include", "lifecycle_msgs/srv/get_state.hpp", "autoapms/auto_apms_behavior_tree/src/node/lifecycle_nodes.cpp:19", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/logger.cpp:15", "build"], ["include", "rclcpp/logging.hpp", "autoapms/auto_apms_behavior_tree/src/node/logger.cpp:16", "build"], ["include", "rcutils/error_handling.h", "autoapms/auto_apms_behavior_tree/src/node/logger.cpp:17", "build"], ["include", "rcutils/logging.h", "autoapms/auto_apms_behavior_tree/src/node/logger.cpp:18", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/publish_pose.cpp:15", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "autoapms/auto_apms_behavior_tree/src/node/publish_pose.cpp:16", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "autoapms/auto_apms_behavior_tree/src/node/publish_pose.cpp:17", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/publish_twist.cpp:15", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "autoapms/auto_apms_behavior_tree/src/node/publish_twist.cpp:16", "build"], ["include", "std_srvs/srv/set_bool.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_bool.cpp:15", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_bool.cpp:17", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_empty.cpp:15", "build"], ["include", "std_srvs/srv/empty.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_empty.cpp:16", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameter.cpp:18", "build"], ["include", "rcl_interfaces/msg/parameter.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameter.cpp:19", "build"], ["include", "rcl_interfaces/msg/parameter_type.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameter.cpp:20", "build"], ["include", "rcl_interfaces/msg/parameter_value.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameter.cpp:21", "build"], ["include", "rcl_interfaces/srv/set_parameters.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameter.cpp:22", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameters_from_file.cpp:23", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameters_from_file.cpp:24", "build"], ["include", "rcl_interfaces/srv/set_parameters_atomically.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameters_from_file.cpp:25", "build"], ["include", "rclcpp/parameter_map.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_parameters_from_file.cpp:26", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_trigger.cpp:15", "build"], ["include", "std_srvs/srv/trigger.hpp", "autoapms/auto_apms_behavior_tree/src/node/set_trigger.cpp:16", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/start_executor.cpp:15", "build"], ["include", "auto_apms_interfaces/action/start_tree_executor.hpp", "autoapms/auto_apms_behavior_tree/src/node/start_executor.cpp:16", "build"], ["include", "auto_apms_behavior_tree_core/node.hpp", "autoapms/auto_apms_behavior_tree/src/node/throw_exception.cpp:15", "build"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/integration/behavior_library.cpp:15", "test"], ["include", "auto_apms_interfaces/action/start_tree_executor.hpp", "autoapms/auto_apms_behavior_tree/test/integration/behavior_library.cpp:25", "test"], ["include", "auto_apms_interfaces/srv/get_behavior_library.hpp", "autoapms/auto_apms_behavior_tree/test/integration/behavior_library.cpp:26", "test"], ["include", "auto_apms_interfaces/srv/set_behavior.hpp", "autoapms/auto_apms_behavior_tree/test/integration/behavior_library.cpp:27", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/test/integration/behavior_library.cpp:28", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "autoapms/auto_apms_behavior_tree/test/integration/behavior_library.cpp:29", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/integration/failure_reason.cpp:15", "test"], ["include", "behaviortree_cpp/bt_factory.h", "autoapms/auto_apms_behavior_tree/test/integration/failure_reason.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/test/integration/failure_reason.cpp:23", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/integration/parameter_node_target.cpp:15", "test"], ["include", "auto_apms_behavior_tree_core/builder.hpp", "autoapms/auto_apms_behavior_tree/test/integration/parameter_node_target.cpp:22", "test"], ["include", "auto_apms_behavior_tree_core/exceptions.hpp", "autoapms/auto_apms_behavior_tree/test/integration/parameter_node_target.cpp:23", "test"], ["include", "auto_apms_behavior_tree_core/node/node_manifest.hpp", "autoapms/auto_apms_behavior_tree/test/integration/parameter_node_target.cpp:24", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/test/integration/parameter_node_target.cpp:25", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/integration/set_parameters_from_file.cpp:15", "test"], ["include", "auto_apms_behavior_tree_core/builder.hpp", "autoapms/auto_apms_behavior_tree/test/integration/set_parameters_from_file.cpp:24", "test"], ["include", "auto_apms_behavior_tree_core/node/node_manifest.hpp", "autoapms/auto_apms_behavior_tree/test/integration/set_parameters_from_file.cpp:25", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/test/integration/set_parameters_from_file.cpp:26", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/integration/tree_execution.cpp:15", "test"], ["include", "auto_apms_behavior_tree_core/builder.hpp", "autoapms/auto_apms_behavior_tree/test/integration/tree_execution.cpp:19", "test"], ["include", "auto_apms_behavior_tree_core/node/node_manifest.hpp", "autoapms/auto_apms_behavior_tree/test/integration/tree_execution.cpp:20", "test"], ["include", "auto_apms_behavior_tree_core/node/node_registration_options.hpp", "autoapms/auto_apms_behavior_tree/test/integration/tree_execution.cpp:21", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/unit/build_handler.cpp:17", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/unit/executor_node_parameters.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree/test/unit/executor_node_parameters.cpp:22", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/unit/node_registration.cpp:15", "test"], ["include", "auto_apms_behavior_tree_core/exceptions.hpp", "autoapms/auto_apms_behavior_tree/test/unit/node_registration.cpp:17", "test"], ["include", "auto_apms_behavior_tree_core/node/node_manifest.hpp", "autoapms/auto_apms_behavior_tree/test/unit/node_registration.cpp:18", "test"], ["include", "auto_apms_behavior_tree_core/tree/tree_document.hpp", "autoapms/auto_apms_behavior_tree/test/unit/node_registration.cpp:19", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/unit/resource_discovery.cpp:15", "test"], ["include", "auto_apms_behavior_tree_core/behavior.hpp", "autoapms/auto_apms_behavior_tree/test/unit/resource_discovery.cpp:17", "test"], ["include", "auto_apms_behavior_tree_core/tree/tree_resource.hpp", "autoapms/auto_apms_behavior_tree/test/unit/resource_discovery.cpp:18", "test"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_behavior_tree/test/unit/resource_discovery.cpp:19", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_include_resource.cpp:30", "test"], ["include", "auto_apms_behavior_tree_core/builder.hpp", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_include_resource.cpp:36", "test"], ["include", "auto_apms_behavior_tree_core/exceptions.hpp", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_include_resource.cpp:37", "test"], ["include", "auto_apms_behavior_tree_core/tree/tree_document.hpp", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_include_resource.cpp:38", "test"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_include_resource.cpp:39", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_model_templates.cpp:15", "test"], ["include", "auto_apms_behavior_tree/behavior_tree_nodes.hpp", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_model_templates.cpp:19", "test"], ["include", "auto_apms_behavior_tree_core/exceptions.hpp", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_model_templates.cpp:20", "test"], ["include", "auto_apms_behavior_tree_core/tree/tree_document.hpp", "autoapms/auto_apms_behavior_tree/test/unit/tree_document_model_templates.cpp:21", "test"]]
+  },
+  "auto_apms_behavior_tree_core": {
+   "compiles": true,
+   "include": {
+    "auto_apms_behavior_tree_core": {
+     "dirs": ["node", "tree"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "ament_index_python",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tinyxml2",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "behaviortree_cpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "auto_apms_util",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "example_interfaces",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "auto_apms_behavior_tree_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robin M\u00fcller", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["auto_apms_behavior_tree_core", 4]],
+    "root": "package",
+    "url": [[null, 9]],
+    "version": [["1.8.0", null, 5]]
+   },
+   "path": "autoapms/auto_apms_behavior_tree_core",
+   "refs": [["find_package", "ament_cmake", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_python", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:10", "build"], ["find_package", "rclcpp_action", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:11", "build"], ["find_package", "action_msgs", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:12", "build"], ["find_package", "tinyxml2", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:13", "build"], ["find_package", "Eigen3", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:14", "build"], ["find_package", "behaviortree_cpp", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:15", "build"], ["find_package", "auto_apms_util", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:16", "build"], ["find_package", "ament_cmake_copyright", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:129", "test"], ["find_package", "ament_cmake_gtest", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:130", "test"], ["find_package", "example_interfaces", "autoapms/auto_apms_behavior_tree_core/CMakeLists.txt:131", "test"], ["include", "ament_index_cpp/get_resource.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/behavior.hpp:24", "build"], ["include", "auto_apms_util/resource.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/behavior.hpp:27", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/behavior.hpp:28", "build"], ["include", "auto_apms_util/yaml.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/behavior.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/builder.hpp:24", "build"], ["include", "Eigen/Geometry", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/convert.hpp:17", "build"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/convert.hpp:21", "build"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/definitions.hpp:21", "build"], ["include", "behaviortree_cpp/bt_factory.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/definitions.hpp:22", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/exceptions.hpp:17", "build"], ["include", "behaviortree_cpp/action_node.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/base/ros_action_node_base.hpp:20", "build"], ["include", "behaviortree_cpp/condition_node.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/base/ros_condition_node.hpp:20", "build"], ["include", "behaviortree_cpp/control_node.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/base/ros_control_node.hpp:20", "build"], ["include", "behaviortree_cpp/decorator_node.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/base/ros_decorator_node.hpp:20", "build"], ["include", "behaviortree_cpp/tree_node.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/base/ros_node_base.hpp:24", "build"], ["include", "rclcpp/logger.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/base/ros_node_base.hpp:25", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_manifest.hpp:23", "build"], ["include", "auto_apms_util/yaml.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_manifest.hpp:24", "build"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_model_type.hpp:21", "build"], ["include", "behaviortree_cpp/bt_factory.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_registration_interface.hpp:18", "build"], ["include", "auto_apms_util/resource.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_registration_loader.hpp:18", "build"], ["include", "rclcpp/macros.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_registration_loader.hpp:19", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_registration_options.hpp:21", "build"], ["include", "auto_apms_util/yaml.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_registration_options.hpp:22", "build"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/node_registration_template.hpp:24", "build"], ["include", "action_msgs/srv/cancel_goal.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_action_node.hpp:21", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_action_node.hpp:24", "build"], ["include", "rclcpp/executors.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_action_node.hpp:25", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_action_node.hpp:26", "build"], ["include", "behaviortree_cpp/tree_node.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_node_context.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_node_context.hpp:22", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_publisher_node.hpp:22", "build"], ["include", "rclcpp/qos.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_publisher_node.hpp:23", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_service_node.hpp:23", "build"], ["include", "rclcpp/executors.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_service_node.hpp:24", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_subscriber_node.hpp:27", "build"], ["include", "rclcpp/executors.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_subscriber_node.hpp:28", "build"], ["include", "rclcpp/qos.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node/ros_subscriber_node.hpp:29", "build"], ["include", "pluginlib/class_list_macros.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/node.hpp:26", "build"], ["include", "behaviortree_cpp/bt_factory.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/tree/tree_document.hpp:31", "build"], ["include", "behaviortree_cpp/tree_node.h", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/tree/tree_document.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/tree/tree_document.hpp:33", "build"], ["include", "auto_apms_util/yaml.hpp", "autoapms/auto_apms_behavior_tree_core/include/auto_apms_behavior_tree_core/tree/tree_resource.hpp:22", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree_core/src/builder.cpp:18", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/builder.cpp:19", "build"], ["include", "behaviortree_cpp/xml_parsing.h", "autoapms/auto_apms_behavior_tree_core/src/builder.cpp:20", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_manifest.cpp:21", "build"], ["include", "auto_apms_util/resource.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_manifest.cpp:22", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_manifest.cpp:23", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model.cpp:24", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model.cpp:25", "build"], ["include", "behaviortree_cpp/xml_parsing.h", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model.cpp:26", "build"], ["include", "class_loader/class_loader.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model.cpp:27", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model_for_manifest_resource.cpp:21", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model_header.cpp:25", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model_header.cpp:26", "build"], ["include", "behaviortree_cpp/xml_parsing.h", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model_header.cpp:27", "build"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_model_header.cpp:102", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_reference_markdown.cpp:21", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_reference_markdown.cpp:22", "build"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree_core/src/cli/create_node_reference_markdown.cpp:23", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/convert.cpp:19", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/node/base/ros_node_base.cpp:17", "build"], ["include", "auto_apms_util/resource.hpp", "autoapms/auto_apms_behavior_tree_core/src/node/node_manifest.cpp:22", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/node/node_manifest.cpp:23", "build"], ["include", "behaviortree_cpp/tree_node.h", "autoapms/auto_apms_behavior_tree_core/src/node/node_model_type.cpp:19", "build"], ["include", "behaviortree_cpp/utils/shared_library.h", "autoapms/auto_apms_behavior_tree_core/src/node/node_registration_from_library_adapter.cpp:18", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree_core/src/node/ros_node_context.cpp:21", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/script.cpp:18", "build"], ["include", "behaviortree_cpp/scripting/script_parser.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/script.cpp:19", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_document.cpp:21", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_document.cpp:22", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_document.cpp:27", "build"], ["include", "auto_apms_util/logging.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_document.cpp:28", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_document.cpp:29", "build"], ["include", "behaviortree_cpp/xml_parsing.h", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_document.cpp:30", "build"], ["include", "yaml-cpp/yaml.h", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_document.cpp:31", "build"], ["include", "ament_index_cpp/get_resource.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_resource.cpp:21", "build"], ["include", "auto_apms_util/resource.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_resource.cpp:25", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_behavior_tree_core/src/tree/tree_resource.cpp:26", "build"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/node_manifest.cpp:17", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_node_port_alias.cpp:15", "test"], ["include", "behaviortree_cpp/bt_factory.h", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_node_port_alias.cpp:24", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_node_port_alias.cpp:25", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_service_node.cpp:17", "test"], ["include", "example_interfaces/srv/add_two_ints.hpp", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_service_node.cpp:23", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_service_node.cpp:24", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_subscriber_node.cpp:17", "test"], ["include", "example_interfaces/msg/string.hpp", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_subscriber_node.cpp:23", "test"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_behavior_tree_core/test/unit/ros_subscriber_node.cpp:24", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/tree_document_include.cpp:15", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/tree_document_node_element.cpp:15", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/tree_document_node_model.cpp:15", "test"], ["include", "behaviortree_cpp/basic_types.h", "autoapms/auto_apms_behavior_tree_core/test/unit/tree_document_node_model.cpp:18", "test"], ["include", "gtest/gtest.h", "autoapms/auto_apms_behavior_tree_core/test/unit/tree_document_tree_generation.cpp:15", "test"]]
+  },
+  "auto_apms_examples": {
+   "compiles": true,
+   "include": {
+    "auto_apms_examples": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "auto_apms_util",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "auto_apms_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "auto_apms_behavior_tree",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "auto_apms_mission",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "auto_apms_ros2behavior",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "auto_apms_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robin M\u00fcller", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["auto_apms_examples", 4]],
+    "root": "package",
+    "url": [[null, 9]],
+    "version": [["1.8.0", null, 5]]
+   },
+   "path": "autoapms/auto_apms_examples",
+   "refs": [["find_package", "rclcpp_components", "autoapms/auto_apms_examples/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake", "autoapms/auto_apms_examples/CMakeLists.txt:9", "build"], ["find_package", "auto_apms_util", "autoapms/auto_apms_examples/CMakeLists.txt:10", "build"], ["find_package", "auto_apms_interfaces", "autoapms/auto_apms_examples/CMakeLists.txt:11", "build"], ["find_package", "auto_apms_behavior_tree", "autoapms/auto_apms_examples/CMakeLists.txt:12", "build"], ["find_package", "auto_apms_mission", "autoapms/auto_apms_examples/CMakeLists.txt:13", "build"], ["find_package", "ament_cmake_copyright", "autoapms/auto_apms_examples/CMakeLists.txt:78", "test"], ["include", "auto_apms_behavior_tree/build_handler.hpp", "autoapms/auto_apms_examples/src/simple_skill_build_handler.cpp:31", "build"], ["include", "auto_apms_examples/example_nodes.hpp", "autoapms/auto_apms_examples/src/simple_skill_build_handler.cpp:34", "build"], ["include", "auto_apms_interfaces/action/example_simple_skill.hpp", "autoapms/auto_apms_examples/src/simple_skill_node.cpp:28", "build"], ["include", "auto_apms_util/action_wrapper.hpp", "autoapms/auto_apms_examples/src/simple_skill_node.cpp:29", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "autoapms/auto_apms_examples/src/simple_skill_node.cpp:74", "build"], ["include", "auto_apms_behavior_tree/node.hpp", "autoapms/auto_apms_examples/src/simple_skill_node.cpp:81", "build"]]
+  },
+  "auto_apms_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "build_depend": 12,
+     "buildtool_depend": 11,
+     "description": 6,
+     "export": 18,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 14,
+     "name": 4,
+     "test_depend": 16,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "auto_apms_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robin M\u00fcller", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 14]],
+    "metapackage": null,
+    "name": [["auto_apms_interfaces", 4]],
+    "root": "package",
+    "url": [[null, 9]],
+    "version": [["1.8.0", null, 5]]
+   },
+   "path": "autoapms/auto_apms_interfaces",
+   "refs": [["find_package", "ament_cmake", "autoapms/auto_apms_interfaces/CMakeLists.txt:8", "build"], ["find_package", "rosidl_default_generators", "autoapms/auto_apms_interfaces/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_copyright", "autoapms/auto_apms_interfaces/CMakeLists.txt:37", "test"]]
+  },
+  "auto_apms_mission": {
+   "compiles": true,
+   "include": {
+    "auto_apms_mission": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "auto_apms_util",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "auto_apms_behavior_tree",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "auto_apms_mission",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robin M\u00fcller", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["auto_apms_mission", 4]],
+    "root": "package",
+    "url": [[null, 9]],
+    "version": [["1.8.0", null, 5]]
+   },
+   "path": "autoapms/auto_apms_mission",
+   "refs": [["find_package", "ament_cmake", "autoapms/auto_apms_mission/CMakeLists.txt:8", "build"], ["find_package", "rclcpp_components", "autoapms/auto_apms_mission/CMakeLists.txt:9", "build"], ["find_package", "auto_apms_util", "autoapms/auto_apms_mission/CMakeLists.txt:10", "build"], ["find_package", "auto_apms_behavior_tree", "autoapms/auto_apms_mission/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_copyright", "autoapms/auto_apms_mission/CMakeLists.txt:99", "test"], ["include", "auto_apms_behavior_tree/build_handler.hpp", "autoapms/auto_apms_mission/include/auto_apms_mission/mission_builder_base.hpp:17", "build"], ["include", "auto_apms_behavior_tree_core/behavior.hpp", "autoapms/auto_apms_mission/include/auto_apms_mission/mission_config.hpp:20", "build"], ["include", "auto_apms_behavior_tree_core/tree/tree_resource.hpp", "autoapms/auto_apms_mission/include/auto_apms_mission/mission_config.hpp:21", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_mission/include/auto_apms_mission/mission_config.hpp:22", "build"], ["include", "auto_apms_util/yaml.hpp", "autoapms/auto_apms_mission/include/auto_apms_mission/mission_config.hpp:23", "build"], ["include", "auto_apms_util/container.hpp", "autoapms/auto_apms_mission/src/build_handler/multi_node_mission.cpp:16", "build"], ["include", "auto_apms_behavior_tree/executor/executor_node.hpp", "autoapms/auto_apms_mission/src/executor_components.cpp:15", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "autoapms/auto_apms_mission/src/executor_components.cpp:60", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_mission/src/mission_builder_base.cpp:19", "build"], ["include", "ament_index_cpp/get_resource.hpp", "autoapms/auto_apms_mission/src/mission_config.cpp:19", "build"], ["include", "auto_apms_util/exceptions.hpp", "autoapms/auto_apms_mission/src/mission_config.cpp:20", "build"], ["include", "auto_apms_util/resource.hpp", "autoapms/auto_apms_mission/src/mission_config.cpp:21", "build"], ["include", "auto_apms_util/string.hpp", "autoapms/auto_apms_mission/src/mission_config.cpp:22", "build"]]
+  },
+  "auto_apms_ros2behavior": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 25]],
+    "children": {
+     "depend": 11,
+     "description": 6,
+     "export": 24,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "ros2cli",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "auto_apms_behavior_tree",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "auto_apms_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ament_index_python",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "ros2param",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "ros2run",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "auto_apms_ros2behavior",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robin M\u00fcller", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["auto_apms_ros2behavior", 4]],
+    "root": "package",
+    "url": [[null, 9]],
+    "version": [["1.8.0", null, 5]]
+   },
+   "path": "autoapms/auto_apms_ros2behavior",
+   "refs": []
+  },
+  "auto_apms_util": {
+   "compiles": true,
+   "include": {
+    "auto_apms_util": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "export": 27,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "ament_index_python",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "auto_apms_interfaces",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "auto_apms_util",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robin M\u00fcller", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["auto_apms_util", 4]],
+    "root": "package",
+    "url": [[null, 9]],
+    "version": [["1.8.0", null, 5]]
+   },
+   "path": "autoapms/auto_apms_util",
+   "refs": [["find_package", "ament_cmake", "autoapms/auto_apms_util/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_python", "autoapms/auto_apms_util/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "autoapms/auto_apms_util/CMakeLists.txt:10", "build"], ["find_package", "rcpputils", "autoapms/auto_apms_util/CMakeLists.txt:11", "build"], ["find_package", "rclcpp_action", "autoapms/auto_apms_util/CMakeLists.txt:12", "build"], ["find_package", "ament_index_cpp", "autoapms/auto_apms_util/CMakeLists.txt:13", "build"], ["find_package", "generate_parameter_library", "autoapms/auto_apms_util/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "autoapms/auto_apms_util/CMakeLists.txt:15", "build"], ["find_package", "yaml_cpp_vendor", "autoapms/auto_apms_util/CMakeLists.txt:16", "build"], ["find_package", "yaml-cpp", "autoapms/auto_apms_util/CMakeLists.txt:17", "build"], ["find_package", "ament_cmake_copyright", "autoapms/auto_apms_util/CMakeLists.txt:75", "test"], ["find_package", "ament_cmake_gtest", "autoapms/auto_apms_util/CMakeLists.txt:76", "test"], ["find_package", "auto_apms_interfaces", "autoapms/auto_apms_util/CMakeLists.txt:77", "test"], ["include", "action_msgs/srv/cancel_goal.hpp", "autoapms/auto_apms_util/include/auto_apms_util/action_client_wrapper.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_util/include/auto_apms_util/action_client_wrapper.hpp:20", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "autoapms/auto_apms_util/include/auto_apms_util/action_client_wrapper.hpp:21", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "autoapms/auto_apms_util/include/auto_apms_util/action_context.hpp:17", "build"], ["include", "auto_apms_util/action_wrapper_params.hpp", "autoapms/auto_apms_util/include/auto_apms_util/action_wrapper.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "autoapms/auto_apms_util/include/auto_apms_util/action_wrapper.hpp:22", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "autoapms/auto_apms_util/include/auto_apms_util/action_wrapper.hpp:23", "build"], ["include", "rclcpp/logger.hpp", "autoapms/auto_apms_util/include/auto_apms_util/logging.hpp:17", "build"], ["include", "pluginlib/class_loader.hpp", "autoapms/auto_apms_util/include/auto_apms_util/resource.hpp:26", "build"], ["include", "rcpputils/join.hpp", "autoapms/auto_apms_util/include/auto_apms_util/string.hpp:23", "build"], ["include", "yaml-cpp/yaml.h", "autoapms/auto_apms_util/include/auto_apms_util/yaml.hpp:23", "build"], ["include", "rclcpp/logging.hpp", "autoapms/auto_apms_util/src/logging.cpp:18", "build"], ["include", "rcutils/error_handling.h", "autoapms/auto_apms_util/src/logging.cpp:19", "build"], ["include", "rcutils/logging.h", "autoapms/auto_apms_util/src/logging.cpp:20", "build"], ["include", "ament_index_cpp/get_resource.hpp", "autoapms/auto_apms_util/src/resource.cpp:17", "build"], ["include", "ament_index_cpp/get_resources.hpp", "autoapms/auto_apms_util/src/resource.cpp:18", "build"], ["include", "pluginlib/class_loader.hpp", "autoapms/auto_apms_util/src/resource.cpp:21", "build"], ["include", "gtest/gtest.h", "autoapms/auto_apms_util/test/unit/main.cpp:15", "test"], ["include", "auto_apms_interfaces/action/test_action_wrapper.hpp", "autoapms/auto_apms_util/test/unit/main.cpp:19", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "autoapms",
+ "updated": "2026-12-18T12:29:40Z",
+ "url": "https://github.com/AutoAPMS/auto-apms.git",
+ "version": "master",
+ "warn": 9
+}

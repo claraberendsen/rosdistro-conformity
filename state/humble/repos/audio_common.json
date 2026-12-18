@@ -1,0 +1,682 @@
+{
+ "commit": "516bff000acd8c63e2a2e8b1ce09e473a7d3a4c8",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "audio_capture": {
+   "deny": [],
+   "fingerprint": "55dee7b698eea3ea26d1",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"1\"", "manifest", "older format", ["audio_common/audio_capture/package.xml:1"], []]
+   ]
+  },
+  "audio_common": {
+   "deny": [],
+   "fingerprint": "2296ecb68fc2d7c7dbdd",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"1\"", "manifest", "older format", ["audio_common/audio_common/package.xml:1"], []]
+   ]
+  },
+  "audio_common_msgs": {
+   "deny": [],
+   "fingerprint": "37ce03ad04ec5d508b91",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"1\"", "manifest", "older format", ["audio_common/audio_common_msgs/package.xml:1"], []]
+   ]
+  },
+  "audio_play": {
+   "deny": [],
+   "fingerprint": "1d7ff46e74d09405c47b",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"1\"", "manifest", "older format", ["audio_common/audio_play/package.xml:1"], []]
+   ]
+  },
+  "sound_play": {
+   "deny": [],
+   "fingerprint": "79e4bafdba625bd40b8b",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "audio_capture": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 11,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 4,
+     "license": 12,
+     "maintainer": 9,
+     "name": 2,
+     "run_depend": 24,
+     "url": 13,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "roscpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "libgstreamer1.0-dev",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "libgstreamer-plugins-base1.0-dev",
+      null,
+      {},
+      22
+     ],
+     [
+      "run_depend",
+      "roscpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "run_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0",
+      null,
+      {},
+      26
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-alsa",
+      null,
+      {},
+      27
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-plugins-base",
+      null,
+      {},
+      28
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-plugins-good",
+      null,
+      {},
+      29
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-plugins-ugly",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "audio_capture",
+    "format": null,
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 1,
+    "maintainer": [["Austin Hendrix", true, 9], ["Shingo Kitagawa", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["audio_capture", 2]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["0.3.18", null, 3]]
+   },
+   "path": "audio_common/audio_capture",
+   "refs": [["find_package", "catkin", "audio_common/audio_capture/CMakeLists.txt:5", "build"], ["find_package", "PkgConfig", "audio_common/audio_capture/CMakeLists.txt:7", "build"], ["find_package", "Boost", "audio_common/audio_capture/CMakeLists.txt:10", "build"], ["include", "gst/gst.h", "audio_common/audio_capture/src/audio_capture.cpp:2", "build"], ["include", "gst/app/gstappsink.h", "audio_common/audio_capture/src/audio_capture.cpp:3", "build"], ["include", "boost/thread.hpp", "audio_common/audio_capture/src/audio_capture.cpp:4", "build"], ["include", "ros/ros.h", "audio_common/audio_capture/src/audio_capture.cpp:6", "build"], ["include", "audio_common_msgs/AudioData.h", "audio_common/audio_capture/src/audio_capture.cpp:8", "build"], ["include", "audio_common_msgs/AudioDataStamped.h", "audio_common/audio_capture/src/audio_capture.cpp:9", "build"], ["include", "audio_common_msgs/AudioInfo.h", "audio_common/audio_capture/src/audio_capture.cpp:10", "build"]]
+  },
+  "audio_common": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 15,
+     "description": 4,
+     "export": 22,
+     "license": 10,
+     "maintainer": 7,
+     "name": 2,
+     "run_depend": 17,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      15
+     ],
+     [
+      "run_depend",
+      "audio_capture",
+      null,
+      {},
+      17
+     ],
+     [
+      "run_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "run_depend",
+      "audio_play",
+      null,
+      {},
+      19
+     ],
+     [
+      "run_depend",
+      "sound_play",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "audio_common",
+    "format": null,
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Austin Hendrix", true, 7], ["Shingo Kitagawa", true, 8]],
+    "member_of_group": [],
+    "metapackage": 23,
+    "name": [["audio_common", 2]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.3.18", null, 3]]
+   },
+   "path": "audio_common/audio_common",
+   "refs": [["find_package", "catkin", "audio_common/audio_common/CMakeLists.txt:3", "build"]]
+  },
+  "audio_common_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 9,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 4,
+     "license": 10,
+     "maintainer": 7,
+     "name": 2,
+     "run_depend": 20,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "message_generation",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "run_depend",
+      "message_runtime",
+      null,
+      {},
+      20
+     ],
+     [
+      "run_depend",
+      "std_msgs",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "audio_common_msgs",
+    "format": null,
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Austin Hendrix", true, 7], ["Shingo Kitagawa", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["audio_common_msgs", 2]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.3.18", null, 3]]
+   },
+   "path": "audio_common/audio_common_msgs",
+   "refs": [["find_package", "catkin", "audio_common/audio_common_msgs/CMakeLists.txt:5", "build"]]
+  },
+  "audio_play": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 9,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 4,
+     "license": 10,
+     "maintainer": 7,
+     "name": 2,
+     "run_depend": 22,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "roscpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "libgstreamer1.0-dev",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "libgstreamer-plugins-base1.0-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "run_depend",
+      "roscpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "run_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0",
+      null,
+      {},
+      24
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-alsa",
+      null,
+      {},
+      25
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-plugins-base",
+      null,
+      {},
+      26
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-plugins-ugly",
+      null,
+      {},
+      27
+     ],
+     [
+      "run_depend",
+      "gstreamer1.0-plugins-good",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "audio_play",
+    "format": null,
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Austin Hendrix", true, 7], ["Shingo Kitagawa", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["audio_play", 2]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.3.18", null, 3]]
+   },
+   "path": "audio_common/audio_play",
+   "refs": [["find_package", "catkin", "audio_common/audio_play/CMakeLists.txt:5", "build"], ["find_package", "PkgConfig", "audio_common/audio_play/CMakeLists.txt:7", "build"], ["find_package", "Boost", "audio_common/audio_play/CMakeLists.txt:10", "build"], ["include", "gst/gst.h", "audio_common/audio_play/src/audio_play.cpp:1", "build"], ["include", "gst/app/gstappsrc.h", "audio_common/audio_play/src/audio_play.cpp:2", "build"], ["include", "ros/ros.h", "audio_common/audio_play/src/audio_play.cpp:3", "build"], ["include", "boost/thread.hpp", "audio_common/audio_play/src/audio_play.cpp:4", "build"], ["include", "audio_common_msgs/AudioData.h", "audio_common/audio_play/src/audio_play.cpp:6", "build"]]
+  },
+  "sound_play": {
+   "compiles": true,
+   "include": {
+    "sound_play": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 13,
+     "build_depend": 23,
+     "buildtool_depend": 19,
+     "description": 8,
+     "exec_depend": 31,
+     "export": 51,
+     "license": 14,
+     "maintainer": 11,
+     "name": 6,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "python-setuptools",
+      "$ROS_PYTHON_VERSION == 2",
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "python3-setuptools",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "roscpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "roslib",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "actionlib_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "actionlib",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "message_generation",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "roscpp",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "roslib",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "actionlib_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "python-gi",
+      "$ROS_PYTHON_VERSION == 2",
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "python3-gi",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-alsa",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-base",
+      null,
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-ugly",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-good",
+      null,
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "rospy",
+      null,
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "festival",
+      null,
+      {},
+      46
+     ],
+     [
+      "exec_depend",
+      "flite",
+      null,
+      {},
+      47
+     ],
+     [
+      "exec_depend",
+      "message_runtime",
+      null,
+      {},
+      48
+     ],
+     [
+      "exec_depend",
+      "resource_retriever",
+      null,
+      {},
+      49
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "sound_play",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 5,
+    "maintainer": [["Austin Hendrix", true, 11], ["Shingo Kitagawa", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["sound_play", 6]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["0.3.18", null, 7]]
+   },
+   "path": "audio_common/sound_play",
+   "refs": [["find_package", "catkin", "audio_common/sound_play/CMakeLists.txt:5", "build"], ["include", "ros/ros.h", "audio_common/sound_play/include/sound_play/sound_play.h:41", "build"], ["include", "ros/node_handle.h", "audio_common/sound_play/include/sound_play/sound_play.h:42", "build"], ["include", "sound_play/SoundRequest.h", "audio_common/sound_play/include/sound_play/sound_play.h:43", "build"], ["include", "boost/thread.hpp", "audio_common/sound_play/include/sound_play/sound_play.h:44", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "audio_common",
+ "updated": "2026-12-18T12:23:07Z",
+ "url": "https://github.com/ros-drivers/audio_common.git",
+ "version": "master",
+ "warn": 4
+}

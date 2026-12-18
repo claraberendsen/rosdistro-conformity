@@ -1,0 +1,360 @@
+{
+ "commit": "968aab92e3950f7c75abfe823660697e4d3fcc72",
+ "core": false,
+ "deny": 4,
+ "extractor": 3,
+ "findings": {
+  "lidar_mirror_fov_reshaper_calibration": {
+   "deny": [["undeclared-dependency", "lidar_mirror_fov_reshaper_transformation", "build", "find_package", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:24"], ["undeclared-dependency", "lidar_mirror_fov_reshaper_transformation", "build", "include", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:51"]],
+   "fingerprint": "71ee59cdb8f6adc80ef0",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "laser_geometry", "build", "find_package, include", ["lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:20", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:40"], ["rviz_default_plugins"]]
+   ]
+  },
+  "lidar_mirror_fov_reshaper_runtime": {
+   "deny": [["undeclared-dependency", "lidar_mirror_fov_reshaper_transformation", "build", "find_package", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:17"], ["undeclared-dependency", "lidar_mirror_fov_reshaper_transformation", "build", "include", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/src/lidar_mirror_fov_reshaper_runtime.cpp:19"]],
+   "fingerprint": "148de17822cd15436407",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "tf2", "build", "include", ["lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:23"], ["laser_geometry", "pcl_ros", "tf2_ros"]]
+   ]
+  },
+  "lidar_mirror_fov_reshaper_transformation": {
+   "deny": [],
+   "fingerprint": "8d97c6b9a2b273f170bc",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "pcl_conversions", "build", "find_package, include", ["lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:12", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:22"], ["perception_pcl"]],
+    ["transitive-only", "pcl_ros", "build", "find_package", ["lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:10"], ["perception_pcl"]],
+    ["transitive-only", "sensor_msgs", "build", "find_package, include", ["lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:11", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/include/lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp:33", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:25"], ["perception_pcl"]]
+   ]
+  }
+ },
+ "packages": {
+  "lidar_mirror_fov_reshaper_calibration": {
+   "compiles": true,
+   "include": {
+    "lidar_mirror_fov_reshaper_calibration": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 25,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pcl_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "libnlopt-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rviz_common",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rviz_default_plugins",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "lidar_mirror_fov_reshaper_calibration",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Andreas Loeffler", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["lidar_mirror_fov_reshaper_calibration", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 5]]
+   },
+   "path": "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration",
+   "refs": [["find_package", "ament_cmake", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:11", "build"], ["find_package", "ament_index_cpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:12", "build"], ["find_package", "pcl_conversions", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:14", "build"], ["find_package", "sensor_msgs", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:15", "build"], ["find_package", "pcl_ros", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:16", "build"], ["find_package", "visualization_msgs", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:17", "build"], ["find_package", "tf2_ros", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:18", "build"], ["find_package", "tf2", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:19", "build"], ["find_package", "laser_geometry", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:20", "build"], ["find_package", "NLopt", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:21", "build"], ["find_package", "lidar_mirror_fov_reshaper_transformation", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/CMakeLists.txt:24", "build"], ["include", "pcl/PointIndices.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:24", "build"], ["include", "pcl/common/io.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:25", "build"], ["include", "pcl/point_cloud.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:26", "build"], ["include", "pcl/point_types.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:27", "build"], ["include", "pcl_conversions/pcl_conversions.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:28", "build"], ["include", "sys/stat.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:29", "build"], ["include", "tf2/LinearMath/Quaternion.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:30", "build"], ["include", "Eigen/Dense", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:32", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:33", "build"], ["include", "laser_geometry/laser_geometry.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:40", "build"], ["include", "rclcpp/rclcpp.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:43", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:44", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:45", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:46", "build"], ["include", "visualization_msgs/msg/marker.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:48", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:49", "build"], ["include", "lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_calibration/include/lidar_mirror_fov_reshaper_calibration/lidar_mirror_fov_reshaper_calibration.hpp:51", "build"]]
+  },
+  "lidar_mirror_fov_reshaper_runtime": {
+   "compiles": true,
+   "include": {
+    "lidar_mirror_fov_reshaper_runtime": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "laser_geometry",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pcl_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "lidar_mirror_fov_reshaper_runtime",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Andreas Loeffler", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["lidar_mirror_fov_reshaper_runtime", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 5]]
+   },
+   "path": "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime",
+   "refs": [["find_package", "ament_cmake", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:10", "build"], ["find_package", "sensor_msgs", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:11", "build"], ["find_package", "tf2_ros", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:12", "build"], ["find_package", "pcl_ros", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:13", "build"], ["find_package", "pcl_conversions", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:14", "build"], ["find_package", "laser_geometry", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:15", "build"], ["find_package", "lidar_mirror_fov_reshaper_transformation", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/CMakeLists.txt:17", "build"], ["include", "pcl/point_cloud.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:20", "build"], ["include", "pcl/point_types.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:21", "build"], ["include", "pcl_conversions/pcl_conversions.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:22", "build"], ["include", "tf2/utils.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:23", "build"], ["include", "tf2_ros/buffer.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:24", "build"], ["include", "tf2_ros/transform_listener.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:25", "build"], ["include", "laser_geometry/laser_geometry.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:31", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:32", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/include/lidar_mirror_fov_reshaper_runtime/lidar_mirror_fov_reshaper_runtime.hpp:33", "build"], ["include", "lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_runtime/src/lidar_mirror_fov_reshaper_runtime.cpp:19", "build"]]
+  },
+  "lidar_mirror_fov_reshaper_transformation": {
+   "compiles": true,
+   "include": {
+    "lidar_mirror_fov_reshaper_transformation": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 10,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 15,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "perception_pcl",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "lidar_mirror_fov_reshaper_transformation",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Andreas Loeffler", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["lidar_mirror_fov_reshaper_transformation", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 5]]
+   },
+   "path": "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation",
+   "refs": [["find_package", "ament_cmake", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:9", "build"], ["find_package", "pcl_ros", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:10", "build"], ["find_package", "sensor_msgs", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:11", "build"], ["find_package", "pcl_conversions", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:13", "build"], ["find_package", "PythonLibs", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:14", "build"], ["find_package", "ament_cmake_gtest", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/CMakeLists.txt:54", "test"], ["include", "pcl/PointIndices.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/include/lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp:22", "build"], ["include", "pcl/point_cloud.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/include/lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp:23", "build"], ["include", "pcl/point_types.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/include/lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/include/lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp:32", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/include/lidar_mirror_fov_reshaper_transformation/lidar_mirror_fov_reshaper_transformation.hpp:33", "build"], ["include", "gtest/gtest.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:19", "test"], ["include", "pcl/point_cloud.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:20", "test"], ["include", "pcl/point_types.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:21", "test"], ["include", "pcl_conversions/pcl_conversions.h", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:24", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "lidar_mirror_fov_reshaper/lidar_mirror_fov_reshaper_transformation/test/lidar_mirror_fov_reshaper_transformation_test.cpp:25", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "lidar_mirror_fov_reshaper",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/ioskn/lidar_mirror_fov_reshaper.git",
+ "version": "rolling",
+ "warn": 5
+}

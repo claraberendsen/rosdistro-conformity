@@ -1,0 +1,519 @@
+{
+ "commit": "700e573cdadd76f812b6dd3154dd48ec4f76c60e",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "cv_bridge": {
+   "deny": [],
+   "fingerprint": "6132d20e2cf741bcd1c8",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["vision_opencv/cv_bridge/package.xml:1"], []],
+    ["transitive-only", "std_msgs", "build", "include", ["vision_opencv/cv_bridge/src/cv_mat_sensor_msgs_image_type_adapter.cpp:27"], ["sensor_msgs"]]
+   ]
+  },
+  "image_geometry": {
+   "deny": [],
+   "fingerprint": "007b4cc0f32a19c56604",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["vision_opencv/image_geometry/package.xml:1"], []]
+   ]
+  },
+  "opencv_tests": {
+   "deny": [],
+   "fingerprint": "5dee3387b3bf64cc576d",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["vision_opencv/opencv_tests/package.xml:3"], []]
+   ]
+  },
+  "vision_opencv": {
+   "deny": [],
+   "fingerprint": "71c12871aee5657596fb",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["vision_opencv/vision_opencv/package.xml:3"], []]
+   ]
+  }
+ },
+ "packages": {
+  "cv_bridge": {
+   "compiles": true,
+   "include": {
+    "cv_bridge": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 44]],
+    "children": {
+     "author": 14,
+     "build_depend": 23,
+     "build_export_depend": 25,
+     "buildtool_depend": 18,
+     "buildtool_export_depend": 21,
+     "depend": 28,
+     "description": 4,
+     "exec_depend": 32,
+     "export": 43,
+     "license": 8,
+     "maintainer": 7,
+     "name": 2,
+     "test_depend": 38,
+     "url": 10,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "python_cmake_module",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "libopencv-dev",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_export_depend",
+      "libopencv-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "nanobind-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "python3-numpy",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "libopencv-core",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "libopencv-imgcodecs",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "libopencv-imgproc",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "python3-opencv",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      41
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "cv_bridge",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8], ["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Kenji Brameld", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cv_bridge", 2]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["5.0.0", null, 3]]
+   },
+   "path": "vision_opencv/cv_bridge",
+   "refs": [["find_package", "ament_cmake_ros", "vision_opencv/cv_bridge/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_ros_core", "vision_opencv/cv_bridge/CMakeLists.txt:5", "build"], ["find_package", "Python", "vision_opencv/cv_bridge/CMakeLists.txt:22", "build"], ["find_package", "nanobind", "vision_opencv/cv_bridge/CMakeLists.txt:23", "build"], ["find_package", "rclcpp", "vision_opencv/cv_bridge/CMakeLists.txt:26", "build"], ["find_package", "sensor_msgs", "vision_opencv/cv_bridge/CMakeLists.txt:27", "build"], ["find_package", "OpenCV", "vision_opencv/cv_bridge/CMakeLists.txt:29", "build"], ["find_package", "ament_lint_auto", "vision_opencv/cv_bridge/CMakeLists.txt:54", "test"], ["include", "sensor_msgs/msg/image.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_bridge.hpp:40", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_bridge.hpp:41", "build"], ["include", "sensor_msgs/image_encodings.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_bridge.hpp:42", "build"], ["include", "opencv2/core/core.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_bridge.hpp:43", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_bridge.hpp:44", "build"], ["include", "opencv2/imgproc/types_c.h", "vision_opencv/cv_bridge/include/cv_bridge/cv_bridge.hpp:48", "build"], ["include", "cv_bridge/cv_bridge_export.h", "vision_opencv/cv_bridge/include/cv_bridge/cv_bridge.hpp:50", "build"], ["include", "opencv2/core/mat.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_mat_sensor_msgs_image_type_adapter.hpp:26", "build"], ["include", "rclcpp/type_adapter.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_mat_sensor_msgs_image_type_adapter.hpp:28", "build"], ["include", "sensor_msgs/msg/image.hpp", "vision_opencv/cv_bridge/include/cv_bridge/cv_mat_sensor_msgs_image_type_adapter.hpp:29", "build"], ["include", "cv_bridge/cv_bridge_export.h", "vision_opencv/cv_bridge/include/cv_bridge/rgb_colors.hpp:39", "build"], ["include", "opencv2/opencv.hpp", "vision_opencv/cv_bridge/include/cv_bridge/rgb_colors.hpp:40", "build"], ["include", "cv_bridge/cv_bridge_export.h", "vision_opencv/cv_bridge/include/cv_bridge/visibility_control.hpp:22", "build"], ["include", "opencv2/imgcodecs.hpp", "vision_opencv/cv_bridge/src/cv_bridge.cpp:50", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "vision_opencv/cv_bridge/src/cv_bridge.cpp:51", "build"], ["include", "sensor_msgs/image_encodings.hpp", "vision_opencv/cv_bridge/src/cv_bridge.cpp:52", "build"], ["include", "opencv2/core/mat.hpp", "vision_opencv/cv_bridge/src/cv_mat_sensor_msgs_image_type_adapter.cpp:24", "build"], ["include", "sensor_msgs/msg/image.hpp", "vision_opencv/cv_bridge/src/cv_mat_sensor_msgs_image_type_adapter.cpp:26", "build"], ["include", "std_msgs/msg/header.hpp", "vision_opencv/cv_bridge/src/cv_mat_sensor_msgs_image_type_adapter.cpp:27", "build"], ["include", "nanobind/nanobind.h", "vision_opencv/cv_bridge/src/module.cpp:43", "build"], ["include", "nanobind/ndarray.h", "vision_opencv/cv_bridge/src/module.cpp:44", "build"], ["include", "nanobind/stl/string.h", "vision_opencv/cv_bridge/src/module.cpp:45", "build"], ["include", "opencv2/core/core.hpp", "vision_opencv/cv_bridge/src/module.cpp:46", "build"], ["include", "opencv2/core/core.hpp", "vision_opencv/cv_bridge/src/rgb_colors.cpp:37", "build"], ["include", "gtest/gtest.h", "vision_opencv/cv_bridge/test/test_compression.cpp:3", "test"], ["include", "opencv2/imgproc/imgproc.hpp", "vision_opencv/cv_bridge/test/test_compression.cpp:8", "test"], ["include", "opencv2/imgcodecs.hpp", "vision_opencv/cv_bridge/test/test_compression.cpp:11", "test"], ["include", "gtest/gtest.h", "vision_opencv/cv_bridge/test/test_dynamic_scaling.cpp:2", "test"], ["include", "sensor_msgs/msg/image.hpp", "vision_opencv/cv_bridge/test/test_dynamic_scaling.cpp:8", "test"], ["include", "sensor_msgs/image_encodings.hpp", "vision_opencv/cv_bridge/test/test_dynamic_scaling.cpp:9", "test"], ["include", "gtest/gtest.h", "vision_opencv/cv_bridge/test/test_endian.cpp:2", "test"], ["include", "gtest/gtest.h", "vision_opencv/cv_bridge/test/test_rgb_colors.cpp:2", "test"], ["include", "opencv2/opencv.hpp", "vision_opencv/cv_bridge/test/test_rgb_colors.cpp:3", "test"], ["include", "gtest/gtest.h", "vision_opencv/cv_bridge/test/test_type_adapter.cpp:15", "test"], ["include", "gtest/gtest.h", "vision_opencv/cv_bridge/test/utest.cpp:3", "test"], ["include", "sensor_msgs/image_encodings.hpp", "vision_opencv/cv_bridge/test/utest.cpp:11", "test"], ["include", "opencv2/imgproc/imgproc.hpp", "vision_opencv/cv_bridge/test/utest.cpp:15", "test"], ["include", "gtest/gtest.h", "vision_opencv/cv_bridge/test/utest2.cpp:36", "test"], ["include", "opencv2/core/core.hpp", "vision_opencv/cv_bridge/test/utest2.cpp:43", "test"], ["include", "sensor_msgs/image_encodings.hpp", "vision_opencv/cv_bridge/test/utest2.cpp:44", "test"], ["include", "sensor_msgs/msg/image.hpp", "vision_opencv/cv_bridge/test/utest2.cpp:45", "test"]]
+  },
+  "image_geometry": {
+   "compiles": true,
+   "include": {
+    "image_geometry": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "author": 14,
+     "build_depend": 23,
+     "build_export_depend": 25,
+     "buildtool_depend": 18,
+     "buildtool_export_depend": 21,
+     "depend": 27,
+     "description": 4,
+     "exec_depend": 29,
+     "export": 40,
+     "license": 8,
+     "maintainer": 7,
+     "name": 2,
+     "test_depend": 35,
+     "url": 10,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "libopencv-dev",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_export_depend",
+      "libopencv-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "libopencv-core",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "libopencv-imgproc",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "python3-opencv",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "image_geometry",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8], ["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Kenji Brameld", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["image_geometry", 2]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["5.0.0", null, 3]]
+   },
+   "path": "vision_opencv/image_geometry",
+   "refs": [["find_package", "ament_cmake_python", "vision_opencv/image_geometry/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_ros", "vision_opencv/image_geometry/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_ros_core", "vision_opencv/image_geometry/CMakeLists.txt:6", "build"], ["find_package", "OpenCV", "vision_opencv/image_geometry/CMakeLists.txt:14", "build"], ["find_package", "OpenCV", "vision_opencv/image_geometry/CMakeLists.txt:20", "build"], ["find_package", "sensor_msgs", "vision_opencv/image_geometry/CMakeLists.txt:21", "build"], ["find_package", "ament_lint_auto", "vision_opencv/image_geometry/CMakeLists.txt:52", "test"], ["find_package", "ament_cmake_cpplint", "vision_opencv/image_geometry/CMakeLists.txt:57", "test"], ["include", "opencv2/calib3d.hpp", "vision_opencv/image_geometry/include/image_geometry/pinhole_camera_model.hpp:10", "build"], ["include", "opencv2/core/core.hpp", "vision_opencv/image_geometry/include/image_geometry/pinhole_camera_model.hpp:11", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "vision_opencv/image_geometry/include/image_geometry/pinhole_camera_model.hpp:12", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "vision_opencv/image_geometry/include/image_geometry/pinhole_camera_model.hpp:13", "build"], ["include", "sensor_msgs/distortion_models.hpp", "vision_opencv/image_geometry/src/pinhole_camera_model.cpp:2", "build"], ["include", "gtest/gtest.h", "vision_opencv/image_geometry/test/utest.cpp:1", "test"], ["include", "sensor_msgs/distortion_models.hpp", "vision_opencv/image_geometry/test/utest.cpp:3", "test"], ["include", "gtest/gtest.h", "vision_opencv/image_geometry/test/utest_equi.cpp:1", "test"], ["include", "sensor_msgs/distortion_models.hpp", "vision_opencv/image_geometry/test/utest_equi.cpp:3", "test"], ["include", "gtest/gtest.h", "vision_opencv/image_geometry/test/utest_stereo.cpp:1", "test"], ["include", "sensor_msgs/distortion_models.hpp", "vision_opencv/image_geometry/test/utest_stereo.cpp:6", "test"]]
+  },
+  "opencv_tests": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 24]],
+    "children": {
+     "author": 13,
+     "build_depend": 16,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 23,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "build_depend",
+      "rclpy",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "cv_bridge",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "opencv_tests",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Kenji Brameld", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["opencv_tests", 4]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["5.0.0", null, 5]]
+   },
+   "path": "vision_opencv/opencv_tests",
+   "refs": []
+  },
+  "vision_opencv": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 20,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 25,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "cv_bridge",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "image_geometry",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vision_opencv",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8], ["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Kenji Brameld", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vision_opencv", 4]],
+    "root": "package",
+    "url": [["website", 11], ["bugtracker", 12], ["repository", 13]],
+    "version": [["5.0.0", null, 5]]
+   },
+   "path": "vision_opencv/vision_opencv",
+   "refs": [["find_package", "ament_cmake", "vision_opencv/vision_opencv/CMakeLists.txt:5", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "vision_opencv",
+ "updated": "2026-12-18T12:27:45Z",
+ "url": "https://github.com/ros-perception/vision_opencv.git",
+ "version": "rolling",
+ "warn": 5
+}

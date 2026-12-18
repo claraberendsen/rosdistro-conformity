@@ -1,0 +1,520 @@
+{
+ "commit": "98462ce79625dbe86a8ce7aab756bb96efb0c3d5",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "vimbax_camera": {
+   "deny": [],
+   "fingerprint": "a2edf277d8de5a5c37ec",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "sensor_msgs", "build", "include", ["vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera.hpp:42", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera.hpp:43"], ["camera_info_manager", "image_transport"]],
+    ["transitive-only", "std_msgs", "build", "include", ["vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:79"], ["camera_info_manager", "image_transport", "rclcpp", "rclcpp_components", "vimbax_camera_events", "vmbc_interface"]]
+   ]
+  },
+  "vimbax_camera_events": {
+   "deny": [],
+   "fingerprint": "2f4d81a64f684fdb78ef",
+   "unresolved": false,
+   "warn": []
+  },
+  "vimbax_camera_examples": {
+   "deny": [],
+   "fingerprint": "149d95088544a96c93bc",
+   "unresolved": false,
+   "warn": []
+  },
+  "vimbax_camera_msgs": {
+   "deny": [],
+   "fingerprint": "74bb6b84fb91d66f27fc",
+   "unresolved": false,
+   "warn": []
+  },
+  "vmbc_interface": {
+   "deny": [],
+   "fingerprint": "e7533621558a3355970a",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "vimbax_camera": {
+   "compiles": true,
+   "include": {
+    "vimbax_camera": {
+     "dirs": ["loader"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 26,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "camera_info_manager",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "vimbax_camera_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "vimbax_camera_events",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "vmbc_interface",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "launch_pytest",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vimbax_camera",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Dennis Langenkamp", true, 7], ["Karsten H\u00f6pke", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vimbax_camera", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.2", null, 5]]
+   },
+   "path": "vimbax_ros2_driver/vimbax_camera",
+   "refs": [["find_package", "ament_cmake", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:19", "build"], ["find_package", "rclcpp", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:20", "build"], ["find_package", "rclcpp_components", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:21", "build"], ["find_package", "image_transport", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:22", "build"], ["find_package", "camera_info_manager", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:23", "build"], ["find_package", "vimbax_camera_msgs", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:24", "build"], ["find_package", "vimbax_camera_events", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:25", "build"], ["find_package", "vmbc_interface", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:26", "build"], ["find_package", "ament_lint_auto", "vimbax_ros2_driver/vimbax_camera/CMakeLists.txt:57", "test"], ["include", "VmbC/VmbC.h", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/loader/vmbc_api.hpp:32", "build"], ["include", "vimbax_camera_msgs/msg/error.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/result.hpp:40", "build"], ["include", "rclcpp/logger.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera.hpp:41", "build"], ["include", "sensor_msgs/image_encodings.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera.hpp:42", "build"], ["include", "sensor_msgs/msg/image.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera.hpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_helper.hpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:40", "build"], ["include", "image_transport/image_transport.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:42", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:43", "build"], ["include", "vimbax_camera_msgs/srv/features_list_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:45", "build"], ["include", "vimbax_camera_msgs/srv/feature_int_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:46", "build"], ["include", "vimbax_camera_msgs/srv/feature_int_set.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:47", "build"], ["include", "vimbax_camera_msgs/srv/feature_int_info_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:48", "build"], ["include", "vimbax_camera_msgs/srv/feature_float_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:49", "build"], ["include", "vimbax_camera_msgs/srv/feature_float_set.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:50", "build"], ["include", "vimbax_camera_msgs/srv/feature_float_info_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:51", "build"], ["include", "vimbax_camera_msgs/srv/feature_string_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:52", "build"], ["include", "vimbax_camera_msgs/srv/feature_string_set.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:53", "build"], ["include", "vimbax_camera_msgs/srv/feature_string_info_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:54", "build"], ["include", "vimbax_camera_msgs/srv/feature_bool_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:55", "build"], ["include", "vimbax_camera_msgs/srv/feature_bool_set.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:56", "build"], ["include", "vimbax_camera_msgs/srv/feature_command_is_done.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:57", "build"], ["include", "vimbax_camera_msgs/srv/feature_command_run.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:58", "build"], ["include", "vimbax_camera_msgs/srv/feature_enum_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:59", "build"], ["include", "vimbax_camera_msgs/srv/feature_enum_set.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:60", "build"], ["include", "vimbax_camera_msgs/srv/feature_enum_info_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:61", "build"], ["include", "vimbax_camera_msgs/srv/feature_enum_as_int_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:62", "build"], ["include", "vimbax_camera_msgs/srv/feature_enum_as_string_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:63", "build"], ["include", "vimbax_camera_msgs/srv/feature_raw_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:64", "build"], ["include", "vimbax_camera_msgs/srv/feature_raw_set.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:65", "build"], ["include", "vimbax_camera_msgs/srv/feature_raw_info_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:66", "build"], ["include", "vimbax_camera_msgs/srv/feature_access_mode_get.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:67", "build"], ["include", "vimbax_camera_msgs/srv/feature_info_query.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:68", "build"], ["include", "vimbax_camera_msgs/srv/settings_load_save.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:69", "build"], ["include", "vimbax_camera_msgs/srv/status.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:70", "build"], ["include", "vimbax_camera_msgs/srv/stream_start_stop.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:71", "build"], ["include", "vimbax_camera_msgs/srv/connection_status.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:72", "build"], ["include", "vimbax_camera_msgs/msg/event_data.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:74", "build"], ["include", "std_msgs/msg/empty.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:79", "build"], ["include", "vimbax_camera_events/event_publisher.hpp", "vimbax_ros2_driver/vimbax_camera/include/vimbax_camera/vimbax_camera_node.hpp:81", "build"], ["include", "rclcpp/logging.hpp", "vimbax_ros2_driver/vimbax_camera/src/loader/library_loader_unix.cpp:31", "build"], ["include", "rclcpp/logging.hpp", "vimbax_ros2_driver/vimbax_camera/src/loader/vmbc_api.cpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera/src/vimbax_camera.cpp:33", "build"], ["include", "VmbC/VmbCommonTypes.h", "vimbax_ros2_driver/vimbax_camera/src/vimbax_camera_helper.cpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera/src/vimbax_camera_node.cpp:37", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "vimbax_ros2_driver/vimbax_camera/src/vimbax_camera_node.cpp:38", "build"], ["include", "gtest/gtest.h", "vimbax_ros2_driver/vimbax_camera/test/integration_tests/vmbc_load_test.cpp:29", "test"], ["include", "gmock/gmock.h", "vimbax_ros2_driver/vimbax_camera/test/unit_tests/api_loader_test.cpp:29", "test"], ["include", "gtest/gtest.h", "vimbax_ros2_driver/vimbax_camera/test/unit_tests/api_loader_test.cpp:30", "test"], ["include", "gtest/gtest.h", "vimbax_ros2_driver/vimbax_camera/test/unit_tests/library_loader_test.cpp:29", "test"], ["include", "VmbC/VmbCTypeDefinitions.h", "vimbax_ros2_driver/vimbax_camera/test/unit_tests/mocks/api_mock.hpp:32", "test"], ["include", "gmock/gmock.h", "vimbax_ros2_driver/vimbax_camera/test/unit_tests/mocks/api_mock.hpp:34", "test"], ["include", "gmock/gmock.h", "vimbax_ros2_driver/vimbax_camera/test/unit_tests/mocks/library_loader_mock.hpp:32", "test"], ["include", "gmock/gmock.h", "vimbax_ros2_driver/vimbax_camera/test/unit_tests/vimbax_camera_test.cpp:32", "test"]]
+  },
+  "vimbax_camera_events": {
+   "compiles": true,
+   "include": {
+    "vimbax_camera_events": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 15,
+     "description": 6,
+     "export": 20,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "vimbax_camera_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vimbax_camera_events",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Dennis Langenkamp", true, 7], ["Karsten H\u00f6pke", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vimbax_camera_events", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.2", null, 5]]
+   },
+   "path": "vimbax_ros2_driver/vimbax_camera_events",
+   "refs": [["find_package", "ament_cmake", "vimbax_ros2_driver/vimbax_camera_events/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros", "vimbax_ros2_driver/vimbax_camera_events/CMakeLists.txt:10", "build"], ["find_package", "ament_cmake_python", "vimbax_ros2_driver/vimbax_camera_events/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "vimbax_ros2_driver/vimbax_camera_events/CMakeLists.txt:12", "build"], ["find_package", "vimbax_camera_msgs", "vimbax_ros2_driver/vimbax_camera_events/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "vimbax_ros2_driver/vimbax_camera_events/CMakeLists.txt:46", "test"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_publisher.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_publisher_base.hpp:37", "build"], ["include", "vimbax_camera_msgs/msg/error.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_publisher_base.hpp:39", "build"], ["include", "vimbax_camera_msgs/srv/subscribe_event.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_publisher_base.hpp:41", "build"], ["include", "vimbax_camera_msgs/srv/unsubscribe_event.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_publisher_base.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_subscriber.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_subscriber_base.hpp:37", "build"], ["include", "vimbax_camera_msgs/srv/subscribe_event.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_subscriber_base.hpp:41", "build"], ["include", "vimbax_camera_msgs/srv/unsubscribe_event.hpp", "vimbax_ros2_driver/vimbax_camera_events/include/vimbax_camera_events/event_subscriber_base.hpp:42", "build"]]
+  },
+  "vimbax_camera_examples": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "export": 27,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "vimbax_camera_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "vimbax_camera_events",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "launch_pytest",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vimbax_camera_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Dennis Langenkamp", true, 7], ["Karsten H\u00f6pke", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vimbax_camera_examples", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.2", null, 5]]
+   },
+   "path": "vimbax_ros2_driver/vimbax_camera_examples",
+   "refs": [["find_package", "ament_cmake", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_python", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:10", "build"], ["find_package", "rclcpp", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:11", "build"], ["find_package", "rclcpp_components", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:12", "build"], ["find_package", "rclpy", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:13", "build"], ["find_package", "image_transport", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:14", "build"], ["find_package", "vimbax_camera_msgs", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:15", "build"], ["find_package", "vimbax_camera_events", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "vimbax_ros2_driver/vimbax_camera_examples/CMakeLists.txt:50", "test"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/asynchronous_grab.cpp:32", "build"], ["include", "image_transport/image_transport.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/asynchronous_grab.cpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/asynchronous_grab_performance.cpp:32", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/asynchronous_grab_performance.cpp:33", "build"], ["include", "image_transport/image_transport.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/asynchronous_grab_performance.cpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/event_viewer.cpp:31", "build"], ["include", "vimbax_camera_events/event_subscriber.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/event_viewer.cpp:33", "build"], ["include", "vimbax_camera_msgs/msg/event_data.hpp", "vimbax_ros2_driver/vimbax_camera_examples/src/event_viewer.cpp:35", "build"]]
+  },
+  "vimbax_camera_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 11,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 20,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 18,
+     "name": 4,
+     "test_depend": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vimbax_camera_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Dennis Langenkamp", true, 7], ["Karsten H\u00f6pke", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 18]],
+    "metapackage": null,
+    "name": [["vimbax_camera_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.2", null, 5]]
+   },
+   "path": "vimbax_ros2_driver/vimbax_camera_msgs",
+   "refs": [["find_package", "ament_cmake", "vimbax_ros2_driver/vimbax_camera_msgs/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "vimbax_ros2_driver/vimbax_camera_msgs/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "vimbax_ros2_driver/vimbax_camera_msgs/CMakeLists.txt:61", "test"]]
+  },
+  "vmbc_interface": {
+   "compiles": false,
+   "include": {
+    "VmbC": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 16]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 15,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vmbc_interface",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Dennis Langenkamp", true, 7], ["Karsten H\u00f6pke", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vmbc_interface", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.2", null, 5]]
+   },
+   "path": "vimbax_ros2_driver/vmbc_interface",
+   "refs": [["find_package", "ament_cmake", "vimbax_ros2_driver/vmbc_interface/CMakeLists.txt:9", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "vimbax_ros2_driver",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/alliedvision/vimbax_ros2_driver.git",
+ "version": "humble",
+ "warn": 2
+}

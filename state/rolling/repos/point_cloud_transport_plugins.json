@@ -1,0 +1,637 @@
+{
+ "commit": "108a6457245e98dd46474b373bace8e974bbc280",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "draco_point_cloud_transport": {
+   "deny": [],
+   "fingerprint": "a2929aa1889845cd952e",
+   "unresolved": false,
+   "warn": []
+  },
+  "point_cloud_interfaces": {
+   "deny": [],
+   "fingerprint": "454d0fe166850b1bf293",
+   "unresolved": false,
+   "warn": []
+  },
+  "point_cloud_transport_plugins": {
+   "deny": [],
+   "fingerprint": "e1a36014f3a300ce246b",
+   "unresolved": false,
+   "warn": []
+  },
+  "zlib_point_cloud_transport": {
+   "deny": [],
+   "fingerprint": "37ec6adbc89fe8048706",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "sensor_msgs", "build", "include", ["point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_publisher.hpp:38", "point_cloud_transport_plugins/zlib_point_cloud_transport/src/zlib_subscriber.cpp:37"], ["point_cloud_interfaces", "point_cloud_transport"]]
+   ]
+  },
+  "zstd_point_cloud_transport": {
+   "deny": [],
+   "fingerprint": "a445d290bb8275224886",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "sensor_msgs", "build", "include", ["point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_publisher.hpp:40", "point_cloud_transport_plugins/zstd_point_cloud_transport/src/zstd_subscriber.cpp:40"], ["point_cloud_interfaces", "point_cloud_transport"]]
+   ]
+  }
+ },
+ "packages": {
+  "draco_point_cloud_transport": {
+   "compiles": true,
+   "include": {
+    "draco_point_cloud_transport": {
+     "dirs": ["cloud"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "author": 8,
+     "build_depend": 19,
+     "buildtool_depend": 16,
+     "depend": 25,
+     "description": 4,
+     "exec_depend": 22,
+     "export": 35,
+     "license": 10,
+     "maintainer": 9,
+     "name": 2,
+     "test_depend": 32,
+     "url": 12,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "libdraco-dev",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "libdraco-dev",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "point_cloud_interfaces",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "point_cloud_transport",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "draco_point_cloud_transport",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Martin Pecka", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["draco_point_cloud_transport", 2]],
+    "root": "package",
+    "url": [["repository", 12], ["website", 13], ["bugtracker", 14]],
+    "version": [["7.0.0", null, 3]]
+   },
+   "path": "point_cloud_transport_plugins/draco_point_cloud_transport",
+   "refs": [["find_package", "ament_cmake", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_ros_core", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:6", "build"], ["find_package", "pluginlib", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:7", "build"], ["find_package", "point_cloud_interfaces", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:8", "build"], ["find_package", "point_cloud_transport", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:10", "build"], ["find_package", "rcpputils", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:11", "build"], ["find_package", "sensor_msgs", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:12", "build"], ["find_package", "std_msgs", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:13", "build"], ["find_package", "Draco", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:15", "build"], ["find_package", "ament_lint_auto", "point_cloud_transport_plugins/draco_point_cloud_transport/CMakeLists.txt:85", "test"], ["include", "sensor_msgs/msg/point_field.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/cloud/impl/cloud.hpp:45", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/cloud/impl/cloud.hpp:46", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/cloud/impl/cloud.hpp:47", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/cloud.hpp:46", "build"], ["include", "sensor_msgs/msg/point_field.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/cloud.hpp:47", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/cloud.hpp:48", "build"], ["include", "draco/point_cloud/point_cloud.h", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_publisher.hpp:36", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_publisher.hpp:41", "build"], ["include", "point_cloud_transport/simple_publisher_plugin.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_publisher.hpp:43", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_publisher.hpp:45", "build"], ["include", "draco/point_cloud/point_cloud.h", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_subscriber.hpp:35", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_subscriber.hpp:39", "build"], ["include", "point_cloud_transport/simple_subscriber_plugin.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_subscriber.hpp:41", "build"], ["include", "point_cloud_transport/transport_hints.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/include/draco_point_cloud_transport/draco_subscriber.hpp:42", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/cloud.cpp:40", "build"], ["include", "draco/compression/expert_encode.h", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_publisher.cpp:34", "build"], ["include", "draco/compression/encode.h", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_publisher.cpp:35", "build"], ["include", "draco/point_cloud/point_cloud_builder.h", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_publisher.cpp:36", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_publisher.cpp:46", "build"], ["include", "rcpputils/tl_expected/expected.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_publisher.cpp:47", "build"], ["include", "draco/point_cloud/point_cloud.h", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_subscriber.cpp:33", "build"], ["include", "draco/compression/decode.h", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_subscriber.cpp:34", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_subscriber.cpp:42", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_subscriber.cpp:44", "build"], ["include", "rcpputils/tl_expected/expected.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/draco_subscriber.cpp:45", "build"], ["include", "pluginlib/class_list_macros.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/manifest.cpp:33", "build"], ["include", "point_cloud_transport/publisher_plugin.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/manifest.cpp:35", "build"], ["include", "point_cloud_transport/subscriber_plugin.hpp", "point_cloud_transport_plugins/draco_point_cloud_transport/src/manifest.cpp:36", "build"]]
+  },
+  "point_cloud_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 7,
+     "build_depend": 16,
+     "buildtool_depend": 15,
+     "depend": 19,
+     "description": 4,
+     "exec_depend": 22,
+     "export": 30,
+     "license": 9,
+     "maintainer": 8,
+     "member_of_group": 25,
+     "name": 2,
+     "test_depend": 27,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "point_cloud_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Martin Pecka", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 25]],
+    "metapackage": null,
+    "name": [["point_cloud_interfaces", 2]],
+    "root": "package",
+    "url": [["repository", 11], ["website", 12], ["bugtracker", 13]],
+    "version": [["7.0.0", null, 3]]
+   },
+   "path": "point_cloud_transport_plugins/point_cloud_interfaces",
+   "refs": [["find_package", "ament_cmake", "point_cloud_transport_plugins/point_cloud_interfaces/CMakeLists.txt:4", "build"], ["find_package", "builtin_interfaces", "point_cloud_transport_plugins/point_cloud_interfaces/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "point_cloud_transport_plugins/point_cloud_interfaces/CMakeLists.txt:6", "build"], ["find_package", "sensor_msgs", "point_cloud_transport_plugins/point_cloud_interfaces/CMakeLists.txt:7", "build"], ["find_package", "std_msgs", "point_cloud_transport_plugins/point_cloud_interfaces/CMakeLists.txt:8", "build"], ["find_package", "ament_lint_auto", "point_cloud_transport_plugins/point_cloud_interfaces/CMakeLists.txt:20", "test"]]
+  },
+  "point_cloud_transport_plugins": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "author": 5,
+     "buildtool_depend": 13,
+     "description": 4,
+     "exec_depend": 15,
+     "export": 20,
+     "license": 7,
+     "maintainer": 6,
+     "name": 2,
+     "url": 9,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "draco_point_cloud_transport",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "point_cloud_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "zlib_point_cloud_transport",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "zstd_point_cloud_transport",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "point_cloud_transport_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 7]],
+    "line": 1,
+    "maintainer": [["Martin Pecka", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["point_cloud_transport_plugins", 2]],
+    "root": "package",
+    "url": [["repository", 9], ["website", 10], ["bugtracker", 11]],
+    "version": [["7.0.0", null, 3]]
+   },
+   "path": "point_cloud_transport_plugins/point_cloud_transport_plugins",
+   "refs": [["find_package", "ament_cmake", "point_cloud_transport_plugins/point_cloud_transport_plugins/CMakeLists.txt:5", "build"]]
+  },
+  "zlib_point_cloud_transport": {
+   "compiles": true,
+   "include": {
+    "zlib_point_cloud_transport": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 8,
+     "build_depend": 19,
+     "buildtool_depend": 16,
+     "depend": 23,
+     "description": 4,
+     "exec_depend": 21,
+     "export": 33,
+     "license": 10,
+     "maintainer": 9,
+     "name": 2,
+     "test_depend": 28,
+     "url": 12,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "point_cloud_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "point_cloud_transport",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "zlib",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "zlib_point_cloud_transport",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Alejandro Hernandez Cordero", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["zlib_point_cloud_transport", 2]],
+    "root": "package",
+    "url": [["repository", 12], ["website", 13], ["bugtracker", 14]],
+    "version": [["7.0.0", null, 3]]
+   },
+   "path": "point_cloud_transport_plugins/zlib_point_cloud_transport",
+   "refs": [["find_package", "ament_cmake", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_ros_core", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:6", "build"], ["find_package", "pluginlib", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:7", "build"], ["find_package", "point_cloud_interfaces", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:8", "build"], ["find_package", "point_cloud_transport", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:10", "build"], ["find_package", "ZLIB", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:11", "build"], ["find_package", "ament_lint_auto", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:56", "test"], ["find_package", "ament_cmake_gtest", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:59", "test"], ["find_package", "sensor_msgs", "point_cloud_transport_plugins/zlib_point_cloud_transport/CMakeLists.txt:70", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_publisher.hpp:38", "build"], ["include", "point_cloud_transport/point_cloud_transport.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_publisher.hpp:40", "build"], ["include", "point_cloud_transport/simple_publisher_plugin.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_publisher.hpp:42", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_publisher.hpp:43", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_subscriber.hpp:37", "build"], ["include", "point_cloud_transport/simple_subscriber_plugin.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_subscriber.hpp:39", "build"], ["include", "point_cloud_transport/transport_hints.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/include/zlib_point_cloud_transport/zlib_subscriber.hpp:40", "build"], ["include", "pluginlib/class_list_macros.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/src/manifest.cpp:33", "build"], ["include", "point_cloud_transport/publisher_plugin.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/src/manifest.cpp:35", "build"], ["include", "point_cloud_transport/subscriber_plugin.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/src/manifest.cpp:36", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/src/zlib_subscriber.cpp:37", "build"], ["include", "gtest/gtest.h", "point_cloud_transport_plugins/zlib_point_cloud_transport/test/test_zlib_plugin_roundtrip.cpp:32", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/zlib_point_cloud_transport/test/test_zlib_plugin_roundtrip.cpp:37", "test"], ["include", "gtest/gtest.h", "point_cloud_transport_plugins/zlib_point_cloud_transport/test/test_zlib_roundtrip.cpp:32", "test"]]
+  },
+  "zstd_point_cloud_transport": {
+   "compiles": true,
+   "include": {
+    "zstd_point_cloud_transport": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 8,
+     "build_depend": 19,
+     "buildtool_depend": 16,
+     "depend": 23,
+     "description": 4,
+     "exec_depend": 21,
+     "export": 33,
+     "license": 10,
+     "maintainer": 9,
+     "name": 2,
+     "test_depend": 28,
+     "url": 12,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "point_cloud_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "point_cloud_transport",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "zstd_cmake_module",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "zstd_point_cloud_transport",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Alejandro Hernandez Cordero", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["zstd_point_cloud_transport", 2]],
+    "root": "package",
+    "url": [["repository", 12], ["website", 13], ["bugtracker", 14]],
+    "version": [["7.0.0", null, 3]]
+   },
+   "path": "point_cloud_transport_plugins/zstd_point_cloud_transport",
+   "refs": [["find_package", "ament_cmake", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_ros_core", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:6", "build"], ["find_package", "pluginlib", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:7", "build"], ["find_package", "point_cloud_interfaces", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:8", "build"], ["find_package", "point_cloud_transport", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:10", "build"], ["find_package", "zstd_cmake_module", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:11", "build"], ["find_package", "zstd", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:12", "build"], ["find_package", "ament_lint_auto", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:57", "test"], ["find_package", "ament_cmake_gtest", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:60", "test"], ["find_package", "sensor_msgs", "point_cloud_transport_plugins/zstd_point_cloud_transport/CMakeLists.txt:61", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_publisher.hpp:40", "build"], ["include", "point_cloud_transport/point_cloud_transport.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_publisher.hpp:42", "build"], ["include", "point_cloud_transport/simple_publisher_plugin.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_publisher.hpp:44", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_publisher.hpp:45", "build"], ["include", "point_cloud_interfaces/msg/compressed_point_cloud2.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_subscriber.hpp:40", "build"], ["include", "point_cloud_transport/simple_subscriber_plugin.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_subscriber.hpp:42", "build"], ["include", "point_cloud_transport/transport_hints.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/include/zstd_point_cloud_transport/zstd_subscriber.hpp:43", "build"], ["include", "pluginlib/class_list_macros.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/src/manifest.cpp:33", "build"], ["include", "point_cloud_transport/publisher_plugin.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/src/manifest.cpp:35", "build"], ["include", "point_cloud_transport/subscriber_plugin.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/src/manifest.cpp:36", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/src/zstd_subscriber.cpp:40", "build"], ["include", "gtest/gtest.h", "point_cloud_transport_plugins/zstd_point_cloud_transport/test/test_zstd_roundtrip.cpp:32", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "point_cloud_transport_plugins/zstd_point_cloud_transport/test/test_zstd_roundtrip.cpp:37", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "point_cloud_transport_plugins",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ros-perception/point_cloud_transport_plugins.git",
+ "version": "rolling",
+ "warn": 2
+}

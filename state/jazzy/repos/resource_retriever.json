@@ -1,0 +1,223 @@
+{
+ "commit": "549b0c712f18c33699b4ce43ddc294a9ab7d2188",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "libcurl_vendor": {
+   "deny": [],
+   "fingerprint": "1209531c6df7ca3f3049",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["resource_retriever/libcurl_vendor/package.xml:5"], []]
+   ]
+  },
+  "resource_retriever": {
+   "deny": [],
+   "fingerprint": "ee8a5ca66b87a8559317",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["resource_retriever/resource_retriever/package.xml:1"], []]
+   ]
+  }
+ },
+ "packages": {
+  "libcurl_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 18,
+     "build_depend": 27,
+     "buildtool_depend": 22,
+     "buildtool_export_depend": 25,
+     "depend": 29,
+     "description": 8,
+     "export": 31,
+     "license": 14,
+     "maintainer": 12,
+     "name": 6,
+     "url": 20,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_vendor_package",
+      null,
+      {},
+      23
+     ],
+     [
+      "buildtool_export_depend",
+      "pkg-config",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "file",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "curl",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "libcurl_vendor",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 14], ["MIT", null, false, 16]],
+    "line": 5,
+    "maintainer": [["Alejandro Hernandez Cordero", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["libcurl_vendor", 6]],
+    "root": "package",
+    "url": [["website", 20]],
+    "version": [["3.4.4", null, 7]]
+   },
+   "path": "resource_retriever/libcurl_vendor",
+   "refs": [["find_package", "ament_cmake", "resource_retriever/libcurl_vendor/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_vendor_package", "resource_retriever/libcurl_vendor/CMakeLists.txt:5", "build"], ["find_package", "CURL", "resource_retriever/libcurl_vendor/CMakeLists.txt:7", "build"]]
+  },
+  "resource_retriever": {
+   "compiles": true,
+   "include": {
+    "resource_retriever": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 26,
+     "depend": 28,
+     "description": 4,
+     "export": 39,
+     "license": 15,
+     "maintainer": 13,
+     "name": 2,
+     "test_depend": 32,
+     "url": 22,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "ament_index_python",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "libcurl_vendor",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "python_cmake_module",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "resource_retriever",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 15]],
+    "line": 1,
+    "maintainer": [["Alejandro Hernandez Cordero", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["resource_retriever", 2]],
+    "root": "package",
+    "url": [["website", 22], ["repository", 23], ["bugtracker", 24]],
+    "version": [["3.4.4", null, 3]]
+   },
+   "path": "resource_retriever/resource_retriever",
+   "refs": [["find_package", "ament_cmake_ros", "resource_retriever/resource_retriever/CMakeLists.txt:14", "build"], ["find_package", "ament_index_cpp", "resource_retriever/resource_retriever/CMakeLists.txt:15", "build"], ["find_package", "libcurl_vendor", "resource_retriever/resource_retriever/CMakeLists.txt:16", "build"], ["find_package", "CURL", "resource_retriever/resource_retriever/CMakeLists.txt:17", "build"], ["find_package", "ament_cmake_gtest", "resource_retriever/resource_retriever/CMakeLists.txt:46", "test"], ["find_package", "ament_lint_auto", "resource_retriever/resource_retriever/CMakeLists.txt:47", "test"], ["find_package", "python_cmake_module", "resource_retriever/resource_retriever/CMakeLists.txt:56", "test"], ["find_package", "PythonExtra", "resource_retriever/resource_retriever/CMakeLists.txt:57", "test"], ["find_package", "ament_cmake_pytest", "resource_retriever/resource_retriever/CMakeLists.txt:64", "test"], ["include", "curl/curl.h", "resource_retriever/resource_retriever/src/retriever.cpp:31", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "resource_retriever/resource_retriever/src/retriever.cpp:39", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "resource_retriever/resource_retriever/src/retriever.cpp:40", "build"], ["include", "gtest/gtest.h", "resource_retriever/resource_retriever/test/test.cpp:32", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "resource_retriever",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/ros/resource_retriever.git",
+ "version": "jazzy",
+ "warn": 2
+}

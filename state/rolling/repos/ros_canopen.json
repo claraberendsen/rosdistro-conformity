@@ -1,0 +1,885 @@
+{
+ "commit": "e92c2c918ae503c1c7ad30a2f1afc69567ee8914",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "can_msgs": {
+   "deny": [],
+   "fingerprint": "9d86980b44a32d12f71e",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_402": {
+   "deny": [],
+   "fingerprint": "639c71b8426b997cadc4",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ros_canopen/canopen_402/package.xml:2"], []]
+   ]
+  },
+  "canopen_chain_node": {
+   "deny": [],
+   "fingerprint": "1eed8273a237c671b7a1",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ros_canopen/canopen_chain_node/package.xml:2"], []]
+   ]
+  },
+  "canopen_master": {
+   "deny": [],
+   "fingerprint": "378e1ba0a53adae03b95",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ros_canopen/canopen_master/package.xml:2"], []]
+   ]
+  },
+  "canopen_motor_node": {
+   "deny": [],
+   "fingerprint": "b376c3ae01bce81d979b",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ros_canopen/canopen_motor_node/package.xml:2"], []]
+   ]
+  },
+  "ros_canopen": {
+   "deny": [],
+   "fingerprint": "e4bb0796102eecc1f47d",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ros_canopen/ros_canopen/package.xml:2"], []]
+   ]
+  },
+  "socketcan_bridge": {
+   "deny": [],
+   "fingerprint": "779539ed7703c59fda01",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ros_canopen/socketcan_bridge/package.xml:2"], []]
+   ]
+  },
+  "socketcan_interface": {
+   "deny": [],
+   "fingerprint": "0cd51f8d766dde8df5bc",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ros_canopen/socketcan_interface/package.xml:2"], []]
+   ]
+  }
+ },
+ "packages": {
+  "can_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 17,
+     "depend": 20,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 28,
+     "license": 9,
+     "maintainer": 8,
+     "member_of_group": 26,
+     "name": 4,
+     "test_depend": 23,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "can_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathias L\u00fcdtke", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["can_msgs", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "ros_canopen/can_msgs",
+   "refs": [["find_package", "ament_cmake", "ros_canopen/can_msgs/CMakeLists.txt:13", "build"], ["find_package", "rosidl_default_generators", "ros_canopen/can_msgs/CMakeLists.txt:14", "build"], ["find_package", "std_msgs", "ros_canopen/can_msgs/CMakeLists.txt:15", "build"], ["find_package", "ament_lint_auto", "ros_canopen/can_msgs/CMakeLists.txt:18", "test"]]
+  },
+  "canopen_402": {
+   "compiles": true,
+   "include": {
+    "canopen_402": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 5,
+     "export": 24,
+     "license": 11,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 22,
+     "url": 13,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "canopen_master",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "class_loader",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "rosunit",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "canopen_402",
+    "format": "2",
+    "group_depend": [],
+    "license": [["LGPLv3", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Mathias L\u00fcdtke", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_402", 3]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["0.8.2", null, 4]]
+   },
+   "path": "ros_canopen/canopen_402",
+   "refs": [["find_package", "catkin", "ros_canopen/canopen_402/CMakeLists.txt:9", "build"], ["find_package", "Boost", "ros_canopen/canopen_402/CMakeLists.txt:15", "build"], ["include", "canopen_master/canopen.h", "ros_canopen/canopen_402/include/canopen_402/base.h:4", "build"], ["include", "canopen_master/canopen.h", "ros_canopen/canopen_402/include/canopen_402/motor.h:5", "build"], ["include", "boost/container/flat_map.hpp", "ros_canopen/canopen_402/include/canopen_402/motor.h:7", "build"], ["include", "boost/numeric/conversion/cast.hpp", "ros_canopen/canopen_402/include/canopen_402/motor.h:9", "build"], ["include", "boost/thread/reverse_lock.hpp", "ros_canopen/canopen_402/src/motor.cpp:2", "build"], ["include", "class_loader/class_loader.hpp", "ros_canopen/canopen_402/src/plugin.cpp:1", "build"], ["include", "gtest/gtest.h", "ros_canopen/canopen_402/test/clamping.cpp:2", "test"]]
+  },
+  "canopen_chain_node": {
+   "compiles": true,
+   "include": {
+    "canopen_chain_node": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 8,
+     "build_depend": 18,
+     "build_export_depend": 19,
+     "buildtool_depend": 16,
+     "depend": 22,
+     "description": 5,
+     "exec_depend": 20,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "message_generation",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_export_depend",
+      "message_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "message_runtime",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "canopen_master",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rosconsole_bridge",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "roscpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "roslib",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "socketcan_interface",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "canopen_chain_node",
+    "format": "2",
+    "group_depend": [],
+    "license": [["LGPLv3", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Mathias L\u00fcdtke", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_chain_node", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.8.2", null, 4]]
+   },
+   "path": "ros_canopen/canopen_chain_node",
+   "refs": [["find_package", "catkin", "ros_canopen/canopen_chain_node/CMakeLists.txt:9", "build"], ["find_package", "Boost", "ros_canopen/canopen_chain_node/CMakeLists.txt:23", "build"], ["include", "canopen_master/canopen.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:5", "build"], ["include", "canopen_master/can_layer.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:6", "build"], ["include", "canopen_chain_node/GetObject.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:7", "build"], ["include", "canopen_chain_node/SetObject.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:8", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:9", "build"], ["include", "ros/ros.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:10", "build"], ["include", "std_srvs/Trigger.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:11", "build"], ["include", "diagnostic_updater/diagnostic_updater.h", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:12", "build"], ["include", "boost/filesystem/path.hpp", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:13", "build"], ["include", "pluginlib/class_loader.hpp", "ros_canopen/canopen_chain_node/include/canopen_chain_node/ros_chain.h:14", "build"], ["include", "socketcan_interface/dispatcher.h", "ros_canopen/canopen_chain_node/src/chain_node.cpp:1", "build"], ["include", "socketcan_interface/socketcan.h", "ros_canopen/canopen_chain_node/src/chain_node.cpp:2", "build"], ["include", "ros/package.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:1", "build"], ["include", "std_msgs/Int8.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:5", "build"], ["include", "std_msgs/Int16.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:6", "build"], ["include", "std_msgs/Int32.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:7", "build"], ["include", "std_msgs/Int64.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:8", "build"], ["include", "std_msgs/UInt8.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:9", "build"], ["include", "std_msgs/UInt16.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:10", "build"], ["include", "std_msgs/UInt32.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:11", "build"], ["include", "std_msgs/UInt64.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:12", "build"], ["include", "std_msgs/Float32.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:13", "build"], ["include", "std_msgs/Float64.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:14", "build"], ["include", "std_msgs/String.h", "ros_canopen/canopen_chain_node/src/ros_chain.cpp:15", "build"], ["include", "rosconsole_bridge/bridge.h", "ros_canopen/canopen_chain_node/src/rosconsole_bridge.cpp:1", "build"], ["include", "canopen_master/bcm_sync.h", "ros_canopen/canopen_chain_node/src/sync_node.cpp:1", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/canopen_chain_node/src/sync_node.cpp:2", "build"], ["include", "canopen_master/can_layer.h", "ros_canopen/canopen_chain_node/src/sync_node.cpp:3", "build"], ["include", "ros/ros.h", "ros_canopen/canopen_chain_node/src/sync_node.cpp:4", "build"], ["include", "diagnostic_updater/diagnostic_updater.h", "ros_canopen/canopen_chain_node/src/sync_node.cpp:5", "build"]]
+  },
+  "canopen_master": {
+   "compiles": true,
+   "include": {
+    "canopen_master": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 5,
+     "export": 24,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 22,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "class_loader",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "socketcan_interface",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "rosunit",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "canopen_master",
+    "format": "2",
+    "group_depend": [],
+    "license": [["LGPLv3", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Mathias L\u00fcdtke", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_master", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.8.2", null, 4]]
+   },
+   "path": "ros_canopen/canopen_master",
+   "refs": [["find_package", "catkin", "ros_canopen/canopen_master/CMakeLists.txt:9", "build"], ["find_package", "Boost", "ros_canopen/canopen_master/CMakeLists.txt:15", "build"], ["include", "socketcan_interface/bcm.h", "ros_canopen/canopen_master/include/canopen_master/bcm_sync.h:4", "build"], ["include", "socketcan_interface/socketcan.h", "ros_canopen/canopen_master/include/canopen_master/bcm_sync.h:5", "build"], ["include", "socketcan_interface/threading.h", "ros_canopen/canopen_master/include/canopen_master/can_layer.h:4", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/canopen_master/include/canopen_master/can_layer.h:6", "build"], ["include", "socketcan_interface/interface.h", "ros_canopen/canopen_master/include/canopen_master/canopen.h:4", "build"], ["include", "socketcan_interface/dispatcher.h", "ros_canopen/canopen_master/include/canopen_master/canopen.h:5", "build"], ["include", "socketcan_interface/reader.h", "ros_canopen/canopen_master/include/canopen_master/canopen.h:6", "build"], ["include", "boost/thread/condition_variable.hpp", "ros_canopen/canopen_master/include/canopen_master/canopen.h:12", "build"], ["include", "boost/chrono/system_clocks.hpp", "ros_canopen/canopen_master/include/canopen_master/canopen.h:13", "build"], ["include", "boost/lexical_cast.hpp", "ros_canopen/canopen_master/include/canopen_master/canopen.h:14", "build"], ["include", "boost/exception/all.hpp", "ros_canopen/canopen_master/include/canopen_master/exceptions.h:5", "build"], ["include", "boost/format.hpp", "ros_canopen/canopen_master/include/canopen_master/exceptions.h:6", "build"], ["include", "boost/thread/shared_mutex.hpp", "ros_canopen/canopen_master/include/canopen_master/layer.h:6", "build"], ["include", "boost/exception/diagnostic_information.hpp", "ros_canopen/canopen_master/include/canopen_master/layer.h:8", "build"], ["include", "socketcan_interface/delegates.h", "ros_canopen/canopen_master/include/canopen_master/objdict.h:9", "build"], ["include", "boost/thread/mutex.hpp", "ros_canopen/canopen_master/include/canopen_master/objdict.h:11", "build"], ["include", "boost/asio.hpp", "ros_canopen/canopen_master/include/canopen_master/timer.h:7", "build"], ["include", "boost/thread/thread.hpp", "ros_canopen/canopen_master/include/canopen_master/timer.h:8", "build"], ["include", "boost/asio/high_resolution_timer.hpp", "ros_canopen/canopen_master/include/canopen_master/timer.h:9", "build"], ["include", "socketcan_interface/delegates.h", "ros_canopen/canopen_master/include/canopen_master/timer.h:11", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/canopen_master/src/bcm_sync.cpp:2", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/canopen_master/src/emcy.cpp:2", "build"], ["include", "class_loader/class_loader.hpp", "ros_canopen/canopen_master/src/master_plugin.cpp:1", "build"], ["include", "socketcan_interface/reader.h", "ros_canopen/canopen_master/src/master_plugin.cpp:2", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/canopen_master/src/objdict.cpp:2", "build"], ["include", "boost/property_tree/ptree.hpp", "ros_canopen/canopen_master/src/objdict.cpp:3", "build"], ["include", "boost/property_tree/ini_parser.hpp", "ros_canopen/canopen_master/src/objdict.cpp:4", "build"], ["include", "boost/lexical_cast.hpp", "ros_canopen/canopen_master/src/objdict.cpp:5", "build"], ["include", "boost/algorithm/string.hpp", "ros_canopen/canopen_master/src/objdict.cpp:6", "build"], ["include", "boost/property_tree/ptree.hpp", "ros_canopen/canopen_master/test/test_parser.cpp:2", "test"], ["include", "gtest/gtest.h", "ros_canopen/canopen_master/test/test_parser.cpp:6", "test"]]
+  },
+  "canopen_motor_node": {
+   "compiles": true,
+   "include": {
+    "canopen_motor_node": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 8,
+     "build_depend": 29,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 5,
+     "exec_depend": 30,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 32,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "canopen_402",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "canopen_chain_node",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "canopen_master",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "controller_manager",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "filters",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "joint_limits_interface",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "muparser",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "roscpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "rosunit",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "canopen_motor_node",
+    "format": "2",
+    "group_depend": [],
+    "license": [["LGPLv3", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Mathias L\u00fcdtke", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_motor_node", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.8.2", null, 4]]
+   },
+   "path": "ros_canopen/canopen_motor_node",
+   "refs": [["find_package", "catkin", "ros_canopen/canopen_motor_node/CMakeLists.txt:9", "build"], ["find_package", "Boost", "ros_canopen/canopen_motor_node/CMakeLists.txt:23", "build"], ["find_package", "PkgConfig", "ros_canopen/canopen_motor_node/CMakeLists.txt:28", "build"], ["include", "ros/node_handle.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/controller_manager_layer.h:7", "build"], ["include", "canopen_master/canopen.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/controller_manager_layer.h:9", "build"], ["include", "boost/thread/mutex.hpp", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:9", "build"], ["include", "filters/filter_chain.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:10", "build"], ["include", "hardware_interface/joint_command_interface.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:11", "build"], ["include", "hardware_interface/joint_state_interface.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:12", "build"], ["include", "joint_limits_interface/joint_limits_interface.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:13", "build"], ["include", "canopen_master/objdict.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:14", "build"], ["include", "canopen_master/layer.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:15", "build"], ["include", "canopen_402/base.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer.h:16", "build"], ["include", "canopen_master/layer.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/handle_layer_base.h:7", "build"], ["include", "ros/node_handle.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/motor_chain.h:7", "build"], ["include", "canopen_chain_node/ros_chain.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/motor_chain.h:8", "build"], ["include", "hardware_interface/joint_command_interface.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/robot_layer.h:7", "build"], ["include", "hardware_interface/joint_state_interface.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/robot_layer.h:8", "build"], ["include", "joint_limits_interface/joint_limits_interface.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/robot_layer.h:9", "build"], ["include", "hardware_interface/robot_hw.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/robot_layer.h:10", "build"], ["include", "urdf/urdfdom_compatibility.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/robot_layer.h:11", "build"], ["include", "urdf/model.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/robot_layer.h:12", "build"], ["include", "canopen_402/base.h", "ros_canopen/canopen_motor_node/include/canopen_motor_node/robot_layer.h:13", "build"], ["include", "controller_manager/controller_manager.h", "ros_canopen/canopen_motor_node/src/controller_manager_layer.cpp:3", "build"], ["include", "boost/bimap.hpp", "ros_canopen/canopen_motor_node/src/interface_mapping.h:7", "build"], ["include", "boost/bimap/multiset_of.hpp", "ros_canopen/canopen_motor_node/src/interface_mapping.h:8", "build"], ["include", "boost/foreach.hpp", "ros_canopen/canopen_motor_node/src/interface_mapping.h:9", "build"], ["include", "canopen_402/base.h", "ros_canopen/canopen_motor_node/src/interface_mapping.h:11", "build"], ["include", "joint_limits_interface/joint_limits.h", "ros_canopen/canopen_motor_node/src/robot_layer.cpp:3", "build"], ["include", "joint_limits_interface/joint_limits_urdf.h", "ros_canopen/canopen_motor_node/src/robot_layer.cpp:4", "build"], ["include", "joint_limits_interface/joint_limits_rosparam.h", "ros_canopen/canopen_motor_node/src/robot_layer.cpp:5", "build"], ["include", "controller_manager/controller_manager.h", "ros_canopen/canopen_motor_node/src/robot_layer.cpp:7", "build"], ["include", "controller_manager_msgs/SwitchController.h", "ros_canopen/canopen_motor_node/src/robot_layer.cpp:8", "build"], ["include", "gtest/gtest.h", "ros_canopen/canopen_motor_node/test/test_muparser.cpp:1", "test"]]
+  },
+  "ros_canopen": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 18,
+     "export": 27,
+     "license": 7,
+     "maintainer": 13,
+     "name": 3,
+     "url": 9,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "can_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "canopen_402",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "canopen_chain_node",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "canopen_master",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "canopen_motor_node",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "socketcan_bridge",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "socketcan_interface",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ros_canopen",
+    "format": "2",
+    "group_depend": [],
+    "license": [["LGPL", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Mathias L\u00fcdtke", true, 13]],
+    "member_of_group": [],
+    "metapackage": 28,
+    "name": [["ros_canopen", 3]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["0.8.2", null, 4]]
+   },
+   "path": "ros_canopen/ros_canopen",
+   "refs": [["find_package", "catkin", "ros_canopen/ros_canopen/CMakeLists.txt:3", "build"]]
+  },
+  "socketcan_bridge": {
+   "compiles": true,
+   "include": {
+    "socketcan_bridge": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 5,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 23,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "can_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosconsole_bridge",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "roscpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "socketcan_interface",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "roslint",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rostest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "rosunit",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "socketcan_bridge",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Mathias L\u00fcdtke", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["socketcan_bridge", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.8.2", null, 4]]
+   },
+   "path": "ros_canopen/socketcan_bridge",
+   "refs": [["find_package", "catkin", "ros_canopen/socketcan_bridge/CMakeLists.txt:9", "build"], ["find_package", "rostest", "ros_canopen/socketcan_bridge/CMakeLists.txt:108", "test"], ["find_package", "roslint", "ros_canopen/socketcan_bridge/CMakeLists.txt:109", "test"], ["include", "socketcan_interface/socketcan.h", "ros_canopen/socketcan_bridge/include/socketcan_bridge/socketcan_to_topic.h:31", "build"], ["include", "socketcan_interface/filter.h", "ros_canopen/socketcan_bridge/include/socketcan_bridge/socketcan_to_topic.h:32", "build"], ["include", "can_msgs/Frame.h", "ros_canopen/socketcan_bridge/include/socketcan_bridge/socketcan_to_topic.h:33", "build"], ["include", "ros/ros.h", "ros_canopen/socketcan_bridge/include/socketcan_bridge/socketcan_to_topic.h:34", "build"], ["include", "socketcan_interface/socketcan.h", "ros_canopen/socketcan_bridge/include/socketcan_bridge/topic_to_socketcan.h:31", "build"], ["include", "can_msgs/Frame.h", "ros_canopen/socketcan_bridge/include/socketcan_bridge/topic_to_socketcan.h:32", "build"], ["include", "ros/ros.h", "ros_canopen/socketcan_bridge/include/socketcan_bridge/topic_to_socketcan.h:33", "build"], ["include", "rosconsole_bridge/bridge.h", "ros_canopen/socketcan_bridge/src/rosconsole_bridge.cpp:28", "build"], ["include", "ros/ros.h", "ros_canopen/socketcan_bridge/src/socketcan_bridge_node.cpp:28", "build"], ["include", "socketcan_interface/threading.h", "ros_canopen/socketcan_bridge/src/socketcan_bridge_node.cpp:31", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/socketcan_bridge/src/socketcan_to_topic.cpp:29", "build"], ["include", "can_msgs/Frame.h", "ros_canopen/socketcan_bridge/src/socketcan_to_topic.cpp:30", "build"], ["include", "ros/ros.h", "ros_canopen/socketcan_bridge/src/socketcan_to_topic_node.cpp:28", "build"], ["include", "socketcan_interface/threading.h", "ros_canopen/socketcan_bridge/src/socketcan_to_topic_node.cpp:30", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/socketcan_bridge/src/socketcan_to_topic_node.cpp:31", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/socketcan_bridge/src/topic_to_socketcan.cpp:29", "build"], ["include", "ros/ros.h", "ros_canopen/socketcan_bridge/src/topic_to_socketcan_node.cpp:28", "build"], ["include", "socketcan_interface/threading.h", "ros_canopen/socketcan_bridge/src/topic_to_socketcan_node.cpp:30", "build"], ["include", "socketcan_interface/string.h", "ros_canopen/socketcan_bridge/src/topic_to_socketcan_node.cpp:31", "build"], ["include", "can_msgs/Frame.h", "ros_canopen/socketcan_bridge/test/test_conversion.cpp:30", "test"], ["include", "socketcan_interface/socketcan.h", "ros_canopen/socketcan_bridge/test/test_conversion.cpp:31", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_bridge/test/test_conversion.cpp:34", "test"], ["include", "can_msgs/Frame.h", "ros_canopen/socketcan_bridge/test/to_socketcan_test.cpp:30", "test"], ["include", "socketcan_interface/socketcan.h", "ros_canopen/socketcan_bridge/test/to_socketcan_test.cpp:31", "test"], ["include", "socketcan_interface/dummy.h", "ros_canopen/socketcan_bridge/test/to_socketcan_test.cpp:32", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_bridge/test/to_socketcan_test.cpp:34", "test"], ["include", "ros/ros.h", "ros_canopen/socketcan_bridge/test/to_socketcan_test.cpp:35", "test"], ["include", "can_msgs/Frame.h", "ros_canopen/socketcan_bridge/test/to_topic_test.cpp:29", "test"], ["include", "socketcan_interface/socketcan.h", "ros_canopen/socketcan_bridge/test/to_topic_test.cpp:30", "test"], ["include", "socketcan_interface/dummy.h", "ros_canopen/socketcan_bridge/test/to_topic_test.cpp:31", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_bridge/test/to_topic_test.cpp:34", "test"], ["include", "ros/ros.h", "ros_canopen/socketcan_bridge/test/to_topic_test.cpp:35", "test"]]
+  },
+  "socketcan_interface": {
+   "compiles": true,
+   "include": {
+    "socketcan_interface": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 5,
+     "export": 25,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 23,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "class_loader",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "libconsole-bridge-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "linux-kernel-headers",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "rosunit",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "socketcan_interface",
+    "format": "2",
+    "group_depend": [],
+    "license": [["LGPLv3", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Mathias L\u00fcdtke", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["socketcan_interface", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.8.2", null, 4]]
+   },
+   "path": "ros_canopen/socketcan_interface",
+   "refs": [["find_package", "catkin", "ros_canopen/socketcan_interface/CMakeLists.txt:9", "build"], ["find_package", "console_bridge", "ros_canopen/socketcan_interface/CMakeLists.txt:14", "build"], ["find_package", "Boost", "ros_canopen/socketcan_interface/CMakeLists.txt:16", "build"], ["find_package", "Threads", "ros_canopen/socketcan_interface/CMakeLists.txt:23", "build"], ["include", "boost/asio.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/asio_base.h:6", "build"], ["include", "boost/thread/mutex.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/asio_base.h:7", "build"], ["include", "boost/thread/thread.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/asio_base.h:8", "build"], ["include", "sys/types.h", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:6", "build"], ["include", "sys/socket.h", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:7", "build"], ["include", "sys/ioctl.h", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:8", "build"], ["include", "net/if.h", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:9", "build"], ["include", "linux/can.h", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:11", "build"], ["include", "linux/can/bcm.h", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:12", "build"], ["include", "linux/can/error.h", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:13", "build"], ["include", "boost/chrono.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/bcm.h:17", "build"], ["include", "boost/thread/mutex.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/dispatcher.h:10", "build"], ["include", "boost/algorithm/string.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/dummy.h:9", "build"], ["include", "boost/system/error_code.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/interface.h:8", "build"], ["include", "console_bridge/console.h", "ros_canopen/socketcan_interface/include/socketcan_interface/logging.h:4", "build"], ["include", "boost/thread/mutex.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/reader.h:7", "build"], ["include", "boost/thread/condition_variable.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/reader.h:8", "build"], ["include", "boost/chrono.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/reader.h:9", "build"], ["include", "boost/bind.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:5", "build"], ["include", "sys/types.h", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:7", "build"], ["include", "sys/socket.h", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:8", "build"], ["include", "sys/ioctl.h", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:9", "build"], ["include", "net/if.h", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:10", "build"], ["include", "linux/can.h", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:12", "build"], ["include", "linux/can/raw.h", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:13", "build"], ["include", "linux/can/error.h", "ros_canopen/socketcan_interface/include/socketcan_interface/socketcan.h:14", "build"], ["include", "boost/thread/thread.hpp", "ros_canopen/socketcan_interface/include/socketcan_interface/threading.h:5", "build"], ["include", "boost/exception/diagnostic_information.hpp", "ros_canopen/socketcan_interface/src/candump.cpp:5", "build"], ["include", "class_loader/class_loader.hpp", "ros_canopen/socketcan_interface/src/candump.cpp:6", "build"], ["include", "class_loader/class_loader.hpp", "ros_canopen/socketcan_interface/src/socketcan_interface_plugin.cpp:1", "build"], ["include", "boost/bind.hpp", "ros_canopen/socketcan_interface/test/test_delegates.cpp:4", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_interface/test/test_delegates.cpp:7", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_interface/test/test_dispatcher.cpp:5", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_interface/test/test_dummy_interface.cpp:6", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_interface/test/test_filter.cpp:9", "test"], ["include", "gtest/gtest.h", "ros_canopen/socketcan_interface/test/test_string.cpp:5", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "ros_canopen",
+ "updated": "2026-12-16T02:52:17Z",
+ "url": "https://github.com/ros-industrial/ros_canopen.git",
+ "version": "dashing-devel",
+ "warn": 7
+}

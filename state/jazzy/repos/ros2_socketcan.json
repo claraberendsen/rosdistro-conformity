@@ -1,0 +1,240 @@
+{
+ "commit": "d5e49d8c0981ab48862e049bc97edc76a49fd131",
+ "core": false,
+ "deny": 3,
+ "extractor": 3,
+ "findings": {
+  "ros2_socketcan": {
+   "deny": [["undeclared-dependency", "agnocast_cie_thread_configurator", "build", "find_package", "ros2_socketcan/ros2_socketcan/CMakeLists.txt:31"], ["undeclared-dependency", "agnocast_cie_thread_configurator", "build", "include", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver_node.cpp:21"], ["undeclared-dependency", "agnocast_components", "build", "find_package", "ros2_socketcan/ros2_socketcan/CMakeLists.txt:30"]],
+   "fingerprint": "82287a17b80d0c8cdf46",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rosidl_runtime_cpp", "build", "include", ["ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:32", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:29"], ["can_msgs", "lifecycle_msgs", "rclcpp", "rclcpp_components", "rclcpp_lifecycle", "ros2_socketcan_msgs"]]
+   ]
+  },
+  "ros2_socketcan_msgs": {
+   "deny": [],
+   "fingerprint": "a7d3c5bafa1e2abe0fb9",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "ros2_socketcan": {
+   "compiles": true,
+   "include": {
+    "ros2_socketcan": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 25,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "agnocast_cie_thread_configurator",
+      "$ENABLE_AGNOCAST == 1",
+      {},
+      12
+     ],
+     [
+      "depend",
+      "agnocast_components",
+      "$ENABLE_AGNOCAST == 1",
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "can_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "ros2_socketcan_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros2_socketcan",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Josh Whitley", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros2_socketcan", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.0", null, 5]]
+   },
+   "path": "ros2_socketcan/ros2_socketcan",
+   "refs": [["find_package", "ament_cmake_auto", "ros2_socketcan/ros2_socketcan/CMakeLists.txt:14", "build"], ["find_package", "agnocast_components", "ros2_socketcan/ros2_socketcan/CMakeLists.txt:30", "build"], ["find_package", "agnocast_cie_thread_configurator", "ros2_socketcan/ros2_socketcan/CMakeLists.txt:31", "build"], ["find_package", "ament_lint_auto", "ros2_socketcan/ros2_socketcan/CMakeLists.txt:90", "test"], ["include", "sys/select.h", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_common.hpp:20", "build"], ["include", "sys/time.h", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_common.hpp:21", "build"], ["include", "linux/can.h", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_common.hpp:22", "build"], ["include", "linux/can.h", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:29", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:30", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:31", "build"], ["include", "rosidl_runtime_cpp/message_initialization.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:32", "build"], ["include", "can_msgs/msg/frame.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:33", "build"], ["include", "ros2_socketcan_msgs/msg/fd_frame.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:34", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_receiver_node.hpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:26", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:27", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:28", "build"], ["include", "rosidl_runtime_cpp/message_initialization.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:29", "build"], ["include", "can_msgs/msg/frame.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:30", "build"], ["include", "ros2_socketcan_msgs/msg/fd_frame.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:31", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_socketcan/ros2_socketcan/include/ros2_socketcan/socket_can_sender_node.hpp:32", "build"], ["include", "net/if.h", "ros2_socketcan/ros2_socketcan/src/socket_can_common.cpp:20", "build"], ["include", "sys/types.h", "ros2_socketcan/ros2_socketcan/src/socket_can_common.cpp:21", "build"], ["include", "sys/socket.h", "ros2_socketcan/ros2_socketcan/src/socket_can_common.cpp:22", "build"], ["include", "sys/ioctl.h", "ros2_socketcan/ros2_socketcan/src/socket_can_common.cpp:23", "build"], ["include", "linux/can/raw.h", "ros2_socketcan/ros2_socketcan/src/socket_can_common.cpp:24", "build"], ["include", "linux/can.h", "ros2_socketcan/ros2_socketcan/src/socket_can_common.cpp:27", "build"], ["include", "linux/can.h", "ros2_socketcan/ros2_socketcan/src/socket_can_id.cpp:17", "build"], ["include", "sys/ioctl.h", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver.cpp:21", "build"], ["include", "sys/types.h", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver.cpp:22", "build"], ["include", "sys/select.h", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver.cpp:23", "build"], ["include", "sys/socket.h", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver.cpp:24", "build"], ["include", "linux/can.h", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver.cpp:25", "build"], ["include", "linux/sockios.h", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver.cpp:26", "build"], ["include", "agnocast_cie_thread_configurator/cie_thread_configurator.hpp", "ros2_socketcan/ros2_socketcan/src/socket_can_receiver_node.cpp:21", "build"], ["include", "sys/select.h", "ros2_socketcan/ros2_socketcan/src/socket_can_sender.cpp:21", "build"], ["include", "sys/socket.h", "ros2_socketcan/ros2_socketcan/src/socket_can_sender.cpp:22", "build"], ["include", "linux/can.h", "ros2_socketcan/ros2_socketcan/src/socket_can_sender.cpp:23", "build"], ["include", "gtest/gtest.h", "ros2_socketcan/ros2_socketcan/test/auto_lifecycle.cpp:15", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_socketcan/ros2_socketcan/test/auto_lifecycle.cpp:24", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_socketcan/ros2_socketcan/test/auto_lifecycle.cpp:25", "test"], ["include", "gtest/gtest.h", "ros2_socketcan/ros2_socketcan/test/gtest_main.cpp:16", "test"], ["include", "gtest/gtest.h", "ros2_socketcan/ros2_socketcan/test/node_destruction.cpp:15", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_socketcan/ros2_socketcan/test/node_destruction.cpp:28", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_socketcan/ros2_socketcan/test/node_destruction.cpp:29", "test"], ["include", "gtest/gtest.h", "ros2_socketcan/ros2_socketcan/test/receiver.cpp:17", "test"], ["include", "linux/can/error.h", "ros2_socketcan/ros2_socketcan/test/receiver.cpp:18", "test"], ["include", "net/if.h", "ros2_socketcan/ros2_socketcan/test/sanity_checks.cpp:19", "test"], ["include", "sys/types.h", "ros2_socketcan/ros2_socketcan/test/sanity_checks.cpp:20", "test"], ["include", "sys/socket.h", "ros2_socketcan/ros2_socketcan/test/sanity_checks.cpp:21", "test"], ["include", "sys/ioctl.h", "ros2_socketcan/ros2_socketcan/test/sanity_checks.cpp:22", "test"], ["include", "linux/can.h", "ros2_socketcan/ros2_socketcan/test/sanity_checks.cpp:24", "test"], ["include", "linux/can/raw.h", "ros2_socketcan/ros2_socketcan/test/sanity_checks.cpp:25", "test"], ["include", "gtest/gtest.h", "ros2_socketcan/ros2_socketcan/test/sanity_checks.cpp:27", "test"]]
+  },
+  "ros2_socketcan_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "build_depend": 12,
+     "buildtool_depend": 10,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 21,
+     "name": 4,
+     "test_depend": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros2_socketcan_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Josh Whitley", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 21]],
+    "metapackage": null,
+    "name": [["ros2_socketcan_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.0", null, 5]]
+   },
+   "path": "ros2_socketcan/ros2_socketcan_msgs",
+   "refs": [["find_package", "ament_cmake_auto", "ros2_socketcan/ros2_socketcan_msgs/CMakeLists.txt:14", "build"], ["find_package", "ament_lint_auto", "ros2_socketcan/ros2_socketcan_msgs/CMakeLists.txt:24", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "ros2_socketcan",
+ "updated": "2026-12-18T12:25:34Z",
+ "url": "https://github.com/autowarefoundation/ros2_socketcan.git",
+ "version": "main",
+ "warn": 1
+}

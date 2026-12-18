@@ -1,0 +1,375 @@
+{
+ "commit": "ad9ae54f8849f38f8576047dbfa1fac57298b0d1",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "openvdb_vendor": {
+   "deny": [],
+   "fingerprint": "8e6a560aa239d84aec29",
+   "unresolved": false,
+   "warn": []
+  },
+  "spatio_temporal_voxel_layer": {
+   "deny": [],
+   "fingerprint": "322e4e54cfeefd31d0de",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:58"], ["laser_geometry", "message_filters", "nav2_costmap_2d", "nav2_ros_common", "pcl_conversions", "point_cloud_transport", "point_cloud_transport_plugins", "rclcpp", "tf2_geometry_msgs", "tf2_ros", "tf2_sensor_msgs"]],
+    ["transitive-only", "rclcpp_lifecycle", "build", "include", ["spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:58", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:59"], ["nav2_costmap_2d", "nav2_ros_common"]]
+   ]
+  }
+ },
+ "packages": {
+  "openvdb_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 37]],
+    "children": {
+     "author": 19,
+     "buildtool_depend": 22,
+     "depend": 26,
+     "description": 8,
+     "export": 36,
+     "license": 14,
+     "maintainer": 12,
+     "name": 6,
+     "url": 17,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_vendor_package",
+      null,
+      {},
+      23
+     ],
+     [
+      "buildtool_depend",
+      "git",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "bzip2",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "libblosc-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "libboost-iostreams-dev",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "libboost-thread-dev",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "liblzma-dev",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "libopenvdb-dev",
+      "$ROS_DISTRO != humble and $ROS_DISTRO != iron",
+      {},
+      31
+     ],
+     [
+      "depend",
+      "libzstd-dev",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "tbb",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "zlib",
+      null,
+      {},
+      34
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "openvdb_vendor",
+    "format": "3",
+    "group_depend": [],
+    "license": [["LGPL v2.1", null, false, 14], ["MPL-2.0 license", null, false, 15]],
+    "line": 5,
+    "maintainer": [["Tim Clephas", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["openvdb_vendor", 6]],
+    "root": "package",
+    "url": [["website", 17]],
+    "version": [["2.7.0", null, 7]]
+   },
+   "path": "spatio_temporal_voxel_layer/openvdb_vendor",
+   "refs": [["find_package", "ament_cmake", "spatio_temporal_voxel_layer/openvdb_vendor/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_vendor_package", "spatio_temporal_voxel_layer/openvdb_vendor/CMakeLists.txt:5", "build"], ["find_package", "OpenVDB", "spatio_temporal_voxel_layer/openvdb_vendor/CMakeLists.txt:9", "build"]]
+  },
+  "spatio_temporal_voxel_layer": {
+   "compiles": true,
+   "include": {
+    "spatio_temporal_voxel_layer": {
+     "dirs": ["frustum_models"],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "build_depend": 14,
+     "buildtool_depend": 12,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 41,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 40,
+     "name": 4,
+     "test_depend": 39,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "nav2_costmap_2d",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "laser_geometry",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "libpcl-all-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "tf2_sensor_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "openvdb_vendor",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "libopenexr-dev",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "nav2_ros_common",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "point_cloud_transport",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "point_cloud_transport_plugins",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "spatio_temporal_voxel_layer",
+    "format": "3",
+    "group_depend": [],
+    "license": [["LGPL v2.1", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Steve Macenski", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 40]],
+    "metapackage": null,
+    "name": [["spatio_temporal_voxel_layer", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.0", null, 5]]
+   },
+   "path": "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer",
+   "refs": [["find_package", "ament_cmake", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:14", "build"], ["find_package", "nav2_costmap_2d", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:15", "build"], ["find_package", "geometry_msgs", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:16", "build"], ["find_package", "pluginlib", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:19", "build"], ["find_package", "laser_geometry", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:20", "build"], ["find_package", "message_filters", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:21", "build"], ["find_package", "pcl_conversions", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:22", "build"], ["find_package", "rclcpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:23", "build"], ["find_package", "tf2_ros", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:24", "build"], ["find_package", "nav2_ros_common", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:25", "build"], ["find_package", "tf2_geometry_msgs", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:26", "build"], ["find_package", "tf2_sensor_msgs", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:27", "build"], ["find_package", "visualization_msgs", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:28", "build"], ["find_package", "builtin_interfaces", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:29", "build"], ["find_package", "rosidl_default_generators", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:30", "build"], ["find_package", "std_srvs", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:31", "build"], ["find_package", "openvdb_vendor", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:32", "build"], ["find_package", "point_cloud_transport", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:33", "build"], ["find_package", "Eigen3", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:36", "build"], ["find_package", "PCL", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:38", "build"], ["find_package", "ament_lint_auto", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/CMakeLists.txt:130", "test"], ["include", "Eigen/Geometry", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:46", "build"], ["include", "openvdb/openvdb.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:48", "build"], ["include", "geometry_msgs/msg/point.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:50", "build"], ["include", "visualization_msgs/msg/marker.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:51", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:52", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:53", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:54", "build"], ["include", "geometry_msgs/msg/pose.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:55", "build"], ["include", "rclcpp/rclcpp.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/frustum_models/frustum.hpp:57", "build"], ["include", "pcl/common/transforms.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:52", "build"], ["include", "pcl/filters/voxel_grid.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:53", "build"], ["include", "pcl_conversions/pcl_conversions.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:54", "build"], ["include", "pcl/filters/passthrough.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:55", "build"], ["include", "rclcpp/rclcpp.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:57", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:58", "build"], ["include", "nav2_ros_common/tf2_factories.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:60", "build"], ["include", "message_filters/subscriber.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:61", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:63", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:64", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:65", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_buffer.hpp:66", "build"], ["include", "geometry_msgs/msg/point.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_reading.h:46", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_reading.h:47", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/measurement_reading.h:48", "build"], ["include", "pcl/common/transforms.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:55", "build"], ["include", "pcl/PCLPointCloud2.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:56", "build"], ["include", "rclcpp/rclcpp.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:58", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:59", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:61", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:62", "build"], ["include", "visualization_msgs/msg/marker.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:63", "build"], ["include", "geometry_msgs/msg/point.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:64", "build"], ["include", "geometry_msgs/msg/point32.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:65", "build"], ["include", "openvdb/openvdb.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:67", "build"], ["include", "openvdb/tools/GridTransformer.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:68", "build"], ["include", "openvdb/tools/RayIntersector.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_grid.hpp:69", "build"], ["include", "rclcpp/rclcpp.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:57", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:58", "build"], ["include", "nav2_costmap_2d/layer.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:60", "build"], ["include", "nav2_costmap_2d/layered_costmap.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:61", "build"], ["include", "nav2_costmap_2d/costmap_layer.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:62", "build"], ["include", "nav2_costmap_2d/footprint.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:63", "build"], ["include", "openvdb/openvdb.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:65", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:67", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:68", "build"], ["include", "geometry_msgs/msg/point.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:69", "build"], ["include", "spatio_temporal_voxel_layer/srv/save_grid.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:70", "build"], ["include", "std_srvs/srv/set_bool.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:71", "build"], ["include", "laser_geometry/laser_geometry.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:73", "build"], ["include", "nav2_ros_common/tf2_factories.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:75", "build"], ["include", "message_filters/subscriber.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:76", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/spatio_temporal_voxel_layer.hpp:77", "build"], ["include", "pcl/common/transforms.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/vdb2pc.hpp:46", "build"], ["include", "openvdb/openvdb.h", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/include/spatio_temporal_voxel_layer/vdb2pc.hpp:48", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/src/measurement_buffer.cpp:42", "build"], ["include", "tf2_sensor_msgs/tf2_sensor_msgs.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/src/measurement_buffer.cpp:43", "build"], ["include", "point_cloud_transport/subscriber_filter.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/src/spatio_temporal_voxel_layer.cpp:47", "build"], ["include", "pluginlib/class_list_macros.hpp", "spatio_temporal_voxel_layer/spatio_temporal_voxel_layer/src/spatio_temporal_voxel_layer.cpp:995", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "spatio_temporal_voxel_layer",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/SteveMacenski/spatio_temporal_voxel_layer.git",
+ "version": "lyrical",
+ "warn": 2
+}

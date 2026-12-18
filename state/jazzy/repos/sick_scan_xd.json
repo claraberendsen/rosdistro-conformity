@@ -1,0 +1,304 @@
+{
+ "commit": "130e703bd96595b68395f35e8ff5ab3b16d3f09f",
+ "core": false,
+ "deny": 6,
+ "extractor": 3,
+ "findings": {
+  "sick_scan_xd": {
+   "deny": [["undeclared-dependency", "actionlib_msgs", "build", "include", "sick_scan_xd/roswrap/src/rossimu/melodic/include/nav_msgs/GetMapActionFeedback.h:20"], ["undeclared-dependency", "actionlib_msgs", "build", "include", "sick_scan_xd/roswrap/src/rossimu/melodic/include/nav_msgs/GetMapActionGoal.h:20"], ["undeclared-dependency", "actionlib_msgs", "build", "include", "sick_scan_xd/roswrap/src/rossimu/melodic/include/nav_msgs/GetMapActionResult.h:20"], ["undeclared-dependency", "pcl_ros", "build", "include", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:7"], ["undeclared-dependency", "tf2_eigen", "build", "include", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:18"], ["undeclared-dependency", "tf2_geometry_msgs", "build", "include", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2/impl/utils.h:19"]],
+   "fingerprint": "b52a87fff21751b9a35b",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "message_filters", "build", "include", ["sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/message_filter.h:46", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/message_filter.h:47"], ["tf2_ros"]],
+    ["transitive-only", "rcl", "build", "include", ["sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_updater.hpp:52", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_updater.hpp:52", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_updater.hpp:51"], ["diagnostic_updater", "rclcpp", "rclcpp_lifecycle", "tf2_ros"]],
+    ["transitive-only", "tf2_msgs", "build", "include", ["sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer.h:38", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer_client.h:43", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer_server.h:42", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/static_transform_broadcaster.h:41", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/transform_listener.h:37"], ["tf2_ros"]]
+   ]
+  }
+ },
+ "packages": {
+  "sick_scan_xd": {
+   "compiles": true,
+   "include": {
+    "pcl_converter": {
+     "dirs": [],
+     "files": true
+    },
+    "radar_object_marker": {
+     "dirs": [],
+     "files": true
+    },
+    "sick_scan": {
+     "dirs": ["helper", "ldmrs", "tcp"],
+     "files": true
+    },
+    "sick_scan_xd_api": {
+     "dirs": [],
+     "files": true
+    },
+    "sick_scansegment_xd": {
+     "dirs": ["msgpack11"],
+     "files": true
+    },
+    "tinyxml": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["catkin", "$ROS_VERSION == 1", 53], ["ament_cmake", "$ROS_VERSION != 1", 54]],
+    "children": {
+     "author": 8,
+     "build_depend": 19,
+     "buildtool_depend": 16,
+     "depend": 23,
+     "description": 6,
+     "exec_depend": 43,
+     "export": 52,
+     "license": 13,
+     "maintainer": 7,
+     "member_of_group": 57,
+     "name": 4,
+     "test_depend": 48,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      "$ROS_VERSION != 1",
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "message_generation",
+      "$ROS_VERSION == 1",
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      "$ROS_VERSION != 1",
+      {},
+      21
+     ],
+     [
+      "depend",
+      "dynamic_reconfigure",
+      "$ROS_VERSION == 1",
+      {},
+      23
+     ],
+     [
+      "depend",
+      "libsick_ldmrs",
+      "$BUILD_WITH_LDMRS_SUPPORT == True",
+      {},
+      24
+     ],
+     [
+      "depend",
+      "roscpp",
+      "$ROS_VERSION == 1",
+      {},
+      25
+     ],
+     [
+      "depend",
+      "roslib",
+      "$ROS_VERSION == 1",
+      {},
+      26
+     ],
+     [
+      "depend",
+      "tf",
+      "$ROS_VERSION == 1",
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp",
+      "$ROS_VERSION != 1",
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      "$ROS_VERSION != 1",
+      {},
+      30
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      38
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      "$ROS_VERSION != 1",
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "message_runtime",
+      "$ROS_VERSION == 1",
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "rospy",
+      "$ROS_VERSION == 1",
+      {},
+      44
+     ],
+     [
+      "exec_depend",
+      "rviz",
+      "$ROS_VERSION == 1",
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      "$ROS_VERSION == 1",
+      {},
+      46
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      "$ROS_VERSION != 1",
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      "$ROS_VERSION != 1",
+      {},
+      48
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      "$ROS_VERSION != 1",
+      {},
+      49
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      "$ROS_VERSION != 1",
+      {},
+      50
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "sick_scan_xd",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 13]],
+    "line": 3,
+    "maintainer": [["rostest", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", "$ROS_VERSION != 1", 57]],
+    "metapackage": null,
+    "name": [["sick_scan_xd", 4]],
+    "root": "package",
+    "url": [["repository", 14]],
+    "version": [["3.10.0", null, 5]]
+   },
+   "path": "sick_scan_xd",
+   "refs": [["find_package", "jsoncpp", "sick_scan_xd/CMakeLists.txt:237", "build"], ["find_package", "jsoncpp", "sick_scan_xd/CMakeLists.txt:240", "build"], ["find_package", "catkin", "sick_scan_xd/CMakeLists.txt:247", "build"], ["find_package", "PkgConfig", "sick_scan_xd/CMakeLists.txt:262", "build"], ["find_package", "ament_cmake", "sick_scan_xd/CMakeLists.txt:324", "build"], ["find_package", "rclcpp", "sick_scan_xd/CMakeLists.txt:325", "build"], ["find_package", "rclcpp_lifecycle", "sick_scan_xd/CMakeLists.txt:326", "build"], ["find_package", "diagnostic_updater", "sick_scan_xd/CMakeLists.txt:330", "build"], ["find_package", "diagnostic_msgs", "sick_scan_xd/CMakeLists.txt:331", "build"], ["find_package", "geometry_msgs", "sick_scan_xd/CMakeLists.txt:336", "build"], ["find_package", "nav_msgs", "sick_scan_xd/CMakeLists.txt:337", "build"], ["find_package", "rclcpp", "sick_scan_xd/CMakeLists.txt:338", "build"], ["find_package", "rosidl_default_generators", "sick_scan_xd/CMakeLists.txt:339", "build"], ["find_package", "sensor_msgs", "sick_scan_xd/CMakeLists.txt:340", "build"], ["find_package", "std_msgs", "sick_scan_xd/CMakeLists.txt:341", "build"], ["find_package", "tf2", "sick_scan_xd/CMakeLists.txt:342", "build"], ["find_package", "tf2_ros", "sick_scan_xd/CMakeLists.txt:343", "build"], ["find_package", "visualization_msgs", "sick_scan_xd/CMakeLists.txt:344", "build"], ["find_package", "diagnostic_updater", "sick_scan_xd/CMakeLists.txt:348", "build"], ["find_package", "diagnostic_msgs", "sick_scan_xd/CMakeLists.txt:349", "build"], ["find_package", "SickLDMRS", "sick_scan_xd/CMakeLists.txt:457", "build"], ["find_package", "ament_cmake_gtest", "sick_scan_xd/CMakeLists.txt:1035", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:42", "build"], ["include", "sick_ldmrs/datatypes/EvalCaseResults.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:50", "build"], ["include", "sick_ldmrs/datatypes/EvalCases.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:51", "build"], ["include", "sick_ldmrs/datatypes/Fields.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:52", "build"], ["include", "sick_ldmrs/datatypes/Measurement.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:53", "build"], ["include", "sick_ldmrs/datatypes/Msg.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:54", "build"], ["include", "sick_ldmrs/datatypes/Scan.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:55", "build"], ["include", "sick_ldmrs/devices/LD_MRS.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:56", "build"], ["include", "sick_ldmrs/tools/errorhandler.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:57", "build"], ["include", "sick_ldmrs/tools/toolbox.hpp", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:58", "build"], ["include", "sick_scan/pointcloud_utils.h", "sick_scan_xd/driver/src/ldmrs/sick_ldmrs_driver.cpp:60", "build"], ["include", "sick_scan/pointcloud_utils.h", "sick_scan_xd/driver/src/sick_scan_common.cpp:113", "build"], ["include", "sick_scan/pointcloud_utils.h", "sick_scan_xd/driver/src/sick_scan_marker.cpp:66", "build"], ["include", "sick_scan/pointcloud_utils.h", "sick_scan_xd/driver/src/sick_scansegment_xd/ros_msgpack_publisher.cpp:33", "build"], ["include", "sys/socket.h", "sick_scan_xd/driver/src/tcp/tcp.cpp:16", "build"], ["include", "arpa/inet.h", "sick_scan_xd/driver/src/tcp/tcp.cpp:17", "build"], ["include", "sys/poll.h", "sick_scan_xd/driver/src/tcp/tcp.cpp:23", "build"], ["include", "sys/socket.h", "sick_scan_xd/driver/src/tcp/toolbox.cpp:9", "build"], ["include", "arpa/inet.h", "sick_scan_xd/driver/src/tcp/toolbox.cpp:10", "build"], ["include", "sick_ldmrs/manager.hpp", "sick_scan_xd/include/sick_scan/ldmrs/sick_ldmrs_driver.hpp:58", "build"], ["include", "sick_ldmrs/application/BasicApplication.hpp", "sick_scan_xd/include/sick_scan/ldmrs/sick_ldmrs_driver.hpp:59", "build"], ["include", "sick_ldmrs/datatypes/Object.hpp", "sick_scan_xd/include/sick_scan/ldmrs/sick_ldmrs_driver.hpp:60", "build"], ["include", "sick_scan_xd/msg/sick_ldmrs_object_array.hpp", "sick_scan_xd/include/sick_scan/ldmrs/sick_ldmrs_driver.hpp:63", "build"], ["include", "sick_ldmrs/devices/LD_MRS.hpp", "sick_scan_xd/include/sick_scan/ldmrs/sick_ldmrs_node.h:13", "build"], ["include", "sick_scan_xd/msg/sick_ldmrs_object_array.hpp", "sick_scan_xd/include/sick_scan/sick_generic_callback.h:69", "build"], ["include", "sick_scan/rosconsole_simu.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:130", "build"], ["include", "sick_scan_xd/RadarScan.h", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:220", "build"], ["include", "sick_scan_xd/FieldSetReadSrv.h", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:241", "build"], ["include", "sick_scan_xd/FieldSetWriteSrv.h", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:242", "build"], ["include", "rclcpp/clock.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:262", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:263", "build"], ["include", "rclcpp/time_source.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:264", "build"], ["include", "geometry_msgs/msg/point.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:265", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:266", "build"], ["include", "nav_msgs/msg/odometry.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:267", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:268", "build"], ["include", "sensor_msgs/msg/point_cloud.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:269", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:270", "build"], ["include", "sensor_msgs/msg/imu.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:271", "build"], ["include", "std_msgs/msg/string.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:272", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:273", "build"], ["include", "visualization_msgs/msg/marker.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:274", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:275", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:277", "build"], ["include", "sick_scan_xd/msg/radar_scan.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:438", "build"], ["include", "sick_scan_xd/msg/encoder.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:439", "build"], ["include", "sick_scan_xd/msg/li_dinputstate_msg.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:440", "build"], ["include", "sick_scan_xd/msg/li_doutputstate_msg.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:441", "build"], ["include", "sick_scan_xd/msg/lf_erec_msg.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:442", "build"], ["include", "sick_scan_xd/msg/nav_pose_data.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:443", "build"], ["include", "sick_scan_xd/msg/nav_landmark_data.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:444", "build"], ["include", "sick_scan_xd/msg/nav_odom_velocity.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:445", "build"], ["include", "sick_scan_xd/srv/cola_msg_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:448", "build"], ["include", "sick_scan_xd/srv/ecr_change_arr_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:449", "build"], ["include", "sick_scan_xd/srv/li_doutputstate_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:450", "build"], ["include", "sick_scan_xd/srv/s_cdevicestate_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:451", "build"], ["include", "sick_scan_xd/srv/s_creboot_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:452", "build"], ["include", "sick_scan_xd/srv/s_csoftreset_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:453", "build"], ["include", "sick_scan_xd/srv/sick_scan_exit_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:454", "build"], ["include", "sick_scan_xd/srv/get_contamination_data_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:455", "build"], ["include", "sick_scan_xd/srv/get_contamination_result_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:456", "build"], ["include", "sick_scan_xd/srv/field_set_read_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:458", "build"], ["include", "sick_scan_xd/srv/field_set_write_srv.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:459", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:487", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:490", "build"], ["include", "sick_scan_xd/SickLDMRSDriverConfig.h", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:530", "build"], ["include", "sick_scan_xd/SickScanConfig.h", "sick_scan_xd/include/sick_scan/sick_ros_wrapper.h:534", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/include/sick_scan/sick_scan_lifecycle_node.h:28", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "sick_scan_xd/include/sick_scan/sick_scan_lifecycle_node.h:29", "build"], ["include", "sick_scan/tcp/interfaces/tcp.hpp", "sick_scan_xd/include/sick_scan/tcp/SopasBase.hpp:14", "build"], ["include", "sick_scan/tcp/tools/Mutex.hpp", "sick_scan_xd/include/sick_scan/tcp/SopasBase.hpp:19", "build"], ["include", "sys/timeb.h", "sick_scan_xd/include/sick_scan/tcp/Time.hpp:15", "build"], ["include", "sys/time.h", "sick_scan_xd/include/sick_scan/tcp/Time.hpp:18", "build"], ["include", "sys/socket.h", "sick_scan_xd/include/sick_scan/tcp/tcp.hpp:25", "build"], ["include", "arpa/inet.h", "sick_scan_xd/include/sick_scan/tcp/tcp.hpp:26", "build"], ["include", "sys/socket.h", "sick_scan_xd/include/sick_scan/tcp/toolbox.hpp:13", "build"], ["include", "arpa/inet.h", "sick_scan_xd/include/sick_scan/tcp/toolbox.hpp:14", "build"], ["include", "sick_scan_xd/RadarScan.h", "sick_scan_xd/include/sick_scan_xd_api/sick_scan_api_converter.h:67", "build"], ["include", "sys/stat.h", "sick_scan_xd/include/sick_scansegment_xd/common.h:51", "build"], ["include", "sys/types.h", "sick_scan_xd/include/sick_scansegment_xd/common.h:52", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/include/sick_scansegment_xd/common.h:65", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "sick_scan_xd/include/sick_scansegment_xd/common.h:66", "build"], ["include", "arpa/inet.h", "sick_scan_xd/include/sick_scansegment_xd/udp_sockets.h:44", "build"], ["include", "netinet/ip.h", "sick_scan_xd/include/sick_scansegment_xd/udp_sockets.h:45", "build"], ["include", "netinet/udp.h", "sick_scan_xd/include/sick_scansegment_xd/udp_sockets.h:46", "build"], ["include", "sys/types.h", "sick_scan_xd/include/sick_scansegment_xd/udp_sockets.h:47", "build"], ["include", "sys/socket.h", "sick_scan_xd/include/sick_scansegment_xd/udp_sockets.h:48", "build"], ["include", "mach/clock.h", "sick_scan_xd/roswrap/src/cfgsimu/sick_scan/time_modi.cpp:52", "build"], ["include", "mach/mach.h", "sick_scan_xd/roswrap/src/cfgsimu/sick_scan/time_modi.cpp:53", "build"], ["include", "sick_scan_xd/RadarPreHeaderDeviceBlock.h", "sick_scan_xd/roswrap/src/msg_header/sick_scan_xd/RadarPreHeader.h:19", "build"], ["include", "sick_scan_xd/RadarPreHeaderStatusBlock.h", "sick_scan_xd/roswrap/src/msg_header/sick_scan_xd/RadarPreHeader.h:20", "build"], ["include", "sick_scan_xd/RadarPreHeaderMeasurementParam1Block.h", "sick_scan_xd/roswrap/src/msg_header/sick_scan_xd/RadarPreHeader.h:21", "build"], ["include", "sick_scan_xd/RadarPreHeaderEncoderBlock.h", "sick_scan_xd/roswrap/src/msg_header/sick_scan_xd/RadarPreHeader.h:22", "build"], ["include", "sick_scan_xd/RadarPreHeader.h", "sick_scan_xd/roswrap/src/msg_header/sick_scan_xd/RadarScan.h:20", "build"], ["include", "sick_scan_xd/RadarObject.h", "sick_scan_xd/roswrap/src/msg_header/sick_scan_xd/RadarScan.h:22", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_status_wrapper.hpp:49", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_status_wrapper.hpp:51", "build"], ["include", "builtin_interfaces/msg/time.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_updater.hpp:45", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_updater.hpp:47", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_updater.hpp:48", "build"], ["include", "rcl/time.h", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_updater.hpp:52", "build"], ["include", "rclcpp/create_timer.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_updater.hpp:54", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/diagnostic_updater.hpp:55", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/publisher.hpp:43", "build"], ["include", "rclcpp/publisher.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/publisher.hpp:46", "build"], ["include", "rclcpp/subscription.hpp", "sick_scan_xd/roswrap/src/rossimu/eloquent/include/diagnostic_updater/publisher.hpp:47", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_status_wrapper.hpp:49", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_status_wrapper.hpp:51", "build"], ["include", "builtin_interfaces/msg/time.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_updater.hpp:45", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_updater.hpp:47", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_updater.hpp:48", "build"], ["include", "rcl/time.h", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_updater.hpp:52", "build"], ["include", "rclcpp/create_timer.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_updater.hpp:54", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/diagnostic_updater.hpp:55", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/publisher.hpp:44", "build"], ["include", "rclcpp/clock.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/publisher.hpp:47", "build"], ["include", "rclcpp/publisher.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/publisher.hpp:48", "build"], ["include", "rclcpp/subscription.hpp", "sick_scan_xd/roswrap/src/rossimu/foxy/include/diagnostic_updater/publisher.hpp:49", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_status_wrapper.hpp:48", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_status_wrapper.hpp:50", "build"], ["include", "builtin_interfaces/msg/time.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_updater.hpp:44", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_updater.hpp:46", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_updater.hpp:47", "build"], ["include", "rcl/time.h", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_updater.hpp:51", "build"], ["include", "rclcpp/create_timer.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_updater.hpp:53", "build"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/diagnostic_updater.hpp:54", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/publisher.hpp:43", "build"], ["include", "rclcpp/clock.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/publisher.hpp:46", "build"], ["include", "rclcpp/publisher.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/publisher.hpp:47", "build"], ["include", "rclcpp/subscription.hpp", "sick_scan_xd/roswrap/src/rossimu/galactic/include/diagnostic_updater/publisher.hpp:48", "build"], ["include", "log4cxx/level.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/console.h:47", "build"], ["include", "sys/timeb.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/impl/time.h:54", "build"], ["include", "sys/time.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/impl/time.h:56", "build"], ["include", "sys/types.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/io.h:51", "build"], ["include", "sys/poll.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/io.h:57", "build"], ["include", "arpa/inet.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/io.h:58", "build"], ["include", "netinet/in.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/io.h:62", "build"], ["include", "netinet/tcp.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/io.h:63", "build"], ["include", "sys/timeb.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/time.h:67", "build"], ["include", "sys/time.h", "sick_scan_xd/roswrap/src/rossimu/kinetic/include/ros/time.h:69", "build"], ["include", "actionlib_msgs/GoalStatus.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/nav_msgs/GetMapActionFeedback.h:20", "build"], ["include", "actionlib_msgs/GoalID.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/nav_msgs/GetMapActionGoal.h:20", "build"], ["include", "actionlib_msgs/GoalStatus.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/nav_msgs/GetMapActionResult.h:20", "build"], ["include", "pcl/conversions.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:45", "build"], ["include", "pcl/PCLHeader.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:47", "build"], ["include", "pcl/PCLImage.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:50", "build"], ["include", "pcl/PCLPointField.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:53", "build"], ["include", "pcl/PCLPointCloud2.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:56", "build"], ["include", "pcl/PointIndices.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:59", "build"], ["include", "pcl/ModelCoefficients.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:62", "build"], ["include", "pcl/Vertices.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:65", "build"], ["include", "pcl/PolygonMesh.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:68", "build"], ["include", "pcl/io/pcd_io.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:71", "build"], ["include", "Eigen/StdVector", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:73", "build"], ["include", "Eigen/Geometry", "sick_scan_xd/roswrap/src/rossimu/melodic/include/pcl_conversions/pcl_conversions.h:74", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2/impl/utils.h:19", "build"], ["include", "tf2_msgs/FrameGraph.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer.h:38", "build"], ["include", "actionlib/client/simple_action_client.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer_client.h:42", "build"], ["include", "tf2_msgs/LookupTransformAction.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer_client.h:43", "build"], ["include", "actionlib/server/action_server.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer_server.h:41", "build"], ["include", "tf2_msgs/LookupTransformAction.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/buffer_server.h:42", "build"], ["include", "message_filters/connection.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/message_filter.h:46", "build"], ["include", "message_filters/simple_filter.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/message_filter.h:47", "build"], ["include", "tf2_msgs/TFMessage.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/static_transform_broadcaster.h:41", "build"], ["include", "tf2_msgs/TFMessage.h", "sick_scan_xd/roswrap/src/rossimu/melodic/include/tf2_ros/transform_listener.h:37", "build"], ["include", "sick_scan/pointcloud_utils.h", "sick_scan_xd/roswrap/src/tools/sick_scan/pointcloud_utils.cpp:60", "build"], ["include", "sick_scan/rosconsole_simu.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:66", "test"], ["include", "rclcpp/rclcpp.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:307", "test"], ["include", "rclcpp/executor.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:308", "test"], ["include", "std_msgs/msg/header.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:309", "test"], ["include", "geometry_msgs/msg/point.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:310", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:311", "test"], ["include", "nav_msgs/msg/odometry.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:312", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:313", "test"], ["include", "sensor_msgs/msg/laser_scan.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:314", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:316", "test"], ["include", "sick_scan_xd/msg/sick_loc_cola_telegram_msg.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:328", "test"], ["include", "sick_scan_xd/msg/sick_loc_diagnostic_msg.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:329", "test"], ["include", "sick_scan_xd/msg/sick_loc_result_port_crc_msg.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:330", "test"], ["include", "sick_scan_xd/msg/sick_loc_result_port_header_msg.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:331", "test"], ["include", "sick_scan_xd/msg/sick_loc_result_port_payload_msg.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:332", "test"], ["include", "sick_scan_xd/msg/sick_loc_result_port_telegram_msg.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:333", "test"], ["include", "sick_scan_xd/msg/sick_loc_result_port_testcase_msg.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:334", "test"], ["include", "sick_scan_xd/srv/sick_loc_cola_telegram_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:336", "test"], ["include", "sick_scan_xd/srv/sick_loc_is_system_ready_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:337", "test"], ["include", "sick_scan_xd/srv/sick_loc_request_result_data_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:338", "test"], ["include", "sick_scan_xd/srv/sick_loc_request_timestamp_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:339", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_pose_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:340", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_result_endianness_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:341", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_result_mode_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:342", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_result_port_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:343", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_result_pose_enabled_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:344", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_result_pose_interval_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:345", "test"], ["include", "sick_scan_xd/srv/sick_loc_start_localizing_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:346", "test"], ["include", "sick_scan_xd/srv/sick_loc_state_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:347", "test"], ["include", "sick_scan_xd/srv/sick_loc_stop_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:348", "test"], ["include", "sick_scan_xd/srv/sick_loc_time_sync_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:349", "test"], ["include", "sick_scan_xd/srv/sick_dev_get_lidar_config_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:351", "test"], ["include", "sick_scan_xd/srv/sick_dev_get_lidar_ident_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:352", "test"], ["include", "sick_scan_xd/srv/sick_dev_get_lidar_state_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:353", "test"], ["include", "sick_scan_xd/srv/sick_dev_set_lidar_config_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:354", "test"], ["include", "sick_scan_xd/srv/sick_get_software_version_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:355", "test"], ["include", "sick_scan_xd/srv/sick_loc_auto_start_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:356", "test"], ["include", "sick_scan_xd/srv/sick_loc_auto_start_save_pose_interval_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:357", "test"], ["include", "sick_scan_xd/srv/sick_loc_auto_start_save_pose_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:358", "test"], ["include", "sick_scan_xd/srv/sick_loc_force_update_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:359", "test"], ["include", "sick_scan_xd/srv/sick_loc_initialize_pose_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:360", "test"], ["include", "sick_scan_xd/srv/sick_loc_initial_pose_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:361", "test"], ["include", "sick_scan_xd/srv/sick_loc_map_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:362", "test"], ["include", "sick_scan_xd/srv/sick_loc_map_state_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:363", "test"], ["include", "sick_scan_xd/srv/sick_loc_odometry_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:364", "test"], ["include", "sick_scan_xd/srv/sick_loc_odometry_port_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:365", "test"], ["include", "sick_scan_xd/srv/sick_loc_odometry_restrict_y_motion_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:366", "test"], ["include", "sick_scan_xd/srv/sick_loc_reflectors_for_support_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:367", "test"], ["include", "sick_scan_xd/srv/sick_loc_result_endianness_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:368", "test"], ["include", "sick_scan_xd/srv/sick_loc_result_mode_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:369", "test"], ["include", "sick_scan_xd/srv/sick_loc_result_port_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:370", "test"], ["include", "sick_scan_xd/srv/sick_loc_result_pose_interval_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:371", "test"], ["include", "sick_scan_xd/srv/sick_loc_result_state_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:372", "test"], ["include", "sick_scan_xd/srv/sick_loc_ring_buffer_recording_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:373", "test"], ["include", "sick_scan_xd/srv/sick_loc_save_ring_buffer_recording_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:374", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_auto_start_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:375", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_auto_start_save_pose_interval_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:376", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_map_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:377", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_odometry_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:378", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_odometry_port_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:379", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_odometry_restrict_y_motion_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:380", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_reflectors_for_support_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:381", "test"], ["include", "sick_scan_xd/srv/sick_loc_set_ring_buffer_recording_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:382", "test"], ["include", "sick_scan_xd/srv/sick_loc_start_demo_mapping_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:383", "test"], ["include", "sick_scan_xd/srv/sick_report_user_message_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:384", "test"], ["include", "sick_scan_xd/srv/sick_save_permanent_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:385", "test"], ["include", "sick_scan_xd/srv/sick_dev_set_imu_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:386", "test"], ["include", "sick_scan_xd/srv/sick_dev_imu_active_srv.hpp", "sick_scan_xd/test/emulator/include/sick_scan/ros_wrapper.h:387", "test"], ["include", "sys/types.h", "sick_scan_xd/test/emulator/include/sick_scan/server_socket.h:64", "test"], ["include", "sys/stat.h", "sick_scan_xd/test/emulator/include/sick_scan/server_socket.h:65", "test"], ["include", "sys/socket.h", "sick_scan_xd/test/emulator/include/sick_scan/server_socket.h:66", "test"], ["include", "netinet/in.h", "sick_scan_xd/test/emulator/include/sick_scan/server_socket.h:67", "test"], ["include", "sys/mman.h", "sick_scan_xd/test/emulator/include/sick_scan/server_socket.h:68", "test"], ["include", "arpa/inet.h", "sick_scan_xd/test/emulator/include/sick_scan/server_socket.h:69", "test"], ["include", "emulator/include/sick_scan/SoftwarePLL.h", "sick_scan_xd/test/emulator/src/SoftwarePLL.cpp:9", "test"], ["include", "jsoncpp/json/json.h", "sick_scan_xd/test/emulator/src/pcapng_json_parser.cpp:63", "test"], ["include", "gtest/gtest.h", "sick_scan_xd/test/src/sick_scan_minimal_gtest.cpp:1", "test"], ["include", "gtest/gtest.h", "sick_scan_xd/test/src/sick_scan_start_test.cpp:1", "test"], ["include", "sys/types.h", "sick_scan_xd/test/src/sick_scan_start_test.cpp:8", "test"], ["include", "sys/wait.h", "sick_scan_xd/test/src/sick_scan_start_test.cpp:9", "test"], ["include", "sys/wait.h", "sick_scan_xd/test/src/sick_scan_test.cpp:71", "test"], ["include", "sick_scan/rosconsole_simu.hpp", "sick_scan_xd/test/src/sick_scan_test.cpp:83", "test"], ["include", "jsoncpp/json/json.h", "sick_scan_xd/test/src/sick_scan_xd_api/sick_scan_xd_api_dockertest.cpp:14", "test"], ["include", "sick_scansegment_xd/scansegement_threads.h", "sick_scan_xd/test/src/sick_scansegment_xd/lidar3d_multiscan_recv.cpp:56", "test"], ["include", "pcl/point_cloud.h", "sick_scan_xd/tools/pcl_converter/src/pcl_converter.cpp:65", "build"], ["include", "pcl/point_types.h", "sick_scan_xd/tools/pcl_converter/src/pcl_converter.cpp:66", "build"], ["include", "pcl/ModelCoefficients.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:9", "build"], ["include", "pcl/io/pcd_io.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:10", "build"], ["include", "pcl/point_types.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:11", "build"], ["include", "pcl/sample_consensus/method_types.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:12", "build"], ["include", "pcl/sample_consensus/model_types.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:13", "build"], ["include", "pcl/segmentation/sac_segmentation.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:14", "build"], ["include", "pcl/filters/voxel_grid.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:15", "build"], ["include", "pcl/filters/extract_indices.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:16", "build"], ["include", "pcl/visualization/cloud_viewer.h", "sick_scan_xd/tools/pcl_converter/src/pcl_find_plane.cpp:17", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "sick_scan_xd/tools/quat_test/quat_test.cpp:7", "build"], ["include", "sick_scan/RadarScan.h", "sick_scan_xd/tools/radar_object_marker/src/radar_object_marker.cpp:57", "build"], ["include", "sick_scan/RadarScan.h", "sick_scan_xd/tools/radar_object_marker/src/radar_object_marker.cpp:63", "build"], ["include", "pcl/point_cloud.h", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:5", "build"], ["include", "pcl/point_types.h", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:6", "build"], ["include", "pcl_ros/transforms.h", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:7", "build"], ["include", "sick_scan/tf_dynConfig.h", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:10", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:13", "build"], ["include", "tf2_eigen/tf2_eigen.h", "sick_scan_xd/tools/sensor_alignment/sensor_alignment_tf_dyn.cpp:18", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "sick_scan_xd",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/SICKAG/sick_scan_xd.git",
+ "version": "develop",
+ "warn": 3
+}

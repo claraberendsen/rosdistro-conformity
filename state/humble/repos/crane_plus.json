@@ -1,0 +1,733 @@
+{
+ "commit": "87486bb21abbdcba05aba4e06e377dae95d4b5ff",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "crane_plus": {
+   "deny": [],
+   "fingerprint": "ac2775bb333558628f65",
+   "unresolved": false,
+   "warn": []
+  },
+  "crane_plus_control": {
+   "deny": [],
+   "fingerprint": "e8755fae1c39dbbf17b5",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp_lifecycle", "build", "include", ["crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:32"], ["controller_manager", "crane_plus_description", "hardware_interface", "ros2_controllers", "ros2controlcli"]]
+   ]
+  },
+  "crane_plus_description": {
+   "deny": [],
+   "fingerprint": "b9c2e70d1ffa94540fe6",
+   "unresolved": false,
+   "warn": []
+  },
+  "crane_plus_examples": {
+   "deny": [],
+   "fingerprint": "038db1d7811dbdebc41f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "angles", "build", "include", ["crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:25"], ["crane_plus_control", "crane_plus_description", "crane_plus_moveit_config", "moveit_ros_planning_interface"]],
+    ["transitive-only", "sensor_msgs", "build", "include", ["crane_plus/crane_plus_examples/src/aruco_detection.cpp:26", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:27", "crane_plus/crane_plus_examples/src/color_detection.cpp:25", "crane_plus/crane_plus_examples/src/color_detection.cpp:26"], ["crane_plus_control", "crane_plus_description", "crane_plus_moveit_config", "cv_bridge", "image_geometry", "moveit_ros_planning_interface", "tf2_geometry_msgs", "usb_cam"]],
+    ["transitive-only", "std_msgs", "build", "include", ["crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:37"], ["crane_plus_control", "crane_plus_description", "crane_plus_moveit_config", "cv_bridge", "geometry_msgs", "image_geometry", "moveit_ros_planning_interface", "rclcpp", "tf2_geometry_msgs", "usb_cam"]],
+    ["transitive-only", "tf2", "build", "include", ["crane_plus/crane_plus_examples/src/aruco_detection.cpp:31", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:32", "crane_plus/crane_plus_examples/src/color_detection.cpp:27", "crane_plus/crane_plus_examples/src/color_detection.cpp:28", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:33", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:34"], ["crane_plus_control", "crane_plus_description", "crane_plus_moveit_config", "moveit_ros_planning_interface", "tf2_geometry_msgs"]],
+    ["transitive-only", "tf2_ros", "build", "include", ["crane_plus/crane_plus_examples/src/aruco_detection.cpp:33", "crane_plus/crane_plus_examples/src/color_detection.cpp:29", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:35", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:36"], ["crane_plus_control", "crane_plus_description", "crane_plus_moveit_config", "moveit_ros_planning_interface", "tf2_geometry_msgs"]]
+   ]
+  },
+  "crane_plus_gazebo": {
+   "deny": [],
+   "fingerprint": "c633d434911ca5c77605",
+   "unresolved": false,
+   "warn": []
+  },
+  "crane_plus_moveit_config": {
+   "deny": [],
+   "fingerprint": "03dff6c8bcef59faaf80",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "crane_plus": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 18,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 26,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "crane_plus_control",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "crane_plus_description",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "crane_plus_examples",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "crane_plus_gazebo",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "crane_plus_moveit_config",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "crane_plus",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["RT Corporation", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["crane_plus", 4]],
+    "root": "package",
+    "url": [["website", 14], ["bugtracker", 15], ["repository", 16]],
+    "version": [["2.0.1", null, 5]]
+   },
+   "path": "crane_plus/crane_plus",
+   "refs": [["find_package", "ament_cmake", "crane_plus/crane_plus/CMakeLists.txt:18", "build"]]
+  },
+  "crane_plus_control": {
+   "compiles": true,
+   "include": {
+    "crane_plus_control": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 29,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 26,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "controller_manager",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "crane_plus_description",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "dynamixel_sdk",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "ros2_controllers",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "ros2controlcli",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "xacro",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "crane_plus_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["RT Corporation", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["crane_plus_control", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.1", null, 5]]
+   },
+   "path": "crane_plus/crane_plus_control",
+   "refs": [["find_package", "ament_cmake", "crane_plus/crane_plus_control/CMakeLists.txt:19", "build"], ["find_package", "dynamixel_sdk", "crane_plus/crane_plus_control/CMakeLists.txt:20", "build"], ["find_package", "hardware_interface", "crane_plus/crane_plus_control/CMakeLists.txt:21", "build"], ["find_package", "pluginlib", "crane_plus/crane_plus_control/CMakeLists.txt:22", "build"], ["find_package", "rclcpp", "crane_plus/crane_plus_control/CMakeLists.txt:23", "build"], ["find_package", "ament_lint_auto", "crane_plus/crane_plus_control/CMakeLists.txt:64", "test"], ["include", "dynamixel_sdk/dynamixel_sdk.h", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_driver.hpp:18", "build"], ["include", "hardware_interface/handle.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:25", "build"], ["include", "hardware_interface/hardware_info.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:26", "build"], ["include", "hardware_interface/system_interface.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:27", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:28", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:29", "build"], ["include", "rclcpp/macros.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:31", "build"], ["include", "rclcpp_lifecycle/state.hpp", "crane_plus/crane_plus_control/include/crane_plus_control/crane_plus_hardware.hpp:32", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "crane_plus/crane_plus_control/src/crane_plus_hardware.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "crane_plus/crane_plus_control/src/crane_plus_hardware.cpp:292", "build"]]
+  },
+  "crane_plus_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 13,
+     "depend": 16,
+     "description": 6,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "gazebo_ros2_control",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "ign_ros2_control",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "launch",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "robot_state_publisher",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rviz2",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "xacro",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "crane_plus_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["RT Corporation", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["crane_plus_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.1", null, 5]]
+   },
+   "path": "crane_plus/crane_plus_description",
+   "refs": [["find_package", "ament_cmake", "crane_plus/crane_plus_description/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "crane_plus/crane_plus_description/CMakeLists.txt:5", "build"], ["find_package", "ament_lint_auto", "crane_plus/crane_plus_description/CMakeLists.txt:20", "test"], ["find_package", "ament_cmake_pytest", "crane_plus/crane_plus_description/CMakeLists.txt:23", "test"]]
+  },
+  "crane_plus_examples": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 31,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 28,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "crane_plus_control",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "crane_plus_description",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "crane_plus_moveit_config",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "moveit_ros_planning_interface",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "usb_cam",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "crane_plus_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["RT Corporation", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["crane_plus_examples", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.1", null, 5]]
+   },
+   "path": "crane_plus/crane_plus_examples",
+   "refs": [["find_package", "ament_cmake", "crane_plus/crane_plus_examples/CMakeLists.txt:19", "build"], ["find_package", "cv_bridge", "crane_plus/crane_plus_examples/CMakeLists.txt:20", "build"], ["find_package", "geometry_msgs", "crane_plus/crane_plus_examples/CMakeLists.txt:21", "build"], ["find_package", "moveit_ros_planning_interface", "crane_plus/crane_plus_examples/CMakeLists.txt:22", "build"], ["find_package", "rclcpp", "crane_plus/crane_plus_examples/CMakeLists.txt:23", "build"], ["find_package", "tf2_geometry_msgs", "crane_plus/crane_plus_examples/CMakeLists.txt:24", "build"], ["find_package", "image_geometry", "crane_plus/crane_plus_examples/CMakeLists.txt:25", "build"], ["find_package", "ament_lint_auto", "crane_plus/crane_plus_examples/CMakeLists.txt:63", "test"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:24", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:25", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:26", "build"], ["include", "sensor_msgs/msg/image.hpp", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:27", "build"], ["include", "opencv2/opencv.hpp", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:28", "build"], ["include", "opencv2/aruco.hpp", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:29", "build"], ["include", "cv_bridge/cv_bridge.h", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:30", "build"], ["include", "tf2/LinearMath/Quaternion.h", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:31", "build"], ["include", "tf2/LinearMath/Matrix3x3.h", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:32", "build"], ["include", "tf2_ros/transform_broadcaster.h", "crane_plus/crane_plus_examples/src/aruco_detection.cpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_examples/src/color_detection.cpp:23", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "crane_plus/crane_plus_examples/src/color_detection.cpp:24", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "crane_plus/crane_plus_examples/src/color_detection.cpp:25", "build"], ["include", "sensor_msgs/msg/image.hpp", "crane_plus/crane_plus_examples/src/color_detection.cpp:26", "build"], ["include", "tf2/LinearMath/Quaternion.h", "crane_plus/crane_plus_examples/src/color_detection.cpp:27", "build"], ["include", "tf2/LinearMath/Matrix3x3.h", "crane_plus/crane_plus_examples/src/color_detection.cpp:28", "build"], ["include", "tf2_ros/transform_broadcaster.h", "crane_plus/crane_plus_examples/src/color_detection.cpp:29", "build"], ["include", "opencv2/opencv.hpp", "crane_plus/crane_plus_examples/src/color_detection.cpp:30", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "crane_plus/crane_plus_examples/src/color_detection.cpp:31", "build"], ["include", "cv_bridge/cv_bridge.h", "crane_plus/crane_plus_examples/src/color_detection.cpp:32", "build"], ["include", "image_geometry/pinhole_camera_model.h", "crane_plus/crane_plus_examples/src/color_detection.cpp:33", "build"], ["include", "moveit/move_group_interface/move_group_interface.h", "crane_plus/crane_plus_examples/src/gripper_control.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_examples/src/gripper_control.cpp:22", "build"], ["include", "moveit/move_group_interface/move_group_interface.h", "crane_plus/crane_plus_examples/src/joint_values.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_examples/src/joint_values.cpp:22", "build"], ["include", "geometry_msgs/msg/pose.hpp", "crane_plus/crane_plus_examples/src/pick_and_place.cpp:21", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "crane_plus/crane_plus_examples/src/pick_and_place.cpp:22", "build"], ["include", "moveit/move_group_interface/move_group_interface.h", "crane_plus/crane_plus_examples/src/pick_and_place.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_examples/src/pick_and_place.cpp:24", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "crane_plus/crane_plus_examples/src/pick_and_place.cpp:25", "build"], ["include", "angles/angles.h", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:25", "build"], ["include", "geometry_msgs/msg/pose.hpp", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:26", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:27", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:28", "build"], ["include", "geometry_msgs/msg/twist.hpp", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:29", "build"], ["include", "moveit/move_group_interface/move_group_interface.h", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:31", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:32", "build"], ["include", "tf2/convert.h", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:33", "build"], ["include", "tf2/exceptions.h", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:34", "build"], ["include", "tf2_ros/transform_listener.h", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:35", "build"], ["include", "tf2_ros/buffer.h", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:36", "build"], ["include", "std_msgs/msg/string.hpp", "crane_plus/crane_plus_examples/src/pick_and_place_tf.cpp:37", "build"], ["include", "moveit/move_group_interface/move_group_interface.h", "crane_plus/crane_plus_examples/src/pose_groupstate.cpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "crane_plus/crane_plus_examples/src/pose_groupstate.cpp:20", "build"]]
+  },
+  "crane_plus_gazebo": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 14,
+     "depend": 19,
+     "description": 6,
+     "export": 27,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "controller_manager",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "gripper_controllers",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "ros2_controllers",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "ros_gz",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "robot_state_publisher",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "crane_plus_description",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "crane_plus_moveit_config",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "crane_plus_gazebo",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["RT Corporation", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["crane_plus_gazebo", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.1", null, 5]]
+   },
+   "path": "crane_plus/crane_plus_gazebo",
+   "refs": [["find_package", "ament_cmake", "crane_plus/crane_plus_gazebo/CMakeLists.txt:4", "build"], ["find_package", "ament_lint_auto", "crane_plus/crane_plus_gazebo/CMakeLists.txt:15", "test"]]
+  },
+  "crane_plus_moveit_config": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 24,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "moveit",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "robot_state_publisher",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rviz2",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "xacro",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "crane_plus_moveit_config",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["RT Corporation", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["crane_plus_moveit_config", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.1", null, 5]]
+   },
+   "path": "crane_plus/crane_plus_moveit_config",
+   "refs": [["find_package", "ament_cmake", "crane_plus/crane_plus_moveit_config/CMakeLists.txt:4", "build"], ["find_package", "ament_lint_auto", "crane_plus/crane_plus_moveit_config/CMakeLists.txt:13", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "crane_plus",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/rt-net/crane_plus.git",
+ "version": "humble-devel",
+ "warn": 6
+}

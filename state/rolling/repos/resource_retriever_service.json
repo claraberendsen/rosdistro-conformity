@@ -1,0 +1,293 @@
+{
+ "commit": "630d3d1e184b4805c50290794fa1c2d8f26203ca",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "resource_retriever_interfaces": {
+   "deny": [],
+   "fingerprint": "9d8a32f46a2ebee1b696",
+   "unresolved": false,
+   "warn": []
+  },
+  "resource_retriever_service": {
+   "deny": [],
+   "fingerprint": "a98d3cf3b1a68b0ae8c8",
+   "unresolved": false,
+   "warn": []
+  },
+  "resource_retriever_service_plugin": {
+   "deny": [],
+   "fingerprint": "f171532cfd442e6abf4c",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "resource_retriever_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 18,
+     "description": 8,
+     "exec_depend": 22,
+     "export": 26,
+     "license": 12,
+     "maintainer": 10,
+     "member_of_group": 24,
+     "name": 6,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "resource_retriever_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 12]],
+    "line": 5,
+    "maintainer": [["Alejandro Hernandez Cordero", true, 10]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["resource_retriever_interfaces", 6]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.3", null, 7]]
+   },
+   "path": "resource_retriever_service/resource_retriever_interfaces",
+   "refs": [["find_package", "ament_cmake", "resource_retriever_service/resource_retriever_interfaces/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "resource_retriever_service/resource_retriever_interfaces/CMakeLists.txt:10", "build"]]
+  },
+  "resource_retriever_service": {
+   "compiles": true,
+   "include": {
+    "resource_retriever_service": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 8,
+     "export": 24,
+     "license": 12,
+     "maintainer": 10,
+     "name": 6,
+     "test_depend": 19,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "resource_retriever_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "resource_retriever_service",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 12]],
+    "line": 5,
+    "maintainer": [["Stoyan Gaydarov", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["resource_retriever_service", 6]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.3", null, 7]]
+   },
+   "path": "resource_retriever_service/resource_retriever_service",
+   "refs": [["find_package", "ament_cmake_ros", "resource_retriever_service/resource_retriever_service/CMakeLists.txt:9", "build"], ["find_package", "resource_retriever_interfaces", "resource_retriever_service/resource_retriever_service/CMakeLists.txt:10", "build"], ["find_package", "rclcpp", "resource_retriever_service/resource_retriever_service/CMakeLists.txt:11", "build"], ["find_package", "ament_lint_auto", "resource_retriever_service/resource_retriever_service/CMakeLists.txt:37", "test"], ["find_package", "ament_cmake_gtest", "resource_retriever_service/resource_retriever_service/CMakeLists.txt:38", "test"], ["find_package", "ament_cmake_gmock", "resource_retriever_service/resource_retriever_service/CMakeLists.txt:39", "test"], ["include", "rclcpp/logger.hpp", "resource_retriever_service/resource_retriever_service/include/resource_retriever_service/resource_retriever_service.hpp:30", "build"], ["include", "rclcpp/node_interfaces/node_base_interface.hpp", "resource_retriever_service/resource_retriever_service/include/resource_retriever_service/resource_retriever_service.hpp:31", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "resource_retriever_service/resource_retriever_service/include/resource_retriever_service/resource_retriever_service.hpp:32", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "resource_retriever_service/resource_retriever_service/include/resource_retriever_service/resource_retriever_service.hpp:33", "build"], ["include", "rclcpp/node_interfaces/node_services_interface.hpp", "resource_retriever_service/resource_retriever_service/include/resource_retriever_service/resource_retriever_service.hpp:34", "build"], ["include", "rclcpp/service.hpp", "resource_retriever_service/resource_retriever_service/include/resource_retriever_service/resource_retriever_service.hpp:35", "build"], ["include", "resource_retriever_interfaces/srv/get_resource.hpp", "resource_retriever_service/resource_retriever_service/include/resource_retriever_service/resource_retriever_service.hpp:36", "build"], ["include", "rclcpp/create_service.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:28", "build"], ["include", "rclcpp/logging.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:29", "build"], ["include", "rclcpp/node_interfaces/node_base_interface.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:30", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:31", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:32", "build"], ["include", "rclcpp/node_interfaces/node_services_interface.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:33", "build"], ["include", "rclcpp/qos.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:34", "build"], ["include", "resource_retriever_interfaces/srv/get_resource.hpp", "resource_retriever_service/resource_retriever_service/src/resource_retriever_service.cpp:35", "build"], ["include", "rclcpp/client.hpp", "resource_retriever_service/resource_retriever_service/test/resource_retriever_service_test.cpp:22", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "resource_retriever_service/resource_retriever_service/test/resource_retriever_service_test.cpp:23", "test"], ["include", "rclcpp/node.hpp", "resource_retriever_service/resource_retriever_service/test/resource_retriever_service_test.cpp:24", "test"], ["include", "rclcpp/utilities.hpp", "resource_retriever_service/resource_retriever_service/test/resource_retriever_service_test.cpp:25", "test"], ["include", "resource_retriever_interfaces/srv/get_resource.hpp", "resource_retriever_service/resource_retriever_service/test/resource_retriever_service_test.cpp:26", "test"], ["include", "gmock/gmock.h", "resource_retriever_service/resource_retriever_service/test/resource_retriever_service_test.cpp:28", "test"], ["include", "gtest/gtest.h", "resource_retriever_service/resource_retriever_service/test/resource_retriever_service_test.cpp:29", "test"]]
+  },
+  "resource_retriever_service_plugin": {
+   "compiles": true,
+   "include": {
+    "resource_retriever_service_plugin": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 8,
+     "export": 29,
+     "license": 12,
+     "maintainer": 10,
+     "name": 6,
+     "test_depend": 24,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "resource_retriever",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "resource_retriever_interfaces",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "resource_retriever_service_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 12]],
+    "line": 5,
+    "maintainer": [["Stoyan Gaydarov", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["resource_retriever_service_plugin", 6]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.3", null, 7]]
+   },
+   "path": "resource_retriever_service/resource_retriever_service_plugin",
+   "refs": [["find_package", "ament_cmake_ros", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:9", "build"], ["find_package", "resource_retriever", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:10", "build"], ["find_package", "resource_retriever_interfaces", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:11", "build"], ["find_package", "rcl_interfaces", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:43", "test"], ["find_package", "ament_cmake_gtest", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:44", "test"], ["find_package", "ament_cmake_gmock", "resource_retriever_service/resource_retriever_service_plugin/CMakeLists.txt:45", "test"], ["include", "rclcpp/callback_group.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:27", "build"], ["include", "rclcpp/client.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:28", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:29", "build"], ["include", "rclcpp/logger.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:30", "build"], ["include", "rclcpp/node_interfaces/node_base_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:31", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:32", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:33", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:34", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:35", "build"], ["include", "rclcpp/node_interfaces/node_services_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:36", "build"], ["include", "resource_retriever/plugins/retriever_plugin.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:37", "build"], ["include", "resource_retriever/resource.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:38", "build"], ["include", "resource_retriever_interfaces/srv/get_resource.hpp", "resource_retriever_service/resource_retriever_service_plugin/include/resource_retriever_service_plugin/resource_retriever_service_plugin.hpp:39", "build"], ["include", "rcl_interfaces/msg/integer_range.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:28", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:29", "build"], ["include", "rclcpp/callback_group.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:30", "build"], ["include", "rclcpp/client.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:31", "build"], ["include", "rclcpp/create_client.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:32", "build"], ["include", "rclcpp/exceptions/exceptions.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:33", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:34", "build"], ["include", "rclcpp/future_return_code.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:35", "build"], ["include", "rclcpp/logger.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:36", "build"], ["include", "rclcpp/logging.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:37", "build"], ["include", "rclcpp/node_interfaces/node_base_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:38", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:39", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:40", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:41", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:42", "build"], ["include", "rclcpp/node_interfaces/node_services_interface.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:43", "build"], ["include", "rclcpp/parameter.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:44", "build"], ["include", "rclcpp/parameter_value.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:45", "build"], ["include", "rclcpp/qos.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:46", "build"], ["include", "resource_retriever/plugins/retriever_plugin.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:47", "build"], ["include", "resource_retriever/resource.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:48", "build"], ["include", "resource_retriever_interfaces/srv/get_resource.hpp", "resource_retriever_service/resource_retriever_service_plugin/src/resource_retriever_service_plugin.cpp:49", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:26", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:27", "test"], ["include", "rclcpp/node.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:28", "test"], ["include", "rclcpp/node_options.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:29", "test"], ["include", "rclcpp/parameter.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:30", "test"], ["include", "rclcpp/parameter_value.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:31", "test"], ["include", "rclcpp/service.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:32", "test"], ["include", "rclcpp/utilities.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:33", "test"], ["include", "resource_retriever/resource.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:34", "test"], ["include", "resource_retriever_interfaces/srv/get_resource.hpp", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:35", "test"], ["include", "gmock/gmock.h", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:37", "test"], ["include", "gtest/gtest.h", "resource_retriever_service/resource_retriever_service_plugin/test/resource_retriever_service_plugin_test.cpp:38", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "resource_retriever_service",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ros2/resource_retriever_service.git",
+ "version": "rolling",
+ "warn": 0
+}

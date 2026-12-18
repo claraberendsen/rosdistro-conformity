@@ -1,0 +1,1267 @@
+{
+ "commit": "5415ff57035e08e4a7c06370cf5c9ffdec15b3de",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "joint_group_impedance_controller": {
+   "deny": [],
+   "fingerprint": "46c41a4d878196e5d2c7",
+   "unresolved": false,
+   "warn": []
+  },
+  "kuka_brake_test_controller": {
+   "deny": [],
+   "fingerprint": "f9c00404889e82ddf196",
+   "unresolved": false,
+   "warn": []
+  },
+  "kuka_control_mode_handler": {
+   "deny": [],
+   "fingerprint": "2952b49c53cffc4ef23a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp", "build", "include", ["kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:26", "kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:27"], ["controller_interface", "kuka_drivers_core"]],
+    ["transitive-only", "std_msgs", "build", "include", ["kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:28"], ["controller_interface", "kuka_drivers_core"]]
+   ]
+  },
+  "kuka_controllers": {
+   "deny": [],
+   "fingerprint": "7ce868f061b282eca694",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kuka_drivers/controllers/kuka_controllers/package.xml:2"], []]
+   ]
+  },
+  "kuka_driver_interfaces": {
+   "deny": [],
+   "fingerprint": "59bf62eed69296e64eb7",
+   "unresolved": false,
+   "warn": []
+  },
+  "kuka_drivers": {
+   "deny": [],
+   "fingerprint": "8d29f0933f00d4e708ba",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kuka_drivers/kuka_drivers/package.xml:2"], []]
+   ]
+  },
+  "kuka_drivers_core": {
+   "deny": [],
+   "fingerprint": "c484492ddd1f13cb416f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "include", ["kuka_drivers/kuka_drivers_core/src/control_node.cpp:22"], ["controller_manager", "hardware_interface", "rclcpp", "rclcpp_lifecycle"]]
+   ]
+  },
+  "kuka_event_broadcaster": {
+   "deny": [],
+   "fingerprint": "afce798de51315a39a8e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp", "build", "include", ["kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:24", "kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:25"], ["controller_interface", "kuka_drivers_core", "realtime_tools"]],
+    ["transitive-only", "std_msgs", "build", "include", ["kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:27"], ["controller_interface", "kuka_drivers_core", "realtime_tools"]]
+   ]
+  },
+  "kuka_krmsgnet_bridge": {
+   "deny": [],
+   "fingerprint": "ffcf510b9c14e7f98072",
+   "unresolved": false,
+   "warn": []
+  },
+  "kuka_kss_message_handler": {
+   "deny": [],
+   "fingerprint": "0ee7cd059e8c41e6f890",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp", "build", "find_package", ["kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:13"], ["controller_interface", "kuka_drivers_core", "realtime_tools"]],
+    ["transitive-only", "rclcpp_lifecycle", "build", "find_package", ["kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:14"], ["controller_interface", "kuka_drivers_core"]]
+   ]
+  },
+  "kuka_rsi_driver": {
+   "deny": [],
+   "fingerprint": "8b842285421288c6782f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_node_extended.hpp:21"], ["controller_manager", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_brake_test_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster", "kuka_krmsgnet_bridge", "kuka_kss_message_handler", "rclpy"]],
+    ["transitive-only", "rclcpp", "build", "find_package, include", ["kuka_drivers/kuka_rsi_driver/CMakeLists.txt:25", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:26", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:27", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:28", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:29", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:22", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:23", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:25", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:26", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_status_manager.hpp:27", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/rsi_xml_configuration_parser.hpp:22"], ["controller_manager", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_brake_test_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster", "kuka_krmsgnet_bridge", "kuka_kss_message_handler"]],
+    ["transitive-only", "rclcpp_lifecycle", "build", "find_package, include", ["kuka_drivers/kuka_rsi_driver/CMakeLists.txt:26", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:28", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:30", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:24"], ["controller_manager", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_brake_test_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster", "kuka_kss_message_handler"]]
+   ]
+  },
+  "kuka_rsi_simulator": {
+   "deny": [],
+   "fingerprint": "a1fb15fd2c39e458f079",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "joint_group_impedance_controller": {
+   "compiles": true,
+   "include": {
+    "joint_group_impedance_controller": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 21,
+     "license": 11,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "forward_command_controller",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "joint_group_impedance_controller",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 8], ["Aron Svastits", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["joint_group_impedance_controller", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/controllers/joint_group_impedance_controller",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/controllers/joint_group_impedance_controller/CMakeLists.txt:8", "build"], ["find_package", "pluginlib", "kuka_drivers/controllers/joint_group_impedance_controller/CMakeLists.txt:9", "build"], ["find_package", "forward_command_controller", "kuka_drivers/controllers/joint_group_impedance_controller/CMakeLists.txt:10", "build"], ["find_package", "kuka_drivers_core", "kuka_drivers/controllers/joint_group_impedance_controller/CMakeLists.txt:11", "build"], ["find_package", "realtime_tools", "kuka_drivers/controllers/joint_group_impedance_controller/CMakeLists.txt:12", "build"], ["find_package", "generate_parameter_library", "kuka_drivers/controllers/joint_group_impedance_controller/CMakeLists.txt:13", "build"], ["include", "forward_command_controller/multi_interface_forward_command_controller.hpp", "kuka_drivers/controllers/joint_group_impedance_controller/include/joint_group_impedance_controller/joint_group_impedance_controller.hpp:22", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "kuka_drivers/controllers/joint_group_impedance_controller/include/joint_group_impedance_controller/joint_group_impedance_controller.hpp:23", "build"], ["include", "joint_group_impedance_controller/joint_group_impedance_controller_parameters.hpp", "kuka_drivers/controllers/joint_group_impedance_controller/include/joint_group_impedance_controller/joint_group_impedance_controller.hpp:25", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/controllers/joint_group_impedance_controller/src/joint_group_impedance_controller.cpp:19", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/controllers/joint_group_impedance_controller/src/joint_group_impedance_controller.cpp:20", "build"]]
+  },
+  "kuka_brake_test_controller": {
+   "compiles": true,
+   "include": {
+    "kuka_brake_test_controller": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 5,
+     "export": 20,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "kuka_external_control_sdk_iiqka2",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "kuka_brake_test_controller",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Tamas Pepo", true, 6], ["Aron Svastits", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_brake_test_controller", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "kuka_drivers/controllers/kuka_brake_test_controller",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:8", "build"], ["find_package", "controller_interface", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:9", "build"], ["find_package", "generate_parameter_library", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:10", "build"], ["find_package", "kuka_driver_interfaces", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:11", "build"], ["find_package", "kuka_drivers_core", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:12", "build"], ["find_package", "kuka-external-control-sdk-iiqka2", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:13", "build"], ["find_package", "pluginlib", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "kuka_drivers/controllers/kuka_brake_test_controller/CMakeLists.txt:15", "build"], ["include", "controller_interface/controller_interface.hpp", "kuka_drivers/controllers/kuka_brake_test_controller/include/kuka_brake_test_controller/kuka_brake_test_controller.hpp:23", "build"], ["include", "kuka/external-control-sdk/common/irobot.h", "kuka_drivers/controllers/kuka_brake_test_controller/include/kuka_brake_test_controller/kuka_brake_test_controller.hpp:24", "build"], ["include", "kuka/external-control-sdk/kss/brake_test.h", "kuka_drivers/controllers/kuka_brake_test_controller/include/kuka_brake_test_controller/kuka_brake_test_controller.hpp:25", "build"], ["include", "kuka_driver_interfaces/srv/brake_test.hpp", "kuka_drivers/controllers/kuka_brake_test_controller/include/kuka_brake_test_controller/kuka_brake_test_controller.hpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/controllers/kuka_brake_test_controller/include/kuka_brake_test_controller/kuka_brake_test_controller.hpp:27", "build"], ["include", "kuka_brake_test_controller/kuka_brake_test_controller_parameters.hpp", "kuka_drivers/controllers/kuka_brake_test_controller/include/kuka_brake_test_controller/kuka_brake_test_controller.hpp:29", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/controllers/kuka_brake_test_controller/src/kuka_brake_test_controller.cpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/controllers/kuka_brake_test_controller/src/kuka_brake_test_controller.cpp:23", "build"]]
+  },
+  "kuka_control_mode_handler": {
+   "compiles": true,
+   "include": {
+    "kuka_control_mode_handler": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 19,
+     "license": 11,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_control_mode_handler",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 8], ["Aron Svastits", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_control_mode_handler", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/controllers/kuka_control_mode_handler",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/controllers/kuka_control_mode_handler/CMakeLists.txt:8", "build"], ["find_package", "controller_interface", "kuka_drivers/controllers/kuka_control_mode_handler/CMakeLists.txt:9", "build"], ["find_package", "pluginlib", "kuka_drivers/controllers/kuka_control_mode_handler/CMakeLists.txt:10", "build"], ["find_package", "kuka_drivers_core", "kuka_drivers/controllers/kuka_control_mode_handler/CMakeLists.txt:11", "build"], ["include", "controller_interface/controller_interface.hpp", "kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:23", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:24", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:25", "build"], ["include", "rclcpp/duration.hpp", "kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:26", "build"], ["include", "rclcpp/time.hpp", "kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:27", "build"], ["include", "std_msgs/msg/u_int32.hpp", "kuka_drivers/controllers/kuka_control_mode_handler/include/kuka_control_mode_handler/kuka_control_mode_handler.hpp:28", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/controllers/kuka_control_mode_handler/src/kuka_control_mode_handler.cpp:15", "build"]]
+  },
+  "kuka_controllers": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 5,
+     "exec_depend": 12,
+     "export": 18,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "kuka_control_mode_handler",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "kuka_brake_test_controller",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "kuka_event_broadcaster",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "kuka_kss_message_handler",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "joint_group_impedance_controller",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "kuka_controllers",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Tamas Pepo", true, 6], ["Aron Svastits", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_controllers", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "kuka_drivers/controllers/kuka_controllers",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/controllers/kuka_controllers/CMakeLists.txt:8", "build"]]
+  },
+  "kuka_driver_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 19,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 17,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_driver_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 7], ["Aron Svastits", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 17]],
+    "metapackage": null,
+    "name": [["kuka_driver_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/kuka_driver_interfaces",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/kuka_driver_interfaces/CMakeLists.txt:19", "build"], ["find_package", "builtin_interfaces", "kuka_drivers/kuka_driver_interfaces/CMakeLists.txt:20", "build"], ["find_package", "rosidl_default_generators", "kuka_drivers/kuka_driver_interfaces/CMakeLists.txt:21", "build"]]
+  },
+  "kuka_drivers": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 5,
+     "exec_depend": 15,
+     "export": 23,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "kuka_krmsgnet_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "kuka_rsi_driver",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "kuka_rsi_simulator",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "kuka_controllers",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "kuka_drivers",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Tamas Pepo", true, 6], ["Aron Svastits", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_drivers", 3]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "kuka_drivers/kuka_drivers",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/kuka_drivers/CMakeLists.txt:8", "build"]]
+  },
+  "kuka_drivers_core": {
+   "compiles": true,
+   "include": {
+    "communication_helpers": {
+     "dirs": [],
+     "files": true
+    },
+    "kuka_drivers_core": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "export": 21,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "controller_manager",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_drivers_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 7], ["Aron Svastits", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_drivers_core", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/kuka_drivers_core",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/kuka_drivers_core/CMakeLists.txt:18", "build"], ["find_package", "rclcpp", "kuka_drivers/kuka_drivers_core/CMakeLists.txt:19", "build"], ["find_package", "rclcpp_lifecycle", "kuka_drivers/kuka_drivers_core/CMakeLists.txt:20", "build"], ["find_package", "lifecycle_msgs", "kuka_drivers/kuka_drivers_core/CMakeLists.txt:21", "build"], ["find_package", "controller_manager", "kuka_drivers/kuka_drivers_core/CMakeLists.txt:22", "build"], ["find_package", "controller_manager_msgs", "kuka_drivers/kuka_drivers_core/CMakeLists.txt:23", "build"], ["find_package", "hardware_interface", "kuka_drivers/kuka_drivers_core/CMakeLists.txt:24", "build"], ["include", "controller_manager_msgs/srv/set_hardware_component_state.hpp", "kuka_drivers/kuka_drivers_core/include/communication_helpers/ros2_control_tools.hpp:23", "build"], ["include", "controller_manager_msgs/srv/switch_controller.hpp", "kuka_drivers/kuka_drivers_core/include/communication_helpers/ros2_control_tools.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_drivers_core/include/communication_helpers/ros2_control_tools.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_drivers_core/include/communication_helpers/service_tools.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/controller_handler.hpp:23", "build"], ["include", "hardware_interface/hardware_info.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/joint_interface_validator.hpp:21", "build"], ["include", "rclcpp/logger.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/joint_interface_validator.hpp:22", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/parameter_handler.hpp:23", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/parameter_handler.hpp:24", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/parameter_handler.hpp:25", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/ros2_base_lc_node.hpp:23", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/ros2_base_lc_node.hpp:24", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/ros2_base_node.hpp:24", "build"], ["include", "rclcpp/node.hpp", "kuka_drivers/kuka_drivers_core/include/kuka_drivers_core/ros2_base_node.hpp:25", "build"], ["include", "sys/mman.h", "kuka_drivers/kuka_drivers_core/src/control_node.cpp:15", "build"], ["include", "controller_manager/controller_manager.hpp", "kuka_drivers/kuka_drivers_core/src/control_node.cpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_drivers_core/src/control_node.cpp:21", "build"], ["include", "std_msgs/msg/bool.hpp", "kuka_drivers/kuka_drivers_core/src/control_node.cpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_drivers_core/src/joint_interface_validator.cpp:20", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "kuka_drivers/kuka_drivers_core/src/lifecycle_manager.cpp:20", "build"], ["include", "lifecycle_msgs/srv/change_state.hpp", "kuka_drivers/kuka_drivers_core/src/lifecycle_manager.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_drivers_core/src/lifecycle_manager.cpp:22", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "kuka_drivers/kuka_drivers_core/src/ros2_base_lc_node.cpp:20", "build"]]
+  },
+  "kuka_event_broadcaster": {
+   "compiles": true,
+   "include": {
+    "kuka_event_broadcaster": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 20,
+     "license": 11,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_event_broadcaster",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 8], ["Aron Svastits", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_event_broadcaster", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/controllers/kuka_event_broadcaster",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/controllers/kuka_event_broadcaster/CMakeLists.txt:8", "build"], ["find_package", "controller_interface", "kuka_drivers/controllers/kuka_event_broadcaster/CMakeLists.txt:9", "build"], ["find_package", "pluginlib", "kuka_drivers/controllers/kuka_event_broadcaster/CMakeLists.txt:10", "build"], ["find_package", "kuka_drivers_core", "kuka_drivers/controllers/kuka_event_broadcaster/CMakeLists.txt:11", "build"], ["find_package", "realtime_tools", "kuka_drivers/controllers/kuka_event_broadcaster/CMakeLists.txt:12", "build"], ["include", "controller_interface/controller_interface.hpp", "kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:23", "build"], ["include", "rclcpp/duration.hpp", "kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:24", "build"], ["include", "rclcpp/time.hpp", "kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:25", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:26", "build"], ["include", "std_msgs/msg/u_int8.hpp", "kuka_drivers/controllers/kuka_event_broadcaster/include/kuka_event_broadcaster/kuka_event_broadcaster.hpp:27", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/controllers/kuka_event_broadcaster/src/kuka_event_broadcaster.cpp:15", "build"]]
+  },
+  "kuka_krmsgnet_bridge": {
+   "compiles": true,
+   "include": {
+    "kuka_krmsgnet_bridge": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 24,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "kuka_external_control_sdk_common",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_krmsgnet_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 7], ["Aron Svastits", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_krmsgnet_bridge", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/kuka_krmsgnet_bridge",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/kuka_krmsgnet_bridge/CMakeLists.txt:8", "build"], ["find_package", "kuka_driver_interfaces", "kuka_drivers/kuka_krmsgnet_bridge/CMakeLists.txt:9", "build"], ["find_package", "kuka_external_control_sdk_common", "kuka_drivers/kuka_krmsgnet_bridge/CMakeLists.txt:10", "build"], ["find_package", "rcl_interfaces", "kuka_drivers/kuka_krmsgnet_bridge/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "kuka_drivers/kuka_krmsgnet_bridge/CMakeLists.txt:12", "build"], ["find_package", "rclcpp_components", "kuka_drivers/kuka_krmsgnet_bridge/CMakeLists.txt:13", "build"], ["find_package", "ament_cmake_gtest", "kuka_drivers/kuka_krmsgnet_bridge/CMakeLists.txt:52", "test"], ["include", "kuka_driver_interfaces/msg/kr_msg_net_event.hpp", "kuka_drivers/kuka_krmsgnet_bridge/include/kuka_krmsgnet_bridge/krmsgnet_parser.hpp:23", "build"], ["include", "kuka_driver_interfaces/msg/kr_msg_net_event.hpp", "kuka_drivers/kuka_krmsgnet_bridge/include/kuka_krmsgnet_bridge/kuka_krmsgnet_bridge_node.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_krmsgnet_bridge/include/kuka_krmsgnet_bridge/kuka_krmsgnet_bridge_node.hpp:23", "build"], ["include", "kuka/external-control-sdk/utils/os-core-udp-communication/subscriber.h", "kuka_drivers/kuka_krmsgnet_bridge/include/kuka_krmsgnet_bridge/udp_receiver.hpp:25", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "kuka_drivers/kuka_krmsgnet_bridge/src/kuka_krmsgnet_bridge_node.cpp:23", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "kuka_drivers/kuka_krmsgnet_bridge/src/kuka_krmsgnet_bridge_node.cpp:24", "build"], ["include", "gtest/gtest.h", "kuka_drivers/kuka_krmsgnet_bridge/test/krmsgnet_parser_test.cpp:15", "test"], ["include", "gtest/gtest.h", "kuka_drivers/kuka_krmsgnet_bridge/test/udp_receiver_test.cpp:15", "test"], ["include", "arpa/inet.h", "kuka_drivers/kuka_krmsgnet_bridge/test/udp_receiver_test.cpp:17", "test"], ["include", "sys/socket.h", "kuka_drivers/kuka_krmsgnet_bridge/test/udp_receiver_test.cpp:18", "test"]]
+  },
+  "kuka_kss_message_handler": {
+   "compiles": true,
+   "include": {
+    "kuka_kss_message_handler": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 23,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "controller_manager",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_kss_message_handler",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 7], ["Aron Svastits", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_kss_message_handler", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/controllers/kuka_kss_message_handler",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:10", "build"], ["find_package", "controller_interface", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:11", "build"], ["find_package", "pluginlib", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:13", "build"], ["find_package", "rclcpp_lifecycle", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:14", "build"], ["find_package", "std_msgs", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:15", "build"], ["find_package", "realtime_tools", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:16", "build"], ["find_package", "kuka_drivers_core", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:17", "build"], ["find_package", "kuka_driver_interfaces", "kuka_drivers/controllers/kuka_kss_message_handler/CMakeLists.txt:18", "build"], ["include", "controller_interface/controller_interface.hpp", "kuka_drivers/controllers/kuka_kss_message_handler/include/kuka_kss_message_handler/kuka_kss_message_handler.hpp:24", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "kuka_drivers/controllers/kuka_kss_message_handler/include/kuka_kss_message_handler/kuka_kss_message_handler.hpp:25", "build"], ["include", "std_msgs/msg/bool.hpp", "kuka_drivers/controllers/kuka_kss_message_handler/include/kuka_kss_message_handler/kuka_kss_message_handler.hpp:26", "build"], ["include", "std_msgs/msg/u_int8.hpp", "kuka_drivers/controllers/kuka_kss_message_handler/include/kuka_kss_message_handler/kuka_kss_message_handler.hpp:27", "build"], ["include", "kuka_driver_interfaces/msg/kss_status.hpp", "kuka_drivers/controllers/kuka_kss_message_handler/include/kuka_kss_message_handler/kuka_kss_message_handler.hpp:29", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/controllers/kuka_kss_message_handler/src/kuka_kss_message_handler.cpp:17", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/controllers/kuka_kss_message_handler/src/kuka_kss_message_handler.cpp:19", "build"]]
+  },
+  "kuka_rsi_driver": {
+   "compiles": true,
+   "include": {
+    "kuka_rsi_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 44]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 43,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 36,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "kuka_external_control_sdk_iiqka2",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "yaml-cpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "kuka_brake_test_controller",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "joint_group_impedance_controller",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "kuka_control_mode_handler",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "kuka_kss_message_handler",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "kuka_event_broadcaster",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "kuka_krmsgnet_bridge",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "python3-psutil",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "python3-scapy",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "python3-yaml",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "kuka_fortec_support",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "kuka_iontec_support",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "kuka_mock_hardware_interface",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "kuka_rsi_simulator",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      41
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_rsi_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 7], ["Aron Svastits", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_rsi_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/kuka_rsi_driver",
+   "refs": [["find_package", "ament_cmake", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:18", "build"], ["find_package", "controller_manager_msgs", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:19", "build"], ["find_package", "hardware_interface", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:20", "build"], ["find_package", "kuka_driver_interfaces", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:21", "build"], ["find_package", "kuka-external-control-sdk-iiqka2", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:22", "build"], ["find_package", "kuka_drivers_core", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:23", "build"], ["find_package", "pluginlib", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:24", "build"], ["find_package", "rclcpp", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:25", "build"], ["find_package", "rclcpp_lifecycle", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:26", "build"], ["find_package", "std_msgs", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:27", "build"], ["find_package", "yaml-cpp", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:28", "build"], ["find_package", "launch_testing_ament_cmake", "kuka_drivers/kuka_rsi_driver/CMakeLists.txt:87", "test"], ["include", "rclcpp/macros.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:27", "build"], ["include", "rclcpp_lifecycle/state.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:28", "build"], ["include", "kuka/external-control-sdk/kss/mxa/robot_interface.h", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:30", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_mxa_rsi.hpp:31", "build"], ["include", "hardware_interface/system_interface.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:27", "build"], ["include", "rclcpp/macros.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:29", "build"], ["include", "rclcpp_lifecycle/state.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:30", "build"], ["include", "kuka/external-control-sdk/kss/configuration.h", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:32", "build"], ["include", "kuka/external-control-sdk/kss/rsi/robot_interface.h", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:33", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:34", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_base.hpp:35", "build"], ["include", "rclcpp/macros.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:23", "build"], ["include", "rclcpp_lifecycle/state.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:24", "build"], ["include", "kuka/external-control-sdk/kss/robot.h", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:26", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/hardware_interface_rsi_only.hpp:27", "build"], ["include", "controller_manager_msgs/srv/set_hardware_component_state.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:23", "build"], ["include", "controller_manager_msgs/srv/switch_controller.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:24", "build"], ["include", "rclcpp/client.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:26", "build"], ["include", "std_msgs/msg/bool.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:27", "build"], ["include", "std_msgs/msg/u_int8.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:28", "build"], ["include", "kuka_drivers_core/controller_handler.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:30", "build"], ["include", "kuka_drivers_core/ros2_base_lc_node.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_base.hpp:31", "build"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_node_extended.hpp:21", "build"], ["include", "std_msgs/msg/float64_multi_array.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_node_extended.hpp:22", "build"], ["include", "std_msgs/msg/u_int32.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_node_extended.hpp:23", "build"], ["include", "std_msgs/msg/u_int8.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_manager_node_extended.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_status_manager.hpp:27", "build"], ["include", "kuka/external-control-sdk/kss/status_update.h", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/robot_status_manager.hpp:29", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/rsi_event_observers.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/rsi_xml_configuration_parser.hpp:22", "build"], ["include", "kuka/external-control-sdk/kss/configuration.h", "kuka_drivers/kuka_rsi_driver/include/kuka_rsi_driver/rsi_xml_configuration_parser.hpp:24", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_mxa_rsi.cpp:25", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_mxa_rsi.cpp:26", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_mxa_rsi.cpp:28", "build"], ["include", "kuka_drivers_core/joint_interface_validator.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_mxa_rsi.cpp:29", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_base.cpp:18", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_base.cpp:19", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_base.cpp:21", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_base.cpp:22", "build"], ["include", "kuka_drivers_core/joint_interface_validator.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_base.cpp:23", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_only.cpp:17", "build"], ["include", "pluginlib/class_list_macros.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_only.cpp:18", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_only.cpp:20", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kuka_drivers/kuka_rsi_driver/src/hardware_interface_rsi_only.cpp:21", "build"], ["include", "communication_helpers/ros2_control_tools.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_base.cpp:15", "build"], ["include", "communication_helpers/service_tools.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_base.cpp:16", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_base.cpp:18", "build"], ["include", "kuka_drivers_core/controller_names.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_base.cpp:19", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_base.cpp:20", "build"], ["include", "communication_helpers/ros2_control_tools.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_extended.cpp:19", "build"], ["include", "communication_helpers/service_tools.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_extended.cpp:20", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_extended.cpp:22", "build"], ["include", "kuka_drivers_core/controller_names.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_extended.cpp:23", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_extended.cpp:24", "build"], ["include", "communication_helpers/ros2_control_tools.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_rsi_only.cpp:15", "build"], ["include", "communication_helpers/service_tools.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_rsi_only.cpp:16", "build"], ["include", "kuka_drivers_core/controller_names.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_rsi_only.cpp:18", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kuka_drivers/kuka_rsi_driver/src/robot_manager_node_rsi_only.cpp:19", "build"], ["include", "yaml-cpp/yaml.h", "kuka_drivers/kuka_rsi_driver/src/rsi_xml_configuration_parser.cpp:17", "build"]]
+  },
+  "kuka_rsi_simulator": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 14]],
+    "children": {
+     "description": 6,
+     "exec_depend": 11,
+     "export": 13,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      11
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_rsi_simulator",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Tamas Pepo", true, 7], ["Aron Svastits", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_rsi_simulator", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kuka_drivers/kuka_rsi_simulator",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "kuka_drivers",
+ "updated": "2026-12-18T12:23:07Z",
+ "url": "https://github.com/kuka-ros/kuka_drivers.git",
+ "version": "humble",
+ "warn": 12
+}

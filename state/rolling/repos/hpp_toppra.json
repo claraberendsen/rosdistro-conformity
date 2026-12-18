@@ -1,0 +1,112 @@
+{
+ "commit": "f4f48cd478463317e0eb186ffd1f7fd51bfe21d4",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "hpp_toppra": {
+   "deny": [],
+   "fingerprint": "0ff893b3921d42d85233",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "hpp_constraints", "build", "include", ["hpp_toppra/src/toppra.cc:1"], ["hpp_python"]],
+    ["transitive-only", "hpp_core", "build", "include", ["hpp_toppra/include/hpp/toppra/toppra.hh:4", "hpp_toppra/python/path.cc:4", "hpp_toppra/python/path.cc:5", "hpp_toppra/python/pyhpp_toppra/toppra.cc:31", "hpp_toppra/src/piecewise-polynomial.hh:3", "hpp_toppra/src/serialization.hh:5", "hpp_toppra/src/toppra-plugin.cc:1", "hpp_toppra/src/toppra-plugin.cc:2", "hpp_toppra/src/toppra.cc:2", "hpp_toppra/src/toppra.cc:3", "hpp_toppra/src/toppra.cc:4", "hpp_toppra/src/toppra.cc:5", "hpp_toppra/src/toppra.cc:6", "hpp_toppra/src/toppra.cc:7", "hpp_toppra/src/toppra.cc:8", "hpp_toppra/tests/test-ill-formed-paths.cc:2", "hpp_toppra/tests/test-path-serialization.cc:1", "hpp_toppra/tests/tests.hh:2", "hpp_toppra/tests/tests.hh:3", "hpp_toppra/tests/tests.hh:4", "hpp_toppra/tests/tests.hh:5"], ["hpp_python"]],
+    ["transitive-only", "hpp_pinocchio", "build", "include", ["hpp_toppra/python/path.cc:7", "hpp_toppra/python/path.cc:8", "hpp_toppra/src/serialization.hh:6", "hpp_toppra/src/toppra.cc:9", "hpp_toppra/tests/test-path-serialization.cc:3", "hpp_toppra/tests/test-path-serialization.cc:4", "hpp_toppra/tests/tests.cc:4"], ["hpp_python"]],
+    ["transitive-only", "pinocchio", "build", "include", ["hpp_toppra/src/toppra.cc:11", "hpp_toppra/tests/tests.cc:6"], ["hpp_python"]]
+   ]
+  }
+ },
+ "packages": {
+  "hpp_toppra": {
+   "compiles": true,
+   "include": {
+    "hpp": {
+     "dirs": ["toppra"],
+     "files": false
+    },
+    "pyhpp": {
+     "dirs": ["toppra"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 22]],
+    "children": {
+     "author": 6,
+     "build_depend": 19,
+     "buildtool_depend": 18,
+     "depend": 13,
+     "description": 5,
+     "export": 21,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 16,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "depend",
+      "hpp_python",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "toppra",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "catch2",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "jrl_cmakemodules",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "hpp_toppra",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-2-Clause", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Guilhem Saurel", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["hpp_toppra", 3]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["9.0.2", null, 4]]
+   },
+   "path": "hpp_toppra",
+   "refs": [["find_package", "jrl-cmakemodules", "hpp_toppra/CMakeLists.txt:15", "build"], ["find_package", "Catch2", "hpp_toppra/CMakeLists.txt:45", "test"], ["include", "hpp/core/path-optimizer.hh", "hpp_toppra/include/hpp/toppra/toppra.hh:4", "build"], ["include", "toppra/toppra.hpp", "hpp_toppra/include/hpp/toppra/toppra.hh:5", "build"], ["include", "pybind11/eigen.h", "hpp_toppra/python/path.cc:1", "build"], ["include", "pybind11/pybind11.h", "hpp_toppra/python/path.cc:2", "build"], ["include", "hpp/core/path-vector.hh", "hpp_toppra/python/path.cc:4", "build"], ["include", "hpp/core/path.hh", "hpp_toppra/python/path.cc:5", "build"], ["include", "hpp/manipulation/device.hh", "hpp_toppra/python/path.cc:6", "build"], ["include", "hpp/pinocchio/device.hh", "hpp_toppra/python/path.cc:7", "build"], ["include", "hpp/pinocchio/urdf/util.hh", "hpp_toppra/python/path.cc:8", "build"], ["include", "toppra/geometric_path.hpp", "hpp_toppra/python/path.cc:10", "build"], ["include", "boost/python.hpp", "hpp_toppra/python/pyhpp_toppra/bindings.cc:30", "build"], ["include", "pyhpp/util.hh", "hpp_toppra/python/pyhpp_toppra/bindings.cc:32", "build"], ["include", "boost/python.hpp", "hpp_toppra/python/pyhpp_toppra/toppra.cc:30", "build"], ["include", "hpp/core/path-optimizer.hh", "hpp_toppra/python/pyhpp_toppra/toppra.cc:31", "build"], ["include", "hpp/core/time-parameterization/piecewise-polynomial.hh", "hpp_toppra/src/piecewise-polynomial.hh:3", "build"], ["include", "hpp/core/path.hh", "hpp_toppra/src/serialization.hh:5", "build"], ["include", "hpp/pinocchio/serialization.hh", "hpp_toppra/src/serialization.hh:6", "build"], ["include", "hpp/core/plugin.hh", "hpp_toppra/src/toppra-plugin.cc:1", "build"], ["include", "hpp/core/problem-solver.hh", "hpp_toppra/src/toppra-plugin.cc:2", "build"], ["include", "hpp/constraints/matrix-view.hh", "hpp_toppra/src/toppra.cc:1", "build"], ["include", "hpp/core/interpolated-path.hh", "hpp_toppra/src/toppra.cc:2", "build"], ["include", "hpp/core/path-optimizer.hh", "hpp_toppra/src/toppra.cc:3", "build"], ["include", "hpp/core/path-vector.hh", "hpp_toppra/src/toppra.cc:4", "build"], ["include", "hpp/core/path.hh", "hpp_toppra/src/toppra.cc:5", "build"], ["include", "hpp/core/problem-solver.hh", "hpp_toppra/src/toppra.cc:6", "build"], ["include", "hpp/core/problem.hh", "hpp_toppra/src/toppra.cc:7", "build"], ["include", "hpp/core/time-parameterization/piecewise-polynomial.hh", "hpp_toppra/src/toppra.cc:8", "build"], ["include", "hpp/pinocchio/device.hh", "hpp_toppra/src/toppra.cc:9", "build"], ["include", "pinocchio/multibody/model.hpp", "hpp_toppra/src/toppra.cc:11", "build"], ["include", "toppra/algorithm/toppra.hpp", "hpp_toppra/src/toppra.cc:13", "build"], ["include", "toppra/constraint/joint_torque/pinocchio.hpp", "hpp_toppra/src/toppra.cc:14", "build"], ["include", "toppra/constraint/linear_joint_acceleration.hpp", "hpp_toppra/src/toppra.cc:15", "build"], ["include", "toppra/constraint/linear_joint_velocity.hpp", "hpp_toppra/src/toppra.cc:16", "build"], ["include", "toppra/geometric_path.hpp", "hpp_toppra/src/toppra.cc:17", "build"], ["include", "toppra/solver/glpk-wrapper.hpp", "hpp_toppra/src/toppra.cc:18", "build"], ["include", "toppra/solver/qpOASES-wrapper.hpp", "hpp_toppra/src/toppra.cc:19", "build"], ["include", "toppra/solver/seidel.hpp", "hpp_toppra/src/toppra.cc:20", "build"], ["include", "toppra/toppra.hpp", "hpp_toppra/src/toppra.cc:21", "build"], ["include", "catch2/generators/catch_generators.hpp", "hpp_toppra/tests/test-ill-formed-paths.cc:1", "test"], ["include", "hpp/core/straight-path.hh", "hpp_toppra/tests/test-ill-formed-paths.cc:2", "test"], ["include", "hpp/core/straight-path.hh", "hpp_toppra/tests/test-path-serialization.cc:1", "test"], ["include", "hpp/manipulation/device.hh", "hpp_toppra/tests/test-path-serialization.cc:2", "test"], ["include", "hpp/pinocchio/serialization.hh", "hpp_toppra/tests/test-path-serialization.cc:3", "test"], ["include", "hpp/pinocchio/urdf/util.hh", "hpp_toppra/tests/test-path-serialization.cc:4", "test"], ["include", "catch2/generators/catch_generators.hpp", "hpp_toppra/tests/tests.cc:3", "test"], ["include", "hpp/pinocchio/urdf/util.hh", "hpp_toppra/tests/tests.cc:4", "test"], ["include", "pinocchio/multibody/model.hpp", "hpp_toppra/tests/tests.cc:6", "test"], ["include", "catch2/catch_test_macros.hpp", "hpp_toppra/tests/tests.hh:1", "test"], ["include", "hpp/core/path-vector.hh", "hpp_toppra/tests/tests.hh:2", "test"], ["include", "hpp/core/path/spline.hh", "hpp_toppra/tests/tests.hh:3", "test"], ["include", "hpp/core/problem.hh", "hpp_toppra/tests/tests.hh:4", "test"], ["include", "hpp/core/steering-method/spline.hh", "hpp_toppra/tests/tests.hh:5", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "hpp_toppra",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/humanoid-path-planner/hpp-toppra.git",
+ "version": "devel",
+ "warn": 4
+}

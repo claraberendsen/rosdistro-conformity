@@ -1,0 +1,372 @@
+{
+ "commit": "f74ad87dae791c0d077ba391a965d2ec7fdcda87",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "autoware_lanelet2_extension": {
+   "deny": [],
+   "fingerprint": "301a75fbfed1150d3bff",
+   "unresolved": false,
+   "warn": []
+  },
+  "autoware_lanelet2_extension_python": {
+   "deny": [],
+   "fingerprint": "8a213546ec37a48066ae",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_lint_auto", "test", "find_package", ["autoware_lanelet2_extension/autoware_lanelet2_extension_python/CMakeLists.txt:36"], ["autoware_cmake", "autoware_lanelet2_extension"]],
+    ["transitive-only", "tf2", "build", "include", ["autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:38"], ["autoware_lanelet2_extension"]],
+    ["transitive-only", "tf2_geometry_msgs", "build", "include", ["autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:34", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:36"], ["autoware_lanelet2_extension"]]
+   ]
+  }
+ },
+ "packages": {
+  "autoware_lanelet2_extension": {
+   "compiles": true,
+   "include": {
+    "autoware_lanelet2_extension": {
+     "dirs": ["io", "localization", "projection", "regulatory_elements", "traffic_rules", "utility", "visualization"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 38]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 17,
+     "description": 6,
+     "export": 37,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 35,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "autoware_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "autoware_map_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "autoware_planning_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geographiclib",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "lanelet2_core",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "lanelet2_io",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "lanelet2_maps",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "lanelet2_projection",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "lanelet2_routing",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "lanelet2_traffic_rules",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "lanelet2_validation",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "pugixml-dev",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "range-v3",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "autoware_lanelet2_extension",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["mitsudome-r", true, 7], ["Masahiro Sakamoto", true, 8], ["Mamoru Sobue", true, 9], ["Takayuki Murooka", true, 10], ["Yutaka Kondo", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["autoware_lanelet2_extension", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.0", null, 5]]
+   },
+   "path": "autoware_lanelet2_extension/autoware_lanelet2_extension",
+   "refs": [["find_package", "autoware_cmake", "autoware_lanelet2_extension/autoware_lanelet2_extension/CMakeLists.txt:4", "build"], ["find_package", "tf2", "autoware_lanelet2_extension/autoware_lanelet2_extension/CMakeLists.txt:5", "build"], ["include", "lanelet2_io/io_handlers/OsmHandler.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/io/autoware_osm_parser.hpp:24", "build"], ["include", "autoware_map_msgs/msg/lanelet_map_bin.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/localization/landmark.hpp:18", "build"], ["include", "lanelet2_core/primitives/Polygon.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/localization/landmark.hpp:20", "build"], ["include", "GeographicLib/MGRS.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/projection/mgrs_projector.hpp:22", "build"], ["include", "GeographicLib/UTMUPS.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/projection/mgrs_projector.hpp:23", "build"], ["include", "lanelet2_io/Exceptions.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/projection/mgrs_projector.hpp:25", "build"], ["include", "lanelet2_io/Projection.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/projection/mgrs_projector.hpp:26", "build"], ["include", "GeographicLib/TransverseMercatorExact.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/projection/transverse_mercator_projector.hpp:20", "build"], ["include", "lanelet2_io/Exceptions.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/projection/transverse_mercator_projector.hpp:22", "build"], ["include", "lanelet2_io/Projection.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/projection/transverse_mercator_projector.hpp:23", "build"], ["include", "lanelet2_core/Attribute.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/Forward.hpp:20", "build"], ["include", "lanelet2_core/primitives/BasicRegulatoryElements.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/Forward.hpp:21", "build"], ["include", "lanelet2_core/Forward.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/autoware_traffic_light.hpp:24", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/autoware_traffic_light.hpp:25", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/bus_stop_area.hpp:22", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/crosswalk.hpp:22", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/detection_area.hpp:24", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/no_parking_area.hpp:22", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/no_stopping_area.hpp:22", "build"], ["include", "lanelet2_core/primitives/LineString.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/road_marking.hpp:22", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/roundabout.hpp:22", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/speed_bump.hpp:24", "build"], ["include", "lanelet2_core/primitives/LineString.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/regulatory_elements/virtual_traffic_light.hpp:22", "build"], ["include", "lanelet2_traffic_rules/GermanTrafficRules.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/traffic_rules/autoware_traffic_rules.hpp:18", "build"], ["include", "lanelet2_traffic_rules/TrafficRulesFactory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/traffic_rules/autoware_traffic_rules.hpp:19", "build"], ["include", "autoware_map_msgs/msg/lanelet_map_bin.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/message_conversion.hpp:22", "build"], ["include", "geometry_msgs/msg/point.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/message_conversion.hpp:23", "build"], ["include", "geometry_msgs/msg/point32.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/message_conversion.hpp:24", "build"], ["include", "geometry_msgs/msg/polygon.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/message_conversion.hpp:25", "build"], ["include", "lanelet2_core/Forward.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/message_conversion.hpp:27", "build"], ["include", "lanelet2_routing/Forward.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/message_conversion.hpp:28", "build"], ["include", "lanelet2_traffic_rules/TrafficRulesFactory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/message_conversion.hpp:29", "build"], ["include", "geometry_msgs/msg/point.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/query.hpp:29", "build"], ["include", "geometry_msgs/msg/pose.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/query.hpp:30", "build"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/query.hpp:32", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/query.hpp:33", "build"], ["include", "lanelet2_routing/RoutingGraph.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/query.hpp:34", "build"], ["include", "autoware_planning_msgs/msg/lanelet_route.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/route_checker.hpp:20", "build"], ["include", "lanelet2_core/Forward.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/route_checker.hpp:22", "build"], ["include", "geometry_msgs/msg/point.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/utilities.hpp:22", "build"], ["include", "geometry_msgs/msg/pose.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/utilities.hpp:23", "build"], ["include", "lanelet2_core/Forward.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/utilities.hpp:25", "build"], ["include", "lanelet2_core/primitives/Point.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/utilities.hpp:26", "build"], ["include", "lanelet2_routing/Forward.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/utility/utilities.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/visualization/visualization.hpp:28", "build"], ["include", "geometry_msgs/msg/polygon.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/visualization/visualization.hpp:30", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/visualization/visualization.hpp:31", "build"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/visualization/visualization.hpp:33", "build"], ["include", "lanelet2_core/primitives/Area.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/visualization/visualization.hpp:34", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/include/autoware_lanelet2_extension/visualization/visualization.hpp:35", "build"], ["include", "lanelet2_core/geometry/LineString.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/autoware_osm_parser.cpp:21", "build"], ["include", "lanelet2_io/io_handlers/Factory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/autoware_osm_parser.cpp:22", "build"], ["include", "lanelet2_io/io_handlers/OsmFile.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/autoware_osm_parser.cpp:23", "build"], ["include", "lanelet2_io/io_handlers/OsmHandler.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/autoware_osm_parser.cpp:24", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/autoware_traffic_light.cpp:21", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/autoware_traffic_light.cpp:23", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/bus_stop_area.cpp:19", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/bus_stop_area.cpp:21", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/crosswalk.cpp:19", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/crosswalk.cpp:21", "build"], ["include", "tf2/utils.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.cpp:23", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.cpp:25", "build"], ["include", "lanelet2_core/geometry/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.cpp:27", "build"], ["include", "geometry_msgs/msg/point.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.hpp:22", "build"], ["include", "geometry_msgs/msg/point32.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.hpp:23", "build"], ["include", "geometry_msgs/msg/pose.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.hpp:24", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.hpp:26", "build"], ["include", "lanelet2_routing/RoutingGraph.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/deprecated.hpp:27", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/detection_area.cpp:21", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/detection_area.cpp:23", "build"], ["include", "Eigen/Core", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/landmark.cpp:17", "build"], ["include", "boost/archive/binary_iarchive.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/landmark.cpp:19", "build"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/landmark.cpp:21", "build"], ["include", "lanelet2_io/io_handlers/Serialize.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/landmark.cpp:22", "build"], ["include", "boost/archive/binary_iarchive.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:24", "build"], ["include", "boost/archive/binary_oarchive.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:25", "build"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:27", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:28", "build"], ["include", "lanelet2_io/Exceptions.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:29", "build"], ["include", "lanelet2_io/Projection.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:30", "build"], ["include", "lanelet2_io/io_handlers/OsmFile.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:31", "build"], ["include", "lanelet2_io/io_handlers/OsmHandler.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:32", "build"], ["include", "lanelet2_io/io_handlers/Serialize.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:33", "build"], ["include", "lanelet2_projection/UTM.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:34", "build"], ["include", "lanelet2_routing/RoutingGraph.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/message_conversion.cpp:35", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/no_parking_area.cpp:19", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/no_parking_area.cpp:21", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/no_stopping_area.cpp:19", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/no_stopping_area.cpp:21", "build"], ["include", "tf2/utils.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/query.cpp:30", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/query.cpp:32", "build"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/query.cpp:34", "build"], ["include", "lanelet2_core/geometry/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/query.cpp:35", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/query.cpp:36", "build"], ["include", "lanelet2_routing/RoutingGraph.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/query.cpp:37", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/road_marking.cpp:19", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/road_marking.cpp:21", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/roundabout.cpp:19", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/roundabout.cpp:21", "build"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/route_checker.cpp:22", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/speed_bump.cpp:21", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/speed_bump.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:25", "build"], ["include", "tf2/utils.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:26", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:28", "build"], ["include", "lanelet2_core/geometry/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:30", "build"], ["include", "lanelet2_core/geometry/LineString.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:31", "build"], ["include", "lanelet2_core/geometry/Point.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:32", "build"], ["include", "lanelet2_core/primitives/BasicRegulatoryElements.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:33", "build"], ["include", "lanelet2_routing/Route.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:34", "build"], ["include", "lanelet2_routing/RoutingGraph.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:35", "build"], ["include", "lanelet2_traffic_rules/TrafficRules.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:36", "build"], ["include", "lanelet2_traffic_rules/TrafficRulesFactory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/utilities.cpp:37", "build"], ["include", "boost/variant.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/virtual_traffic_light.cpp:19", "build"], ["include", "lanelet2_core/primitives/RegulatoryElement.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/virtual_traffic_light.cpp:21", "build"], ["include", "Eigen/Eigen", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/visualization.cpp:28", "build"], ["include", "visualization_msgs/msg/marker.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/visualization.cpp:30", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/lib/visualization.cpp:31", "build"], ["include", "range/v3/algorithm/move.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:18", "build"], ["include", "range/v3/core.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:19", "build"], ["include", "range/v3/functional/overload.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:20", "build"], ["include", "range/v3/utility/copy.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:21", "build"], ["include", "range/v3/view/filter.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:22", "build"], ["include", "range/v3/view/transform.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:23", "build"], ["include", "range/v3/view/unique.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:24", "build"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:26", "build"], ["include", "lanelet2_io/Io.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:27", "build"], ["include", "lanelet2_routing/RoutingGraph.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:28", "build"], ["include", "lanelet2_traffic_rules/TrafficRulesFactory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/check_right_of_way.cpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/sample_code.cpp:20", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/sample_code.cpp:22", "build"], ["include", "lanelet2_io/Io.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/sample_code.cpp:23", "build"], ["include", "lanelet2_projection/UTM.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/sample_code.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:21", "build"], ["include", "lanelet2_core/primitives/BasicRegulatoryElements.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:23", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:24", "build"], ["include", "lanelet2_io/Io.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:25", "build"], ["include", "lanelet2_io/io_handlers/Factory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:26", "build"], ["include", "lanelet2_io/io_handlers/Writer.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:27", "build"], ["include", "lanelet2_projection/UTM.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:28", "build"], ["include", "lanelet2_routing/RoutingGraph.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:29", "build"], ["include", "lanelet2_traffic_rules/TrafficRulesFactory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/src/validation.cpp:30", "build"], ["include", "gtest/gtest.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_normalize_radian.cpp:19", "test"], ["include", "gtest/gtest.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_projector.cpp:20", "test"], ["include", "lanelet2_io/Projection.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_projector.cpp:21", "test"], ["include", "gtest/gtest.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_query.cpp:20", "test"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_query.cpp:21", "test"], ["include", "boost/optional/optional_io.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_regulatory_elements.cpp:21", "test"], ["include", "gtest/gtest.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_regulatory_elements.cpp:23", "test"], ["include", "lanelet2_core/Attribute.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_regulatory_elements.cpp:24", "test"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_regulatory_elements.cpp:25", "test"], ["include", "autoware_map_msgs/msg/lanelet_map_bin.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_route_checker.cpp:20", "test"], ["include", "autoware_planning_msgs/msg/lanelet_route.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_route_checker.cpp:21", "test"], ["include", "gtest/gtest.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_route_checker.cpp:23", "test"], ["include", "lanelet2_core/LaneletMap.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_route_checker.cpp:24", "test"], ["include", "lanelet2_core/primitives/Area.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_route_checker.cpp:25", "test"], ["include", "gtest/gtest.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_utilities.cpp:19", "test"], ["include", "lanelet2_core/primitives/Point.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_utilities.cpp:20", "test"], ["include", "lanelet2_routing/RoutingGraphContainer.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_utilities.cpp:21", "test"], ["include", "lanelet2_traffic_rules/TrafficRulesFactory.h", "autoware_lanelet2_extension/autoware_lanelet2_extension/test/src/test_utilities.cpp:22", "test"]]
+  },
+  "autoware_lanelet2_extension_python": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 18,
+     "description": 6,
+     "export": 33,
+     "license": 11,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "autoware_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "mrt_cmake_modules",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "python_cmake_module",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "autoware_lanelet2_extension",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "lanelet2_core",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "lanelet2_io",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "lanelet2_projection",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "lanelet2_python",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "lanelet2_routing",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "lanelet2_traffic_rules",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "lanelet2_validation",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "libboost-python-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "autoware_lanelet2_extension_python",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Mamoru Sobue", true, 7], ["Yutaka Kondo", true, 8], ["Kotaro Uetake", true, 9], ["Junya Sasaki", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["autoware_lanelet2_extension_python", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.0", null, 5]]
+   },
+   "path": "autoware_lanelet2_extension/autoware_lanelet2_extension_python",
+   "refs": [["find_package", "autoware_cmake", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/CMakeLists.txt:4", "build"], ["find_package", "python_cmake_module", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/CMakeLists.txt:5", "build"], ["find_package", "mrt_cmake_modules", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/CMakeLists.txt:9", "build"], ["find_package", "BoostPython", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/CMakeLists.txt:36", "test"], ["find_package", "ament_cmake_pytest", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/CMakeLists.txt:38", "test"], ["include", "autoware_lanelet2_extension/projection/mgrs_projector.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/projection.cpp:19", "build"], ["include", "autoware_lanelet2_extension/projection/transverse_mercator_projector.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/projection.cpp:20", "build"], ["include", "boost/python.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/projection.cpp:22", "build"], ["include", "lanelet2_io/Projection.h", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/projection.cpp:24", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/autoware_traffic_light.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:19", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/crosswalk.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:20", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/detection_area.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:21", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/no_parking_area.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:22", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/no_stopping_area.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:23", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/road_marking.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:24", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/speed_bump.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:25", "build"], ["include", "autoware_lanelet2_extension/regulatory_elements/virtual_traffic_light.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:26", "build"], ["include", "boost/python.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/regulatory_elements.cpp:28", "build"], ["include", "autoware_lanelet2_extension/utility/message_conversion.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:19", "build"], ["include", "autoware_lanelet2_extension/utility/query.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:20", "build"], ["include", "autoware_lanelet2_extension/utility/utilities.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:22", "build"], ["include", "rclcpp/serialization.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:23", "build"], ["include", "boost/python.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:25", "build"], ["include", "boost/python/suite/indexing/vector_indexing_suite.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:26", "build"], ["include", "lanelet2_core/geometry/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:28", "build"], ["include", "lanelet2_core/geometry/Polygon.h", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:29", "build"], ["include", "lanelet2_core/primitives/Lanelet.h", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:30", "build"], ["include", "lanelet2_python/internal/converter.h", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:31", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.h", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:34", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:36", "build"], ["include", "tf2/utils.hpp", "autoware_lanelet2_extension/autoware_lanelet2_extension_python/src/utility.cpp:38", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "autoware_lanelet2_extension",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/autowarefoundation/autoware_lanelet2_extension.git",
+ "version": "main",
+ "warn": 3
+}

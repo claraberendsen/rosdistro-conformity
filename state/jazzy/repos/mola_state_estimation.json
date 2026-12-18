@@ -1,0 +1,766 @@
+{
+ "commit": "bd447b4026dfb08d1f6fb00b3321df3f85ff656a",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "mola_georeferencing": {
+   "deny": [],
+   "fingerprint": "df8aa5bacb99ad071942",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake", "build", "find_package", ["mola_state_estimation/mola_georeferencing/CMakeLists.txt:111"], ["mola_common", "mola_gtsam_factors", "mola_yaml", "mp2p_icp"]],
+    ["transitive-only", "mola_imu_preintegration", "build", "include", ["mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:17", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:16", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:17"], ["mp2p_icp"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:21", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:17", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:16", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:18"], ["mola_gtsam_factors", "mola_yaml", "mp2p_icp", "mrpt_maps", "mrpt_poses"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:19"], ["mola_gtsam_factors", "mola_yaml", "mp2p_icp", "mrpt_maps", "mrpt_poses"]],
+    ["transitive-only", "mrpt_io", "build", "include", ["mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:22", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:18", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:17"], ["mp2p_icp", "mrpt_maps"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:19", "mola_state_estimation/mola_georeferencing/tests/test_gnss_sensor_pose_offset.cpp:28"], ["mola_gtsam_factors", "mp2p_icp", "mrpt_maps", "mrpt_poses"]],
+    ["transitive-only", "mrpt_serialization", "build", "include", ["mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:24", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:19"], ["mola_gtsam_factors", "mp2p_icp", "mrpt_maps", "mrpt_poses"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:25", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:26", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:27", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:20", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:21", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:20", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:21"], ["mola_gtsam_factors", "mola_yaml", "mp2p_icp", "mrpt_maps", "mrpt_poses"]],
+    ["transitive-only", "mrpt_topography", "build", "include", ["mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:28", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:29", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:21", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:21", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:31", "mola_state_estimation/mola_georeferencing/tests/test_gnss_sensor_pose_offset.cpp:31", "mola_state_estimation/mola_georeferencing/tests/test_recenter_georeference.cpp:17"], ["mp2p_icp"]]
+   ]
+  },
+  "mola_gtsam_factors": {
+   "deny": [],
+   "fingerprint": "58687014ed1092385c6e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake", "build", "find_package", ["mola_state_estimation/mola_gtsam_factors/CMakeLists.txt:105"], ["mola_common"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_state_estimation/mola_gtsam_factors/src/register.cpp:22"], ["mrpt_poses"]]
+   ]
+  },
+  "mola_state_estimation": {
+   "deny": [],
+   "fingerprint": "78bb4db08c9930a5d3a2",
+   "unresolved": false,
+   "warn": []
+  },
+  "mola_state_estimation_simple": {
+   "deny": [],
+   "fingerprint": "54290f6e26ed98698a9b",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/Parameters.h:24", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:31"], ["mola_imu_preintegration", "mola_kernel", "mola_yaml", "mrpt_obs"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:32", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:25", "mola_state_estimation/mola_state_estimation_simple/src/register.cpp:23", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:23"], ["mola_imu_preintegration", "mola_kernel", "mola_yaml", "mrpt_obs"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/Parameters.h:25", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/Parameters.h:26"], ["mola_imu_preintegration", "mola_kernel", "mrpt_obs"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:36", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:28", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:28"], ["mola_imu_preintegration", "mola_kernel", "mrpt_obs"]],
+    ["transitive-only", "mrpt_system", "test", "include", ["mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:29"], ["mola_imu_preintegration", "mola_kernel", "mola_yaml", "mrpt_obs"]],
+    ["transitive-only", "mrpt_topography", "build", "include", ["mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:29", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:30"], ["mola_kernel"]]
+   ]
+  },
+  "mola_state_estimation_smoother": {
+   "deny": [],
+   "fingerprint": "edf5fba7fefa6e71cee7",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_yaml", "build", "include", ["mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:24"], ["mola_bridge_ros2", "mola_kernel", "mola_launcher"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:25", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:46", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:47", "mola_state_estimation/mola_state_estimation_smoother/src/Snapshot.h:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:30"], ["mola_bridge_ros2", "mola_gtsam_factors", "mola_imu_preintegration", "mola_kernel", "mola_launcher", "mrpt_obs", "mrpt_poses"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_state_estimation/mola_state_estimation_smoother/apps/mola-navstate-cli.cpp:8", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:48", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.h:25", "mola_state_estimation/mola_state_estimation_smoother/src/Snapshot.h:25", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:24", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:23", "mola_state_estimation/mola_state_estimation_smoother/src/register.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-async-navstate.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gauge-anchors.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:31", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:48", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:49", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gyro-history.cpp:20", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-chains-unseen-imu.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:29", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:30", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:29", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:30", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-placeholder-attitude.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-placeholder-attitude.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-accel-units.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-gap.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-prediction.cpp:22", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-prediction.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-keyframe-decimation.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-kinematic-splice-no-triangle.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-kinematic-splice-no-triangle.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-lidar-imu-leveling.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-odom-gnss-fusion.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-stamp-monotonic.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-stamp-monotonic.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-newest-last-fixed-lag-smoother.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-long-drift.cpp:30", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-pose-source-fidelity.cpp:31", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-relative-same-keyframe.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-planar-odometry-out-of-plane.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-planar-odometry-out-of-plane.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-keyframe-decimation.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-lead-guard.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-lead-guard.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-robust-huber.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:22", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-after-input-gap.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-after-input-gap.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-residual-seed.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-residual-seed.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-split-dump.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-split-dump.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-needs-map-observation.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-factors.cpp:30", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-growth.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-tilt-yaw.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:22", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-source-map-to-odom.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-not-converged-on-odometry-only.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:59", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-without-attitude.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-twist-fusion.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-two-odometries.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-wheel-odometry-frame-collision.cpp:23", "mola_state_estimation/mola_state_estimation_smoother/tests/test-wheel-odometry-frame-collision.cpp:24"], ["mola_bridge_ros2", "mola_gtsam_factors", "mola_imu_preintegration", "mola_kernel", "mola_launcher", "mrpt_obs", "mrpt_poses"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:26", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:27", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:49", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:50", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:51", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:25", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:26", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:27", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:24", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:29", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-gap.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-needs-map-observation.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-growth.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:25", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-tilt-yaw.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:60", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-twist-fusion.cpp:25"], ["mola_bridge_ros2", "mola_gtsam_factors", "mola_imu_preintegration", "mola_kernel", "mola_launcher", "mrpt_obs", "mrpt_poses"]],
+    ["transitive-only", "mrpt_random", "test", "include", ["mola_state_estimation/mola_state_estimation_smoother/tests/test-gauge-anchors.cpp:30", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:36", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:32", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:32", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:54", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:31", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:34", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gravity-vibration.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:30", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:35", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-accel-units.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:33", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-without-imu.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-lidar-imu-leveling.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:33", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-basic.cpp:24", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-odom-gnss-fusion.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-long-drift.cpp:32", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-factors.cpp:32", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:62", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:33", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:28", "mola_state_estimation/mola_state_estimation_smoother/tests/test-twist-fusion.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/tests/test-two-odometries.cpp:27"], ["mola_bridge_ros2", "mola_gtsam_factors", "mola_imu_preintegration", "mola_kernel", "mola_launcher", "mrpt_obs", "mrpt_poses"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:58", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:59", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:31", "mola_state_estimation/mola_state_estimation_smoother/tests/test-finalized-trajectory.cpp:26", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:37", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:32", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-basic.cpp:25"], ["mola_bridge_ros2", "mola_gtsam_factors", "mola_imu_preintegration", "mola_kernel", "mola_launcher", "mrpt_obs", "mrpt_poses"]],
+    ["transitive-only", "mrpt_topography", "build", "include", ["mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:60", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:32", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:38", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:33", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:33", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:55", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:33", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:34", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:34", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-odom-gnss-fusion.cpp:27", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:63", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-without-attitude.cpp:29", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:34", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:29"], ["mola_bridge_ros2", "mola_kernel", "mola_launcher"]],
+    ["transitive-only", "mrpt_typemeta", "build", "include", ["mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:28"], ["mola_bridge_ros2", "mola_gtsam_factors", "mola_imu_preintegration", "mola_kernel", "mola_launcher", "mrpt_obs", "mrpt_poses"]]
+   ]
+  }
+ },
+ "packages": {
+  "mola_georeferencing": {
+   "compiles": true,
+   "include": {
+    "mola_georeferencing": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 33]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 31,
+     "depend": 19,
+     "description": 9,
+     "doc_depend": 28,
+     "export": 32,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "cli11",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "gtsam",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mola_gtsam_factors",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mola_yaml",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "mp2p_icp",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "mrpt_poses",
+      null,
+      {},
+      26
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      28
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_georeferencing",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_georeferencing", 7]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15]],
+    "version": [["3.6.0", null, 8]]
+   },
+   "path": "mola_state_estimation/mola_georeferencing",
+   "refs": [["find_package", "CLI11", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:36", "build"], ["find_package", "GTSAM", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:37", "build"], ["find_package", "mola_common", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:38", "build"], ["find_package", "mola_gtsam_factors", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:39", "build"], ["find_package", "mola_yaml", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:40", "build"], ["find_package", "mp2p_icp", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:41", "build"], ["find_package", "mrpt_maps", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:42", "build"], ["find_package", "ament_cmake", "mola_state_estimation/mola_georeferencing/CMakeLists.txt:111", "build"], ["include", "mp2p_icp/metricmap.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:20", "build"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:21", "build"], ["include", "mrpt/io/CFileGZInputStream.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:22", "build"], ["include", "mrpt/maps/CPointsMap.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:23", "build"], ["include", "mrpt/serialization/CArchive.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:24", "build"], ["include", "mrpt/system/filesystem.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:25", "build"], ["include", "mrpt/system/os.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:26", "build"], ["include", "mrpt/system/string_utils.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:27", "build"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:28", "build"], ["include", "mrpt/topography/data_types.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:29", "build"], ["include", "mrpt/version.h", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:30", "build"], ["include", "CLI/CLI.hpp", "mola_state_estimation/mola_georeferencing/apps/mola-mm-add-geodetic-cli.cpp:32", "build"], ["include", "mp2p_icp/metricmap.h", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:16", "build"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:17", "build"], ["include", "mrpt/io/CFileGZOutputStream.h", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:18", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:19", "build"], ["include", "mrpt/system/filesystem.h", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:20", "build"], ["include", "mrpt/system/os.h", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:21", "build"], ["include", "CLI/CLI.hpp", "mola_state_estimation/mola_georeferencing/apps/mola-sm-georeferencing-cli.cpp:23", "build"], ["include", "mp2p_icp/metricmap.h", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:15", "build"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:16", "build"], ["include", "mrpt/io/CFileGZInputStream.h", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:17", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:18", "build"], ["include", "mrpt/serialization/CArchive.h", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:19", "build"], ["include", "mrpt/system/filesystem.h", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:20", "build"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:21", "build"], ["include", "CLI/CLI.hpp", "mola_state_estimation/mola_georeferencing/apps/mola-trajectory-georef-cli.cpp:23", "build"], ["include", "mp2p_icp/metricmap.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:17", "build"], ["include", "mrpt/maps/CSimpleMap.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:18", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:19", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:20", "build"], ["include", "mrpt/system/COutputLogger.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:21", "build"], ["include", "gtsam/geometry/Rot3.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:24", "build"], ["include", "gtsam/nonlinear/NonlinearFactorGraph.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:25", "build"], ["include", "gtsam/nonlinear/Values.h", "mola_state_estimation/mola_georeferencing/include/mola_georeferencing/simplemap_georeference.h:26", "build"], ["include", "mola_imu_preintegration/LocalVelocityBuffer.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:17", "build"], ["include", "mp2p_icp/update_velocity_buffer_from_obs.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:18", "build"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:19", "build"], ["include", "mrpt/poses/gtsam_wrappers.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:20", "build"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:21", "build"], ["include", "gtsam/nonlinear/LevenbergMarquardtOptimizer.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:24", "build"], ["include", "gtsam/nonlinear/Marginals.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:25", "build"], ["include", "gtsam/slam/BetweenFactor.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:26", "build"], ["include", "gtsam/slam/PriorFactor.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:27", "build"], ["include", "mola_gtsam_factors/FactorGnssEnu.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:28", "build"], ["include", "mola_gtsam_factors/FactorGnssMapEnu.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:29", "build"], ["include", "mola_gtsam_factors/MeasuredGravityFactor.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:30", "build"], ["include", "mola_gtsam_factors/Pose3RotationFactor.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:31", "build"], ["include", "mola_gtsam_factors/gtsam_detect_version.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:32", "build"], ["include", "mola_gtsam_factors/imu_helpers.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:33", "build"], ["include", "mola_gtsam_factors/mrpt_gtsam_compat.h", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:34", "build"], ["include", "boost/pointer_cast.hpp", "mola_state_estimation/mola_georeferencing/src/simplemap_georeference.cpp:37", "build"], ["include", "gtsam/geometry/Rot3.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:23", "test"], ["include", "mrpt/maps/CSimpleMap.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:25", "test"], ["include", "mrpt/obs/CObservationComment.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:26", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:27", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:28", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:29", "test"], ["include", "mrpt/poses/gtsam_wrappers.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:30", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_and_imu_attitude.cpp:31", "test"], ["include", "mrpt/maps/CSimpleMap.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_degeneracy.cpp:16", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_degeneracy.cpp:17", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_degeneracy.cpp:18", "test"], ["include", "mrpt/maps/CSimpleMap.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_sensor_pose_offset.cpp:27", "test"], ["include", "mrpt/math/wrap2pi.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_sensor_pose_offset.cpp:28", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_sensor_pose_offset.cpp:29", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_sensor_pose_offset.cpp:30", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_georeferencing/tests/test_gnss_sensor_pose_offset.cpp:31", "test"], ["include", "mola_imu_preintegration/ImuTransformer.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:16", "test"], ["include", "mola_imu_preintegration/LocalVelocityBuffer.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:17", "test"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:18", "test"], ["include", "mrpt/maps/CSimpleMap.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:19", "test"], ["include", "mrpt/obs/CObservationComment.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:20", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:21", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_attitude.cpp:22", "test"], ["include", "gtsam/geometry/Rot3.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_full_attitude.cpp:23", "test"], ["include", "mrpt/maps/CSimpleMap.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_full_attitude.cpp:25", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_full_attitude.cpp:26", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_full_attitude.cpp:27", "test"], ["include", "mrpt/poses/gtsam_wrappers.h", "mola_state_estimation/mola_georeferencing/tests/test_imu_full_attitude.cpp:28", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_georeferencing/tests/test_recenter_georeference.cpp:16", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_georeferencing/tests/test_recenter_georeference.cpp:17", "test"]]
+  },
+  "mola_gtsam_factors": {
+   "compiles": true,
+   "include": {
+    "mola_gtsam_factors": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 29]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 27,
+     "depend": 20,
+     "description": 9,
+     "doc_depend": 24,
+     "export": 28,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "gtsam",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_poses",
+      null,
+      {
+       "version_gte": "3.6.2"
+      },
+      22
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      24
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_gtsam_factors",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_gtsam_factors", 7]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15]],
+    "version": [["3.6.0", null, 8]]
+   },
+   "path": "mola_state_estimation/mola_gtsam_factors",
+   "refs": [["find_package", "mola_common", "mola_state_estimation/mola_gtsam_factors/CMakeLists.txt:36", "build"], ["find_package", "GTSAM", "mola_state_estimation/mola_gtsam_factors/CMakeLists.txt:37", "build"], ["find_package", "mrpt_poses", "mola_state_estimation/mola_gtsam_factors/CMakeLists.txt:38", "build"], ["find_package", "ament_cmake", "mola_state_estimation/mola_gtsam_factors/CMakeLists.txt:105", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorAngularVelocityIntegration.h:27", "build"], ["include", "gtsam/geometry/Rot3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorAngularVelocityIntegration.h:28", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorAngularVelocityIntegration.h:29", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorAngularVelocityIntegration.h:30", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorAngularVelocityIntegration.h:31", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorConstLocalVelocity.h:24", "build"], ["include", "gtsam/geometry/Rot3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorConstLocalVelocity.h:25", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorConstLocalVelocity.h:26", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorConstLocalVelocity.h:27", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorConstLocalVelocity.h:28", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssEnu.h:27", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssEnu.h:28", "build"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssEnu.h:29", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssEnu.h:30", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssEnu.h:31", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssEnu.h:32", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:25", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:26", "build"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:27", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:28", "build"], ["include", "gtsam/nonlinear/LevenbergMarquardtOptimizer.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:29", "build"], ["include", "gtsam/nonlinear/Marginals.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:30", "build"], ["include", "gtsam/nonlinear/Values.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:31", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:32", "build"], ["include", "gtsam/slam/BetweenFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:33", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnu.h:34", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuBias.h:25", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuBias.h:26", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuBias.h:27", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuBias.h:28", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuBias.h:29", "build"], ["include", "gtsam/base/Matrix.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVel.h:25", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVel.h:26", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVel.h:27", "build"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVel.h:28", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVel.h:29", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVel.h:30", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVel.h:31", "build"], ["include", "gtsam/base/Matrix.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVelBias.h:25", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVelBias.h:26", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVelBias.h:27", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVelBias.h:28", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVelBias.h:29", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGnssMapEnuConstVelBias.h:30", "build"], ["include", "gtsam/navigation/AHRSFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGyroPreintegration.h:16", "build"], ["include", "gtsam/navigation/ImuBias.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGyroPreintegration.h:17", "build"], ["include", "gtsam/nonlinear/NonlinearFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorGyroPreintegration.h:18", "build"], ["include", "gtsam/navigation/ImuFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorImuPreintegrationBodyVel.h:16", "build"], ["include", "gtsam/nonlinear/NonlinearFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorImuPreintegrationBodyVel.h:17", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTrapezoidalIntegrator.h:27", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTrapezoidalIntegrator.h:28", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTrapezoidalIntegrator.h:29", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTrapezoidalIntegrator.h:30", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTricycleKinematic.h:27", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTricycleKinematic.h:28", "build"], ["include", "gtsam/nonlinear/NonlinearFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTricycleKinematic.h:29", "build"], ["include", "gtsam/nonlinear/NoiseModelFactorN.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/FactorTricycleKinematic.h:35", "build"], ["include", "gtsam/base/Matrix.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/GaussMarkovPoint3.h:25", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/GaussMarkovPoint3.h:26", "build"], ["include", "gtsam/inference/Key.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/GaussMarkovPoint3.h:27", "build"], ["include", "gtsam/linear/NoiseModel.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/GaussMarkovPoint3.h:28", "build"], ["include", "gtsam/nonlinear/NonlinearFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/GaussMarkovPoint3.h:29", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MapGravityFactor.h:24", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MapGravityFactor.h:25", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MapGravityFactor.h:26", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MapGravityFactor.h:27", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MeasuredGravityFactor.h:24", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MeasuredGravityFactor.h:25", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MeasuredGravityFactor.h:26", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/MeasuredGravityFactor.h:27", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationFactor.h:24", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationFactor.h:25", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationFactor.h:26", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationFactor.h:27", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationYawBiasFactor.h:24", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationYawBiasFactor.h:25", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationYawBiasFactor.h:26", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/Pose3RotationYawBiasFactor.h:27", "build"], ["include", "gtsam/config.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/gtsam_detect_version.h:17", "build"], ["include", "gtsam/base/Vector.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/imu_helpers.h:25", "build"], ["include", "gtsam/geometry/Rot3.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/imu_helpers.h:26", "build"], ["include", "gtsam/navigation/AHRSFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/imu_preintegration.h:25", "build"], ["include", "gtsam/navigation/ImuFactor.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/imu_preintegration.h:26", "build"], ["include", "mrpt/poses/gtsam_wrappers.h", "mola_state_estimation/mola_gtsam_factors/include/mola_gtsam_factors/mrpt_gtsam_compat.h:23", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_gtsam_factors/src/GaussMarkovPoint3.cpp:22", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_gtsam_factors/src/GaussMarkovPoint3.cpp:23", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_gtsam_factors/src/GaussMarkovPoint3.cpp:24", "build"], ["include", "mrpt/core/initializer.h", "mola_state_estimation/mola_gtsam_factors/src/register.cpp:22", "build"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gnss_map_enu_bias_factor.cpp:15", "test"], ["include", "gtsam/nonlinear/Values.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gnss_map_enu_bias_factor.cpp:16", "test"], ["include", "gtsam/nonlinear/expressionTesting.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gnss_map_enu_bias_factor.cpp:17", "test"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gnss_map_enu_const_vel_factor.cpp:15", "test"], ["include", "gtsam/nonlinear/Values.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gnss_map_enu_const_vel_factor.cpp:16", "test"], ["include", "gtsam/nonlinear/expressionTesting.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gnss_map_enu_const_vel_factor.cpp:17", "test"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gyro_preintegration_factor.cpp:15", "test"], ["include", "gtsam/nonlinear/factorTesting.h", "mola_state_estimation/mola_gtsam_factors/tests/test_gyro_preintegration_factor.cpp:16", "test"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/tests/test_imu_integrate_readings.cpp:19", "test"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/tests/test_imu_preintegration_body_vel_factor.cpp:15", "test"], ["include", "gtsam/nonlinear/factorTesting.h", "mola_state_estimation/mola_gtsam_factors/tests/test_imu_preintegration_body_vel_factor.cpp:16", "test"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/tests/test_pose3_rotation_yaw_bias_factor.cpp:15", "test"], ["include", "gtsam/nonlinear/LevenbergMarquardtOptimizer.h", "mola_state_estimation/mola_gtsam_factors/tests/test_pose3_rotation_yaw_bias_factor.cpp:16", "test"], ["include", "gtsam/nonlinear/NonlinearFactorGraph.h", "mola_state_estimation/mola_gtsam_factors/tests/test_pose3_rotation_yaw_bias_factor.cpp:17", "test"], ["include", "gtsam/nonlinear/expressionTesting.h", "mola_state_estimation/mola_gtsam_factors/tests/test_pose3_rotation_yaw_bias_factor.cpp:18", "test"], ["include", "gtsam/slam/PriorFactor.h", "mola_state_estimation/mola_gtsam_factors/tests/test_pose3_rotation_yaw_bias_factor.cpp:19", "test"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_gtsam_factors/tests/test_tricycle_kinematic_factor.cpp:15", "test"], ["include", "gtsam/nonlinear/factorTesting.h", "mola_state_estimation/mola_gtsam_factors/tests/test_tricycle_kinematic_factor.cpp:16", "test"]]
+  },
+  "mola_state_estimation": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 22,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 18,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "mola_state_estimation_simple",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "mola_state_estimation_smoother",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_cmake",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola_state_estimation",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 9]],
+    "line": 3,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_state_estimation", 4]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["3.6.0", null, 5]]
+   },
+   "path": "mola_state_estimation/mola_state_estimation",
+   "refs": [["find_package", "ament_cmake", "mola_state_estimation/mola_state_estimation/CMakeLists.txt:6", "build"], ["find_package", "ament_lint_auto", "mola_state_estimation/mola_state_estimation/CMakeLists.txt:9", "test"]]
+  },
+  "mola_state_estimation_simple": {
+   "compiles": true,
+   "include": {
+    "mola_state_estimation_simple": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 29]],
+    "children": {
+     "build_depend": 22,
+     "buildtool_depend": 27,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 24,
+     "export": 28,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mola_imu_preintegration",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mola_yaml",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      22
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      24
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_state_estimation_simple",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_state_estimation_simple", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.6.0", null, 8]]
+   },
+   "path": "mola_state_estimation/mola_state_estimation_simple",
+   "refs": [["find_package", "mola_common", "mola_state_estimation/mola_state_estimation_simple/CMakeLists.txt:32", "build"], ["find_package", "mrpt_obs", "mola_state_estimation/mola_state_estimation_simple/CMakeLists.txt:35", "build"], ["find_package", "Eigen3", "mola_state_estimation/mola_state_estimation_simple/CMakeLists.txt:36", "build"], ["find_package", "mola_imu_preintegration", "mola_state_estimation/mola_state_estimation_simple/CMakeLists.txt:39", "build"], ["find_package", "mola_kernel", "mola_state_estimation/mola_state_estimation_simple/CMakeLists.txt:40", "build"], ["find_package", "mola_yaml", "mola_state_estimation/mola_state_estimation_simple/CMakeLists.txt:41", "build"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/Parameters.h:24", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/Parameters.h:25", "build"], ["include", "mrpt/math/TTwist3D.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/Parameters.h:26", "build"], ["include", "mola_kernel/utils/RegexCache.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:24", "build"], ["include", "mola_kernel/Georeferencing.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:28", "build"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:29", "build"], ["include", "mola_kernel/version.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:30", "build"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:31", "build"], ["include", "mrpt/core/optional_ref.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:32", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:33", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:34", "build"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:35", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_simple/include/mola_state_estimation_simple/StateEstimationSimple.h:36", "build"], ["include", "mola_imu_preintegration/ImuIntegrator.h", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:22", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:24", "build"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:25", "build"], ["include", "mrpt/obs/CObservationRobotPose.h", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:26", "build"], ["include", "mrpt/obs/gnss_messages.h", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:27", "build"], ["include", "mrpt/poses/Lie/SO.h", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:28", "build"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:29", "build"], ["include", "Eigen/Dense", "mola_state_estimation/mola_state_estimation_simple/src/StateEstimationSimple.cpp:31", "build"], ["include", "mrpt/core/initializer.h", "mola_state_estimation/mola_state_estimation_simple/src/register.cpp:23", "build"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:23", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:24", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:25", "test"], ["include", "mrpt/obs/CObservationRobotPose.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:26", "test"], ["include", "mrpt/obs/gnss_messages.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:27", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:28", "test"], ["include", "mrpt/system/filesystem.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:29", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_simple/tests/test-state-estimation-simple.cpp:30", "test"]]
+  },
+  "mola_state_estimation_smoother": {
+   "compiles": true,
+   "include": {
+    "mola_state_estimation_smoother": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 70]],
+    "children": {
+     "build_depend": 17,
+     "buildtool_depend": 21,
+     "depend": 25,
+     "description": 9,
+     "doc_depend": 67,
+     "exec_depend": 48,
+     "export": 69,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "test_depend": 55,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {
+       "version_gte": "3.2.0"
+      },
+      26
+     ],
+     [
+      "depend",
+      "mola_imu_preintegration",
+      null,
+      {
+       "version_gte": "3.0.1"
+      },
+      27
+     ],
+     [
+      "depend",
+      "mola_gtsam_factors",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "mrpt_poses",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "gtsam",
+      null,
+      {},
+      34
+     ],
+     [
+      "build_depend",
+      "libboost-serialization-dev",
+      null,
+      {},
+      37
+     ],
+     [
+      "build_depend",
+      "libboost-system-dev",
+      null,
+      {},
+      38
+     ],
+     [
+      "build_depend",
+      "libboost-filesystem-dev",
+      null,
+      {},
+      39
+     ],
+     [
+      "build_depend",
+      "libboost-thread-dev",
+      null,
+      {},
+      40
+     ],
+     [
+      "build_depend",
+      "libboost-program-options-dev",
+      null,
+      {},
+      41
+     ],
+     [
+      "build_depend",
+      "libboost-date-time-dev",
+      null,
+      {},
+      42
+     ],
+     [
+      "build_depend",
+      "libboost-timer-dev",
+      null,
+      {},
+      43
+     ],
+     [
+      "build_depend",
+      "libboost-chrono-dev",
+      null,
+      {},
+      44
+     ],
+     [
+      "build_depend",
+      "libboost-regex-dev",
+      null,
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "mola_launcher",
+      null,
+      {},
+      48
+     ],
+     [
+      "exec_depend",
+      "mola_demos",
+      null,
+      {},
+      50
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      51
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      52
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      55
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      56
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      57
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      58
+     ],
+     [
+      "test_depend",
+      "nav_msgs",
+      null,
+      {},
+      59
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      60
+     ],
+     [
+      "test_depend",
+      "geometry_msgs",
+      null,
+      {},
+      61
+     ],
+     [
+      "test_depend",
+      "tf2_ros",
+      null,
+      {},
+      62
+     ],
+     [
+      "test_depend",
+      "mola_launcher",
+      null,
+      {},
+      63
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      64
+     ],
+     [
+      "exec_depend",
+      "mola_bridge_ros2",
+      null,
+      {
+       "version_gte": "3.6.0"
+      },
+      65
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      67
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_state_estimation_smoother",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_state_estimation_smoother", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.6.0", null, 8]]
+   },
+   "path": "mola_state_estimation/mola_state_estimation_smoother",
+   "refs": [["find_package", "mola_common", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:36", "build"], ["find_package", "mrpt_obs", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:39", "build"], ["find_package", "GTSAM", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:40", "build"], ["find_package", "GTSAM_UNSTABLE", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:41", "build"], ["find_package", "mola_kernel", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:44", "build"], ["find_package", "mola_imu_preintegration", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:45", "build"], ["find_package", "mola_gtsam_factors", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:46", "build"], ["find_package", "ament_cmake", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:111", "build"], ["find_package", "ament_cmake_gtest", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:120", "test"], ["find_package", "ament_cmake_pytest", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:121", "test"], ["find_package", "launch_testing_ament_cmake", "mola_state_estimation/mola_state_estimation_smoother/CMakeLists.txt:122", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/apps/mola-navstate-cli.cpp:8", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/apps/mola-navstate-cli.cpp:9", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/apps/mola-navstate-cli.cpp:10", "build"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/apps/mola-navstate-cli.cpp:11", "build"], ["include", "mrpt/obs/CObservationRobotPose.h", "mola_state_estimation/mola_state_estimation_smoother/apps/mola-navstate-cli.cpp:12", "build"], ["include", "mrpt/obs/CRawlog.h", "mola_state_estimation/mola_state_estimation_smoother/apps/mola-navstate-cli.cpp:13", "build"], ["include", "mola_kernel/Georeferencing.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:24", "build"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:25", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:26", "build"], ["include", "mrpt/math/TTwist3D.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:27", "build"], ["include", "mrpt/typemeta/TEnumType.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/Parameters.h:28", "build"], ["include", "mola_gtsam_factors/id.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:24", "build"], ["include", "mola_kernel/interfaces/LocalizationSourceBase.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:25", "build"], ["include", "mola_kernel/interfaces/MapSourceBase.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:26", "build"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:27", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:28", "build"], ["include", "mola_kernel/interfaces/VizInterface.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:29", "build"], ["include", "mola_kernel/utils/RegexCache.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:30", "build"], ["include", "mola_kernel/version.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:31", "build"], ["include", "mola_imu_preintegration/ImuIntegrator.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:35", "build"], ["include", "mola_imu_preintegration/ImuBiasTracker.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:39", "build"], ["include", "mola_kernel/interfaces/ImuBiasSource.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:40", "build"], ["include", "mrpt/containers/bimap.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:46", "build"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:47", "build"], ["include", "mrpt/core/pimpl.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:48", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:49", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:50", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:51", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:52", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:53", "build"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:54", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:55", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:56", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:57", "build"], ["include", "mrpt/system/COutputLogger.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:58", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:59", "build"], ["include", "mrpt/topography/data_types.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/StateEstimationSmoother.h:60", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/pose_pdf_to_string_with_sigmas.h:24", "build"], ["include", "mrpt/poses/CPose3DPDFGaussianInf.h", "mola_state_estimation/mola_state_estimation_smoother/include/mola_state_estimation_smoother/pose_pdf_to_string_with_sigmas.h:25", "build"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.cpp:24", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.cpp:25", "build"], ["include", "mrpt/poses/CPose3DPDFGaussianInf.h", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.cpp:26", "build"], ["include", "mrpt/system/datetime.h", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.cpp:27", "build"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.h:23", "build"], ["include", "mrpt/core/Clock.h", "mola_state_estimation/mola_state_estimation_smoother/src/FastPredictor.h:25", "build"], ["include", "Eigen/Dense", "mola_state_estimation/mola_state_estimation_smoother/src/GyroHistory.h:21", "build"], ["include", "mola_gtsam_factors/gtsam_detect_version.h", "mola_state_estimation/mola_state_estimation_smoother/src/NewestLastFixedLagSmoother.h:23", "build"], ["include", "gtsam/nonlinear/IncrementalFixedLagSmoother.h", "mola_state_estimation/mola_state_estimation_smoother/src/NewestLastFixedLagSmoother.h:26", "build"], ["include", "gtsam_unstable/nonlinear/IncrementalFixedLagSmoother.h", "mola_state_estimation/mola_state_estimation_smoother/src/NewestLastFixedLagSmoother.h:28", "build"], ["include", "mola_kernel/Georeferencing.h", "mola_state_estimation/mola_state_estimation_smoother/src/Snapshot.h:22", "build"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_state_estimation/mola_state_estimation_smoother/src/Snapshot.h:23", "build"], ["include", "mrpt/containers/bimap.h", "mola_state_estimation/mola_state_estimation_smoother/src/Snapshot.h:24", "build"], ["include", "mrpt/core/Clock.h", "mola_state_estimation/mola_state_estimation_smoother/src/Snapshot.h:25", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/src/Snapshot.h:26", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:24", "build"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:25", "build"], ["include", "mrpt/core/lock_helper.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:26", "build"], ["include", "mrpt/math/gtsam_wrappers.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:27", "build"], ["include", "mrpt/obs/CActionRobotMovement2D.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:28", "build"], ["include", "mrpt/obs/CObservationRobotPose.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:29", "build"], ["include", "mrpt/poses/Lie/SO.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:30", "build"], ["include", "mrpt/poses/gtsam_wrappers.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:31", "build"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:32", "build"], ["include", "gtsam/geometry/Point3.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:35", "build"], ["include", "gtsam/geometry/Rot3.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:36", "build"], ["include", "gtsam/nonlinear/ExpressionFactor.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:37", "build"], ["include", "gtsam/nonlinear/Marginals.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:38", "build"], ["include", "gtsam/nonlinear/NonlinearFactorGraph.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:39", "build"], ["include", "gtsam/nonlinear/Symbol.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:40", "build"], ["include", "gtsam/nonlinear/Values.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:41", "build"], ["include", "gtsam/nonlinear/expressions.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:42", "build"], ["include", "gtsam/slam/BetweenFactor.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:43", "build"], ["include", "gtsam/slam/expressions.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:44", "build"], ["include", "gtsam/nonlinear/IncrementalFixedLagSmoother.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:49", "build"], ["include", "gtsam_unstable/nonlinear/IncrementalFixedLagSmoother.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:51", "build"], ["include", "gtsam/navigation/ImuBias.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:55", "build"], ["include", "mola_gtsam_factors/FactorAngularVelocityIntegration.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:56", "build"], ["include", "mola_gtsam_factors/FactorConstLocalVelocity.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:57", "build"], ["include", "mola_gtsam_factors/FactorGnssMapEnu.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:58", "build"], ["include", "mola_gtsam_factors/FactorGnssMapEnuBias.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:59", "build"], ["include", "mola_gtsam_factors/FactorGnssMapEnuConstVel.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:60", "build"], ["include", "mola_gtsam_factors/FactorGnssMapEnuConstVelBias.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:61", "build"], ["include", "mola_gtsam_factors/FactorGyroPreintegration.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:62", "build"], ["include", "mola_gtsam_factors/FactorImuPreintegrationBodyVel.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:63", "build"], ["include", "mola_gtsam_factors/FactorTrapezoidalIntegrator.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:64", "build"], ["include", "mola_gtsam_factors/FactorTricycleKinematic.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:65", "build"], ["include", "mola_gtsam_factors/GaussMarkovPoint3.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:66", "build"], ["include", "mola_gtsam_factors/MeasuredGravityFactor.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:67", "build"], ["include", "mola_gtsam_factors/Pose3RotationFactor.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:68", "build"], ["include", "mola_gtsam_factors/Pose3RotationYawBiasFactor.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:69", "build"], ["include", "mola_gtsam_factors/imu_helpers.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:70", "build"], ["include", "mola_gtsam_factors/imu_preintegration.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:71", "build"], ["include", "mola_gtsam_factors/mrpt_gtsam_compat.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:72", "build"], ["include", "mola_imu_preintegration/ImuAverager.h", "mola_state_estimation/mola_state_estimation_smoother/src/StateEstimationSmoother.cpp:73", "build"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:24", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:25", "build"], ["include", "mrpt/math/CVectorFixed.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:26", "build"], ["include", "mrpt/math/TTwist3D.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:27", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:28", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:29", "build"], ["include", "mrpt/poses/Lie/SE.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:30", "build"], ["include", "mrpt/system/datetime.h", "mola_state_estimation/mola_state_estimation_smoother/src/extrapolation.h:31", "build"], ["include", "mrpt/core/format.h", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.cpp:23", "build"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.cpp:24", "build"], ["include", "mrpt/core/Clock.h", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:23", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:24", "build"], ["include", "mrpt/math/TTwist3D.h", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:25", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:26", "build"], ["include", "Eigen/Core", "mola_state_estimation/mola_state_estimation_smoother/src/prediction_split_dump.h:28", "build"], ["include", "mrpt/core/initializer.h", "mola_state_estimation/mola_state_estimation_smoother/src/register.cpp:23", "build"], ["include", "Eigen/Dense", "mola_state_estimation/mola_state_estimation_smoother/src/tilt_yaw_covariance.h:22", "build"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-async-navstate.cpp:23", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-async-navstate.cpp:24", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-deferred-pose-covariance.cpp:22", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-finalized-trajectory.cpp:23", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-finalized-trajectory.cpp:24", "test"], ["include", "mrpt/poses/Lie/SO.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-finalized-trajectory.cpp:25", "test"], ["include", "mrpt/system/os.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-finalized-trajectory.cpp:26", "test"], ["include", "Eigen/Dense", "mola_state_estimation/mola_state_estimation_smoother/tests/test-finalized-trajectory.cpp:28", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gauge-anchors.cpp:26", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gauge-anchors.cpp:27", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gauge-anchors.cpp:28", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gauge-anchors.cpp:29", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gauge-anchors.cpp:30", "test"], ["include", "mrpt/containers/yaml.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:30", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:31", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:32", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:33", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:34", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:35", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:36", "test"], ["include", "mrpt/system/filesystem.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:37", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-georef-enu-outputs.cpp:38", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:25", "test"], ["include", "mrpt/core/format.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:26", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:27", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:28", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:29", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:30", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:31", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:32", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-bias-state.cpp:33", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:27", "test"], ["include", "mrpt/math/CQuaternion.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:28", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:29", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:30", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:31", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:32", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-imu-only-first-pose-pin.cpp:33", "test"], ["include", "mrpt/core/format.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:48", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:49", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:50", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:51", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:52", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:53", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:54", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gnss-innovation-gate.cpp:55", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-gyro-history.cpp:20", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:28", "test"], ["include", "mrpt/math/CQuaternion.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:29", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:30", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:31", "test"], ["include", "mrpt/system/CTimeLogger.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:32", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-attitude-yaw-bias.cpp:33", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-chains-unseen-imu.cpp:24", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-chains-unseen-imu.cpp:25", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-chains-unseen-imu.cpp:26", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-chains-unseen-imu.cpp:27", "test"], ["include", "mola_kernel/MinimalModuleContainer.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:28", "test"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:29", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:30", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:31", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:32", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:33", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-bias-provider.cpp:34", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gravity-vibration.cpp:25", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gravity-vibration.cpp:26", "test"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:24", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:25", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:27", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:28", "test"], ["include", "mrpt/poses/Lie/SE.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:29", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-abrupt-rotation.cpp:30", "test"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:29", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:30", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:31", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:32", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:33", "test"], ["include", "mrpt/poses/Lie/SE.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:34", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-gyro-solver-stability.cpp:35", "test"], ["include", "mola_kernel/Georeferencing.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-placeholder-attitude.cpp:23", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-placeholder-attitude.cpp:25", "test"], ["include", "mrpt/core/format.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-placeholder-attitude.cpp:26", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-placeholder-attitude.cpp:27", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-placeholder-attitude.cpp:28", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-accel-units.cpp:24", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-accel-units.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-accel-units.cpp:26", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-accel-units.cpp:27", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-accel-units.cpp:28", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-bias-source.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-bias-source.cpp:27", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-bias-source.cpp:28", "test"], ["include", "Eigen/Dense", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-bias-source.cpp:30", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-leveling.cpp:24", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-leveling.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-leveling.cpp:26", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-leveling.cpp:27", "test"], ["include", "Eigen/Dense", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-leveling.cpp:29", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:28", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:29", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:30", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:31", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:32", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:33", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-live-georef.cpp:34", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-without-imu.cpp:24", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-without-imu.cpp:25", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-preintegration-without-imu.cpp:26", "test"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-gap.cpp:24", "test"], ["include", "mrpt/math/wrap2pi.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-gap.cpp:25", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-gap.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-gap.cpp:27", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-gap.cpp:28", "test"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-prediction.cpp:22", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-prediction.cpp:23", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-prediction.cpp:24", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-prediction.cpp:25", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-imu-propagation-prediction.cpp:26", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-keyframe-decimation.cpp:23", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-keyframe-decimation.cpp:24", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-keyframe-decimation.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-keyframe-decimation.cpp:26", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-kinematic-splice-no-triangle.cpp:24", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-kinematic-splice-no-triangle.cpp:25", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-kinematic-splice-no-triangle.cpp:26", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-lidar-imu-leveling.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-lidar-imu-leveling.cpp:26", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-lidar-imu-leveling.cpp:27", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:28", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:29", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:30", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:31", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:32", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:33", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-live-georef-without-attitude.cpp:34", "test"], ["include", "mrpt/poses/Lie/SE.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-basic.cpp:23", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-basic.cpp:24", "test"], ["include", "mrpt/system/os.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-basic.cpp:25", "test"], ["include", "Eigen/Dense", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-basic.cpp:27", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-odom-gnss-fusion.cpp:24", "test"], ["include", "mrpt/poses/Lie/SO.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-odom-gnss-fusion.cpp:25", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-odom-gnss-fusion.cpp:26", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-odom-gnss-fusion.cpp:27", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-stamp-monotonic.cpp:24", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-stamp-monotonic.cpp:25", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-navstate-stamp-monotonic.cpp:26", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-newest-last-fixed-lag-smoother.cpp:23", "test"], ["include", "gtsam/geometry/Pose2.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-newest-last-fixed-lag-smoother.cpp:31", "test"], ["include", "gtsam/inference/Symbol.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-newest-last-fixed-lag-smoother.cpp:32", "test"], ["include", "gtsam/slam/BetweenFactor.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-newest-last-fixed-lag-smoother.cpp:33", "test"], ["include", "gtsam/slam/PriorFactor.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-newest-last-fixed-lag-smoother.cpp:34", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-long-drift.cpp:30", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-long-drift.cpp:31", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-long-drift.cpp:32", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-pose-source-fidelity.cpp:31", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-pose-source-fidelity.cpp:32", "test"], ["include", "mrpt/poses/Lie/SO.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-pose-source-fidelity.cpp:33", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-relative-same-keyframe.cpp:23", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-relative-same-keyframe.cpp:24", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-odometry-relative-same-keyframe.cpp:25", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-planar-odometry-out-of-plane.cpp:23", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-planar-odometry-out-of-plane.cpp:24", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-planar-odometry-out-of-plane.cpp:25", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-planar-odometry-out-of-plane.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-planar-odometry-out-of-plane.cpp:27", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-keyframe-decimation.cpp:23", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-keyframe-decimation.cpp:24", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-keyframe-decimation.cpp:25", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-lead-guard.cpp:24", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-lead-guard.cpp:25", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-lead-guard.cpp:26", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-lead-guard.cpp:27", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-lead-guard.cpp:28", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-robust-huber.cpp:23", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-robust-huber.cpp:24", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-pose-robust-huber.cpp:25", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:22", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:23", "test"], ["include", "mrpt/math/TTwist3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:24", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:25", "test"], ["include", "mrpt/poses/Lie/SE.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-predict-twist-filter.cpp:26", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-after-input-gap.cpp:25", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-after-input-gap.cpp:26", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-after-input-gap.cpp:27", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-after-input-gap.cpp:28", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-after-input-gap.cpp:29", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-residual-seed.cpp:23", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-residual-seed.cpp:24", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-residual-seed.cpp:25", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-split-dump.cpp:25", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-split-dump.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-prediction-split-dump.cpp:27", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-map-to-odom.cpp:22", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-map-to-odom.cpp:23", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-map-to-odom.cpp:24", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-needs-map-observation.cpp:23", "test"], ["include", "mrpt/math/CQuaternion.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-needs-map-observation.cpp:24", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-needs-map-observation.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-publish-needs-map-observation.cpp:26", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-factors.cpp:30", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-factors.cpp:31", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-factors.cpp:32", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-growth.cpp:24", "test"], ["include", "mrpt/math/CMatrixFixed.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-growth.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-growth.cpp:26", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-growth.cpp:27", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:24", "test"], ["include", "mrpt/math/CMatrixFixed.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:25", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:27", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:28", "test"], ["include", "Eigen/Eigenvalues", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-sigma.cpp:30", "test"], ["include", "mola_kernel/Georeferencing.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-tilt-yaw.cpp:24", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-tilt-yaw.cpp:26", "test"], ["include", "mrpt/math/CMatrixFixed.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-tilt-yaw.cpp:27", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-tilt-yaw.cpp:28", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-increment-tilt-yaw.cpp:29", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:22", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:23", "test"], ["include", "mrpt/math/TTwist3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:24", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:25", "test"], ["include", "mrpt/poses/Lie/SE.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-pose-sigma-floor.cpp:26", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-source-map-to-odom.cpp:23", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-source-map-to-odom.cpp:24", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-source-map-to-odom.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-source-map-to-odom.cpp:26", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relative-source-map-to-odom.cpp:27", "test"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-not-converged-on-odometry-only.cpp:26", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-not-converged-on-odometry-only.cpp:28", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-not-converged-on-odometry-only.cpp:29", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-not-converged-on-odometry-only.cpp:30", "test"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:57", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:59", "test"], ["include", "mrpt/math/CQuaternion.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:60", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:61", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:62", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-set-geo-reference.cpp:63", "test"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-without-attitude.cpp:24", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-without-attitude.cpp:26", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-without-attitude.cpp:27", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-without-attitude.cpp:28", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-relocalize-without-attitude.cpp:29", "test"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:24", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:25", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:26", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:27", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:28", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-drifted-odometry.cpp:29", "test"], ["include", "mrpt/core/bits_math.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:26", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:27", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:28", "test"], ["include", "mrpt/obs/CObservationGPS.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:29", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:30", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:31", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:32", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:33", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-reset-motion-keeps-georef.cpp:34", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:25", "test"], ["include", "mrpt/math/CQuaternion.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:27", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:28", "test"], ["include", "mrpt/topography/conversions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-static-gnss-imu-orientation.cpp:29", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-twist-fusion.cpp:24", "test"], ["include", "mrpt/math/TTwist3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-twist-fusion.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-twist-fusion.cpp:26", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-twist-fusion.cpp:27", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-two-odometries.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-two-odometries.cpp:26", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-two-odometries.cpp:27", "test"], ["include", "mrpt/core/exceptions.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-wheel-odometry-frame-collision.cpp:23", "test"], ["include", "mrpt/core/get_env.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-wheel-odometry-frame-collision.cpp:24", "test"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-wheel-odometry-frame-collision.cpp:25", "test"], ["include", "mrpt/poses/CPose2D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-wheel-odometry-frame-collision.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_state_estimation/mola_state_estimation_smoother/tests/test-wheel-odometry-frame-collision.cpp:27", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "mola_state_estimation",
+ "updated": "2026-12-18T12:25:34Z",
+ "url": "https://github.com/MOLAorg/mola_state_estimation.git",
+ "version": "develop",
+ "warn": 25
+}

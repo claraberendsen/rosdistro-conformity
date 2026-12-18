@@ -1,0 +1,377 @@
+{
+ "commit": "fa7677a9b99faf92c3d0c1652ea1a005ae1790c6",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "axiomatic_adapter": {
+   "deny": [],
+   "fingerprint": "63926e30cdae96f5c9e9",
+   "unresolved": false,
+   "warn": []
+  },
+  "axiomatic_adapter_ros": {
+   "deny": [],
+   "fingerprint": "e42f5ab86626909ec5ae",
+   "unresolved": false,
+   "warn": []
+  },
+  "socketcan_adapter": {
+   "deny": [],
+   "fingerprint": "32c892df250c9c8e51a8",
+   "unresolved": false,
+   "warn": []
+  },
+  "socketcan_adapter_ros": {
+   "deny": [],
+   "fingerprint": "071357f9342d238ac53e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "include", ["socketcan_adapter/socketcan_adapter_ros/src/socketcan_bridge.cpp:21"], ["can_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "axiomatic_adapter": {
+   "compiles": true,
+   "include": {
+    "axiomatic_adapter": {
+     "dirs": ["models"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "cli11",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "socketcan_adapter",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "catch2",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "axiomatic_adapter",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Polymath Robotics", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["axiomatic_adapter", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "socketcan_adapter/axiomatic_adapter",
+   "refs": [["find_package", "ament_cmake", "socketcan_adapter/axiomatic_adapter/CMakeLists.txt:41", "build"], ["find_package", "ament_cmake_ros", "socketcan_adapter/axiomatic_adapter/CMakeLists.txt:42", "build"], ["find_package", "Boost", "socketcan_adapter/axiomatic_adapter/CMakeLists.txt:43", "build"], ["find_package", "CLI11", "socketcan_adapter/axiomatic_adapter/CMakeLists.txt:44", "build"], ["find_package", "socketcan_adapter", "socketcan_adapter/axiomatic_adapter/CMakeLists.txt:45", "build"], ["find_package", "Catch2", "socketcan_adapter/axiomatic_adapter/CMakeLists.txt:101", "test"], ["find_package", "Catch2", "socketcan_adapter/axiomatic_adapter/CMakeLists.txt:103", "test"], ["include", "linux/can.h", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/axiomatic_adapter.hpp:18", "build"], ["include", "socketcan_adapter/can_frame.hpp", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/axiomatic_adapter.hpp:30", "build"], ["include", "socketcan_adapter/can_frame.hpp", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/axiomatic_model.hpp:25", "build"], ["include", "socketcan_adapter/can_frame.hpp", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/axiomatic_protocol.hpp:24", "build"], ["include", "socketcan_adapter/can_frame.hpp", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/axiomatic_socketcan_bridge.hpp:25", "build"], ["include", "socketcan_adapter/socketcan_adapter.hpp", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/axiomatic_socketcan_bridge.hpp:26", "build"], ["include", "socketcan_adapter/can_frame.hpp", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/models/ax140900.hpp:23", "build"], ["include", "socketcan_adapter/can_frame.hpp", "socketcan_adapter/axiomatic_adapter/include/axiomatic_adapter/models/ax142100a.hpp:23", "build"], ["include", "linux/can.h", "socketcan_adapter/axiomatic_adapter/src/axiomatic_adapter.cpp:17", "build"], ["include", "linux/can/raw.h", "socketcan_adapter/axiomatic_adapter/src/axiomatic_adapter.cpp:18", "build"], ["include", "boost/asio.hpp", "socketcan_adapter/axiomatic_adapter/src/axiomatic_adapter.cpp:33", "build"], ["include", "boost/asio/steady_timer.hpp", "socketcan_adapter/axiomatic_adapter/src/axiomatic_adapter.cpp:34", "build"], ["include", "boost/system/error_code.hpp", "socketcan_adapter/axiomatic_adapter/src/axiomatic_adapter.cpp:35", "build"], ["include", "CLI/CLI.hpp", "socketcan_adapter/axiomatic_adapter/src/axiomatic_socketcan_bridge_node.cpp:22", "build"], ["include", "catch2/catch_all.hpp", "socketcan_adapter/axiomatic_adapter/test/axiomatic_adapter_test.cpp:23", "test"], ["include", "catch2/catch.hpp", "socketcan_adapter/axiomatic_adapter/test/axiomatic_adapter_test.cpp:25", "test"], ["include", "socketcan_adapter/socketcan_adapter.hpp", "socketcan_adapter/axiomatic_adapter/test/axiomatic_adapter_test.cpp:27", "test"], ["include", "arpa/inet.h", "socketcan_adapter/axiomatic_adapter/test/axiomatic_model_test.cpp:15", "test"], ["include", "netinet/in.h", "socketcan_adapter/axiomatic_adapter/test/axiomatic_model_test.cpp:16", "test"], ["include", "sys/socket.h", "socketcan_adapter/axiomatic_adapter/test/axiomatic_model_test.cpp:17", "test"], ["include", "catch2/catch_all.hpp", "socketcan_adapter/axiomatic_adapter/test/axiomatic_model_test.cpp:31", "test"], ["include", "catch2/catch.hpp", "socketcan_adapter/axiomatic_adapter/test/axiomatic_model_test.cpp:33", "test"]]
+  },
+  "axiomatic_adapter_ros": {
+   "compiles": true,
+   "include": {
+    "axiomatic_adapter_ros": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "axiomatic_adapter",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "nav2_lifecycle_manager",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "axiomatic_adapter_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Polymath Engineering", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["axiomatic_adapter_ros", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.0", null, 5]]
+   },
+   "path": "socketcan_adapter/axiomatic_adapter_ros",
+   "refs": [["find_package", "ament_cmake", "socketcan_adapter/axiomatic_adapter_ros/CMakeLists.txt:26", "build"], ["find_package", "rclcpp", "socketcan_adapter/axiomatic_adapter_ros/CMakeLists.txt:27", "build"], ["find_package", "rclcpp_lifecycle", "socketcan_adapter/axiomatic_adapter_ros/CMakeLists.txt:28", "build"], ["find_package", "std_msgs", "socketcan_adapter/axiomatic_adapter_ros/CMakeLists.txt:29", "build"], ["find_package", "axiomatic_adapter", "socketcan_adapter/axiomatic_adapter_ros/CMakeLists.txt:30", "build"], ["find_package", "generate_parameter_library", "socketcan_adapter/axiomatic_adapter_ros/CMakeLists.txt:31", "build"], ["include", "axiomatic_adapter/axiomatic_socketcan_bridge.hpp", "socketcan_adapter/axiomatic_adapter_ros/include/axiomatic_adapter_ros/axiomatic_bridge_node.hpp:21", "build"], ["include", "axiomatic_adapter_ros/axiomatic_bridge_parameters.hpp", "socketcan_adapter/axiomatic_adapter_ros/include/axiomatic_adapter_ros/axiomatic_bridge_node.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "socketcan_adapter/axiomatic_adapter_ros/include/axiomatic_adapter_ros/axiomatic_bridge_node.hpp:23", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "socketcan_adapter/axiomatic_adapter_ros/include/axiomatic_adapter_ros/axiomatic_bridge_node.hpp:24", "build"], ["include", "std_msgs/msg/u_int8_multi_array.hpp", "socketcan_adapter/axiomatic_adapter_ros/include/axiomatic_adapter_ros/axiomatic_bridge_node.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "socketcan_adapter/axiomatic_adapter_ros/src/axiomatic_bridge.cpp:18", "build"], ["include", "axiomatic_adapter/axiomatic_model.hpp", "socketcan_adapter/axiomatic_adapter_ros/src/axiomatic_bridge_node.cpp:24", "build"]]
+  },
+  "socketcan_adapter": {
+   "compiles": true,
+   "include": {
+    "socketcan_adapter": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 17]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "description": 6,
+     "export": 16,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "test_depend",
+      "ament_cmake_test",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "catch2",
+      null,
+      {},
+      14
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "socketcan_adapter",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Polymath Engineering", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["socketcan_adapter", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.0", null, 5]]
+   },
+   "path": "socketcan_adapter/socketcan_adapter",
+   "refs": [["find_package", "ament_cmake", "socketcan_adapter/socketcan_adapter/CMakeLists.txt:60", "build"], ["find_package", "Catch2", "socketcan_adapter/socketcan_adapter/CMakeLists.txt:92", "test"], ["find_package", "Catch2", "socketcan_adapter/socketcan_adapter/CMakeLists.txt:94", "test"], ["include", "linux/can.h", "socketcan_adapter/socketcan_adapter/include/socketcan_adapter/can_frame.hpp:18", "build"], ["include", "linux/can.h", "socketcan_adapter/socketcan_adapter/include/socketcan_adapter/socketcan_adapter.hpp:18", "build"], ["include", "linux/can/error.h", "socketcan_adapter/socketcan_adapter/src/can_frame.cpp:17", "build"], ["include", "linux/can.h", "socketcan_adapter/socketcan_adapter/src/socketcan_adapter.cpp:17", "build"], ["include", "linux/can/raw.h", "socketcan_adapter/socketcan_adapter/src/socketcan_adapter.cpp:18", "build"], ["include", "linux/sockios.h", "socketcan_adapter/socketcan_adapter/src/socketcan_adapter.cpp:19", "build"], ["include", "net/if.h", "socketcan_adapter/socketcan_adapter/src/socketcan_adapter.cpp:20", "build"], ["include", "sys/ioctl.h", "socketcan_adapter/socketcan_adapter/src/socketcan_adapter.cpp:22", "build"], ["include", "sys/socket.h", "socketcan_adapter/socketcan_adapter/src/socketcan_adapter.cpp:23", "build"], ["include", "catch2/catch_all.hpp", "socketcan_adapter/socketcan_adapter/test/can_frame_test.cpp:22", "test"], ["include", "catch2/catch.hpp", "socketcan_adapter/socketcan_adapter/test/can_frame_test.cpp:24", "test"], ["include", "catch2/catch_all.hpp", "socketcan_adapter/socketcan_adapter/test/in_memory_can_transport_test.cpp:29", "test"], ["include", "catch2/catch.hpp", "socketcan_adapter/socketcan_adapter/test/in_memory_can_transport_test.cpp:31", "test"], ["include", "catch2/catch_all.hpp", "socketcan_adapter/socketcan_adapter/test/socketcan_adapter_test.cpp:28", "test"], ["include", "catch2/catch.hpp", "socketcan_adapter/socketcan_adapter/test/socketcan_adapter_test.cpp:30", "test"]]
+  },
+  "socketcan_adapter_ros": {
+   "compiles": true,
+   "include": {
+    "socketcan_adapter_ros": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "can_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "socketcan_adapter",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_cmake_test",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "catch2",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "socketcan_adapter_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Polymath Engineering", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["socketcan_adapter_ros", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.0", null, 5]]
+   },
+   "path": "socketcan_adapter/socketcan_adapter_ros",
+   "refs": [["find_package", "ament_cmake", "socketcan_adapter/socketcan_adapter_ros/CMakeLists.txt:51", "build"], ["find_package", "rclcpp", "socketcan_adapter/socketcan_adapter_ros/CMakeLists.txt:52", "build"], ["find_package", "rclcpp_lifecycle", "socketcan_adapter/socketcan_adapter_ros/CMakeLists.txt:53", "build"], ["find_package", "can_msgs", "socketcan_adapter/socketcan_adapter_ros/CMakeLists.txt:54", "build"], ["find_package", "socketcan_adapter", "socketcan_adapter/socketcan_adapter_ros/CMakeLists.txt:55", "build"], ["include", "can_msgs/msg/frame.hpp", "socketcan_adapter/socketcan_adapter_ros/include/socketcan_adapter_ros/socketcan_bridge_node.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "socketcan_adapter/socketcan_adapter_ros/include/socketcan_adapter_ros/socketcan_bridge_node.hpp:23", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "socketcan_adapter/socketcan_adapter_ros/include/socketcan_adapter_ros/socketcan_bridge_node.hpp:24", "build"], ["include", "socketcan_adapter/socketcan_adapter.hpp", "socketcan_adapter/socketcan_adapter_ros/include/socketcan_adapter_ros/socketcan_bridge_node.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "socketcan_adapter/socketcan_adapter_ros/src/socketcan_bridge.cpp:18", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "socketcan_adapter/socketcan_adapter_ros/src/socketcan_bridge.cpp:19", "build"], ["include", "std_msgs/msg/string.hpp", "socketcan_adapter/socketcan_adapter_ros/src/socketcan_bridge.cpp:21", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "socketcan_adapter",
+ "updated": "2026-12-18T12:29:40Z",
+ "url": "https://github.com/polymathrobotics/socketcan_adapter.git",
+ "version": "main",
+ "warn": 1
+}

@@ -1,0 +1,560 @@
+{
+ "commit": "8c4647ccb17a105f5ec6f20d8daf458e61cb1ba4",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "qb_device": {
+   "deny": [],
+   "fingerprint": "db30936f743e4153c87c",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["qb_device/qb_device/package.xml:1"], []]
+   ]
+  },
+  "qb_device_bringup": {
+   "deny": [],
+   "fingerprint": "463b85249a314c7ed3b8",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["qb_device/qb_device_bringup/package.xml:1"], []]
+   ]
+  },
+  "qb_device_driver": {
+   "deny": [],
+   "fingerprint": "db52425884ff83c78f0f",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["qb_device/qb_device_driver/package.xml:1"], []]
+   ]
+  },
+  "qb_device_msgs": {
+   "deny": [],
+   "fingerprint": "593d6e660c447ea262ea",
+   "unresolved": false,
+   "warn": []
+  },
+  "qb_device_ros2_control": {
+   "deny": [],
+   "fingerprint": "54be65c935828f2eef49",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "controller_manager_msgs", "build", "include", ["qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:48"], ["controller_manager"]]
+   ]
+  },
+  "qb_device_test_controllers": {
+   "deny": [],
+   "fingerprint": "68d5b556ece6a1e7afc1",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "qb_device": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 15,
+     "description": 4,
+     "exec_depend": 17,
+     "export": 22,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "qb_device_bringup",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "qb_device_driver",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "qb_device_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "qb_device_ros2_control",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "qb_device",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 1,
+    "maintainer": [["qb Support Team", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_device", 2]],
+    "root": "package",
+    "url": [["bugtracker", 11], ["repository", 12], ["website", 13]],
+    "version": [["4.3.0", null, 3]]
+   },
+   "path": "qb_device/qb_device",
+   "refs": [["find_package", "ament_cmake", "qb_device/qb_device/CMakeLists.txt:3", "build"]]
+  },
+  "qb_device_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": 30,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 15,
+     "description": 4,
+     "exec_depend": 17,
+     "export": 29,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "forward_command_controller",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "qb_device_bringup",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 1,
+    "maintainer": [["qb Support Team", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_device_bringup", 2]],
+    "root": "package",
+    "url": [["bugtracker", 11], ["repository", 12], ["website", 13]],
+    "version": [["4.3.0", null, 3]]
+   },
+   "path": "qb_device/qb_device_bringup",
+   "refs": [["find_package", "ament_cmake", "qb_device/qb_device_bringup/CMakeLists.txt:3", "build"]]
+  },
+  "qb_device_driver": {
+   "compiles": true,
+   "include": {
+    "qb_device_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 15,
+     "depend": 16,
+     "description": 4,
+     "doc_depend": 21,
+     "export": 22,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "qb_device_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "qb_device_driver",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 1,
+    "maintainer": [["qb Support Team", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_device_driver", 2]],
+    "root": "package",
+    "url": [["bugtracker", 11], ["repository", 12], ["website", 13]],
+    "version": [["4.3.0", null, 3]]
+   },
+   "path": "qb_device/qb_device_driver",
+   "refs": [["find_package", "ament_cmake", "qb_device/qb_device_driver/CMakeLists.txt:5", "build"], ["find_package", "rclcpp", "qb_device/qb_device_driver/CMakeLists.txt:6", "build"], ["find_package", "qb_device_msgs", "qb_device/qb_device_driver/CMakeLists.txt:7", "build"], ["include", "rclcpp/rclcpp.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:36", "build"], ["include", "qbrobotics_research_api/qbsofthand2_research_api.h", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:40", "build"], ["include", "qb_device_msgs/msg/connection_state.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:41", "build"], ["include", "qb_device_msgs/msg/device_connection_info.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:42", "build"], ["include", "qb_device_msgs/srv/get_measurements.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:43", "build"], ["include", "qb_device_msgs/srv/initialize_device.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:44", "build"], ["include", "qb_device_msgs/srv/set_commands.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:45", "build"], ["include", "qb_device_msgs/srv/set_pid.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:46", "build"], ["include", "qb_device_msgs/srv/trigger.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:47", "build"], ["include", "qb_device_msgs/srv/set_control_mode.hpp", "qb_device/qb_device_driver/include/qb_device_driver/qb_device_communication_handler.h:48", "build"]]
+  },
+  "qb_device_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": 24,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 15,
+     "depend": 18,
+     "description": 4,
+     "exec_depend": 21,
+     "export": 23,
+     "license": 9,
+     "maintainer": 8,
+     "member_of_group": 27,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "qb_device_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 1,
+    "maintainer": [["qb Support Team", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 27]],
+    "metapackage": null,
+    "name": [["qb_device_msgs", 2]],
+    "root": "package",
+    "url": [["bugtracker", 11], ["repository", 12], ["website", 13]],
+    "version": [["4.3.0", null, 3]]
+   },
+   "path": "qb_device/qb_device_msgs",
+   "refs": [["find_package", "rosidl_default_generators", "qb_device/qb_device_msgs/CMakeLists.txt:6", "build"], ["find_package", "ament_cmake", "qb_device/qb_device_msgs/CMakeLists.txt:7", "build"], ["find_package", "std_msgs", "qb_device/qb_device_msgs/CMakeLists.txt:8", "build"], ["find_package", "std_srvs", "qb_device/qb_device_msgs/CMakeLists.txt:9", "build"]]
+  },
+  "qb_device_ros2_control": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "transmission_interface",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "controller_manager",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "qb_device_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "qb_device_ros2_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Support Team", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_device_ros2_control", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.3.0", null, 5]]
+   },
+   "path": "qb_device/qb_device_ros2_control",
+   "refs": [["find_package", "ament_cmake", "qb_device/qb_device_ros2_control/CMakeLists.txt:20", "build"], ["find_package", "${Dependency}", "qb_device/qb_device_ros2_control/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_gtest", "qb_device/qb_device_ros2_control/CMakeLists.txt:67", "test"], ["include", "hardware_interface/handle.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:37", "build"], ["include", "hardware_interface/hardware_info.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:38", "build"], ["include", "hardware_interface/system_interface.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:39", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:40", "build"], ["include", "rclcpp/clock.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:41", "build"], ["include", "rclcpp/logger.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:42", "build"], ["include", "rclcpp/macros.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:44", "build"], ["include", "rclcpp_lifecycle/state.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:45", "build"], ["include", "transmission_interface/transmission.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:46", "build"], ["include", "controller_manager_msgs/srv/list_controllers.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:48", "build"], ["include", "qb_device_msgs/msg/resource_data.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:50", "build"], ["include", "qb_device_msgs/msg/state.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:51", "build"], ["include", "qb_device_msgs/msg/state_stamped.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:52", "build"], ["include", "qb_device_msgs/msg/info.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:53", "build"], ["include", "qb_device_msgs/srv/get_measurements.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:54", "build"], ["include", "qb_device_msgs/srv/set_commands.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:55", "build"], ["include", "qb_device_msgs/srv/trigger.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:56", "build"], ["include", "qb_device_msgs/srv/initialize_device.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:57", "build"], ["include", "qb_device_msgs/srv/set_control_mode.hpp", "qb_device/qb_device_ros2_control/hardware/include/qb_device_ros2_control/qb_device_ros2_control.hpp:58", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "qb_device/qb_device_ros2_control/hardware/qb_device_ros2_control.cpp:38", "build"], ["include", "rclcpp/clock.hpp", "qb_device/qb_device_ros2_control/hardware/qb_device_ros2_control.cpp:39", "build"], ["include", "rclcpp/logging.hpp", "qb_device/qb_device_ros2_control/hardware/qb_device_ros2_control.cpp:40", "build"], ["include", "transmission_interface/simple_transmission_loader.hpp", "qb_device/qb_device_ros2_control/hardware/qb_device_ros2_control.cpp:41", "build"], ["include", "transmission_interface/transmission.hpp", "qb_device/qb_device_ros2_control/hardware/qb_device_ros2_control.cpp:42", "build"], ["include", "transmission_interface/transmission_interface_exception.hpp", "qb_device/qb_device_ros2_control/hardware/qb_device_ros2_control.cpp:43", "build"], ["include", "pluginlib/class_list_macros.hpp", "qb_device/qb_device_ros2_control/hardware/qb_device_ros2_control.cpp:664", "build"]]
+  },
+  "qb_device_test_controllers": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 20]],
+    "children": {
+     "author": 8,
+     "depend": 13,
+     "description": 6,
+     "export": 19,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "trajectory_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "qb_device_test_controllers",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 10], ["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Support Team", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_device_test_controllers", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.3.0", null, 5]]
+   },
+   "path": "qb_device/qb_device_test_controllers",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "qb_device",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://bitbucket.org/qbrobotics/qbdevice-ros.git",
+ "version": "production-humble",
+ "warn": 4
+}

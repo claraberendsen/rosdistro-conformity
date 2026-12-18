@@ -1,0 +1,959 @@
+{
+ "commit": "c4130a9ee98affb1b6ded1e25509ee8765b4b3ac",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "fkie_mas_daemon": {
+   "deny": [],
+   "fingerprint": "f4231bc90707e89562f1",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake", "build", "find_package", ["fkie_multi_agent_suite/fkie_mas_daemon/CMakeLists.txt:4"], ["diagnostic_msgs", "fkie_mas_discovery", "fkie_mas_msgs", "fkie_mas_pylib", "rosidl_runtime_py"]]
+   ]
+  },
+  "fkie_mas_discovery": {
+   "deny": [],
+   "fingerprint": "ad3e3426cab401c6c4ce",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "builtin_interfaces", "build", "include", ["fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:22", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:22"], ["fkie_mas_msgs", "rclcpp"]]
+   ]
+  },
+  "fkie_mas_gui": {
+   "deny": [],
+   "fingerprint": "35fdbce4165fbb6b74d4",
+   "unresolved": false,
+   "warn": []
+  },
+  "fkie_mas_meta": {
+   "deny": [],
+   "fingerprint": "7d22e43757e5f94ea784",
+   "unresolved": false,
+   "warn": []
+  },
+  "fkie_mas_msgs": {
+   "deny": [],
+   "fingerprint": "5d5bce672bba0080aba8",
+   "unresolved": false,
+   "warn": []
+  },
+  "fkie_mas_pylib": {
+   "deny": [],
+   "fingerprint": "0499a013fd1aeee899d6",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake", "build", "find_package", ["fkie_multi_agent_suite/fkie_mas_pylib/CMakeLists.txt:4"], ["fkie_mas_msgs", "rclpy"]]
+   ]
+  },
+  "fkie_mas_sync": {
+   "deny": [],
+   "fingerprint": "bbe1dc47ad5e00860abb",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "fkie_mas_daemon": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", "$ROS_VERSION == 2", 42]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 5,
+     "export": 41,
+     "license": 7,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 38,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      12
+     ],
+     [
+      "depend",
+      "python-catkin-pkg",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      14
+     ],
+     [
+      "depend",
+      "python3-catkin-pkg",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 3",
+      {},
+      15
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "fkie_mas_discovery",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "fkie_mas_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "fkie_mas_pylib",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "roslaunch",
+      "$ROS_VERSION == 1",
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rospy",
+      "$ROS_VERSION == 1",
+      {},
+      21
+     ],
+     [
+      "depend",
+      "python-psutil",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      23
+     ],
+     [
+      "depend",
+      "python-rospkg",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      24
+     ],
+     [
+      "depend",
+      "python-ruamel.yaml",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      25
+     ],
+     [
+      "depend",
+      "python-watchdog",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      26
+     ],
+     [
+      "depend",
+      "python3-rospkg",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 3",
+      {},
+      27
+     ],
+     [
+      "depend",
+      "python3-psutil",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      28
+     ],
+     [
+      "depend",
+      "python3-ruamel.yaml",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      29
+     ],
+     [
+      "depend",
+      "python3-watchdog",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      30
+     ],
+     [
+      "depend",
+      "launch",
+      "$ROS_VERSION == 2",
+      {},
+      32
+     ],
+     [
+      "depend",
+      "launch_xml",
+      "$ROS_VERSION == 2",
+      {},
+      33
+     ],
+     [
+      "depend",
+      "rosidl_runtime_py",
+      "$ROS_VERSION == 2",
+      {},
+      34
+     ],
+     [
+      "depend",
+      "screen",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "rostest",
+      "$ROS_VERSION == 1",
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      "$ROS_VERSION == 2",
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "fkie_mas_daemon",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Alexander Tiderko", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fkie_mas_daemon", 3]],
+    "root": "package",
+    "url": [[null, 10]],
+    "version": [["5.13.1", null, 4]]
+   },
+   "path": "fkie_multi_agent_suite/fkie_mas_daemon",
+   "refs": [["find_package", "ament_cmake", "fkie_multi_agent_suite/fkie_mas_daemon/CMakeLists.txt:4", "build"], ["find_package", "catkin", "fkie_multi_agent_suite/fkie_mas_daemon/CMakeLists.txt:8", "build"]]
+  },
+  "fkie_mas_discovery": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["catkin", "$ROS_VERSION == 1", 44], ["ament_cmake", "$ROS_VERSION == 2", 45]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 17,
+     "depend": 23,
+     "description": 4,
+     "export": 43,
+     "license": 12,
+     "maintainer": 14,
+     "name": 3,
+     "test_depend": 39,
+     "url": 15,
+     "version": 11
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "python-setuptools",
+      "$ROS_PYTHON_VERSION == 2",
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "python3-setuptools",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      21
+     ],
+     [
+      "depend",
+      "fkie_mas_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "fkie_mas_pylib",
+      "$ROS_VERSION == 1",
+      {},
+      24
+     ],
+     [
+      "depend",
+      "std_srvs",
+      "$ROS_VERSION == 1",
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rospy",
+      "$ROS_VERSION == 1",
+      {},
+      26
+     ],
+     [
+      "depend",
+      "roslib",
+      "$ROS_VERSION == 1",
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rosgraph",
+      "$ROS_VERSION == 1",
+      {},
+      28
+     ],
+     [
+      "depend",
+      "python-avahi",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      29
+     ],
+     [
+      "depend",
+      "avahi-daemon",
+      "$ROS_VERSION == 1",
+      {},
+      30
+     ],
+     [
+      "depend",
+      "rclcpp",
+      "$ROS_VERSION == 2",
+      {},
+      32
+     ],
+     [
+      "depend",
+      "fastrtps",
+      "$ROS_DISTRO == galactic",
+      {},
+      33
+     ],
+     [
+      "depend",
+      "fastrtps",
+      "$ROS_DISTRO == humble",
+      {},
+      34
+     ],
+     [
+      "depend",
+      "fastrtps",
+      "$ROS_DISTRO == jazzy",
+      {},
+      35
+     ],
+     [
+      "depend",
+      "fastdds",
+      "$ROS_DISTRO == kilted",
+      {},
+      36
+     ],
+     [
+      "depend",
+      "fastdds",
+      "$ROS_DISTRO == rolling",
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      "$ROS_VERSION == 2",
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      "$ROS_VERSION == 2",
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      "$ROS_VERSION == 2",
+      {},
+      41
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "fkie_mas_discovery",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Alexander Tiderko", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fkie_mas_discovery", 3]],
+    "root": "package",
+    "url": [[null, 15]],
+    "version": [["5.3.1", null, 11]]
+   },
+   "path": "fkie_multi_agent_suite/fkie_mas_discovery",
+   "refs": [["find_package", "ament_cmake", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:4", "build"], ["find_package", "fastrtps", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:23", "build"], ["find_package", "fastdds", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:24", "build"], ["find_package", "fkie_mas_msgs", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:25", "build"], ["find_package", "rclcpp", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:26", "build"], ["find_package", "fastdds", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:49", "build"], ["find_package", "catkin", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:71", "build"], ["find_package", "GTest", "fkie_multi_agent_suite/fkie_mas_discovery/CMakeLists.txt:79", "build"], ["include", "builtin_interfaces/msg/duration.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:22", "build"], ["include", "fkie_mas_msgs/msg/changed_state.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:23", "build"], ["include", "fkie_mas_msgs/msg/gid.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:24", "build"], ["include", "fkie_mas_msgs/msg/participant_entities_info.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:25", "build"], ["include", "fkie_mas_msgs/msg/participants.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:26", "build"], ["include", "rclcpp/qos.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:29", "build"], ["include", "rclcpp/node.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:30", "build"], ["include", "rclcpp/publisher.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:31", "build"], ["include", "rclcpp/subscription.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:32", "build"], ["include", "fastdds/rtps/RTPSDomain.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:34", "build"], ["include", "fastdds/rtps/participant/RTPSParticipantListener.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastdds_participant_listener.cpp:35", "build"], ["include", "builtin_interfaces/msg/duration.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:22", "build"], ["include", "fkie_mas_msgs/msg/changed_state.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:23", "build"], ["include", "fkie_mas_msgs/msg/gid.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:24", "build"], ["include", "fkie_mas_msgs/msg/participant_entities_info.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:25", "build"], ["include", "fkie_mas_msgs/msg/participants.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:26", "build"], ["include", "rclcpp/qos.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:29", "build"], ["include", "rclcpp/node.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:30", "build"], ["include", "rclcpp/publisher.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:31", "build"], ["include", "rclcpp/subscription.hpp", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:32", "build"], ["include", "fastdds/rtps/RTPSDomain.h", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:34", "build"], ["include", "fastdds/rtps/participant/RTPSParticipantListener.h", "fkie_multi_agent_suite/fkie_mas_discovery/src/fastrtps_participant_listener.cpp:35", "build"]]
+  },
+  "fkie_mas_gui": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 17,
+     "description": 5,
+     "license": 10,
+     "maintainer": 14,
+     "name": 3,
+     "url": 16,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "fkie_mas_gui",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Alexander Tiderko", true, 14], ["Carlos Tampier", true, 15]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fkie_mas_gui", 3]],
+    "root": "package",
+    "url": [[null, 16]],
+    "version": [["5.16.2", null, 4]]
+   },
+   "path": "fkie_multi_agent_suite/fkie_mas_gui",
+   "refs": [["find_package", "ament_cmake", "fkie_multi_agent_suite/fkie_mas_gui/CMakeLists.txt:11", "build"], ["find_package", "catkin", "fkie_multi_agent_suite/fkie_mas_gui/CMakeLists.txt:27", "build"]]
+  },
+  "fkie_mas_meta": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", "$ROS_VERSION == 2", 26]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 18,
+     "export": 24,
+     "license": 10,
+     "maintainer": 12,
+     "name": 3,
+     "url": 13,
+     "version": 9
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "fkie_mas_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "fkie_mas_pylib",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "fkie_mas_discovery",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "fkie_mas_daemon",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "fkie_mas_sync",
+      "$ROS_VERSION == 1",
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "fkie_mas_meta",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Alexander Tiderko", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fkie_mas_meta", 3]],
+    "root": "package",
+    "url": [[null, 13]],
+    "version": [["3.0.1", null, 9]]
+   },
+   "path": "fkie_multi_agent_suite/fkie_mas_meta",
+   "refs": [["find_package", "ament_cmake", "fkie_multi_agent_suite/fkie_mas_meta/CMakeLists.txt:4", "build"], ["find_package", "catkin", "fkie_multi_agent_suite/fkie_mas_meta/CMakeLists.txt:18", "build"]]
+  },
+  "fkie_mas_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["catkin", "$ROS_VERSION == 1", 30], ["ament_cmake", "$ROS_VERSION == 2", 31]],
+    "children": {
+     "author": 9,
+     "build_depend": 16,
+     "build_export_depend": 18,
+     "buildtool_depend": 13,
+     "description": 4,
+     "exec_depend": 19,
+     "export": 29,
+     "license": 8,
+     "maintainer": 10,
+     "member_of_group": 27,
+     "name": 3,
+     "url": 11,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "message_generation",
+      "$ROS_VERSION == 1",
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      "$ROS_VERSION == 1",
+      {},
+      17
+     ],
+     [
+      "build_export_depend",
+      "std_msgs",
+      "$ROS_VERSION == 1",
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "message_runtime",
+      "$ROS_VERSION == 1",
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      "$ROS_VERSION == 1",
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      "$ROS_VERSION == 2",
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      "$ROS_VERSION == 2",
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      "$ROS_VERSION == 2",
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      "$ROS_VERSION == 2",
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "fkie_mas_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Alexander Tiderko", true, 10]],
+    "member_of_group": [["rosidl_interface_packages", "$ROS_VERSION == 2", 27]],
+    "metapackage": null,
+    "name": [["fkie_mas_msgs", 3]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["3.2.1", null, 7]]
+   },
+   "path": "fkie_multi_agent_suite/fkie_mas_msgs",
+   "refs": [["find_package", "ament_cmake", "fkie_multi_agent_suite/fkie_mas_msgs/CMakeLists.txt:4", "build"], ["find_package", "builtin_interfaces", "fkie_multi_agent_suite/fkie_mas_msgs/CMakeLists.txt:11", "build"], ["find_package", "rosidl_default_generators", "fkie_multi_agent_suite/fkie_mas_msgs/CMakeLists.txt:12", "build"], ["find_package", "catkin", "fkie_multi_agent_suite/fkie_mas_msgs/CMakeLists.txt:32", "build"]]
+  },
+  "fkie_mas_pylib": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", "$ROS_VERSION == 2", 29]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 4,
+     "export": 28,
+     "license": 8,
+     "maintainer": 10,
+     "name": 3,
+     "test_depend": 25,
+     "url": 11,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      13
+     ],
+     [
+      "depend",
+      "python-catkin-pkg",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      15
+     ],
+     [
+      "depend",
+      "python3-catkin-pkg",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 3",
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rospy",
+      "$ROS_VERSION == 1",
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclpy",
+      "$ROS_VERSION == 2",
+      {},
+      18
+     ],
+     [
+      "depend",
+      "python-ruamel.yaml",
+      "$ROS_VERSION == 1 and $ROS_PYTHON_VERSION == 2",
+      {},
+      19
+     ],
+     [
+      "depend",
+      "python3-netifaces",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      20
+     ],
+     [
+      "depend",
+      "python3-ruamel.yaml",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      21
+     ],
+     [
+      "depend",
+      "python3-websockets",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      22
+     ],
+     [
+      "depend",
+      "fkie_mas_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rostest",
+      "$ROS_VERSION == 1",
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      "$ROS_VERSION == 2",
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "fkie_mas_pylib",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Alexander Tiderko", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fkie_mas_pylib", 3]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["5.11.0", null, 7]]
+   },
+   "path": "fkie_multi_agent_suite/fkie_mas_pylib",
+   "refs": [["find_package", "ament_cmake", "fkie_multi_agent_suite/fkie_mas_pylib/CMakeLists.txt:4", "build"], ["find_package", "catkin", "fkie_multi_agent_suite/fkie_mas_pylib/CMakeLists.txt:11", "build"]]
+  },
+  "fkie_mas_sync": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 12,
+     "build_depend": 20,
+     "build_export_depend": 22,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 25,
+     "export": 31,
+     "license": 11,
+     "maintainer": 13,
+     "name": 3,
+     "url": 14,
+     "version": 10
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "python3-setuptools",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "fkie_mas_discovery",
+      "$ROS_VERSION == 1",
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "fkie_mas_msgs",
+      "$ROS_VERSION == 1",
+      {},
+      21
+     ],
+     [
+      "build_export_depend",
+      "fkie_mas_discovery",
+      "$ROS_VERSION == 1",
+      {},
+      22
+     ],
+     [
+      "build_export_depend",
+      "fkie_mas_msgs",
+      "$ROS_VERSION == 1",
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rospy",
+      "$ROS_VERSION == 1",
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "roslib",
+      "$ROS_VERSION == 1",
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "rosgraph",
+      "$ROS_VERSION == 1",
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "fkie_mas_msgs",
+      "$ROS_VERSION == 1",
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "fkie_mas_discovery",
+      "$ROS_VERSION == 1",
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "fkie_mas_sync",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Alexander Tiderko", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fkie_mas_sync", 3]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["2.0.0", null, 10]]
+   },
+   "path": "fkie_multi_agent_suite/fkie_mas_sync",
+   "refs": [["find_package", "ament_cmake", "fkie_multi_agent_suite/fkie_mas_sync/CMakeLists.txt:4", "build"], ["find_package", "catkin", "fkie_multi_agent_suite/fkie_mas_sync/CMakeLists.txt:23", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "fkie_multi_agent_suite",
+ "updated": "2026-12-18T12:25:34Z",
+ "url": "https://github.com/fkie/fkie-multi-agent-suite.git",
+ "version": "master",
+ "warn": 3
+}

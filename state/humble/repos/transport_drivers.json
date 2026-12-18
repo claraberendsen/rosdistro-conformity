@@ -1,0 +1,477 @@
+{
+ "commit": "0af598879560099b1069f9ad03d99f10684279ea",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "asio_cmake_module": {
+   "deny": [],
+   "fingerprint": "423c51cb7aab2b4a853d",
+   "unresolved": false,
+   "warn": []
+  },
+  "io_context": {
+   "deny": [],
+   "fingerprint": "6a0664bc35bde25786d3",
+   "unresolved": false,
+   "warn": []
+  },
+  "serial_driver": {
+   "deny": [],
+   "fingerprint": "b0ced402ae49ada7aa6a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["transport_drivers/serial_driver/package.xml:3"], []],
+    ["transitive-only", "lifecycle_msgs", "build", "include", ["transport_drivers/serial_driver/include/serial_driver/serial_bridge_node.hpp:27"], ["rclcpp_lifecycle"]]
+   ]
+  },
+  "udp_driver": {
+   "deny": [],
+   "fingerprint": "079b1f200d17338fd085",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "asio_cmake_module": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 15,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "asio_cmake_module",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Esteve Fernandez", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["asio_cmake_module", 4]],
+    "root": "package",
+    "url": [["repository", 10], ["bugtracker", 11]],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "transport_drivers/asio_cmake_module",
+   "refs": [["find_package", "ament_cmake", "transport_drivers/asio_cmake_module/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "transport_drivers/asio_cmake_module/CMakeLists.txt:21", "test"]]
+  },
+  "io_context": {
+   "compiles": true,
+   "include": {
+    "io_context": {
+     "dirs": [],
+     "files": true
+    },
+    "msg_converters": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 16,
+     "description": 6,
+     "export": 25,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "asio_cmake_module",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "asio",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "udp_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "io_context",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Joshua Whitley", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["io_context", 4]],
+    "root": "package",
+    "url": [["repository", 10], ["bugtracker", 11]],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "transport_drivers/io_context",
+   "refs": [["find_package", "ament_cmake_auto", "transport_drivers/io_context/CMakeLists.txt:31", "build"], ["find_package", "asio_cmake_module", "transport_drivers/io_context/CMakeLists.txt:34", "build"], ["find_package", "ASIO", "transport_drivers/io_context/CMakeLists.txt:35", "build"], ["find_package", "ament_lint_auto", "transport_drivers/io_context/CMakeLists.txt:44", "test"], ["include", "std_msgs/msg/int8.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:25", "build"], ["include", "std_msgs/msg/int16.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:26", "build"], ["include", "std_msgs/msg/int32.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:27", "build"], ["include", "std_msgs/msg/int64.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:28", "build"], ["include", "std_msgs/msg/u_int8.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:33", "build"], ["include", "std_msgs/msg/u_int16.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:34", "build"], ["include", "std_msgs/msg/u_int32.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:35", "build"], ["include", "std_msgs/msg/u_int64.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:36", "build"], ["include", "std_msgs/msg/float32.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:41", "build"], ["include", "std_msgs/msg/float64.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:42", "build"], ["include", "std_msgs/msg/u_int8_multi_array.hpp", "transport_drivers/io_context/include/msg_converters/std_msgs.hpp:47", "build"], ["include", "udp_msgs/msg/udp_packet.hpp", "transport_drivers/io_context/include/msg_converters/udp_msgs.hpp:20", "build"], ["include", "rclcpp/logging.hpp", "transport_drivers/io_context/src/io_context.cpp:22", "build"], ["include", "gtest/gtest.h", "transport_drivers/io_context/test/test_io_context.cpp:17", "test"]]
+  },
+  "serial_driver": {
+   "compiles": true,
+   "include": {
+    "serial_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 14,
+     "depend": 17,
+     "description": 6,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "asio_cmake_module",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "asio",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "io_context",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "serial_driver",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Joshua Whitley", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["serial_driver", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "transport_drivers/serial_driver",
+   "refs": [["find_package", "ament_cmake_auto", "transport_drivers/serial_driver/CMakeLists.txt:30", "build"], ["find_package", "asio_cmake_module", "transport_drivers/serial_driver/CMakeLists.txt:33", "build"], ["find_package", "ASIO", "transport_drivers/serial_driver/CMakeLists.txt:34", "build"], ["find_package", "ament_lint_auto", "transport_drivers/serial_driver/CMakeLists.txt:56", "test"], ["include", "rclcpp/rclcpp.hpp", "transport_drivers/serial_driver/include/serial_driver/serial_bridge_node.hpp:25", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "transport_drivers/serial_driver/include/serial_driver/serial_bridge_node.hpp:26", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "transport_drivers/serial_driver/include/serial_driver/serial_bridge_node.hpp:27", "build"], ["include", "msg_converters/converters.hpp", "transport_drivers/serial_driver/include/serial_driver/serial_bridge_node.hpp:29", "build"], ["include", "io_context/io_context.hpp", "transport_drivers/serial_driver/include/serial_driver/serial_driver.hpp:21", "build"], ["include", "io_context/common.hpp", "transport_drivers/serial_driver/include/serial_driver/serial_port.hpp:23", "build"], ["include", "io_context/io_context.hpp", "transport_drivers/serial_driver/include/serial_driver/serial_port.hpp:24", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "transport_drivers/serial_driver/src/serial_bridge_node.cpp:222", "build"], ["include", "rclcpp/logging.hpp", "transport_drivers/serial_driver/src/serial_port.cpp:22", "build"], ["include", "gtest/gtest.h", "transport_drivers/serial_driver/test/test_serial_driver.cpp:15", "test"], ["include", "gtest/gtest.h", "transport_drivers/serial_driver/test/test_serial_port.cpp:15", "test"]]
+  },
+  "udp_driver": {
+   "compiles": true,
+   "include": {
+    "udp_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 16,
+     "description": 6,
+     "export": 29,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 25,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "asio_cmake_module",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "asio",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "io_context",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "udp_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "udp_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Joshua Whitley", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["udp_driver", 4]],
+    "root": "package",
+    "url": [["repository", 10], ["bugtracker", 11]],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "transport_drivers/udp_driver",
+   "refs": [["find_package", "ament_cmake_auto", "transport_drivers/udp_driver/CMakeLists.txt:31", "build"], ["find_package", "asio_cmake_module", "transport_drivers/udp_driver/CMakeLists.txt:34", "build"], ["find_package", "ASIO", "transport_drivers/udp_driver/CMakeLists.txt:35", "build"], ["find_package", "ament_lint_auto", "transport_drivers/udp_driver/CMakeLists.txt:68", "test"], ["include", "io_context/io_context.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_driver.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_receiver_node.hpp:25", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_receiver_node.hpp:26", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_receiver_node.hpp:27", "build"], ["include", "msg_converters/converters.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_receiver_node.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_sender_node.hpp:24", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_sender_node.hpp:25", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_sender_node.hpp:26", "build"], ["include", "msg_converters/converters.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_sender_node.hpp:28", "build"], ["include", "io_context/io_context.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_socket.hpp:24", "build"], ["include", "msg_converters/converters.hpp", "transport_drivers/udp_driver/include/udp_driver/udp_socket.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "transport_drivers/udp_driver/src/udp_bridge_node.cpp:20", "build"], ["include", "io_context/io_context.hpp", "transport_drivers/udp_driver/src/udp_bridge_node.cpp:21", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "transport_drivers/udp_driver/src/udp_bridge_node.cpp:22", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "transport_drivers/udp_driver/src/udp_bridge_node.cpp:23", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "transport_drivers/udp_driver/src/udp_receiver_node.cpp:148", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "transport_drivers/udp_driver/src/udp_sender_node.cpp:145", "build"], ["include", "rclcpp/logging.hpp", "transport_drivers/udp_driver/src/udp_socket.cpp:26", "build"], ["include", "gtest/gtest.h", "transport_drivers/udp_driver/test/test_udp_data.cpp:16", "test"], ["include", "gtest/gtest.h", "transport_drivers/udp_driver/test/test_udp_driver.cpp:17", "test"], ["include", "rclcpp/rclcpp.hpp", "transport_drivers/udp_driver/test/test_udp_driver.cpp:23", "test"], ["include", "io_context/io_context.hpp", "transport_drivers/udp_driver/test/test_udp_driver.cpp:25", "test"], ["include", "gtest/gtest.h", "transport_drivers/udp_driver/test/test_udp_driver_nodes.cpp:17", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "transport_drivers/udp_driver/test/test_udp_driver_nodes.cpp:24", "test"], ["include", "rclcpp/rclcpp.hpp", "transport_drivers/udp_driver/test/test_udp_driver_nodes.cpp:25", "test"], ["include", "gtest/gtest.h", "transport_drivers/udp_driver/test/test_udp_socket.cpp:17", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "transport_drivers",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/ros-drivers/transport_drivers.git",
+ "version": "main",
+ "warn": 2
+}

@@ -1,0 +1,184 @@
+{
+ "commit": "960fbd42b3ae4d7364a668c381a5fbc239a8f90b",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "apriltag_ros": {
+   "deny": [],
+   "fingerprint": "8c1a9d6acebb8e88a39c",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "include", ["apriltag_ros/src/conversion.cpp:4", "apriltag_ros/src/conversion.cpp:5", "apriltag_ros/src/pose_estimation.hpp:5"], ["camera_ros", "cv_bridge", "image_transport", "image_transport_plugins", "sensor_msgs", "tf2_ros"]],
+    ["transitive-only", "tf2", "build", "include", ["apriltag_ros/src/conversion.cpp:7", "apriltag_ros/src/pose_estimation.cpp:6"], ["tf2_ros"]]
+   ]
+  }
+ },
+ "packages": {
+  "apriltag_ros": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "build_depend": 12,
+     "buildtool_depend": 10,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 32,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 27,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "apriltag_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "apriltag",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "camera_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "image_proc",
+      "$ROS_DISTRO != 'humble'",
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "image_transport_plugins",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "clang-format",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_cppcheck",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "apriltag_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christian Rauch", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["apriltag_ros", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.4.0", null, 5]]
+   },
+   "path": "apriltag_ros",
+   "refs": [["find_package", "rclcpp", "apriltag_ros/CMakeLists.txt:37", "build"], ["find_package", "rclcpp_components", "apriltag_ros/CMakeLists.txt:38", "build"], ["find_package", "sensor_msgs", "apriltag_ros/CMakeLists.txt:39", "build"], ["find_package", "apriltag_msgs", "apriltag_ros/CMakeLists.txt:40", "build"], ["find_package", "tf2_ros", "apriltag_ros/CMakeLists.txt:41", "build"], ["find_package", "image_transport", "apriltag_ros/CMakeLists.txt:42", "build"], ["find_package", "cv_bridge", "apriltag_ros/CMakeLists.txt:43", "build"], ["find_package", "Eigen3", "apriltag_ros/CMakeLists.txt:44", "build"], ["find_package", "Threads", "apriltag_ros/CMakeLists.txt:45", "build"], ["find_package", "OpenCV", "apriltag_ros/CMakeLists.txt:46", "build"], ["find_package", "apriltag", "apriltag_ros/CMakeLists.txt:47", "build"], ["find_package", "ament_lint_auto", "apriltag_ros/CMakeLists.txt:154", "test"], ["include", "apriltag_msgs/msg/april_tag_detection.hpp", "apriltag_ros/src/AprilTagNode.cpp:3", "build"], ["include", "apriltag_msgs/msg/april_tag_detection_array.hpp", "apriltag_ros/src/AprilTagNode.cpp:4", "build"], ["include", "cv_bridge/cv_bridge.hpp", "apriltag_ros/src/AprilTagNode.cpp:6", "build"], ["include", "cv_bridge/cv_bridge.h", "apriltag_ros/src/AprilTagNode.cpp:8", "build"], ["include", "image_transport/camera_subscriber.hpp", "apriltag_ros/src/AprilTagNode.cpp:10", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_ros/src/AprilTagNode.cpp:11", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "apriltag_ros/src/AprilTagNode.cpp:12", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "apriltag_ros/src/AprilTagNode.cpp:13", "build"], ["include", "sensor_msgs/msg/image.hpp", "apriltag_ros/src/AprilTagNode.cpp:14", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "apriltag_ros/src/AprilTagNode.cpp:15", "build"], ["include", "Eigen/Geometry", "apriltag_ros/src/conversion.cpp:1", "build"], ["include", "apriltag/common/matd.h", "apriltag_ros/src/conversion.cpp:2", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "apriltag_ros/src/conversion.cpp:4", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "apriltag_ros/src/conversion.cpp:5", "build"], ["include", "opencv2/core/mat.hpp", "apriltag_ros/src/conversion.cpp:6", "build"], ["include", "tf2/convert.hpp", "apriltag_ros/src/conversion.cpp:7", "build"], ["include", "Eigen/Geometry", "apriltag_ros/src/pose_estimation.cpp:2", "build"], ["include", "apriltag/apriltag_pose.h", "apriltag_ros/src/pose_estimation.cpp:3", "build"], ["include", "apriltag/common/homography.h", "apriltag_ros/src/pose_estimation.cpp:4", "build"], ["include", "opencv2/calib3d.hpp", "apriltag_ros/src/pose_estimation.cpp:5", "build"], ["include", "tf2/convert.hpp", "apriltag_ros/src/pose_estimation.cpp:6", "build"], ["include", "apriltag/apriltag.h", "apriltag_ros/src/pose_estimation.hpp:3", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "apriltag_ros/src/pose_estimation.hpp:5", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "apriltag_ros",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/christianrauch/apriltag_ros.git",
+ "version": "master",
+ "warn": 2
+}

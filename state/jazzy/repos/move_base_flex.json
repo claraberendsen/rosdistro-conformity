@@ -1,0 +1,1050 @@
+{
+ "commit": "e83280200c3ab88d020397529cc0c5a8a99e6e81",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "mbf_abstract_core": {
+   "deny": [],
+   "fingerprint": "2b337030ca78928b9dd1",
+   "unresolved": false,
+   "warn": []
+  },
+  "mbf_abstract_nav": {
+   "deny": [],
+   "fingerprint": "76498b8164c9b55fac33",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["move_base_flex/mbf_abstract_nav/src/controller_action.cpp:43"], ["mbf_utility", "rclcpp", "rclcpp_action"]],
+    ["transitive-only", "tf2", "build", "include", ["move_base_flex/mbf_abstract_nav/src/abstract_controller_execution.cpp:45"], ["mbf_utility"]]
+   ]
+  },
+  "mbf_msgs": {
+   "deny": [],
+   "fingerprint": "98527ff66babf6ee0811",
+   "unresolved": false,
+   "warn": []
+  },
+  "mbf_simple_core": {
+   "deny": [],
+   "fingerprint": "e6523db760a763d47dce",
+   "unresolved": true,
+   "warn": []
+  },
+  "mbf_simple_nav": {
+   "deny": [],
+   "fingerprint": "27805ce1dbc9ade9a868",
+   "unresolved": true,
+   "warn": []
+  },
+  "mbf_test_utility": {
+   "deny": [],
+   "fingerprint": "d2af78dff4fa4b4795d1",
+   "unresolved": true,
+   "warn": []
+  },
+  "mbf_utility": {
+   "deny": [],
+   "fingerprint": "9e2c568fad0244a8bd1d",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "nav_msgs", "build", "include", ["move_base_flex/mbf_utility/include/mbf_utility/odometry_helper.h:41"], ["mbf_msgs"]]
+   ]
+  },
+  "move_base_flex": {
+   "deny": [],
+   "fingerprint": "84ef7c3c43bfa309d656",
+   "unresolved": false,
+   "warn": []
+  },
+  "rviz_mbf_plugins": {
+   "deny": [],
+   "fingerprint": "26c998c2e52d1e4f9db5",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "mbf_abstract_core": {
+   "compiles": false,
+   "include": {
+    "mbf_abstract_core": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 18,
+     "depend": 20,
+     "description": 6,
+     "export": 23,
+     "license": 12,
+     "maintainer": 10,
+     "name": 4,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mbf_abstract_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 10], ["Georg John", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mbf_abstract_core", 4]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/mbf_abstract_core",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/mbf_abstract_core/CMakeLists.txt:4", "build"], ["find_package", "std_msgs", "move_base_flex/mbf_abstract_core/CMakeLists.txt:5", "build"], ["find_package", "geometry_msgs", "move_base_flex/mbf_abstract_core/CMakeLists.txt:6", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "move_base_flex/mbf_abstract_core/include/mbf_abstract_core/abstract_controller.h:45", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_core/include/mbf_abstract_core/abstract_controller.h:46", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_core/include/mbf_abstract_core/abstract_plan_refiner.h:50", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_core/include/mbf_abstract_core/abstract_planner.h:45", "build"]]
+  },
+  "mbf_abstract_nav": {
+   "compiles": true,
+   "include": {
+    "mbf_abstract_nav": {
+     "dirs": ["impl"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 6,
+     "export": 32,
+     "license": 12,
+     "maintainer": 10,
+     "name": 4,
+     "test_depend": 29,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mbf_abstract_core",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mbf_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mbf_utility",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mbf_abstract_nav",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 10], ["Georg John", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mbf_abstract_nav", 4]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/mbf_abstract_nav",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/mbf_abstract_nav/CMakeLists.txt:4", "build"], ["find_package", "${dep}", "move_base_flex/mbf_abstract_nav/CMakeLists.txt:17", "build"], ["find_package", "ament_cmake_gtest", "move_base_flex/mbf_abstract_nav/CMakeLists.txt:66", "test"], ["find_package", "ament_cmake_gmock", "move_base_flex/mbf_abstract_nav/CMakeLists.txt:75", "test"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_action_base.hpp:51", "build"], ["include", "rclcpp/logger.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_action_base.hpp:52", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_action_base.hpp:53", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_action_base.hpp:54", "build"], ["include", "rclcpp/rate.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_controller_execution.h:51", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_controller_execution.h:53", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_controller_execution.h:54", "build"], ["include", "mbf_utility/navigation_utility.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_controller_execution.h:56", "build"], ["include", "mbf_abstract_core/abstract_controller.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_controller_execution.h:57", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_execution_base.h:46", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_execution_base.h:48", "build"], ["include", "rclcpp_action/server.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_navigation_server.h:48", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_navigation_server.h:49", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_navigation_server.h:50", "build"], ["include", "mbf_utility/navigation_utility.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_navigation_server.h:52", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_plan_refiner_execution.h:49", "build"], ["include", "rclcpp/parameter.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_plan_refiner_execution.h:50", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_plan_refiner_execution.h:52", "build"], ["include", "mbf_abstract_core/abstract_plan_refiner.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_plan_refiner_execution.h:53", "build"], ["include", "rclcpp/parameter.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_planner_execution.h:50", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_planner_execution.h:51", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_planner_execution.h:53", "build"], ["include", "mbf_abstract_core/abstract_planner.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_planner_execution.h:55", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_planner_execution.h:57", "build"], ["include", "mbf_utility/navigation_utility.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_planner_execution.h:58", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_plugin_manager.h:44", "build"], ["include", "rclcpp/parameter.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_recovery_execution.h:51", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_recovery_execution.h:52", "build"], ["include", "mbf_abstract_core/abstract_recovery.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_recovery_execution.h:54", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_recovery_execution.h:56", "build"], ["include", "mbf_utility/navigation_utility.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/abstract_recovery_execution.h:57", "build"], ["include", "rclcpp_action/server.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/controller_action.h:44", "build"], ["include", "mbf_msgs/action/exe_path.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/controller_action.h:48", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/controller_action.h:49", "build"], ["include", "rclcpp/duration.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:45", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:46", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:47", "build"], ["include", "mbf_msgs/action/move_base.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:49", "build"], ["include", "mbf_msgs/action/get_path.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:50", "build"], ["include", "mbf_msgs/action/refine_path.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:51", "build"], ["include", "mbf_msgs/action/exe_path.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:52", "build"], ["include", "mbf_msgs/action/recovery.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:53", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/move_base_action.h:55", "build"], ["include", "mbf_msgs/action/refine_path.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/plan_refiner_action.h:46", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/plan_refiner_action.h:47", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/planner_action.h:46", "build"], ["include", "rclcpp_action/server.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/planner_action.h:47", "build"], ["include", "mbf_msgs/action/get_path.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/planner_action.h:49", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/planner_action.h:50", "build"], ["include", "mbf_msgs/action/recovery.hpp", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/recovery_action.h:44", "build"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/include/mbf_abstract_nav/recovery_action.h:45", "build"], ["include", "mbf_msgs/action/exe_path.hpp", "move_base_flex/mbf_abstract_nav/src/abstract_controller_execution.cpp:41", "build"], ["include", "tf2/utils.hpp", "move_base_flex/mbf_abstract_nav/src/abstract_controller_execution.cpp:45", "build"], ["include", "rclcpp/parameter_value.hpp", "move_base_flex/mbf_abstract_nav/src/abstract_controller_execution.cpp:46", "build"], ["include", "nav_msgs/msg/path.hpp", "move_base_flex/mbf_abstract_nav/src/abstract_navigation_server.cpp:41", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "move_base_flex/mbf_abstract_nav/src/controller_action.cpp:43", "build"], ["include", "mbf_utility/navigation_utility.h", "move_base_flex/mbf_abstract_nav/src/move_base_action.cpp:44", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/src/recovery_action.cpp:43", "build"], ["include", "gmock/gmock.h", "move_base_flex/mbf_abstract_nav/test/abstract_action_base.cpp:4", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_abstract_nav/test/abstract_action_base.cpp:5", "test"], ["include", "mbf_msgs/action/get_path.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_action_base.cpp:8", "test"], ["include", "mbf_utility/robot_information.h", "move_base_flex/mbf_abstract_nav/test/abstract_action_base.cpp:9", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:1", "test"], ["include", "gmock/gmock.h", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:2", "test"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:3", "test"], ["include", "mbf_abstract_core/abstract_controller.h", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:5", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:8", "test"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:9", "test"], ["include", "geometry_msgs/msg/twist.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:10", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_controller_execution.cpp:11", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_abstract_nav/test/abstract_execution_base.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_execution_base.cpp:5", "test"], ["include", "gmock/gmock.h", "move_base_flex/mbf_abstract_nav/test/abstract_plan_refiner_execution.cpp:1", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_abstract_nav/test/abstract_plan_refiner_execution.cpp:2", "test"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_plan_refiner_execution.cpp:3", "test"], ["include", "mbf_abstract_core/abstract_plan_refiner.h", "move_base_flex/mbf_abstract_nav/test/abstract_plan_refiner_execution.cpp:5", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_plan_refiner_execution.cpp:8", "test"], ["include", "gmock/gmock.h", "move_base_flex/mbf_abstract_nav/test/abstract_planner_execution.cpp:1", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_abstract_nav/test/abstract_planner_execution.cpp:2", "test"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_abstract_nav/test/abstract_planner_execution.cpp:3", "test"], ["include", "mbf_abstract_core/abstract_planner.h", "move_base_flex/mbf_abstract_nav/test/abstract_planner_execution.cpp:5", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_abstract_nav/test/abstract_plugin_manager.cpp:4", "test"], ["include", "gmock/gmock.h", "move_base_flex/mbf_abstract_nav/test/abstract_plugin_manager.cpp:5", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_abstract_nav/test/planner_action.cpp:1", "test"], ["include", "gmock/gmock.h", "move_base_flex/mbf_abstract_nav/test/planner_action.cpp:2", "test"], ["include", "rclcpp_action/client.hpp", "move_base_flex/mbf_abstract_nav/test/planner_action.cpp:4", "test"], ["include", "rclcpp_action/server.hpp", "move_base_flex/mbf_abstract_nav/test/planner_action.cpp:5", "test"], ["include", "mbf_abstract_core/abstract_planner.h", "move_base_flex/mbf_abstract_nav/test/planner_action.cpp:6", "test"], ["include", "mbf_msgs/action/get_path.hpp", "move_base_flex/mbf_abstract_nav/test/planner_action.cpp:7", "test"]]
+  },
+  "mbf_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 18,
+     "depend": 22,
+     "description": 6,
+     "exec_depend": 29,
+     "export": 31,
+     "license": 12,
+     "maintainer": 10,
+     "member_of_group": 20,
+     "name": 4,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mbf_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 10], ["Georg John", true, 11]],
+    "member_of_group": [["rosidl_interface_packages", null, 20]],
+    "metapackage": null,
+    "name": [["mbf_msgs", 4]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/mbf_msgs",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/mbf_msgs/CMakeLists.txt:4", "build"], ["find_package", "rosidl_default_generators", "move_base_flex/mbf_msgs/CMakeLists.txt:5", "build"], ["find_package", "std_msgs", "move_base_flex/mbf_msgs/CMakeLists.txt:6", "build"], ["find_package", "geometry_msgs", "move_base_flex/mbf_msgs/CMakeLists.txt:7", "build"], ["find_package", "nav_msgs", "move_base_flex/mbf_msgs/CMakeLists.txt:8", "build"]]
+  },
+  "mbf_simple_core": {
+   "compiles": false,
+   "include": {
+    "mbf_simple_core": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 18,
+     "depend": 20,
+     "description": 6,
+     "export": 25,
+     "license": 12,
+     "maintainer": 10,
+     "name": 4,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mbf_abstract_core",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mbf_utility",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mbf_simple_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 10], ["Georg John", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mbf_simple_core", 4]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/mbf_simple_core",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/mbf_simple_core/CMakeLists.txt:4", "build"], ["find_package", "${dep}", "move_base_flex/mbf_simple_core/CMakeLists.txt:13", "build"], ["include", "mbf_abstract_core/abstract_controller.h", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_controller.h:42", "build"], ["include", "mbf_utility/types.h", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_controller.h:43", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_controller.h:44", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_controller.h:45", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_controller.h:46", "build"], ["include", "mbf_abstract_core/abstract_plan_refiner.h", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_plan_refiner.h:46", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_plan_refiner.h:47", "build"], ["include", "mbf_abstract_core/abstract_planner.h", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_planner.h:42", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_planner.h:44", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_planner.h:45", "build"], ["include", "mbf_abstract_core/abstract_recovery.h", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_recovery.h:42", "build"], ["include", "mbf_utility/types.h", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_recovery.h:43", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_simple_core/include/mbf_simple_core/simple_recovery.h:44", "build"]]
+  },
+  "mbf_simple_nav": {
+   "compiles": true,
+   "include": {
+    "mbf_simple_nav": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 19,
+     "depend": 21,
+     "description": 6,
+     "export": 39,
+     "license": 14,
+     "maintainer": 12,
+     "name": 4,
+     "test_depend": 36,
+     "url": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mbf_abstract_core",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mbf_abstract_nav",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "mbf_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "mbf_simple_core",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "mbf_utility",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "mbf_test_utility",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mbf_simple_nav",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 14]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 12], ["Georg John", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mbf_simple_nav", 4]],
+    "root": "package",
+    "url": [[null, 16]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/mbf_simple_nav",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/mbf_simple_nav/CMakeLists.txt:4", "build"], ["find_package", "${dep}", "move_base_flex/mbf_simple_nav/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_gmock", "move_base_flex/mbf_simple_nav/CMakeLists.txt:110", "test"], ["find_package", "mbf_test_utility", "move_base_flex/mbf_simple_nav/CMakeLists.txt:111", "test"], ["include", "mbf_abstract_nav/abstract_navigation_server.h", "move_base_flex/mbf_simple_nav/include/mbf_simple_nav/simple_navigation_server.h:44", "build"], ["include", "pluginlib/class_loader.hpp", "move_base_flex/mbf_simple_nav/include/mbf_simple_nav/simple_navigation_server.h:45", "build"], ["include", "mbf_utility/types.h", "move_base_flex/mbf_simple_nav/include/mbf_simple_nav/simple_navigation_server.h:46", "build"], ["include", "mbf_simple_core/simple_planner.h", "move_base_flex/mbf_simple_nav/include/mbf_simple_nav/simple_navigation_server.h:48", "build"], ["include", "mbf_simple_core/simple_plan_refiner.h", "move_base_flex/mbf_simple_nav/include/mbf_simple_nav/simple_navigation_server.h:49", "build"], ["include", "mbf_simple_core/simple_controller.h", "move_base_flex/mbf_simple_nav/include/mbf_simple_nav/simple_navigation_server.h:50", "build"], ["include", "mbf_simple_core/simple_recovery.h", "move_base_flex/mbf_simple_nav/include/mbf_simple_nav/simple_navigation_server.h:51", "build"], ["include", "mbf_utility/types.h", "move_base_flex/mbf_simple_nav/src/simple_server_node.cpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_simple_nav/src/simple_server_node.cpp:44", "build"], ["include", "tf2_ros/transform_listener.hpp", "move_base_flex/mbf_simple_nav/src/simple_server_node.cpp:45", "build"], ["include", "mbf_simple_core/simple_controller.h", "move_base_flex/mbf_simple_nav/test/plugins/test_controller.cpp:1", "test"], ["include", "mbf_msgs/action/exe_path.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_controller.cpp:2", "test"], ["include", "pluginlib/class_list_macros.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_controller.cpp:78", "test"], ["include", "mbf_simple_core/simple_plan_refiner.h", "move_base_flex/mbf_simple_nav/test/plugins/test_plan_refiner.cpp:1", "test"], ["include", "mbf_msgs/action/refine_path.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_plan_refiner.cpp:2", "test"], ["include", "pluginlib/class_list_macros.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_plan_refiner.cpp:34", "test"], ["include", "mbf_simple_core/simple_planner.h", "move_base_flex/mbf_simple_nav/test/plugins/test_planner.cpp:1", "test"], ["include", "mbf_msgs/action/get_path.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_planner.cpp:2", "test"], ["include", "pluginlib/class_list_macros.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_planner.cpp:28", "test"], ["include", "mbf_simple_core/simple_recovery.h", "move_base_flex/mbf_simple_nav/test/plugins/test_recovery.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_recovery.cpp:2", "test"], ["include", "pluginlib/class_list_macros.hpp", "move_base_flex/mbf_simple_nav/test/plugins/test_recovery.cpp:74", "test"], ["include", "gmock/gmock.h", "move_base_flex/mbf_simple_nav/test/simple_nav_integration_test.cpp:1", "test"], ["include", "gtest/gtest.h", "move_base_flex/mbf_simple_nav/test/simple_nav_integration_test.cpp:2", "test"], ["include", "mbf_test_utility/robot_simulator.hpp", "move_base_flex/mbf_simple_nav/test/simple_nav_integration_test.cpp:4", "test"], ["include", "rclcpp_action/client.hpp", "move_base_flex/mbf_simple_nav/test/simple_nav_integration_test.cpp:7", "test"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_simple_nav/test/simple_nav_integration_test.cpp:8", "test"], ["include", "tf2_ros/create_timer_ros.hpp", "move_base_flex/mbf_simple_nav/test/simple_nav_integration_test.cpp:9", "test"], ["include", "tf2_ros/transform_listener.hpp", "move_base_flex/mbf_simple_nav/test/simple_nav_integration_test.cpp:10", "test"]]
+  },
+  "mbf_test_utility": {
+   "compiles": true,
+   "include": {
+    "mbf_test_utility": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 6,
+     "export": 28,
+     "license": 12,
+     "maintainer": 10,
+     "name": 4,
+     "test_depend": 25,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mbf_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mbf_test_utility",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 10], ["Georg John", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mbf_test_utility", 4]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/mbf_test_utility",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/mbf_test_utility/CMakeLists.txt:9", "build"], ["find_package", "${dep}", "move_base_flex/mbf_test_utility/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "move_base_flex/mbf_test_utility/CMakeLists.txt:64", "test"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "move_base_flex/mbf_test_utility/include/mbf_test_utility/robot_simulator.hpp:33", "build"], ["include", "mbf_msgs/srv/set_test_robot_state.hpp", "move_base_flex/mbf_test_utility/include/mbf_test_utility/robot_simulator.hpp:34", "build"], ["include", "nav_msgs/msg/odometry.hpp", "move_base_flex/mbf_test_utility/include/mbf_test_utility/robot_simulator.hpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_test_utility/include/mbf_test_utility/robot_simulator.hpp:36", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "move_base_flex/mbf_test_utility/include/mbf_test_utility/robot_simulator.hpp:37", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "move_base_flex/mbf_test_utility/src/robot_simulator.cpp:32", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "move_base_flex/mbf_test_utility/src/robot_simulator.cpp:33", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "move_base_flex/mbf_test_utility/src/robot_simulator.cpp:34", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "move_base_flex/mbf_test_utility/src/robot_simulator.cpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_test_utility/src/robot_simulator_node.cpp:31", "build"]]
+  },
+  "mbf_utility": {
+   "compiles": true,
+   "include": {
+    "mbf_utility": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mbf_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mbf_utility",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 8], ["Georg John", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mbf_utility", 4]],
+    "root": "package",
+    "url": [[null, 12]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/mbf_utility",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/mbf_utility/CMakeLists.txt:4", "build"], ["find_package", "${dep}", "move_base_flex/mbf_utility/CMakeLists.txt:14", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:44", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:45", "build"], ["include", "rclcpp/duration.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:46", "build"], ["include", "rclcpp/time.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:47", "build"], ["include", "rclcpp/node.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:48", "build"], ["include", "tf2/convert.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:50", "build"], ["include", "tf2_ros/buffer.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:51", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "move_base_flex/mbf_utility/include/mbf_utility/navigation_utility.h:52", "build"], ["include", "nav_msgs/msg/odometry.hpp", "move_base_flex/mbf_utility/include/mbf_utility/odometry_helper.h:41", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_utility/include/mbf_utility/odometry_helper.h:42", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_utility/include/mbf_utility/odometry_helper.h:44", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/mbf_utility/include/mbf_utility/robot_information.h:42", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "move_base_flex/mbf_utility/include/mbf_utility/robot_information.h:43", "build"], ["include", "rclcpp/duration.hpp", "move_base_flex/mbf_utility/include/mbf_utility/robot_information.h:44", "build"], ["include", "rclcpp/node.hpp", "move_base_flex/mbf_utility/include/mbf_utility/robot_information.h:45", "build"], ["include", "tf2_ros/buffer.hpp", "move_base_flex/mbf_utility/include/mbf_utility/types.h:43", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_utility/src/navigation_utility.cpp:43", "build"], ["include", "mbf_msgs/action/move_base.hpp", "move_base_flex/mbf_utility/src/navigation_utility.cpp:44", "build"], ["include", "mbf_msgs/action/get_path.hpp", "move_base_flex/mbf_utility/src/navigation_utility.cpp:45", "build"], ["include", "mbf_msgs/action/exe_path.hpp", "move_base_flex/mbf_utility/src/navigation_utility.cpp:46", "build"], ["include", "mbf_msgs/action/recovery.hpp", "move_base_flex/mbf_utility/src/navigation_utility.cpp:47", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/mbf_utility/src/robot_information.cpp:41", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "move_base_flex/mbf_utility/src/robot_information.cpp:42", "build"]]
+  },
+  "move_base_flex": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 19,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 27,
+     "license": 14,
+     "maintainer": 12,
+     "name": 4,
+     "url": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "mbf_abstract_core",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "mbf_abstract_nav",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "mbf_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "mbf_simple_nav",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "mbf_utility",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "move_base_flex",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 14]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 12], ["Georg John", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["move_base_flex", 4]],
+    "root": "package",
+    "url": [[null, 16]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/move_base_flex",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/move_base_flex/CMakeLists.txt:3", "build"]]
+  },
+  "rviz_mbf_plugins": {
+   "compiles": true,
+   "include": {
+    "rviz_mbf_plugins": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "author": 15,
+     "build_depend": 27,
+     "build_export_depend": 28,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 6,
+     "exec_depend": 29,
+     "export": 40,
+     "license": 12,
+     "maintainer": 10,
+     "name": 4,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mbf_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "qtbase5-dev",
+      "$ROS_DISTRO == humble",
+      {},
+      27
+     ],
+     [
+      "build_export_depend",
+      "qtbase5-dev",
+      "$ROS_DISTRO == humble",
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "libqt5-widgets",
+      "$ROS_DISTRO == humble",
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "libqt5-gui",
+      "$ROS_DISTRO == humble",
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "libqt5-core",
+      "$ROS_DISTRO == humble",
+      {},
+      31
+     ],
+     [
+      "build_depend",
+      "qt-base-dev",
+      "$ROS_DISTRO != humble",
+      {},
+      34
+     ],
+     [
+      "build_export_depend",
+      "qt-base-dev",
+      "$ROS_DISTRO != humble",
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "libqtwidgets",
+      "$ROS_DISTRO != humble",
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "libqtgui",
+      "$ROS_DISTRO != humble",
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "libqtcore",
+      "$ROS_DISTRO != humble",
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rviz_mbf_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 10], ["Georg John", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rviz_mbf_plugins", 4]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "move_base_flex/rviz_mbf_plugins",
+   "refs": [["find_package", "ament_cmake", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:8", "build"], ["find_package", "rclcpp", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:10", "build"], ["find_package", "rclcpp_action", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:11", "build"], ["find_package", "pluginlib", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:12", "build"], ["find_package", "geometry_msgs", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:13", "build"], ["find_package", "mbf_msgs", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:14", "build"], ["find_package", "rviz_common", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:15", "build"], ["find_package", "Qt6", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:19", "build"], ["find_package", "Qt5", "move_base_flex/rviz_mbf_plugins/CMakeLists.txt:25", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:40", "build"], ["include", "mbf_msgs/action/exe_path.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:41", "build"], ["include", "mbf_msgs/action/get_path.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:42", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:44", "build"], ["include", "rclcpp/parameter_client.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:45", "build"], ["include", "rviz_common/panel.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:47", "build"], ["include", "rviz_common/properties/editable_enum_property.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:48", "build"], ["include", "rviz_common/properties/ros_topic_property.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:49", "build"], ["include", "rviz_common/properties/ros_action_property.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:50", "build"], ["include", "rviz_common/properties/property_tree_model.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:51", "build"], ["include", "rviz_common/properties/property_tree_widget.hpp", "move_base_flex/rviz_mbf_plugins/include/rviz_mbf_plugins/mbf_goal_actions_panel.hpp:52", "build"], ["include", "rviz_common/display_context.hpp", "move_base_flex/rviz_mbf_plugins/src/mbf_goal_actions_panel.cpp:43", "build"], ["include", "mbf_msgs/action/exe_path.hpp", "move_base_flex/rviz_mbf_plugins/src/mbf_goal_actions_panel.cpp:48", "build"], ["include", "pluginlib/class_list_macros.hpp", "move_base_flex/rviz_mbf_plugins/src/mbf_goal_actions_panel.cpp:967", "build"], ["include", "rviz_common/panel.hpp", "move_base_flex/rviz_mbf_plugins/src/mbf_goal_actions_panel.cpp:968", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "move_base_flex",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/naturerobots/move_base_flex.git",
+ "version": "ros2",
+ "warn": 3
+}

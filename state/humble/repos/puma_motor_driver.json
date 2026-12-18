@@ -1,0 +1,322 @@
+{
+ "commit": "928bb5beffdf137ebf1f342539e2ae37698c1cfd",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "clearpath_socketcan_interface": {
+   "deny": [],
+   "fingerprint": "0150c427569357c3aa94",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["puma_motor_driver/clearpath_socketcan_interface/package.xml:2"], []],
+    ["transitive-only", "console_bridge_vendor", "build", "find_package", ["puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:11"], ["pluginlib"]]
+   ]
+  },
+  "puma_motor_driver": {
+   "deny": [],
+   "fingerprint": "12648c78dc5c81ba8ae3",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["puma_motor_driver/puma_motor_driver/package.xml:2"], []],
+    ["transitive-only", "std_msgs", "build", "find_package, include", ["puma_motor_driver/puma_motor_driver/CMakeLists.txt:21", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/diagnostic_updater.hpp:30", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:30"], ["diagnostic_updater", "joy", "puma_motor_msgs", "rclcpp", "sensor_msgs"]]
+   ]
+  },
+  "puma_motor_msgs": {
+   "deny": [],
+   "fingerprint": "75c17690b3df441fd7cf",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "clearpath_socketcan_interface": {
+   "compiles": true,
+   "include": {
+    "clearpath_socketcan_interface": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 5,
+     "export": 27,
+     "license": 9,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 23,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "libconsole-bridge-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "linux-kernel-headers",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "clearpath_socketcan_interface",
+    "format": "2",
+    "group_depend": [],
+    "license": [["LGPLv3", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Luis Camero", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_socketcan_interface", 3]],
+    "root": "package",
+    "url": [["repository", 11], ["bugtracker", 12]],
+    "version": [["1.0.1", null, 4]]
+   },
+   "path": "puma_motor_driver/clearpath_socketcan_interface",
+   "refs": [["find_package", "ament_cmake", "puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:9", "build"], ["find_package", "pluginlib", "puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:10", "build"], ["find_package", "console_bridge_vendor", "puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:11", "build"], ["find_package", "Boost", "puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:12", "build"], ["find_package", "Threads", "puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:105", "test"], ["find_package", "ament_cmake_gtest", "puma_motor_driver/clearpath_socketcan_interface/CMakeLists.txt:109", "test"], ["include", "boost/asio.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/asio_base.hpp:21", "build"], ["include", "boost/thread/mutex.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/asio_base.hpp:22", "build"], ["include", "boost/thread/thread.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/asio_base.hpp:23", "build"], ["include", "sys/types.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:19", "build"], ["include", "sys/socket.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:20", "build"], ["include", "sys/ioctl.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:21", "build"], ["include", "net/if.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:22", "build"], ["include", "linux/can.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:24", "build"], ["include", "linux/can/bcm.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:25", "build"], ["include", "linux/can/error.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:26", "build"], ["include", "boost/chrono.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/bcm.hpp:30", "build"], ["include", "boost/thread/mutex.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/dispatcher.hpp:24", "build"], ["include", "boost/algorithm/string.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/dummy.hpp:24", "build"], ["include", "boost/system/error_code.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/interface.hpp:25", "build"], ["include", "boost/thread/mutex.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/interface.hpp:26", "build"], ["include", "console_bridge/console.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/logging.hpp:19", "build"], ["include", "boost/thread/mutex.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/reader.hpp:21", "build"], ["include", "boost/thread/condition_variable.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/reader.hpp:22", "build"], ["include", "boost/chrono.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/reader.hpp:23", "build"], ["include", "sys/types.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:19", "build"], ["include", "sys/socket.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:20", "build"], ["include", "sys/ioctl.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:21", "build"], ["include", "net/if.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:22", "build"], ["include", "linux/can.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:24", "build"], ["include", "linux/can/raw.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:25", "build"], ["include", "linux/can/error.h", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:26", "build"], ["include", "boost/bind.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/socketcan.hpp:31", "build"], ["include", "boost/thread/thread.hpp", "puma_motor_driver/clearpath_socketcan_interface/include/clearpath_socketcan_interface/threading.hpp:22", "build"], ["include", "boost/exception/diagnostic_information.hpp", "puma_motor_driver/clearpath_socketcan_interface/src/candump.cpp:21", "build"], ["include", "pluginlib/class_loader.hpp", "puma_motor_driver/clearpath_socketcan_interface/src/candump.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "puma_motor_driver/clearpath_socketcan_interface/src/clearpath_socketcan_interface_plugin.cpp:16", "build"], ["include", "gtest/gtest.h", "puma_motor_driver/clearpath_socketcan_interface/test/test_dispatcher.cpp:16", "test"], ["include", "gtest/gtest.h", "puma_motor_driver/clearpath_socketcan_interface/test/test_dummy_interface.cpp:16", "test"], ["include", "gtest/gtest.h", "puma_motor_driver/clearpath_socketcan_interface/test/test_filter.cpp:16", "test"], ["include", "gtest/gtest.h", "puma_motor_driver/clearpath_socketcan_interface/test/test_string.cpp:16", "test"]]
+  },
+  "puma_motor_driver": {
+   "compiles": true,
+   "include": {
+    "puma_motor_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 11,
+     "description": 5,
+     "exec_depend": 18,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "puma_motor_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "clearpath_socketcan_interface",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "can-utils",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "joy",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "puma_motor_driver",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Mike Purvis", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["puma_motor_driver", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.1", null, 4]]
+   },
+   "path": "puma_motor_driver/puma_motor_driver",
+   "refs": [["find_package", "ament_cmake", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:17", "build"], ["find_package", "diagnostic_updater", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:18", "build"], ["find_package", "puma_motor_msgs", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:19", "build"], ["find_package", "rclcpp", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:20", "build"], ["find_package", "std_msgs", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:21", "build"], ["find_package", "sensor_msgs", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:22", "build"], ["find_package", "clearpath_socketcan_interface", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:24", "build"], ["find_package", "Boost", "puma_motor_driver/puma_motor_driver/CMakeLists.txt:34", "build"], ["include", "rclcpp/rclcpp.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/diagnostic_updater.hpp:29", "build"], ["include", "std_msgs/msg/bool.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/diagnostic_updater.hpp:30", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/diagnostic_updater.hpp:31", "build"], ["include", "diagnostic_updater/publisher.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/diagnostic_updater.hpp:32", "build"], ["include", "puma_motor_msgs/msg/multi_status.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/diagnostic_updater.hpp:33", "build"], ["include", "puma_motor_msgs/msg/status.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/diagnostic_updater.hpp:34", "build"], ["include", "puma_motor_msgs/msg/status.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/driver.hpp:33", "build"], ["include", "boost/asio.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:27", "build"], ["include", "boost/thread.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:29", "build"], ["include", "std_msgs/msg/float64.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:30", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:31", "build"], ["include", "puma_motor_msgs/msg/multi_status.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:36", "build"], ["include", "puma_motor_msgs/msg/status.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:37", "build"], ["include", "puma_motor_msgs/msg/multi_feedback.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:38", "build"], ["include", "puma_motor_msgs/msg/feedback.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/multi_puma_node.hpp:39", "build"], ["include", "puma_motor_driver/gateway.h", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/serial_gateway.hpp:27", "build"], ["include", "puma_motor_driver/message.h", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/serial_gateway.hpp:28", "build"], ["include", "serial/serial.h", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/serial_gateway.hpp:29", "build"], ["include", "clearpath_socketcan_interface/socketcan.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/socketcan_gateway.hpp:35", "build"], ["include", "clearpath_socketcan_interface/threading.hpp", "puma_motor_driver/puma_motor_driver/include/puma_motor_driver/socketcan_gateway.hpp:36", "build"], ["include", "diagnostic_updater/update_functions.hpp", "puma_motor_driver/puma_motor_driver/src/diagnostic_updater.cpp:26", "build"], ["include", "puma_motor_msgs/msg/status.hpp", "puma_motor_driver/puma_motor_driver/src/diagnostic_updater.cpp:28", "build"], ["include", "puma_motor_msgs/msg/status.hpp", "puma_motor_driver/puma_motor_driver/src/driver.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "puma_motor_driver/puma_motor_driver/src/driver.cpp:33", "build"], ["include", "puma_motor_driver/serial_gateway.h", "puma_motor_driver/puma_motor_driver/src/serial_gateway.cpp:25", "build"], ["include", "ros/ros.h", "puma_motor_driver/puma_motor_driver/src/serial_gateway.cpp:26", "build"], ["include", "clearpath_socketcan_interface/make_shared.hpp", "puma_motor_driver/puma_motor_driver/src/socketcan_gateway.cpp:28", "build"], ["include", "gtest/gtest.h", "puma_motor_driver/puma_motor_driver/test/fixed_point_test.cpp:25", "test"], ["include", "puma_motor_driver/driver.h", "puma_motor_driver/puma_motor_driver/test/fixed_point_test.cpp:27", "test"], ["include", "puma_motor_driver/message.h", "puma_motor_driver/puma_motor_driver/test/fixed_point_test.cpp:28", "test"]]
+  },
+  "puma_motor_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "build_depend": 16,
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 5,
+     "exec_depend": 17,
+     "export": 20,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 18,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "puma_motor_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Mike Purvis", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 18]],
+    "metapackage": null,
+    "name": [["puma_motor_msgs", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.1", null, 4]]
+   },
+   "path": "puma_motor_driver/puma_motor_msgs",
+   "refs": [["find_package", "action_msgs", "puma_motor_driver/puma_motor_msgs/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake", "puma_motor_driver/puma_motor_msgs/CMakeLists.txt:19", "build"], ["find_package", "rosidl_default_generators", "puma_motor_driver/puma_motor_msgs/CMakeLists.txt:20", "build"], ["find_package", "std_msgs", "puma_motor_driver/puma_motor_msgs/CMakeLists.txt:21", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "puma_motor_driver",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/clearpathrobotics/puma_motor_driver.git",
+ "version": "foxy-devel",
+ "warn": 4
+}

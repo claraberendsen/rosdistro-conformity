@@ -1,0 +1,190 @@
+{
+ "commit": "bd65ca0b9bbb110cdeb6de1fa050cdb3cb8da546",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rviz_2d_overlay_msgs": {
+   "deny": [],
+   "fingerprint": "ad9aa9a8106145ce0f82",
+   "unresolved": false,
+   "warn": []
+  },
+  "rviz_2d_overlay_plugins": {
+   "deny": [],
+   "fingerprint": "eb1c4f1816d9983e1ff2",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "pluginlib", "build", "include", ["rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_text_display.cpp:505", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/pie_chart_display.cpp:462"], ["rviz_common"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/string_to_overlay_text.cpp:14"], ["rviz_common"]],
+    ["transitive-only", "rclcpp", "build", "include", ["rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:43", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/string_to_overlay_text.cpp:11"], ["rviz_common"]]
+   ]
+  }
+ },
+ "packages": {
+  "rviz_2d_overlay_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 20,
+     "license": 9,
+     "maintainer": 8,
+     "member_of_group": 18,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rviz_2d_overlay_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Team Spatzenhirn", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 18]],
+    "metapackage": null,
+    "name": [["rviz_2d_overlay_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.3", null, 5]]
+   },
+   "path": "rviz_2d_overlay_plugins/rviz_2d_overlay_msgs",
+   "refs": [["find_package", "ament_cmake", "rviz_2d_overlay_plugins/rviz_2d_overlay_msgs/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "rviz_2d_overlay_plugins/rviz_2d_overlay_msgs/CMakeLists.txt:10", "build"], ["find_package", "std_msgs", "rviz_2d_overlay_plugins/rviz_2d_overlay_msgs/CMakeLists.txt:11", "build"]]
+  },
+  "rviz_2d_overlay_plugins": {
+   "compiles": true,
+   "include": {
+    "rviz_2d_overlay_plugins": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 22,
+     "depend": 15,
+     "description": 6,
+     "export": 24,
+     "license": 13,
+     "maintainer": 9,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rviz_2d_overlay_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rviz_ogre_vendor",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rviz_rendering",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rviz_2d_overlay_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Team Spatzenhirn", true, 9], ["Jonas Otto", true, 10], ["Dominik Authaler", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rviz_2d_overlay_plugins", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.3", null, 5]]
+   },
+   "path": "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins",
+   "refs": [["find_package", "ament_cmake", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:5", "build"], ["find_package", "rviz_2d_overlay_msgs", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:7", "build"], ["find_package", "Qt6", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:9", "build"], ["find_package", "Qt5", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:11", "build"], ["find_package", "rviz_common", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:20", "build"], ["find_package", "rviz_rendering", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:21", "build"], ["find_package", "rviz_ogre_vendor", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:22", "build"], ["find_package", "std_msgs", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/CMakeLists.txt:23", "build"], ["include", "rviz_2d_overlay_msgs/msg/overlay_text.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:39", "build"], ["include", "rclcpp/version.h", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:43", "build"], ["include", "rviz_common/properties/bool_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:44", "build"], ["include", "rviz_common/properties/color_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:45", "build"], ["include", "rviz_common/properties/enum_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:46", "build"], ["include", "rviz_common/properties/float_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:47", "build"], ["include", "rviz_common/properties/int_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:48", "build"], ["include", "rviz_common/properties/ros_topic_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:49", "build"], ["include", "rviz_common/ros_topic_display.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:50", "build"], ["include", "std_msgs/msg/color_rgba.h", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_text_display.hpp:51", "build"], ["include", "Overlay/OgreOverlay.h", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_utils.hpp:45", "build"], ["include", "Overlay/OgreOverlayContainer.h", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_utils.hpp:46", "build"], ["include", "Overlay/OgreOverlayElement.h", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_utils.hpp:47", "build"], ["include", "Overlay/OgreOverlayManager.h", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_utils.hpp:48", "build"], ["include", "Overlay/OgrePanelOverlayElement.h", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_utils.hpp:49", "build"], ["include", "rviz_2d_overlay_msgs/msg/overlay_text.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/overlay_utils.hpp:55", "build"], ["include", "std_msgs/msg/float32.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/pie_chart_display.h:38", "build"], ["include", "rviz_common/ros_topic_display.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/pie_chart_display.h:40", "build"], ["include", "rviz_common/properties/int_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/pie_chart_display.h:45", "build"], ["include", "rviz_common/properties/float_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/pie_chart_display.h:46", "build"], ["include", "rviz_common/properties/color_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/pie_chart_display.h:47", "build"], ["include", "rviz_common/properties/color_property.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/include/rviz_2d_overlay_plugins/pie_chart_display.h:48", "build"], ["include", "boost/algorithm/string.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_text_display.cpp:47", "build"], ["include", "boost/format.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_text_display.cpp:48", "build"], ["include", "rviz_common/logging.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_text_display.cpp:50", "build"], ["include", "rviz_rendering/render_system.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_text_display.cpp:51", "build"], ["include", "pluginlib/class_list_macros.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_text_display.cpp:505", "build"], ["include", "rviz_common/display.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_utils.cpp:40", "build"], ["include", "rviz_common/logging.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/overlay_utils.cpp:41", "build"], ["include", "rviz_rendering/render_system.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/pie_chart_display.cpp:44", "build"], ["include", "pluginlib/class_list_macros.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/pie_chart_display.cpp:462", "build"], ["include", "rclcpp/rclcpp.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/string_to_overlay_text.cpp:11", "build"], ["include", "rviz_2d_overlay_msgs/msg/overlay_text.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/string_to_overlay_text.cpp:12", "build"], ["include", "std_msgs/msg/string.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/string_to_overlay_text.cpp:13", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "rviz_2d_overlay_plugins/rviz_2d_overlay_plugins/src/string_to_overlay_text.cpp:14", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "rviz_2d_overlay_plugins",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins.git",
+ "version": "main",
+ "warn": 3
+}

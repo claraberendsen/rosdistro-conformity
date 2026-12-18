@@ -1,0 +1,639 @@
+{
+ "commit": "10eadcc6444a3af3b21e7fb80a626f8c391450e0",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rclc": {
+   "deny": [],
+   "fingerprint": "cbe09653c4da2aa7d408",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rclc/rclc/package.xml:3"], []],
+    ["transitive-only", "rmw", "build", "include", ["rclc/rclc/src/rclc/client.c:21", "rclc/rclc/src/rclc/publisher.c:21", "rclc/rclc/src/rclc/service.c:21", "rclc/rclc/src/rclc/subscription.c:21"], ["rcl", "rcl_action"]],
+    ["transitive-only", "rosidl_runtime_c", "build", "find_package", ["rclc/rclc/CMakeLists.txt:45"], ["rcl", "rcl_action", "rosidl_typesupport_c"]]
+   ]
+  },
+  "rclc_examples": {
+   "deny": [],
+   "fingerprint": "8f1d89149b4dda856bdb",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rclc/rclc_examples/package.xml:3"], []],
+    ["transitive-only", "rcl_lifecycle", "build", "find_package", ["rclc/rclc_examples/CMakeLists.txt:22"], ["rclc_lifecycle"]],
+    ["transitive-only", "rcutils", "build", "include", ["rclc/rclc_examples/src/example_lifecycle_node.c:20"], ["example_interfaces", "lifecycle_msgs", "rcl", "rclc", "rclc_lifecycle", "rclc_parameter", "std_msgs"]]
+   ]
+  },
+  "rclc_lifecycle": {
+   "deny": [],
+   "fingerprint": "5de8ff6289e1562ae271",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "build", "include", ["rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:28", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:19"], ["rcl_lifecycle", "rclc"]],
+    ["transitive-only", "rcutils", "build", "include", ["rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:27", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:20"], ["lifecycle_msgs", "rcl_lifecycle", "rclc", "std_msgs"]],
+    ["transitive-only", "rosidl_runtime_c", "build", "include", ["rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:26"], ["lifecycle_msgs", "rcl_lifecycle", "rclc", "std_msgs"]]
+   ]
+  },
+  "rclc_parameter": {
+   "deny": [],
+   "fingerprint": "d6e77f470b9cac8971f9",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "rclc": {
+   "compiles": true,
+   "include": {
+    "rclc": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "author": 13,
+     "build_depend": 18,
+     "build_export_depend": 28,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 42,
+     "license": 11,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "rcl",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "rcl_action",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "rcutils",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "rosidl_generator_c",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "rosidl_typesupport_c",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rcl",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rcutils",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rosidl_generator_c",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_export_depend",
+      "rcl_action",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "osrf_testing_tools_cpp",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "test_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "example_interfaces",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "rclcpp_action",
+      null,
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rclc",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Jan Staschulat", true, 7], ["Eugenio Collado", true, 8], ["Carlos Espinoza", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rclc", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.2", null, 5]]
+   },
+   "path": "rclc/rclc",
+   "refs": [["find_package", "ament_cmake_ros", "rclc/rclc/CMakeLists.txt:30", "build"], ["find_package", "rcl", "rclc/rclc/CMakeLists.txt:31", "build"], ["find_package", "rcl_action", "rclc/rclc/CMakeLists.txt:32", "build"], ["find_package", "rcutils", "rclc/rclc/CMakeLists.txt:33", "build"], ["find_package", "rosidl_generator_c", "rclc/rclc/CMakeLists.txt:34", "build"], ["find_package", "rosidl_runtime_c", "rclc/rclc/CMakeLists.txt:45", "build"], ["find_package", "ament_cmake_gtest", "rclc/rclc/CMakeLists.txt:127", "test"], ["find_package", "ament_lint_auto", "rclc/rclc/CMakeLists.txt:128", "test"], ["find_package", "osrf_testing_tools_cpp", "rclc/rclc/CMakeLists.txt:129", "test"], ["find_package", "std_msgs", "rclc/rclc/CMakeLists.txt:130", "test"], ["find_package", "example_interfaces", "rclc/rclc/CMakeLists.txt:131", "test"], ["find_package", "rclcpp", "rclc/rclc/CMakeLists.txt:132", "test"], ["find_package", "rclcpp_action", "rclc/rclc/CMakeLists.txt:133", "test"], ["include", "rcl_action/rcl_action.h", "rclc/rclc/include/rclc/action_client.h:23", "build"], ["include", "rcl/allocator.h", "rclc/rclc/include/rclc/action_client.h:24", "build"], ["include", "rcl_action/rcl_action.h", "rclc/rclc/include/rclc/action_goal_handle.h:23", "build"], ["include", "rcl_action/rcl_action.h", "rclc/rclc/include/rclc/action_server.h:26", "build"], ["include", "rcl/allocator.h", "rclc/rclc/include/rclc/action_server.h:27", "build"], ["include", "rcl/client.h", "rclc/rclc/include/rclc/client.h:24", "build"], ["include", "rcl/allocator.h", "rclc/rclc/include/rclc/client.h:25", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/include/rclc/executor.h:27", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/include/rclc/executor.h:28", "build"], ["include", "rcl/rcl.h", "rclc/rclc/include/rclc/executor_handle.h:24", "build"], ["include", "rcl/allocator.h", "rclc/rclc/include/rclc/init.h:25", "build"], ["include", "rcl/node.h", "rclc/rclc/include/rclc/node.h:24", "build"], ["include", "rcl/publisher.h", "rclc/rclc/include/rclc/publisher.h:24", "build"], ["include", "rcl/allocator.h", "rclc/rclc/include/rclc/publisher.h:27", "build"], ["include", "rcl/service.h", "rclc/rclc/include/rclc/service.h:24", "build"], ["include", "rcl/allocator.h", "rclc/rclc/include/rclc/service.h:25", "build"], ["include", "rcl/subscription.h", "rclc/rclc/include/rclc/subscription.h:24", "build"], ["include", "rcl/timer.h", "rclc/rclc/include/rclc/timer.h:24", "build"], ["include", "rcl/context.h", "rclc/rclc/include/rclc/types.h:25", "build"], ["include", "rcl/allocator.h", "rclc/rclc/include/rclc/types.h:26", "build"], ["include", "rcl/time.h", "rclc/rclc/include/rclc/types.h:27", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/action_client.c:18", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/action_client.c:19", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/action_goal_handle.c:20", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/action_goal_handle.c:21", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/action_server.c:18", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/action_server.c:19", "build"], ["include", "rcl_action/rcl_action.h", "rclc/rclc/src/rclc/action_server_internal.h:23", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/client.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/client.c:20", "build"], ["include", "rmw/qos_profiles.h", "rclc/rclc/src/rclc/client.c:21", "build"], ["include", "rcutils/time.h", "rclc/rclc/src/rclc/executor.c:18", "build"], ["include", "rclc/rcl_wait_set_is_valid_backport.h", "rclc/rclc/src/rclc/executor.c:29", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/executor_handle.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/executor_handle.c:20", "build"], ["include", "rcl/context.h", "rclc/rclc/src/rclc/init.c:19", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/init.c:20", "build"], ["include", "rcl/init.h", "rclc/rclc/src/rclc/init.c:21", "build"], ["include", "rcl/init_options.h", "rclc/rclc/src/rclc/init.c:22", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/init.c:23", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/node.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/node.c:20", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/publisher.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/publisher.c:20", "build"], ["include", "rmw/qos_profiles.h", "rclc/rclc/src/rclc/publisher.c:21", "build"], ["include", "rclc/rcl_wait_set_is_valid_backport.h", "rclc/rclc/src/rclc/rcl_wait_set_is_valid_backport.c:17", "build"], ["include", "rcl/wait.h", "rclc/rclc/src/rclc/rcl_wait_set_is_valid_backport.h:25", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/service.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/service.c:20", "build"], ["include", "rmw/qos_profiles.h", "rclc/rclc/src/rclc/service.c:21", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/subscription.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/subscription.c:20", "build"], ["include", "rmw/qos_profiles.h", "rclc/rclc/src/rclc/subscription.c:21", "build"], ["include", "rcl/error_handling.h", "rclc/rclc/src/rclc/timer.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc/src/rclc/timer.c:20", "build"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_action_client.cpp:16", "test"], ["include", "example_interfaces/action/fibonacci.h", "rclc/rclc/test/rclc/test_action_client.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "rclc/rclc/test/rclc/test_action_client.cpp:32", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "rclc/rclc/test/rclc/test_action_client.cpp:33", "test"], ["include", "example_interfaces/action/fibonacci.hpp", "rclc/rclc/test/rclc/test_action_client.cpp:34", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_action_server.cpp:17", "test"], ["include", "example_interfaces/action/fibonacci.h", "rclc/rclc/test/rclc/test_action_server.cpp:23", "test"], ["include", "rclcpp/rclcpp.hpp", "rclc/rclc/test/rclc/test_action_server.cpp:33", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "rclc/rclc/test/rclc/test_action_server.cpp:34", "test"], ["include", "example_interfaces/action/fibonacci.hpp", "rclc/rclc/test/rclc/test_action_server.cpp:35", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_client.cpp:17", "test"], ["include", "test_msgs/srv/basic_types.h", "rclc/rclc/test/rclc/test_client.cpp:19", "test"], ["include", "rcl/error_handling.h", "rclc/rclc/test/rclc/test_client.cpp:20", "test"], ["include", "std_msgs/msg/int32.h", "rclc/rclc/test/rclc/test_executor.cpp:16", "test"], ["include", "example_interfaces/srv/add_two_ints.h", "rclc/rclc/test/rclc/test_executor.cpp:17", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_executor.cpp:18", "test"], ["include", "osrf_testing_tools_cpp/scope_exit.hpp", "rclc/rclc/test/rclc/test_executor.cpp:25", "test"], ["include", "rcutils/time.h", "rclc/rclc/test/rclc/test_executor.cpp:26", "test"], ["include", "rclc/rcl_wait_set_is_valid_backport.h", "rclc/rclc/test/rclc/test_executor.cpp:32", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_executor_handle.cpp:16", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_init.cpp:16", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_node.cpp:16", "test"], ["include", "std_msgs/msg/int32.h", "rclc/rclc/test/rclc/test_publisher.cpp:16", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_publisher.cpp:17", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_service.cpp:16", "test"], ["include", "test_msgs/srv/basic_types.h", "rclc/rclc/test/rclc/test_service.cpp:18", "test"], ["include", "rcl/error_handling.h", "rclc/rclc/test/rclc/test_service.cpp:19", "test"], ["include", "std_msgs/msg/int32.h", "rclc/rclc/test/rclc/test_subscription.cpp:16", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_subscription.cpp:17", "test"], ["include", "gtest/gtest.h", "rclc/rclc/test/rclc/test_timer.cpp:16", "test"]]
+  },
+  "rclc_examples": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "author": 11,
+     "build_depend": 16,
+     "buildtool_depend": 14,
+     "depend": 30,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 32,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "rcl",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "rclc",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "rclc_lifecycle",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "example_interfaces",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rcl",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rclc",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rclc_lifecycle",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "example_interfaces",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "rclc_parameter",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rclc_examples",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Jan Staschulat", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rclc_examples", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.2", null, 5]]
+   },
+   "path": "rclc/rclc_examples",
+   "refs": [["find_package", "ament_cmake_ros", "rclc/rclc_examples/CMakeLists.txt:20", "build"], ["find_package", "rcl", "rclc/rclc_examples/CMakeLists.txt:21", "build"], ["find_package", "rcl_lifecycle", "rclc/rclc_examples/CMakeLists.txt:22", "build"], ["find_package", "rclc", "rclc/rclc_examples/CMakeLists.txt:23", "build"], ["find_package", "rclc_lifecycle", "rclc/rclc_examples/CMakeLists.txt:24", "build"], ["find_package", "std_msgs", "rclc/rclc_examples/CMakeLists.txt:25", "build"], ["find_package", "lifecycle_msgs", "rclc/rclc_examples/CMakeLists.txt:26", "build"], ["find_package", "example_interfaces", "rclc/rclc_examples/CMakeLists.txt:27", "build"], ["find_package", "rclc_parameter", "rclc/rclc_examples/CMakeLists.txt:28", "build"], ["find_package", "Threads", "rclc/rclc_examples/CMakeLists.txt:29", "build"], ["include", "rcl/rcl.h", "rclc/rclc_examples/src/example_action_client.c:18", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_examples/src/example_action_client.c:19", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_action_client.c:20", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_action_client.c:21", "build"], ["include", "example_interfaces/action/fibonacci.h", "rclc/rclc_examples/src/example_action_client.c:23", "build"], ["include", "rcl/rcl.h", "rclc/rclc_examples/src/example_action_server.c:23", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_examples/src/example_action_server.c:24", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_action_server.c:25", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_action_server.c:26", "build"], ["include", "example_interfaces/action/fibonacci.h", "rclc/rclc_examples/src/example_action_server.c:28", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_examples/src/example_client_node.c:15", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_client_node.c:16", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_client_node.c:17", "build"], ["include", "example_interfaces/srv/add_two_ints.h", "rclc/rclc_examples/src/example_client_node.c:19", "build"], ["include", "std_msgs/msg/string.h", "rclc/rclc_examples/src/example_executor.c:17", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_executor.c:18", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_executor.c:19", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_executor_only_rcl.c:18", "build"], ["include", "std_msgs/msg/string.h", "rclc/rclc_examples/src/example_executor_only_rcl.c:19", "build"], ["include", "std_msgs/msg/string.h", "rclc/rclc_examples/src/example_executor_trigger.c:17", "build"], ["include", "std_msgs/msg/int32.h", "rclc/rclc_examples/src/example_executor_trigger.c:18", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_executor_trigger.c:20", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_executor_trigger.c:21", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_examples/src/example_lifecycle_node.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc_examples/src/example_lifecycle_node.c:20", "build"], ["include", "lifecycle_msgs/msg/transition_description.h", "rclc/rclc_examples/src/example_lifecycle_node.c:22", "build"], ["include", "lifecycle_msgs/msg/transition_event.h", "rclc/rclc_examples/src/example_lifecycle_node.c:23", "build"], ["include", "lifecycle_msgs/srv/change_state.h", "rclc/rclc_examples/src/example_lifecycle_node.c:24", "build"], ["include", "lifecycle_msgs/srv/get_state.h", "rclc/rclc_examples/src/example_lifecycle_node.c:25", "build"], ["include", "lifecycle_msgs/srv/get_available_states.h", "rclc/rclc_examples/src/example_lifecycle_node.c:26", "build"], ["include", "lifecycle_msgs/srv/get_available_transitions.h", "rclc/rclc_examples/src/example_lifecycle_node.c:27", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_lifecycle_node.c:29", "build"], ["include", "rclc_lifecycle/rclc_lifecycle.h", "rclc/rclc_examples/src/example_lifecycle_node.c:31", "build"], ["include", "rcl/rcl.h", "rclc/rclc_examples/src/example_parameter_server.c:18", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_examples/src/example_parameter_server.c:19", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_parameter_server.c:20", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_parameter_server.c:21", "build"], ["include", "rclc_parameter/rclc_parameter.h", "rclc/rclc_examples/src/example_parameter_server.c:23", "build"], ["include", "std_msgs/msg/string.h", "rclc/rclc_examples/src/example_pingpong.cpp:18", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_pingpong.cpp:19", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_pingpong.cpp:20", "build"], ["include", "rcl/rcl.h", "rclc/rclc_examples/src/example_pingpong_helper.h:15", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_examples/src/example_pingpong_helper.h:16", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_pingpong_helper.h:17", "build"], ["include", "std_msgs/msg/string.h", "rclc/rclc_examples/src/example_pingpong_helper.h:18", "build"], ["include", "rcl/rcl.h", "rclc/rclc_examples/src/example_service_node.c:15", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_examples/src/example_service_node.c:16", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_service_node.c:17", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_service_node.c:18", "build"], ["include", "example_interfaces/srv/add_two_ints.h", "rclc/rclc_examples/src/example_service_node.c:20", "build"], ["include", "std_msgs/msg/int32.h", "rclc/rclc_examples/src/example_short_timer_long_subscription.c:17", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_short_timer_long_subscription.c:18", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_short_timer_long_subscription.c:19", "build"], ["include", "std_msgs/msg/string.h", "rclc/rclc_examples/src/example_sub_context.c:17", "build"], ["include", "rclc/executor.h", "rclc/rclc_examples/src/example_sub_context.c:18", "build"], ["include", "rclc/rclc.h", "rclc/rclc_examples/src/example_sub_context.c:19", "build"]]
+  },
+  "rclc_lifecycle": {
+   "compiles": true,
+   "include": {
+    "rclc_lifecycle": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 25,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclc",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcl_lifecycle",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "osrf_testing_tools_cpp",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rclc_lifecycle",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Jan Staschulat", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rclc_lifecycle", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.2", null, 5]]
+   },
+   "path": "rclc/rclc_lifecycle",
+   "refs": [["find_package", "ament_cmake_ros", "rclc/rclc_lifecycle/CMakeLists.txt:14", "build"], ["find_package", "std_msgs", "rclc/rclc_lifecycle/CMakeLists.txt:15", "build"], ["find_package", "lifecycle_msgs", "rclc/rclc_lifecycle/CMakeLists.txt:16", "build"], ["find_package", "rcl_lifecycle", "rclc/rclc_lifecycle/CMakeLists.txt:17", "build"], ["find_package", "rclc", "rclc/rclc_lifecycle/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake_gtest", "rclc/rclc_lifecycle/CMakeLists.txt:85", "test"], ["find_package", "ament_lint_auto", "rclc/rclc_lifecycle/CMakeLists.txt:86", "test"], ["find_package", "osrf_testing_tools_cpp", "rclc/rclc_lifecycle/CMakeLists.txt:87", "test"], ["include", "rcutils/logging_macros.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:27", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:28", "build"], ["include", "rcl_lifecycle/rcl_lifecycle.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:29", "build"], ["include", "lifecycle_msgs/srv/change_state.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:31", "build"], ["include", "lifecycle_msgs/srv/get_state.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:32", "build"], ["include", "lifecycle_msgs/srv/get_available_states.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:33", "build"], ["include", "rclc/node.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:35", "build"], ["include", "rclc/executor.h", "rclc/rclc_lifecycle/include/rclc_lifecycle/rclc_lifecycle.h:36", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:19", "build"], ["include", "rcutils/logging_macros.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:20", "build"], ["include", "rclc/types.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:22", "build"], ["include", "rcl_lifecycle/rcl_lifecycle.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:23", "build"], ["include", "rcl_lifecycle/transition_map.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:24", "build"], ["include", "rosidl_runtime_c/string_functions.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:26", "build"], ["include", "std_msgs/msg/string.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:27", "build"], ["include", "lifecycle_msgs/msg/state.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:28", "build"], ["include", "lifecycle_msgs/msg/transition_description.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:29", "build"], ["include", "lifecycle_msgs/msg/transition_event.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:30", "build"], ["include", "lifecycle_msgs/srv/change_state.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:31", "build"], ["include", "lifecycle_msgs/srv/get_available_states.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:32", "build"], ["include", "lifecycle_msgs/srv/get_available_transitions.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:33", "build"], ["include", "lifecycle_msgs/srv/get_state.h", "rclc/rclc_lifecycle/src/rclc_lifecycle/rclc_lifecycle.c:34", "build"], ["include", "gtest/gtest.h", "rclc/rclc_lifecycle/test/test_lifecycle.cpp:19", "test"], ["include", "lifecycle_msgs/msg/state.h", "rclc/rclc_lifecycle/test/test_lifecycle.cpp:23", "test"], ["include", "lifecycle_msgs/msg/transition.h", "rclc/rclc_lifecycle/test/test_lifecycle.cpp:24", "test"]]
+  },
+  "rclc_parameter": {
+   "compiles": true,
+   "include": {
+    "rclc_parameter": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 31,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rcl",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclc",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosidl_runtime_c",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "example_interfaces",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "osrf_testing_tools_cpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rclc_parameter",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Antonio Cuadros", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rclc_parameter", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.2", null, 5]]
+   },
+   "path": "rclc/rclc_parameter",
+   "refs": [["find_package", "ament_cmake", "rclc/rclc_parameter/CMakeLists.txt:33", "build"], ["find_package", "rcl", "rclc/rclc_parameter/CMakeLists.txt:34", "build"], ["find_package", "rclc", "rclc/rclc_parameter/CMakeLists.txt:35", "build"], ["find_package", "rcutils", "rclc/rclc_parameter/CMakeLists.txt:36", "build"], ["find_package", "builtin_interfaces", "rclc/rclc_parameter/CMakeLists.txt:37", "build"], ["find_package", "rcl_interfaces", "rclc/rclc_parameter/CMakeLists.txt:38", "build"], ["find_package", "rosidl_runtime_c", "rclc/rclc_parameter/CMakeLists.txt:39", "build"], ["find_package", "rclcpp", "rclc/rclc_parameter/CMakeLists.txt:101", "test"], ["find_package", "ament_cmake_gtest", "rclc/rclc_parameter/CMakeLists.txt:102", "test"], ["find_package", "ament_lint_auto", "rclc/rclc_parameter/CMakeLists.txt:103", "test"], ["find_package", "osrf_testing_tools_cpp", "rclc/rclc_parameter/CMakeLists.txt:105", "test"], ["find_package", "std_msgs", "rclc/rclc_parameter/CMakeLists.txt:106", "test"], ["find_package", "example_interfaces", "rclc/rclc_parameter/CMakeLists.txt:107", "test"], ["include", "rcl/rcl.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:23", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:24", "build"], ["include", "rclc/rclc.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:25", "build"], ["include", "rclc/executor.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:26", "build"], ["include", "rcl/types.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:27", "build"], ["include", "rcl_interfaces/msg/parameter.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:29", "build"], ["include", "rcl_interfaces/msg/parameter_value.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:30", "build"], ["include", "rcl_interfaces/msg/parameter_event.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:31", "build"], ["include", "rcl_interfaces/srv/get_parameter_types.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:32", "build"], ["include", "rcl_interfaces/srv/get_parameters.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:33", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:34", "build"], ["include", "rcl_interfaces/srv/list_parameters.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:35", "build"], ["include", "rcl_interfaces/srv/set_parameters.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:36", "build"], ["include", "rcl_interfaces/srv/describe_parameters.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:37", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:38", "build"], ["include", "rosidl_runtime_c/string_functions.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:39", "build"], ["include", "rosidl_runtime_c/primitives_sequence_functions.h", "rclc/rclc_parameter/include/rclc_parameter/rclc_parameter.h:40", "build"], ["include", "rcutils/time.h", "rclc/rclc_parameter/src/rclc_parameter/parameter_server.c:22", "build"], ["include", "rcl_interfaces/msg/floating_point_range.h", "rclc/rclc_parameter/src/rclc_parameter/parameter_server.c:24", "build"], ["include", "rcl_interfaces/msg/integer_range.h", "rclc/rclc_parameter/src/rclc_parameter/parameter_server.c:25", "build"], ["include", "rclc_parameter/parameter_utils.h", "rclc/rclc_parameter/src/rclc_parameter/parameter_utils.c:20", "build"], ["include", "rosidl_runtime_c/string_functions.h", "rclc/rclc_parameter/src/rclc_parameter/parameter_utils.h:24", "build"], ["include", "rcl/error_handling.h", "rclc/rclc_parameter/src/rclc_parameter/parameter_utils.h:26", "build"], ["include", "rcl/types.h", "rclc/rclc_parameter/src/rclc_parameter/parameter_utils.h:27", "build"], ["include", "gtest/gtest.h", "rclc/rclc_parameter/test/rclc_parameter/test_parameter.cpp:15", "test"], ["include", "rcl/rcl.h", "rclc/rclc_parameter/test/rclc_parameter/test_parameter.cpp:19", "test"], ["include", "rclc/rclc.h", "rclc/rclc_parameter/test/rclc_parameter/test_parameter.cpp:20", "test"], ["include", "rclc/executor.h", "rclc/rclc_parameter/test/rclc_parameter/test_parameter.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "rclc/rclc_parameter/test/rclc_parameter/test_parameter.cpp:29", "test"], ["include", "rclc_parameter/parameter_utils.h", "rclc/rclc_parameter/test/rclc_parameter/test_parameter.cpp:31", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "rclc",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/ros2/rclc.git",
+ "version": "humble",
+ "warn": 9
+}

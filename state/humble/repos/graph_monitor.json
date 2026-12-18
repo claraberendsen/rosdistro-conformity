@@ -1,0 +1,452 @@
+{
+ "commit": "1c8b1273268fd35658ddee6c7ba3d9bb07e6e652",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rmw_stats_shim": {
+   "deny": [],
+   "fingerprint": "1a1ef5f1ade88712d514",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcpputils", "build", "find_package, include", ["graph_monitor/rmw_stats_shim/CMakeLists.txt:17", "graph_monitor/rmw_stats_shim/include/rmw_stats_shim/stat_collector.hpp:15", "graph_monitor/rmw_stats_shim/src/shim.cpp:8", "graph_monitor/rmw_stats_shim/src/stat_collector.cpp:9"], ["rosgraph_monitor_msgs", "rosidl_typesupport_cpp"]],
+    ["transitive-only", "rmw", "build", "find_package, include", ["graph_monitor/rmw_stats_shim/CMakeLists.txt:18", "graph_monitor/rmw_stats_shim/include/rmw_stats_shim/shim.h:7", "graph_monitor/rmw_stats_shim/include/rmw_stats_shim/stat_collector.hpp:16", "graph_monitor/rmw_stats_shim/src/shim.cpp:9"], ["rosgraph_monitor_msgs"]]
+   ]
+  },
+  "rosgraph_monitor": {
+   "deny": [],
+   "fingerprint": "b36680b80538c2e0af2c",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:22", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:23", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:24", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:25", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:26", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:13", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/parameter_collector.hpp:11", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/parameter_collector.hpp:12", "graph_monitor/rosgraph_monitor/src/node.cpp:12", "graph_monitor/rosgraph_monitor/test/test_graph_monitor.cpp:23"], ["diagnostic_aggregator", "diagnostic_updater", "generate_parameter_library", "rclcpp", "rclcpp_components", "rosgraph_msgs"]]
+   ]
+  },
+  "rosgraph_monitor_msgs": {
+   "deny": [],
+   "fingerprint": "664a0360732c55c24e96",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosgraph_monitor_test": {
+   "deny": [],
+   "fingerprint": "09999285848763e9c169",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rmw", "test", "include", ["graph_monitor/rosgraph_monitor_test/test/test_qos_profile_constants.cpp:5"], ["diagnostic_msgs", "launch_ros", "rclcpp", "rclpy", "rosgraph_monitor", "rosgraph_msgs", "std_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "rmw_stats_shim": {
+   "compiles": true,
+   "include": {
+    "rmw_stats_shim": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rosgraph_monitor_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rosidl_runtime_cpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_cpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmw_stats_shim",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Emerson Knapp", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmw_stats_shim", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.2", null, 5]]
+   },
+   "path": "graph_monitor/rmw_stats_shim",
+   "refs": [["find_package", "ament_cmake", "graph_monitor/rmw_stats_shim/CMakeLists.txt:15", "build"], ["find_package", "rcpputils", "graph_monitor/rmw_stats_shim/CMakeLists.txt:17", "build"], ["find_package", "rmw", "graph_monitor/rmw_stats_shim/CMakeLists.txt:18", "build"], ["find_package", "rosgraph_monitor_msgs", "graph_monitor/rmw_stats_shim/CMakeLists.txt:19", "build"], ["find_package", "rosidl_runtime_cpp", "graph_monitor/rmw_stats_shim/CMakeLists.txt:20", "build"], ["find_package", "rosidl_typesupport_cpp", "graph_monitor/rmw_stats_shim/CMakeLists.txt:21", "build"], ["find_package", "Threads", "graph_monitor/rmw_stats_shim/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_gtest", "graph_monitor/rmw_stats_shim/CMakeLists.txt:42", "test"], ["include", "rmw/rmw.h", "graph_monitor/rmw_stats_shim/include/rmw_stats_shim/shim.h:7", "build"], ["include", "rcpputils/shared_library.hpp", "graph_monitor/rmw_stats_shim/include/rmw_stats_shim/stat_collector.hpp:15", "build"], ["include", "rmw/rmw.h", "graph_monitor/rmw_stats_shim/include/rmw_stats_shim/stat_collector.hpp:16", "build"], ["include", "rosgraph_monitor_msgs/msg/topic_statistics.hpp", "graph_monitor/rmw_stats_shim/include/rmw_stats_shim/stat_collector.hpp:19", "build"], ["include", "rcpputils/shared_library.hpp", "graph_monitor/rmw_stats_shim/src/shim.cpp:8", "build"], ["include", "rmw/rmw.h", "graph_monitor/rmw_stats_shim/src/shim.cpp:9", "build"], ["include", "rcpputils/env.hpp", "graph_monitor/rmw_stats_shim/src/stat_collector.cpp:9", "build"], ["include", "rosidl_typesupport_cpp/message_type_support.hpp", "graph_monitor/rmw_stats_shim/src/stat_collector.cpp:10", "build"], ["include", "gtest/gtest.h", "graph_monitor/rmw_stats_shim/test/test_rolling_mean_accumulator.cpp:4", "test"], ["include", "gtest/gtest.h", "graph_monitor/rmw_stats_shim/test/test_stat_collector.cpp:4", "test"], ["include", "gtest/gtest.h", "graph_monitor/rmw_stats_shim/test/test_timer.cpp:4", "test"]]
+  },
+  "rosgraph_monitor": {
+   "compiles": true,
+   "include": {
+    "rosgraph_monitor": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 14,
+     "depend": 19,
+     "description": 6,
+     "exec_depend": 26,
+     "export": 30,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 28,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "generate_parameter_library",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ros_environment",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rosgraph_monitor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rosgraph_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "diagnostic_aggregator",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosgraph_monitor",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Emerson Knapp", true, 7], ["Troy Gibb", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosgraph_monitor", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.2", null, 5]]
+   },
+   "path": "graph_monitor/rosgraph_monitor",
+   "refs": [["find_package", "ament_cmake_auto", "graph_monitor/rosgraph_monitor/CMakeLists.txt:15", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:20", "build"], ["include", "diagnostic_updater/diagnostic_status_wrapper.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:21", "build"], ["include", "rcl_interfaces/msg/list_parameters_result.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:22", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:23", "build"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:24", "build"], ["include", "rcl_interfaces/msg/parameter_type.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:25", "build"], ["include", "rcl_interfaces/msg/parameter_value.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:26", "build"], ["include", "rclcpp/logger.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:27", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:28", "build"], ["include", "rclcpp/time.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:29", "build"], ["include", "rosgraph_monitor_msgs/msg/topic_statistics.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:34", "build"], ["include", "rosgraph_msgs/msg/graph.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:35", "build"], ["include", "rosgraph_msgs/msg/qo_s_profile.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:36", "build"], ["include", "rosgraph_msgs/msg/topic.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/monitor.hpp:37", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:11", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:12", "build"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:13", "build"], ["include", "rclcpp/node.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:14", "build"], ["include", "rosgraph_monitor/rosgraph_monitor_generated_parameters.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:16", "build"], ["include", "rosgraph_monitor_msgs/msg/topic_statistics.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:17", "build"], ["include", "rosgraph_msgs/msg/graph.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/node.hpp:18", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/parameter_collector.hpp:11", "build"], ["include", "rcl_interfaces/msg/parameter_value.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/parameter_collector.hpp:12", "build"], ["include", "rclcpp/node_interfaces/node_base_interface.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/rclcpp_parameter_client.hpp:11", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/rclcpp_parameter_client.hpp:12", "build"], ["include", "rclcpp/node_interfaces/node_services_interface.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/rclcpp_parameter_client.hpp:13", "build"], ["include", "rclcpp/node_interfaces/node_topics_interface.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/rclcpp_parameter_client.hpp:14", "build"], ["include", "rclcpp/parameter_client.hpp", "graph_monitor/rosgraph_monitor/include/rosgraph_monitor/rclcpp_parameter_client.hpp:15", "build"], ["include", "rclcpp/logging.hpp", "graph_monitor/rosgraph_monitor/src/monitor.cpp:17", "build"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "graph_monitor/rosgraph_monitor/src/node.cpp:12", "build"], ["include", "rclcpp/node.hpp", "graph_monitor/rosgraph_monitor/src/node.cpp:13", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "graph_monitor/rosgraph_monitor/src/node.cpp:14", "build"], ["include", "rosgraph_monitor/rosgraph_monitor_generated_parameters.hpp", "graph_monitor/rosgraph_monitor/src/node.cpp:16", "build"], ["include", "rosgraph_monitor_msgs/msg/topic_statistics.hpp", "graph_monitor/rosgraph_monitor/src/node.cpp:17", "build"], ["include", "rosgraph_msgs/msg/graph.hpp", "graph_monitor/rosgraph_monitor/src/node.cpp:18", "build"], ["include", "gmock/gmock.h", "graph_monitor/rosgraph_monitor/test/test_event.cpp:11", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "graph_monitor/rosgraph_monitor/test/test_graph_monitor.cpp:21", "test"], ["include", "gmock/gmock.h", "graph_monitor/rosgraph_monitor/test/test_graph_monitor.cpp:22", "test"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "graph_monitor/rosgraph_monitor/test/test_graph_monitor.cpp:23", "test"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "graph_monitor/rosgraph_monitor/test/test_graph_monitor.cpp:24", "test"], ["include", "gmock/gmock.h", "graph_monitor/rosgraph_monitor/test/test_mutex_protected.cpp:13", "test"], ["include", "gmock/gmock.h", "graph_monitor/rosgraph_monitor/test/test_query_queue.cpp:17", "test"], ["include", "gmock/gmock.h", "graph_monitor/rosgraph_monitor/test/test_rclcpp_parameter_client.cpp:10", "test"], ["include", "rclcpp/rclcpp.hpp", "graph_monitor/rosgraph_monitor/test/test_rclcpp_parameter_client.cpp:11", "test"]]
+  },
+  "rosgraph_monitor_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 21,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 19,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosgraph_monitor_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Emerson Knapp", true, 7], ["Troy Gibb", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 19]],
+    "metapackage": null,
+    "name": [["rosgraph_monitor_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.2", null, 5]]
+   },
+   "path": "graph_monitor/rosgraph_monitor_msgs",
+   "refs": [["find_package", "ament_cmake", "graph_monitor/rosgraph_monitor_msgs/CMakeLists.txt:14", "build"], ["find_package", "builtin_interfaces", "graph_monitor/rosgraph_monitor_msgs/CMakeLists.txt:15", "build"], ["find_package", "rosidl_default_generators", "graph_monitor/rosgraph_monitor_msgs/CMakeLists.txt:16", "build"]]
+  },
+  "rosgraph_monitor_test": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 11,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 27,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "rosgraph_monitor",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "rosgraph_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosgraph_monitor_test",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Troy Gibb", true, 7], ["Emerson Knapp", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosgraph_monitor_test", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.2", null, 5]]
+   },
+   "path": "graph_monitor/rosgraph_monitor_test",
+   "refs": [["find_package", "ament_cmake_auto", "graph_monitor/rosgraph_monitor_test/CMakeLists.txt:10", "build"], ["include", "gtest/gtest.h", "graph_monitor/rosgraph_monitor_test/test/test_qos_profile_constants.cpp:4", "test"], ["include", "rmw/types.h", "graph_monitor/rosgraph_monitor_test/test/test_qos_profile_constants.cpp:5", "test"], ["include", "rosgraph_msgs/msg/qo_s_profile.hpp", "graph_monitor/rosgraph_monitor_test/test/test_qos_profile_constants.cpp:6", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "graph_monitor",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/ros-tooling/graph-monitor.git",
+ "version": "main",
+ "warn": 4
+}

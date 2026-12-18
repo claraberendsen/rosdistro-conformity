@@ -1,0 +1,210 @@
+{
+ "commit": "9808c14407c47e72c5644c148360deed7e059c74",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "mola_input_rosbag1": {
+   "deny": [],
+   "fingerprint": "d022566925380d8118be",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_yaml", "build", "include", ["mola_input_rosbag1/src/Rosbag1Dataset.cpp:21"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:22", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:22"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:23", "mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:24", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:23", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:24"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_img", "build", "include", ["mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:18", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:25"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:20", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:36"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola_input_rosbag1/src/Rosbag1Dataset.cpp:37", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:38"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps", "mrpt_obs"]]
+   ]
+  }
+ },
+ "packages": {
+  "mola_input_rosbag1": {
+   "compiles": true,
+   "include": {
+    "mola_input_rosbag1": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 44]],
+    "children": {
+     "buildtool_depend": 42,
+     "depend": 16,
+     "description": 9,
+     "doc_depend": 39,
+     "export": 43,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cli11",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {
+       "version_gte": "3.4.1"
+      },
+      18
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {
+       "version_gte": "3.3.0"
+      },
+      19
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "bzip2",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "liblz4-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "libboost-date-time-dev",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "libboost-filesystem-dev",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "libboost-program-options-dev",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "libboost-regex-dev",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "mrpt_libros_bridge",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      38
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      39
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      42
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_input_rosbag1",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_input_rosbag1", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["0.7.0", null, 8]]
+   },
+   "path": "mola_input_rosbag1",
+   "refs": [["find_package", "mola_common", "mola_input_rosbag1/CMakeLists.txt:16", "build"], ["find_package", "mrpt_obs", "mola_input_rosbag1/CMakeLists.txt:18", "build"], ["find_package", "mrpt_maps", "mola_input_rosbag1/CMakeLists.txt:19", "build"], ["find_package", "tf2", "mola_input_rosbag1/CMakeLists.txt:23", "build"], ["find_package", "tf2_ros", "mola_input_rosbag1/CMakeLists.txt:24", "build"], ["find_package", "tf2_geometry_msgs", "mola_input_rosbag1/CMakeLists.txt:25", "build"], ["find_package", "geometry_msgs", "mola_input_rosbag1/CMakeLists.txt:26", "build"], ["find_package", "mrpt_libros_bridge", "mola_input_rosbag1/CMakeLists.txt:29", "build"], ["find_package", "sensor_msgs", "mola_input_rosbag1/CMakeLists.txt:30", "build"], ["find_package", "CLI11", "mola_input_rosbag1/CMakeLists.txt:154", "build"], ["include", "mrpt/containers/yaml.h", "mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:22", "build"], ["include", "mrpt/core/exceptions.h", "mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:23", "build"], ["include", "mrpt/core/format.h", "mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:24", "build"], ["include", "CLI/CLI.hpp", "mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:26", "build"], ["include", "mola_kernel/utils/simplemap_attach_observations.h", "mola_input_rosbag1/apps/mola-sm-attach-from-rosbag1.cpp:35", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:14", "build"], ["include", "mola_kernel/interfaces/OfflineDatasetSource.h", "mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:15", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:16", "build"], ["include", "mola_kernel/interfaces/TransformTreeSource.h", "mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:17", "build"], ["include", "mrpt/img/TCamera.h", "mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:18", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:19", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_input_rosbag1/include/mola_input_rosbag1/Rosbag1Dataset.h:20", "build"], ["include", "sys/types.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/include/gtest/internal/gtest-internal.h:43", "test"], ["include", "sys/wait.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/include/gtest/internal/gtest-internal.h:44", "test"], ["include", "sys/types.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/include/gtest/internal/gtest-port.h:266", "test"], ["include", "sys/stat.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/include/gtest/internal/gtest-port.h:267", "test"], ["include", "android/api-level.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/include/gtest/internal/gtest-port.h:424", "test"], ["include", "tr1/tuple", "mola_input_rosbag1/ros1/console_bridge/test/gtest/include/gtest/internal/gtest-port.h:749", "test"], ["include", "tr1/tuple", "mola_input_rosbag1/ros1/console_bridge/test/gtest/include/gtest/internal/gtest-port.h:753", "test"], ["include", "src/gtest.cc", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-all.cc:42", "test"], ["include", "src/gtest-death-test.cc", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-all.cc:43", "test"], ["include", "src/gtest-filepath.cc", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-all.cc:44", "test"], ["include", "src/gtest-port.cc", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-all.cc:45", "test"], ["include", "src/gtest-printers.cc", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-all.cc:46", "test"], ["include", "src/gtest-test-part.cc", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-all.cc:47", "test"], ["include", "src/gtest-typed-test.cc", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-all.cc:48", "test"], ["include", "sys/mman.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-death-test.cc:57", "test"], ["include", "sys/wait.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-death-test.cc:58", "test"], ["include", "src/gtest-internal-inl.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-death-test.cc:69", "test"], ["include", "sys/syslimits.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-filepath.cc:43", "test"], ["include", "arpa/inet.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-internal-inl.h:54", "test"], ["include", "sys/stat.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-port.cc:43", "test"], ["include", "mach/mach_init.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-port.cc:50", "test"], ["include", "mach/task.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-port.cc:51", "test"], ["include", "mach/vm_map.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-port.cc:52", "test"], ["include", "sys/procfs.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-port.cc:58", "test"], ["include", "sys/types.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-port.cc:63", "test"], ["include", "src/gtest-internal-inl.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-port.cc:70", "test"], ["include", "src/gtest-internal-inl.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-printers.cc:52", "test"], ["include", "src/gtest-internal-inl.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest-test-part.cc:35", "test"], ["include", "sys/mman.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:67", "test"], ["include", "sys/time.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:68", "test"], ["include", "sys/time.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:74", "test"], ["include", "sys/time.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:78", "test"], ["include", "sys/timeb.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:91", "test"], ["include", "sys/types.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:92", "test"], ["include", "sys/stat.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:93", "test"], ["include", "sys/time.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:103", "test"], ["include", "sys/time.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:120", "test"], ["include", "arpa/inet.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:130", "test"], ["include", "sys/socket.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:132", "test"], ["include", "sys/types.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:133", "test"], ["include", "src/gtest-internal-inl.h", "mola_input_rosbag1/ros1/console_bridge/test/gtest/src/gtest.cc:136", "test"], ["include", "sensor_msgs/impl/point_cloud2_iterator.h", "mola_input_rosbag1/ros1/include/sensor_msgs/point_cloud2_iterator.h:300", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:21", "build"], ["include", "mrpt/containers/yaml.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:22", "build"], ["include", "mrpt/core/bits_math.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:23", "build"], ["include", "mrpt/core/initializer.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:24", "build"], ["include", "mrpt/img/CImage.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:25", "build"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:26", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:27", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:28", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:29", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:30", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:31", "build"], ["include", "mrpt/obs/CObservationOdometry.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:32", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:33", "build"], ["include", "mrpt/obs/CObservationRobotPose.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:34", "build"], ["include", "mrpt/obs/CObservationRotatingScan.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:35", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:36", "build"], ["include", "mrpt/system/filesystem.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:37", "build"], ["include", "mrpt/system/string_utils.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:38", "build"], ["include", "mrpt/ros1bridge/gps.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:41", "build"], ["include", "mrpt/ros1bridge/image.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:42", "build"], ["include", "mrpt/ros1bridge/imu.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:43", "build"], ["include", "mrpt/ros1bridge/laser_scan.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:44", "build"], ["include", "mrpt/ros1bridge/point_cloud2.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:45", "build"], ["include", "mrpt/ros1bridge/pose.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:46", "build"], ["include", "mrpt/ros1bridge/time.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:47", "build"], ["include", "mrpt/ros2bridge/rgbd.h", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:49", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:77", "build"], ["include", "tf2/buffer_core.hpp", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:80", "build"], ["include", "tf2/exceptions.hpp", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:81", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "mola_input_rosbag1/src/Rosbag1Dataset.cpp:82", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "mola_input_rosbag1",
+ "updated": "2026-12-18T12:27:45Z",
+ "url": "https://github.com/MOLAorg/mola_input_rosbag1.git",
+ "version": "develop",
+ "warn": 6
+}

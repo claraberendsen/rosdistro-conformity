@@ -1,0 +1,816 @@
+{
+ "commit": "3cd2793ffc4c6c6cd29584e1a7dadf4a3f5cb0dc",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "fri_configuration_controller": {
+   "deny": [],
+   "fingerprint": "8a59260d4c30dffe0989",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp", "build", "include", ["kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:25", "kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:26"], ["controller_interface", "generate_parameter_library", "kuka_drivers_core"]]
+   ]
+  },
+  "fri_state_broadcaster": {
+   "deny": [],
+   "fingerprint": "7079d912699e4b5c1fe1",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "hardware_interface", "build", "include", ["kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:24"], ["controller_interface", "kuka_drivers_core"]],
+    ["transitive-only", "rclcpp", "build", "include", ["kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:28", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:29"], ["controller_interface", "generate_parameter_library", "kuka_drivers_core", "realtime_tools"]]
+   ]
+  },
+  "kroshu_drivers": {
+   "deny": [],
+   "fingerprint": "08f139a9d6d3197b95e4",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kroshu_drivers/kroshu_drivers/package.xml:2"], []]
+   ]
+  },
+  "kuka_eki_rsi_driver": {
+   "deny": [],
+   "fingerprint": "bd1ba0bfa1876b5e68a2",
+   "unresolved": false,
+   "warn": []
+  },
+  "kuka_iiqka_eac_driver": {
+   "deny": [],
+   "fingerprint": "95e095a4a22e84ac368b",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "kuka_driver_interfaces", "build", "find_package, include", ["kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:21", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:25", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:22"], ["kuka_event_broadcaster"]],
+    ["transitive-only", "rclcpp", "build", "include", ["kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/event_observer.hpp:19", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:29", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:30", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:26", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:27"], ["controller_manager", "effort_controllers", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster", "kuka_lbr_iisy_support"]],
+    ["transitive-only", "rclcpp_lifecycle", "build", "include", ["kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:33"], ["controller_manager", "effort_controllers", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster"]]
+   ]
+  },
+  "kuka_sunrise_fri_driver": {
+   "deny": [],
+   "fingerprint": "1560bcdbe3f215c473a4",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "pluginlib", "build", "find_package, include", ["kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:23", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/hardware_interface.hpp:26"], ["controller_manager", "fri_configuration_controller", "fri_state_broadcaster", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster", "kuka_lbr_iiwa_support"]],
+    ["transitive-only", "rcl_interfaces", "build", "find_package, include", ["kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:25", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:27"], ["controller_manager", "fri_configuration_controller", "fri_state_broadcaster", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster", "kuka_lbr_iiwa_support"]],
+    ["transitive-only", "rclcpp", "build", "include", ["kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/hardware_interface.hpp:27", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:28", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:29", "kroshu_drivers/kuka_sunrise_fri_driver/src/connection_helpers/fri_connection.cpp:21"], ["controller_manager", "fri_configuration_controller", "fri_state_broadcaster", "hardware_interface", "joint_group_impedance_controller", "joint_state_broadcaster", "joint_trajectory_controller", "kuka_control_mode_handler", "kuka_drivers_core", "kuka_event_broadcaster", "kuka_lbr_iiwa_support"]]
+   ]
+  }
+ },
+ "packages": {
+  "fri_configuration_controller": {
+   "compiles": true,
+   "include": {
+    "fri_configuration_controller": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 23,
+     "license": 13,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "fri_configuration_controller",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Aron Svastits", true, 8], ["Gergely Kovacs", true, 9], ["Kristof Matyas Pasztor", true, 10], ["Tamas Pepo", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fri_configuration_controller", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "kroshu_drivers/controllers/fri_configuration_controller",
+   "refs": [["find_package", "ament_cmake", "kroshu_drivers/controllers/fri_configuration_controller/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_ros", "kroshu_drivers/controllers/fri_configuration_controller/CMakeLists.txt:9", "build"], ["find_package", "controller_interface", "kroshu_drivers/controllers/fri_configuration_controller/CMakeLists.txt:10", "build"], ["find_package", "pluginlib", "kroshu_drivers/controllers/fri_configuration_controller/CMakeLists.txt:11", "build"], ["find_package", "kuka_driver_interfaces", "kroshu_drivers/controllers/fri_configuration_controller/CMakeLists.txt:12", "build"], ["find_package", "kuka_drivers_core", "kroshu_drivers/controllers/fri_configuration_controller/CMakeLists.txt:13", "build"], ["find_package", "generate_parameter_library", "kroshu_drivers/controllers/fri_configuration_controller/CMakeLists.txt:14", "build"], ["include", "controller_interface/controller_interface.hpp", "kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:22", "build"], ["include", "kuka_driver_interfaces/msg/fri_configuration.hpp", "kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:24", "build"], ["include", "rclcpp/duration.hpp", "kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:25", "build"], ["include", "rclcpp/time.hpp", "kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:26", "build"], ["include", "fri_configuration_controller/fri_configuration_controller_parameters.hpp", "kroshu_drivers/controllers/fri_configuration_controller/include/fri_configuration_controller/fri_configuration_controller.hpp:28", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kroshu_drivers/controllers/fri_configuration_controller/src/fri_configuration_controller.cpp:19", "build"], ["include", "pluginlib/class_list_macros.hpp", "kroshu_drivers/controllers/fri_configuration_controller/src/fri_configuration_controller.cpp:20", "build"]]
+  },
+  "fri_state_broadcaster": {
+   "compiles": true,
+   "include": {
+    "fri_state_broadcaster": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 24,
+     "license": 13,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "fri_state_broadcaster",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Aron Svastits", true, 8], ["Gergely Kovacs", true, 9], ["Kristof Matyas Pasztor", true, 10], ["Tamas Pepo", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fri_state_broadcaster", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "kroshu_drivers/controllers/fri_state_broadcaster",
+   "refs": [["find_package", "ament_cmake", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_ros", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:9", "build"], ["find_package", "controller_interface", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:10", "build"], ["find_package", "pluginlib", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:11", "build"], ["find_package", "kuka_driver_interfaces", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:12", "build"], ["find_package", "kuka_drivers_core", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:13", "build"], ["find_package", "realtime_tools", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:14", "build"], ["find_package", "generate_parameter_library", "kroshu_drivers/controllers/fri_state_broadcaster/CMakeLists.txt:15", "build"], ["include", "controller_interface/controller_interface.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:23", "build"], ["include", "hardware_interface/loaned_state_interface.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:24", "build"], ["include", "kuka_driver_interfaces/msg/fri_state_array.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:25", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:27", "build"], ["include", "rclcpp/duration.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:28", "build"], ["include", "rclcpp/time.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:29", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:30", "build"], ["include", "fri_state_broadcaster/fri_state_broadcaster_parameters.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/include/fri_state_broadcaster/fri_state_broadcaster.hpp:32", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/src/fri_state_broadcaster.cpp:19", "build"], ["include", "pluginlib/class_list_macros.hpp", "kroshu_drivers/controllers/fri_state_broadcaster/src/fri_state_broadcaster.cpp:20", "build"]]
+  },
+  "kroshu_drivers": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 17,
+     "export": 25,
+     "license": 10,
+     "maintainer": 6,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "kuka_drivers",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "kuka_eki_rsi_driver",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "kuka_iiqka_eac_driver",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "kuka_sunrise_fri_driver",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "fri_configuration_controller",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "fri_state_broadcaster",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "kroshu_drivers",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Aron Svastits", true, 6], ["Gergely Kovacs", true, 7], ["Kristof Matyas Pasztor", true, 8], ["Tamas Pepo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kroshu_drivers", 3]],
+    "root": "package",
+    "url": [["bugtracker", 12], ["repository", 13]],
+    "version": [["2.0.0", null, 4]]
+   },
+   "path": "kroshu_drivers/kroshu_drivers",
+   "refs": [["find_package", "ament_cmake", "kroshu_drivers/kroshu_drivers/CMakeLists.txt:8", "build"]]
+  },
+  "kuka_eki_rsi_driver": {
+   "compiles": true,
+   "include": {
+    "kuka_eki_rsi_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 32,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 25,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "kuka_external_control_sdk_iiqka2_eki_rsi",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "kuka_rsi_driver",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "kuka_agilus_support",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "kuka_iontec_support",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "kuka_mock_hardware_interface",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_eki_rsi_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Aron Svastits", true, 7], ["Tamas Pepo", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_eki_rsi_driver", 4]],
+    "root": "package",
+    "url": [["bugtracker", 11], ["repository", 12]],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "kroshu_drivers/kuka_eki_rsi_driver",
+   "refs": [["find_package", "ament_cmake", "kroshu_drivers/kuka_eki_rsi_driver/CMakeLists.txt:4", "build"], ["find_package", "hardware_interface", "kroshu_drivers/kuka_eki_rsi_driver/CMakeLists.txt:5", "build"], ["find_package", "kuka_external_control_sdk_iiqka2_eki_rsi", "kroshu_drivers/kuka_eki_rsi_driver/CMakeLists.txt:6", "build"], ["find_package", "kuka_drivers_core", "kroshu_drivers/kuka_eki_rsi_driver/CMakeLists.txt:7", "build"], ["find_package", "kuka_rsi_driver", "kroshu_drivers/kuka_eki_rsi_driver/CMakeLists.txt:8", "build"], ["find_package", "pluginlib", "kroshu_drivers/kuka_eki_rsi_driver/CMakeLists.txt:9", "build"], ["find_package", "launch_testing_ament_cmake", "kroshu_drivers/kuka_eki_rsi_driver/CMakeLists.txt:38", "test"], ["include", "kuka_rsi_driver/hardware_interface_rsi_base.hpp", "kroshu_drivers/kuka_eki_rsi_driver/include/kuka_eki_rsi_driver/hardware_interface_eki_rsi.hpp:24", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "kroshu_drivers/kuka_eki_rsi_driver/src/hardware_interface_eki_rsi.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "kroshu_drivers/kuka_eki_rsi_driver/src/hardware_interface_eki_rsi.cpp:24", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kroshu_drivers/kuka_eki_rsi_driver/src/hardware_interface_eki_rsi.cpp:26", "build"], ["include", "kuka_rsi_driver/rsi_event_observers.hpp", "kroshu_drivers/kuka_eki_rsi_driver/src/hardware_interface_eki_rsi.cpp:28", "build"], ["include", "kuka/external-control-sdk/kss/eki/initialization_data.h", "kroshu_drivers/kuka_eki_rsi_driver/src/hardware_interface_eki_rsi.cpp:30", "build"], ["include", "kuka/external-control-sdk/kss/eki/robot_interface.h", "kroshu_drivers/kuka_eki_rsi_driver/src/hardware_interface_eki_rsi.cpp:31", "build"]]
+  },
+  "kuka_iiqka_eac_driver": {
+   "compiles": true,
+   "include": {
+    "kuka_iiqka_eac_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 34,
+     "license": 11,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 31,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "kuka_external_control_sdk_iiqka",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "kuka_lbr_iisy_support",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "effort_controllers",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "kuka_control_mode_handler",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "kuka_event_broadcaster",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "joint_group_impedance_controller",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_iiqka_eac_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Aron Svastits", true, 7], ["Gergely Kovacs", true, 8], ["Kristof Matyas Pasztor", true, 9], ["Tamas Pepo", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_iiqka_eac_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "kroshu_drivers/kuka_iiqka_eac_driver",
+   "refs": [["find_package", "ament_cmake", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:19", "build"], ["find_package", "kuka_drivers_core", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:20", "build"], ["find_package", "kuka_driver_interfaces", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:21", "build"], ["find_package", "hardware_interface", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:22", "build"], ["find_package", "pluginlib", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:23", "build"], ["find_package", "std_msgs", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:24", "build"], ["find_package", "controller_manager_msgs", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:25", "build"], ["find_package", "kuka-external-control-sdk", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:26", "build"], ["find_package", "launch_testing_ament_cmake", "kroshu_drivers/kuka_iiqka_eac_driver/CMakeLists.txt:56", "test"], ["include", "rclcpp/macros.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/event_observer.hpp:19", "build"], ["include", "kuka/external-control-sdk/iiqka/sdk.h", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/event_observer.hpp:21", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/event_observer.hpp:22", "build"], ["include", "hardware_interface/system_interface.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:27", "build"], ["include", "pluginlib/class_list_macros.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:28", "build"], ["include", "rclcpp/macros.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:30", "build"], ["include", "kuka/external-control-sdk/iiqka/sdk.h", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:32", "build"], ["include", "rclcpp_lifecycle/state.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:33", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/hardware_interface.hpp:35", "build"], ["include", "controller_manager_msgs/srv/set_hardware_component_state.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:23", "build"], ["include", "controller_manager_msgs/srv/switch_controller.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:24", "build"], ["include", "kuka_driver_interfaces/msg/hardware_event.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:25", "build"], ["include", "rclcpp/client.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:27", "build"], ["include", "std_msgs/msg/u_int32.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:28", "build"], ["include", "kuka_drivers_core/controller_handler.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:30", "build"], ["include", "kuka_drivers_core/ros2_base_lc_node.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/include/kuka_iiqka_eac_driver/robot_manager_node.hpp:31", "build"], ["include", "grpcpp/create_channel.h", "kroshu_drivers/kuka_iiqka_eac_driver/src/hardware_interface.cpp:15", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/hardware_interface.cpp:23", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/hardware_interface.cpp:24", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/hardware_interface.cpp:25", "build"], ["include", "kuka_drivers_core/hardware_interface_utils.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/hardware_interface.cpp:26", "build"], ["include", "kuka_drivers_core/joint_interface_validator.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/hardware_interface.cpp:27", "build"], ["include", "grpcpp/create_channel.h", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:15", "build"], ["include", "communication_helpers/ros2_control_tools.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:17", "build"], ["include", "communication_helpers/service_tools.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:18", "build"], ["include", "kuka_driver_interfaces/msg/hardware_event.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:22", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:23", "build"], ["include", "kuka_drivers_core/controller_names.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:24", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kroshu_drivers/kuka_iiqka_eac_driver/src/robot_manager_node.cpp:25", "build"]]
+  },
+  "kuka_sunrise_fri_driver": {
+   "compiles": true,
+   "include": {
+    "fri_client_sdk": {
+     "dirs": [],
+     "files": true
+    },
+    "kuka_sunrise_fri_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 38]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 37,
+     "license": 11,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 34,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "kuka_driver_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "kuka_drivers_core",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "libnanopb-dev",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "fri_configuration_controller",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "fri_state_broadcaster",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "kuka_control_mode_handler",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "kuka_event_broadcaster",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "joint_group_impedance_controller",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "kuka_lbr_iiwa_support",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kuka_sunrise_fri_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Aron Svastits", true, 7], ["Gergely Kovacs", true, 8], ["Kristof Matyas Pasztor", true, 9], ["Tamas Pepo", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kuka_sunrise_fri_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "kroshu_drivers/kuka_sunrise_fri_driver",
+   "refs": [["find_package", "ament_cmake", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:19", "build"], ["find_package", "kuka_driver_interfaces", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:20", "build"], ["find_package", "kuka_drivers_core", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:21", "build"], ["find_package", "hardware_interface", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:22", "build"], ["find_package", "pluginlib", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:23", "build"], ["find_package", "controller_manager_msgs", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:24", "build"], ["find_package", "rcl_interfaces", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:25", "build"], ["find_package", "std_msgs", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:26", "build"], ["find_package", "std_srvs", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:27", "build"], ["find_package", "nanopb", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:28", "build"], ["find_package", "launch_testing_ament_cmake", "kroshu_drivers/kuka_sunrise_fri_driver/CMakeLists.txt:108", "test"], ["include", "sys/select.h", "kroshu_drivers/kuka_sunrise_fri_driver/include/fri_client_sdk/friUdpConnection.h:70", "build"], ["include", "netinet/in.h", "kroshu_drivers/kuka_sunrise_fri_driver/include/fri_client_sdk/friUdpConnection.h:77", "build"], ["include", "arpa/inet.h", "kroshu_drivers/kuka_sunrise_fri_driver/include/fri_client_sdk/friUdpConnection.h:78", "build"], ["include", "pluginlib/class_list_macros.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/hardware_interface.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/hardware_interface.hpp:27", "build"], ["include", "hardware_interface/system_interface.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/hardware_interface.hpp:29", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/hardware_interface.hpp:30", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/hardware_interface.hpp:31", "build"], ["include", "controller_manager_msgs/srv/set_hardware_component_state.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:24", "build"], ["include", "controller_manager_msgs/srv/switch_controller.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:25", "build"], ["include", "kuka_driver_interfaces/msg/hardware_event.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:26", "build"], ["include", "rcl_interfaces/srv/get_parameters.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:27", "build"], ["include", "rclcpp/client.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:29", "build"], ["include", "std_msgs/msg/float64_multi_array.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:30", "build"], ["include", "std_msgs/msg/u_int32.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:31", "build"], ["include", "std_srvs/srv/set_bool.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:32", "build"], ["include", "kuka_driver_interfaces/msg/fri_configuration.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:34", "build"], ["include", "kuka_drivers_core/control_mode.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:35", "build"], ["include", "kuka_drivers_core/ros2_base_lc_node.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/robot_manager_node.hpp:36", "build"], ["include", "arpa/inet.h", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/tcp_connection.hpp:18", "build"], ["include", "sys/socket.h", "kroshu_drivers/kuka_sunrise_fri_driver/include/kuka_sunrise_fri_driver/tcp_connection.hpp:20", "build"], ["include", "rclcpp/logging.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/connection_helpers/fri_connection.cpp:21", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/hardware_interface.cpp:19", "build"], ["include", "kuka_drivers_core/hardware_interface_types.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/hardware_interface.cpp:20", "build"], ["include", "kuka_drivers_core/hardware_interface_utils.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/hardware_interface.cpp:21", "build"], ["include", "kuka_drivers_core/joint_interface_validator.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/hardware_interface.cpp:22", "build"], ["include", "communication_helpers/ros2_control_tools.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/robot_manager_node.cpp:17", "build"], ["include", "communication_helpers/service_tools.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/robot_manager_node.cpp:18", "build"], ["include", "kuka_drivers_core/controller_names.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/robot_manager_node.cpp:19", "build"], ["include", "kuka_drivers_core/hardware_event.hpp", "kroshu_drivers/kuka_sunrise_fri_driver/src/robot_manager_node.cpp:20", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "kroshu_drivers",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/kroshu/kuka_drivers.git",
+ "version": "master",
+ "warn": 10
+}

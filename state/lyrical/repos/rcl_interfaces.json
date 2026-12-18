@@ -1,0 +1,998 @@
+{
+ "commit": "ae61bdf42cf25ad5a4cfc0093345212778e5555a",
+ "core": true,
+ "deny": 10,
+ "extractor": 3,
+ "findings": {
+  "action_msgs": {
+   "deny": [["dependency-cycle", "builtin_interfaces", "group", "cycle: action_msgs \u2192 builtin_interfaces \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_cyclonedds_cpp \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 action_msgs", "rcl_interfaces/action_msgs/package.xml:1"], ["dependency-cycle", "rosidl_core_generators", "group", "cycle: action_msgs \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_cyclonedds_cpp \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 action_msgs", "rcl_interfaces/action_msgs/package.xml:1"], ["dependency-cycle", "service_msgs", "group", "cycle: action_msgs \u2192 service_msgs \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_cyclonedds_cpp \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 action_msgs", "rcl_interfaces/action_msgs/package.xml:1"], ["dependency-cycle", "unique_identifier_msgs", "group", "cycle: action_msgs \u2192 unique_identifier_msgs \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_cyclonedds_cpp \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 action_msgs", "rcl_interfaces/action_msgs/package.xml:1"]],
+   "fingerprint": "fb16d95fcbb0110b1fdb",
+   "unresolved": false,
+   "warn": []
+  },
+  "builtin_interfaces": {
+   "deny": [["dependency-cycle", "rosidl_core_generators", "group", "cycle: builtin_interfaces \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_fastrtps_cpp \u2192 test_msgs \u2192 builtin_interfaces", "rcl_interfaces/builtin_interfaces/package.xml:1"]],
+   "fingerprint": "3f9ccbb627b6e2ea5834",
+   "unresolved": false,
+   "warn": []
+  },
+  "composition_interfaces": {
+   "deny": [],
+   "fingerprint": "0542db26d26e26db5fa8",
+   "unresolved": false,
+   "warn": []
+  },
+  "lifecycle_msgs": {
+   "deny": [],
+   "fingerprint": "5f372c1e1c9abb040d09",
+   "unresolved": false,
+   "warn": []
+  },
+  "rcl_interfaces": {
+   "deny": [],
+   "fingerprint": "0ff5459cca04f194bd5f",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosgraph_msgs": {
+   "deny": [],
+   "fingerprint": "733957db4e7efc1e4042",
+   "unresolved": false,
+   "warn": []
+  },
+  "service_msgs": {
+   "deny": [["dependency-cycle", "builtin_interfaces", "group", "cycle: service_msgs \u2192 builtin_interfaces \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_cyclonedds_cpp \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 service_msgs", "rcl_interfaces/service_msgs/package.xml:1"], ["dependency-cycle", "rosidl_core_generators", "group", "cycle: service_msgs \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_cyclonedds_cpp \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 service_msgs", "rcl_interfaces/service_msgs/package.xml:1"]],
+   "fingerprint": "8c626276756e0d53e31a",
+   "unresolved": false,
+   "warn": []
+  },
+  "statistics_msgs": {
+   "deny": [],
+   "fingerprint": "b0d2b06dd8091accf392",
+   "unresolved": false,
+   "warn": []
+  },
+  "test_msgs": {
+   "deny": [["dependency-cycle", "builtin_interfaces", "group", "cycle: test_msgs \u2192 builtin_interfaces \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_fastrtps_cpp \u2192 test_msgs", "rcl_interfaces/test_msgs/package.xml:1"], ["dependency-cycle", "rosidl_default_generators", "group", "cycle: test_msgs \u2192 rosidl_default_generators \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_fastrtps_cpp \u2192 test_msgs", "rcl_interfaces/test_msgs/package.xml:1"], ["dependency-cycle", "rosidl_default_runtime", "group", "cycle: test_msgs \u2192 rosidl_default_runtime \u2192 action_msgs \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_fastrtps_cpp \u2192 test_msgs", "rcl_interfaces/test_msgs/package.xml:1"]],
+   "fingerprint": "b785e5e55b7a67d8421c",
+   "unresolved": false,
+   "warn": []
+  },
+  "type_description_interfaces": {
+   "deny": [],
+   "fingerprint": "c9ce86192bc34b08861c",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "action_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 12,
+     "build_export_depend": 20,
+     "buildtool_depend": 17,
+     "depend": 22,
+     "description": 6,
+     "exec_depend": 26,
+     "export": 33,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 31,
+     "name": 4,
+     "test_depend": 28,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_core_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_export_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "service_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "unique_identifier_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "action_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 31]],
+    "metapackage": null,
+    "name": [["action_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/action_msgs",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/action_msgs/CMakeLists.txt:14", "build"], ["find_package", "builtin_interfaces", "rcl_interfaces/action_msgs/CMakeLists.txt:15", "build"], ["find_package", "rosidl_core_generators", "rcl_interfaces/action_msgs/CMakeLists.txt:18", "build"], ["find_package", "unique_identifier_msgs", "rcl_interfaces/action_msgs/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "rcl_interfaces/action_msgs/CMakeLists.txt:37", "test"]]
+  },
+  "builtin_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 12,
+     "build_export_depend": 19,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 27,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 25,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_core_generators",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_export_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "builtin_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 25]],
+    "metapackage": null,
+    "name": [["builtin_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/builtin_interfaces",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/builtin_interfaces/CMakeLists.txt:14", "build"], ["find_package", "rosidl_core_generators", "rcl_interfaces/builtin_interfaces/CMakeLists.txt:17", "build"]]
+  },
+  "composition_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 16,
+     "depend": 20,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 28,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 26,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "composition_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["composition_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/composition_interfaces",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/composition_interfaces/CMakeLists.txt:14", "build"], ["find_package", "rosidl_default_generators", "rcl_interfaces/composition_interfaces/CMakeLists.txt:15", "build"], ["find_package", "rcl_interfaces", "rcl_interfaces/composition_interfaces/CMakeLists.txt:16", "build"]]
+  },
+  "lifecycle_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 12,
+     "build_depend": 19,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 29,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 27,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "lifecycle_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 27]],
+    "metapackage": null,
+    "name": [["lifecycle_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/lifecycle_msgs",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/lifecycle_msgs/CMakeLists.txt:14", "build"], ["find_package", "rosidl_default_generators", "rcl_interfaces/lifecycle_msgs/CMakeLists.txt:15", "build"], ["find_package", "builtin_interfaces", "rcl_interfaces/lifecycle_msgs/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "rcl_interfaces/lifecycle_msgs/CMakeLists.txt:38", "test"]]
+  },
+  "rcl_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 19,
+     "depend": 22,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 31,
+     "license": 13,
+     "maintainer": 11,
+     "member_of_group": 29,
+     "name": 4,
+     "test_depend": 26,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rcl_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 11]],
+    "member_of_group": [["rosidl_interface_packages", null, 29]],
+    "metapackage": null,
+    "name": [["rcl_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/rcl_interfaces",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/rcl_interfaces/CMakeLists.txt:14", "build"], ["find_package", "rosidl_default_generators", "rcl_interfaces/rcl_interfaces/CMakeLists.txt:15", "build"], ["find_package", "builtin_interfaces", "rcl_interfaces/rcl_interfaces/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "rcl_interfaces/rcl_interfaces/CMakeLists.txt:47", "test"]]
+  },
+  "rosgraph_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 15,
+     "build_depend": 23,
+     "buildtool_depend": 19,
+     "description": 6,
+     "exec_depend": 26,
+     "export": 34,
+     "license": 13,
+     "maintainer": 11,
+     "member_of_group": 32,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosgraph_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 11]],
+    "member_of_group": [["rosidl_interface_packages", null, 32]],
+    "metapackage": null,
+    "name": [["rosgraph_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/rosgraph_msgs",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/rosgraph_msgs/CMakeLists.txt:14", "build"], ["find_package", "builtin_interfaces", "rcl_interfaces/rosgraph_msgs/CMakeLists.txt:15", "build"], ["find_package", "rcl_interfaces", "rcl_interfaces/rosgraph_msgs/CMakeLists.txt:16", "build"], ["find_package", "rosidl_default_generators", "rcl_interfaces/rosgraph_msgs/CMakeLists.txt:17", "build"]]
+  },
+  "service_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 12,
+     "build_export_depend": 17,
+     "buildtool_depend": 14,
+     "depend": 19,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 28,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 26,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_core_generators",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_export_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "service_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Jacob Perron", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["service_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/service_msgs",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/service_msgs/CMakeLists.txt:14", "build"], ["find_package", "builtin_interfaces", "rcl_interfaces/service_msgs/CMakeLists.txt:15", "build"], ["find_package", "rosidl_core_generators", "rcl_interfaces/service_msgs/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "rcl_interfaces/service_msgs/CMakeLists.txt:30", "test"]]
+  },
+  "statistics_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 12,
+     "build_depend": 19,
+     "build_export_depend": 21,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 30,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 28,
+     "name": 4,
+     "test_depend": 26,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_export_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "statistics_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 28]],
+    "metapackage": null,
+    "name": [["statistics_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/statistics_msgs",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/statistics_msgs/CMakeLists.txt:15", "build"], ["find_package", "builtin_interfaces", "rcl_interfaces/statistics_msgs/CMakeLists.txt:16", "build"], ["find_package", "rosidl_default_generators", "rcl_interfaces/statistics_msgs/CMakeLists.txt:17", "build"]]
+  },
+  "test_msgs": {
+   "compiles": true,
+   "include": {
+    "test_msgs": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 12,
+     "build_depend": 20,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 34,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 32,
+     "name": 4,
+     "test_depend": 27,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "test_interface_files",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "python3-typing-extensions",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_mypy",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "test_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 32]],
+    "metapackage": null,
+    "name": [["test_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/test_msgs",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/test_msgs/CMakeLists.txt:19", "build"], ["find_package", "builtin_interfaces", "rcl_interfaces/test_msgs/CMakeLists.txt:20", "build"], ["find_package", "rosidl_default_generators", "rcl_interfaces/test_msgs/CMakeLists.txt:21", "build"], ["find_package", "test_interface_files", "rcl_interfaces/test_msgs/CMakeLists.txt:22", "build"], ["find_package", "ament_lint_auto", "rcl_interfaces/test_msgs/CMakeLists.txt:48", "test"], ["include", "test_msgs/msg/arrays.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:27", "build"], ["include", "test_msgs/msg/basic_types.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:28", "build"], ["include", "test_msgs/msg/bounded_plain_sequences.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:29", "build"], ["include", "test_msgs/msg/bounded_sequences.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:30", "build"], ["include", "test_msgs/msg/builtins.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:31", "build"], ["include", "test_msgs/msg/complex_nested_key.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:32", "build"], ["include", "test_msgs/msg/constants.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:33", "build"], ["include", "test_msgs/msg/defaults.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:34", "build"], ["include", "test_msgs/msg/empty.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:35", "build"], ["include", "test_msgs/msg/keyed_long.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:36", "build"], ["include", "test_msgs/msg/keyed_string.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:37", "build"], ["include", "test_msgs/msg/multi_nested.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:38", "build"], ["include", "test_msgs/msg/nested.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:39", "build"], ["include", "test_msgs/msg/non_keyed_with_nested_key.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:40", "build"], ["include", "test_msgs/msg/strings.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:41", "build"], ["include", "test_msgs/msg/unbounded_sequences.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:42", "build"], ["include", "test_msgs/msg/w_strings.hpp", "rcl_interfaces/test_msgs/include/test_msgs/message_fixtures.hpp:43", "build"], ["include", "test_msgs/srv/arrays.hpp", "rcl_interfaces/test_msgs/include/test_msgs/service_fixtures.hpp:24", "build"], ["include", "test_msgs/srv/basic_types.hpp", "rcl_interfaces/test_msgs/include/test_msgs/service_fixtures.hpp:25", "build"], ["include", "test_msgs/srv/empty.hpp", "rcl_interfaces/test_msgs/include/test_msgs/service_fixtures.hpp:26", "build"], ["include", "gtest/gtest.h", "rcl_interfaces/test_msgs/test/test_c_type_support.cpp:15", "test"], ["include", "test_msgs/action/fibonacci.h", "rcl_interfaces/test_msgs/test/test_c_type_support.cpp:17", "test"], ["include", "gtest/gtest.h", "rcl_interfaces/test_msgs/test/test_cpp_type_support.cpp:15", "test"], ["include", "rosidl_typesupport_cpp/action_type_support.hpp", "rcl_interfaces/test_msgs/test/test_cpp_type_support.cpp:17", "test"], ["include", "test_msgs/action/fibonacci.hpp", "rcl_interfaces/test_msgs/test/test_cpp_type_support.cpp:18", "test"]]
+  },
+  "type_description_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "build_export_depend": 15,
+     "buildtool_depend": 12,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 26,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 24,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_core_generators",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_export_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "service_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosidl_core_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "type_description_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["William Woodall", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["type_description_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.4.5", null, 5]]
+   },
+   "path": "rcl_interfaces/type_description_interfaces",
+   "refs": [["find_package", "ament_cmake", "rcl_interfaces/type_description_interfaces/CMakeLists.txt:13", "build"], ["find_package", "rosidl_core_generators", "rcl_interfaces/type_description_interfaces/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "rcl_interfaces/type_description_interfaces/CMakeLists.txt:29", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "rcl_interfaces",
+ "updated": "2026-12-18T12:27:45Z",
+ "url": "https://github.com/ros2/rcl_interfaces.git",
+ "version": "lyrical",
+ "warn": 0
+}

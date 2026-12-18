@@ -1,0 +1,1124 @@
+{
+ "commit": "fe7ad11b665a8b6412aeed7475247114b3d09b7b",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rosbot": {
+   "deny": [],
+   "fingerprint": "73d6982e41440182b180",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbot_bringup": {
+   "deny": [],
+   "fingerprint": "6d99e4754da7faf67f9d",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbot_controller": {
+   "deny": [],
+   "fingerprint": "be2f7bd497c0f26067c2",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbot_description": {
+   "deny": [],
+   "fingerprint": "091a6108f0581c14b5d8",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbot_gazebo": {
+   "deny": [],
+   "fingerprint": "0534985092a7204ae96b",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbot_hardware_interfaces": {
+   "deny": [],
+   "fingerprint": "6f7675693915b99c2b55",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "sensor_msgs", "build", "include", ["rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:32", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:32"], ["diff_drive_controller", "hardware_interface", "imu_sensor_broadcaster"]]
+   ]
+  },
+  "rosbot_joy": {
+   "deny": [],
+   "fingerprint": "edbaa4be6463ec2ff5a6",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbot_localization": {
+   "deny": [],
+   "fingerprint": "61e9c3d76035074d3eb2",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbot_utils": {
+   "deny": [],
+   "fingerprint": "fb5ae418089bfee797b8",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "rosbot": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 16,
+     "buildtool_depend": 22,
+     "depend": 24,
+     "description": 6,
+     "export": 27,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rosbot_bringup",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rosbot_gazebo",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbot",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Husarion", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot", 4]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot",
+   "refs": [["find_package", "ament_cmake", "rosbot_ros/rosbot/CMakeLists.txt:4", "build"]]
+  },
+  "rosbot_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 35]],
+    "children": {
+     "author": 16,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 34,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 27,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "launch",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "micro_ros_agent",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rosbot_controller",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rosbot_joy",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rosbot_localization",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rosbot_utils",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "launch",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "launch_pytest",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "nav_msgs",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "rosbot_localization",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbot_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Husarion", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_bringup", 4]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot_bringup",
+   "refs": []
+  },
+  "rosbot_controller": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 41]],
+    "children": {
+     "author": 16,
+     "buildtool_depend": 18,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 40,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 36,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "diff_drive_controller",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "imu_sensor_broadcaster",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "mecanum_drive_controller",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "nav2_common",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_moveit",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "position_controllers",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ros2controlcli",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "rosbot_description",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "rosbot_utils",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "rosbot_description",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "xacro",
+      null,
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbot_controller",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Husarion", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_controller", 4]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot_controller",
+   "refs": []
+  },
+  "rosbot_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 38]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 21,
+     "description": 7,
+     "exec_depend": 23,
+     "export": 37,
+     "license": 11,
+     "maintainer": 9,
+     "name": 4,
+     "test_depend": 33,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "husarion_components_description",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_description",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rosbot_hardware_interfaces",
+      "$HUSARION_ROS_BUILD_TYPE == hardware",
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "xacro",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "rosbot_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Husarion", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_description", 4]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot_description",
+   "refs": [["find_package", "ament_cmake", "rosbot_ros/rosbot_description/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_pytest", "rosbot_ros/rosbot_description/CMakeLists.txt:10", "test"]]
+  },
+  "rosbot_gazebo": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 43]],
+    "children": {
+     "author": 16,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 42,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 34,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "husarion_gz_worlds",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ign_ros2_control",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "laser_filters",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "launch",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "nav2_common",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ros_gz_bridge",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ros_gz_sim",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "rosbot_controller",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rosbot_joy",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "rosbot_localization",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "rosbot_utils",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "geometry_msgs",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "launch",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "launch_pytest",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "nav_msgs",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "tf_transformations",
+      "$HUSARION_ROS_BUILD_TYPE == simulation",
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbot_gazebo",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Husarion", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_gazebo", 4]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot_gazebo",
+   "refs": []
+  },
+  "rosbot_hardware_interfaces": {
+   "compiles": true,
+   "include": {
+    "rosbot_hardware_interfaces": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 9,
+     "build_depend": 25,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 28,
+     "license": 7,
+     "maintainer": 13,
+     "name": 4,
+     "test_depend": 26,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "diff_drive_controller",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "imu_sensor_broadcaster",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbot_hardware_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 7]],
+    "line": 3,
+    "maintainer": [["Maciej St\u0119pie\u0144", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_hardware_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot_hardware_interfaces",
+   "refs": [["find_package", "ament_cmake", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:14", "build"], ["find_package", "hardware_interface", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:15", "build"], ["find_package", "std_msgs", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:16", "build"], ["find_package", "pluginlib", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:18", "build"], ["find_package", "rclcpp_lifecycle", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:19", "build"], ["find_package", "realtime_tools", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:20", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:20", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:21", "build"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:22", "build"], ["include", "hardware_interface/handle.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:24", "build"], ["include", "hardware_interface/sensor_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:25", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:26", "build"], ["include", "realtime_tools/realtime_box.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:28", "build"], ["include", "realtime_tools/realtime_buffer.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:29", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:30", "build"], ["include", "sensor_msgs/msg/imu.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:20", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:21", "build"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:22", "build"], ["include", "hardware_interface/handle.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:24", "build"], ["include", "hardware_interface/system_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:25", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:26", "build"], ["include", "realtime_tools/realtime_box.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:28", "build"], ["include", "realtime_tools/realtime_buffer.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:29", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:30", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:32", "build"], ["include", "std_msgs/msg/float32_multi_array.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:33", "build"], ["include", "rclcpp/logging.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:20", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:164", "build"], ["include", "rclcpp/logging.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:21", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:299", "build"]]
+  },
+  "rosbot_joy": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 16,
+     "buildtool_depend": 18,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 25,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "joy",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "teleop_twist_joy",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbot_joy",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Husarion", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_joy", 4]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot_joy",
+   "refs": [["find_package", "ament_cmake", "rosbot_ros/rosbot_joy/CMakeLists.txt:4", "build"]]
+  },
+  "rosbot_localization": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 18,
+     "buildtool_depend": 20,
+     "description": 8,
+     "exec_depend": 22,
+     "export": 26,
+     "license": 12,
+     "maintainer": 10,
+     "name": 5,
+     "url": 14,
+     "version": 6
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "robot_localization",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "rosbot_localization",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 4,
+    "maintainer": [["Husarion", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_localization", 5]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15], ["bugtracker", 16]],
+    "version": [["0.15.2", null, 6]]
+   },
+   "path": "rosbot_ros/rosbot_localization",
+   "refs": [["find_package", "ament_cmake", "rosbot_ros/rosbot_localization/CMakeLists.txt:4", "build"]]
+  },
+  "rosbot_utils": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 36]],
+    "children": {
+     "author": 16,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 35,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 32,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "laser_filters",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "python3-argcomplete",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "python3-libgpiod",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "python3-pyftdi-pip",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "python3-pyudev",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "python3-requests",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "python3-serial",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "python3-sh",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "stm32flash",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "usbutils",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbot_utils",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Husarion", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbot_utils", 4]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["0.15.2", null, 5]]
+   },
+   "path": "rosbot_ros/rosbot_utils",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "rosbot_ros",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/husarion/rosbot_ros.git",
+ "version": "humble",
+ "warn": 1
+}

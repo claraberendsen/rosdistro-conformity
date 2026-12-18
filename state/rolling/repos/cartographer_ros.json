@@ -1,0 +1,508 @@
+{
+ "commit": "743345256b43a7fd95765d40c7332b6f31ab66bb",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "cartographer_ros": {
+   "deny": [],
+   "fingerprint": "7215ee26283bb465c9e0",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rosgraph_msgs", "build", "include", ["cartographer_ros/cartographer_ros/src/offline_node.cpp:32"], ["pcl_conversions", "rclcpp", "robot_state_publisher", "rosbag2_cpp", "rosbag2_storage", "tf2_eigen", "tf2_ros"]]
+   ]
+  },
+  "cartographer_ros_msgs": {
+   "deny": [],
+   "fingerprint": "db2d6ffc9dcbf33b5c39",
+   "unresolved": false,
+   "warn": []
+  },
+  "cartographer_rviz": {
+   "deny": [],
+   "fingerprint": "7fb0e08a5a9c5785c329",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "include", ["cartographer_ros/cartographer_rviz/src/submaps_display.cpp:35"], ["cartographer_ros", "pluginlib", "rclcpp", "rviz_common", "rviz_rendering"]],
+    ["transitive-only", "geometry_msgs", "build", "include", ["cartographer_ros/cartographer_rviz/src/submaps_display.cpp:26"], ["cartographer_ros", "cartographer_ros_msgs", "rviz_common"]],
+    ["transitive-only", "tf2_ros", "build", "include", ["cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:32", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:33"], ["cartographer_ros", "rviz_common"]]
+   ]
+  }
+ },
+ "packages": {
+  "cartographer_ros": {
+   "compiles": true,
+   "include": {
+    "cartographer_ros": {
+     "dirs": ["metrics"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 106]],
+    "children": {
+     "author": 68,
+     "build_depend": 74,
+     "buildtool_depend": 72,
+     "depend": 78,
+     "description": 58,
+     "exec_depend": 102,
+     "export": 105,
+     "license": 64,
+     "maintainer": 63,
+     "name": 19,
+     "url": 66,
+     "version": 57
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      72
+     ],
+     [
+      "build_depend",
+      "google-mock",
+      null,
+      {},
+      74
+     ],
+     [
+      "build_depend",
+      "python3-sphinx",
+      null,
+      {},
+      75
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      76
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      78
+     ],
+     [
+      "depend",
+      "cartographer",
+      null,
+      {},
+      79
+     ],
+     [
+      "depend",
+      "cartographer_ros_msgs",
+      null,
+      {},
+      80
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      81
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      82
+     ],
+     [
+      "depend",
+      "libabsl-dev",
+      null,
+      {},
+      83
+     ],
+     [
+      "depend",
+      "libcairo2-dev",
+      null,
+      {},
+      84
+     ],
+     [
+      "depend",
+      "libgflags-dev",
+      null,
+      {},
+      85
+     ],
+     [
+      "depend",
+      "libgoogle-glog-dev",
+      null,
+      {},
+      86
+     ],
+     [
+      "depend",
+      "libpcl-all-dev",
+      null,
+      {},
+      87
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      88
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      89
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      90
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      91
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      92
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      93
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      94
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      95
+     ],
+     [
+      "depend",
+      "tf2_eigen",
+      null,
+      {},
+      96
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      97
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      98
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      99
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      100
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      102
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      103
+     ]
+    ],
+    "description": [[true, 58]],
+    "folder": "cartographer_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 64]],
+    "line": 18,
+    "maintainer": [["Chris Lalancette", true, 63]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cartographer_ros", 19]],
+    "root": "package",
+    "url": [[null, 66]],
+    "version": [["2.0.9003", null, 57]]
+   },
+   "path": "cartographer_ros/cartographer_ros",
+   "refs": [["find_package", "ament_cmake", "cartographer_ros/cartographer_ros/CMakeLists.txt:20", "build"], ["find_package", "absl", "cartographer_ros/cartographer_ros/CMakeLists.txt:31", "build"], ["find_package", "builtin_interfaces", "cartographer_ros/cartographer_ros/CMakeLists.txt:32", "build"], ["find_package", "cartographer", "cartographer_ros/cartographer_ros/CMakeLists.txt:33", "build"], ["find_package", "cartographer_ros_msgs", "cartographer_ros/cartographer_ros/CMakeLists.txt:34", "build"], ["find_package", "Eigen3", "cartographer_ros/cartographer_ros/CMakeLists.txt:35", "build"], ["find_package", "geometry_msgs", "cartographer_ros/cartographer_ros/CMakeLists.txt:36", "build"], ["find_package", "gflags", "cartographer_ros/cartographer_ros/CMakeLists.txt:37", "build"], ["find_package", "glog", "cartographer_ros/cartographer_ros/CMakeLists.txt:38", "build"], ["find_package", "nav_msgs", "cartographer_ros/cartographer_ros/CMakeLists.txt:39", "build"], ["find_package", "PCL", "cartographer_ros/cartographer_ros/CMakeLists.txt:40", "build"], ["find_package", "pcl_conversions", "cartographer_ros/cartographer_ros/CMakeLists.txt:41", "build"], ["find_package", "rclcpp", "cartographer_ros/cartographer_ros/CMakeLists.txt:42", "build"], ["find_package", "ros_environment", "cartographer_ros/cartographer_ros/CMakeLists.txt:43", "build"], ["find_package", "rosbag2_cpp", "cartographer_ros/cartographer_ros/CMakeLists.txt:44", "build"], ["find_package", "rosbag2_storage", "cartographer_ros/cartographer_ros/CMakeLists.txt:45", "build"], ["find_package", "sensor_msgs", "cartographer_ros/cartographer_ros/CMakeLists.txt:46", "build"], ["find_package", "std_msgs", "cartographer_ros/cartographer_ros/CMakeLists.txt:47", "build"], ["find_package", "tf2", "cartographer_ros/cartographer_ros/CMakeLists.txt:48", "build"], ["find_package", "tf2_eigen", "cartographer_ros/cartographer_ros/CMakeLists.txt:49", "build"], ["find_package", "tf2_msgs", "cartographer_ros/cartographer_ros/CMakeLists.txt:50", "build"], ["find_package", "tf2_ros", "cartographer_ros/cartographer_ros/CMakeLists.txt:51", "build"], ["find_package", "urdf", "cartographer_ros/cartographer_ros/CMakeLists.txt:52", "build"], ["find_package", "visualization_msgs", "cartographer_ros/cartographer_ros/CMakeLists.txt:53", "build"], ["find_package", "glog", "cartographer_ros/cartographer_ros/CMakeLists.txt:57", "build"], ["include", "cartographer/common/configuration_file_resolver.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/assets_writer.h:20", "build"], ["include", "cartographer/io/points_processor_pipeline_builder.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/assets_writer.h:21", "build"], ["include", "cartographer/mapping/proto/pose_graph.pb.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/assets_writer.h:22", "build"], ["include", "cartographer/mapping/proto/trajectory_builder_options.pb.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/assets_writer.h:23", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/assets_writer.h:24", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:25", "build"], ["include", "cartographer/mapping/map_builder_interface.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:26", "build"], ["include", "cartographer/mapping/pose_graph_interface.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:27", "build"], ["include", "cartographer/mapping/proto/trajectory_builder_options.pb.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:28", "build"], ["include", "cartographer/mapping/trajectory_builder_interface.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:29", "build"], ["include", "cartographer_ros_msgs/msg/submap_entry.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:34", "build"], ["include", "cartographer_ros_msgs/msg/submap_list.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:35", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:36", "build"], ["include", "cartographer_ros_msgs/srv/trajectory_query.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:37", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:38", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:39", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:46", "build"], ["include", "cartographer/metrics/family_factory.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/family_factory.h:23", "build"], ["include", "cartographer_ros_msgs/srv/read_metrics.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/family_factory.h:28", "build"], ["include", "cartographer/metrics/counter.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/counter.h:20", "build"], ["include", "cartographer_ros_msgs/msg/metric.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/counter.h:22", "build"], ["include", "cartographer/metrics/family_factory.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/family.h:23", "build"], ["include", "cartographer_ros_msgs/msg/metric_family.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/family.h:27", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/gauge.h:23", "build"], ["include", "cartographer/metrics/gauge.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/gauge.h:24", "build"], ["include", "cartographer_ros_msgs/msg/metric.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/gauge.h:25", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/histogram.h:23", "build"], ["include", "cartographer/metrics/histogram.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/histogram.h:24", "build"], ["include", "cartographer_ros_msgs/msg/metric.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/histogram.h:25", "build"], ["include", "cartographer/common/time.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:20", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:21", "build"], ["include", "cartographer/sensor/landmark_data.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:22", "build"], ["include", "cartographer/sensor/point_cloud.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:23", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:24", "build"], ["include", "cartographer_ros_msgs/msg/landmark_list.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:25", "build"], ["include", "geometry_msgs/msg/pose.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:26", "build"], ["include", "geometry_msgs/msg/point.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:27", "build"], ["include", "geometry_msgs/msg/transform.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:28", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:29", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:30", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:31", "build"], ["include", "sensor_msgs/msg/multi_echo_laser_scan.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:32", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:33", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/msg_conversion.h:34", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:27", "build"], ["include", "cartographer/common/fixed_ratio_sampler.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:28", "build"], ["include", "cartographer/mapping/map_builder_interface.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:29", "build"], ["include", "cartographer/mapping/pose_extrapolator.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:30", "build"], ["include", "cartographer_ros_msgs/srv/finish_trajectory.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:36", "build"], ["include", "cartographer_ros_msgs/srv/get_trajectory_states.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:37", "build"], ["include", "cartographer_ros_msgs/srv/read_metrics.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:38", "build"], ["include", "cartographer_ros_msgs/srv/start_trajectory.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:39", "build"], ["include", "cartographer_ros_msgs/msg/status_response.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:40", "build"], ["include", "cartographer_ros_msgs/msg/submap_entry.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:41", "build"], ["include", "cartographer_ros_msgs/msg/submap_list.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:42", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:43", "build"], ["include", "cartographer_ros_msgs/srv/write_state.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:44", "build"], ["include", "nav_msgs/msg/odometry.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:45", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:46", "build"], ["include", "sensor_msgs/msg/imu.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:47", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:48", "build"], ["include", "sensor_msgs/msg/multi_echo_laser_scan.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:49", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:50", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:51", "build"], ["include", "tf2_ros/transform_broadcaster.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:52", "build"], ["include", "tf2_ros/buffer.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:53", "build"], ["include", "tf2_ros/transform_listener.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:54", "build"], ["include", "cartographer/common/lua_parameter_dictionary.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node_options.h:23", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node_options.h:24", "build"], ["include", "cartographer/mapping/proto/map_builder_options.pb.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/node_options.h:25", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/offline_node.h:25", "build"], ["include", "cartographer/mapping/map_builder_interface.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/offline_node.h:26", "build"], ["include", "cartographer_ros_msgs/msg/bagfile_progress.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/playable_bag.h:23", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/playable_bag.h:24", "build"], ["include", "rosbag2_cpp/reader.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/playable_bag.h:25", "build"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/playable_bag.h:26", "build"], ["include", "rosbag2_cpp/writer.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/playable_bag.h:27", "build"], ["include", "rosbag2_cpp/writers/sequential_writer.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/playable_bag.h:28", "build"], ["include", "tf2_ros/buffer.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/playable_bag.h:29", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_log_sink.h:22", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_log_sink.h:23", "build"], ["include", "Eigen/Core", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map.h:22", "build"], ["include", "cartographer/io/file_writer.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map.h:23", "build"], ["include", "cartographer/io/image.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map.h:24", "build"], ["include", "cartographer/mapping/2d/map_limits.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map.h:25", "build"], ["include", "cartographer/common/lua_parameter_dictionary.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map_writing_points_processor.h:20", "build"], ["include", "cartographer/io/file_writer.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map_writing_points_processor.h:21", "build"], ["include", "cartographer/io/points_processor.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map_writing_points_processor.h:22", "build"], ["include", "cartographer/mapping/2d/probability_grid.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map_writing_points_processor.h:23", "build"], ["include", "cartographer/mapping/2d/probability_grid_range_data_inserter_2d.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map_writing_points_processor.h:24", "build"], ["include", "cartographer/mapping/proto/probability_grid_range_data_inserter_options_2d.pb.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map_writing_points_processor.h:25", "build"], ["include", "cartographer/mapping/value_conversion_tables.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/ros_map_writing_points_processor.h:26", "build"], ["include", "absl/types/optional.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:22", "build"], ["include", "cartographer/mapping/trajectory_builder_interface.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:23", "build"], ["include", "cartographer/sensor/imu_data.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:24", "build"], ["include", "cartographer/sensor/odometry_data.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:25", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:26", "build"], ["include", "cartographer/transform/transform.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:27", "build"], ["include", "cartographer_ros_msgs/msg/landmark_list.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:29", "build"], ["include", "geometry_msgs/msg/transform.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:30", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:31", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:32", "build"], ["include", "nav_msgs/msg/odometry.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:33", "build"], ["include", "sensor_msgs/msg/imu.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:34", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:35", "build"], ["include", "sensor_msgs/msg/multi_echo_laser_scan.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:36", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:37", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:38", "build"], ["include", "cartographer/io/image.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/submap.h:24", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/submap.h:25", "build"], ["include", "cartographer/mapping/id.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/submap.h:26", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/submap.h:27", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/submap.h:28", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/submap.h:29", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/tf_bridge.h:22", "build"], ["include", "tf2_ros/buffer.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/tf_bridge.h:24", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/tf_bridge.h:25", "build"], ["include", "cartographer/common/time.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/time_conversion.h:20", "build"], ["include", "builtin_interfaces/msg/time.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/time_conversion.h:21", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/include/cartographer_ros/time_conversion.h:22", "build"], ["include", "cartographer/common/lua_parameter_dictionary.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/trajectory_options.h:22", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/trajectory_options.h:23", "build"], ["include", "cartographer/mapping/proto/trajectory_builder_options.pb.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/trajectory_options.h:24", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/urdf_reader.h:22", "build"], ["include", "tf2_ros/buffer.h", "cartographer_ros/cartographer_ros/include/cartographer_ros/urdf_reader.h:23", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:23", "build"], ["include", "cartographer/common/configuration_file_resolver.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:24", "build"], ["include", "cartographer/common/math.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:25", "build"], ["include", "cartographer/io/file_writer.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:26", "build"], ["include", "cartographer/io/points_processor.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:27", "build"], ["include", "cartographer/io/points_processor_pipeline_builder.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:28", "build"], ["include", "cartographer/io/proto_stream.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:29", "build"], ["include", "cartographer/io/proto_stream_deserializer.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:30", "build"], ["include", "cartographer/mapping/proto/pose_graph.pb.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:31", "build"], ["include", "cartographer/mapping/proto/trajectory_builder_options.pb.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:32", "build"], ["include", "cartographer/sensor/point_cloud.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:33", "build"], ["include", "cartographer/sensor/range_data.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:34", "build"], ["include", "cartographer/transform/transform_interpolation_buffer.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:35", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:40", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:41", "build"], ["include", "builtin_interfaces/msg/time.hpp", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:42", "build"], ["include", "rosbag2_cpp/reader.hpp", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:43", "build"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:44", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:45", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:46", "build"], ["include", "tf2_ros/buffer.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:47", "build"], ["include", "urdf/model.h", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:49", "build"], ["include", "urdf/model.hpp", "cartographer_ros/cartographer_ros/src/assets_writer.cpp:51", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/assets_writer_main.cpp:18", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/assets_writer_main.cpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/src/assets_writer_main.cpp:20", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/cartographer_grpc/node_grpc_main.cpp:17", "build"], ["include", "cartographer/cloud/client/map_builder_stub.h", "cartographer_ros/cartographer_ros/src/cartographer_grpc/node_grpc_main.cpp:18", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/cartographer_grpc/node_grpc_main.cpp:22", "build"], ["include", "tf2_ros/transform_listener.h", "cartographer_ros/cartographer_ros/src/cartographer_grpc/node_grpc_main.cpp:23", "build"], ["include", "cartographer/cloud/client/map_builder_stub.h", "cartographer_ros/cartographer_ros/src/cartographer_grpc/offline_node_grpc_main.cpp:17", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/cartographer_grpc/offline_node_grpc_main.cpp:20", "build"], ["include", "ros/ros.h", "cartographer_ros/cartographer_ros/src/cartographer_grpc/offline_node_grpc_main.cpp:21", "build"], ["include", "gtest/gtest.h", "cartographer_ros/cartographer_ros/src/configuration_files_test.cpp:21", "build"], ["include", "ros/package.h", "cartographer_ros/cartographer_ros/src/configuration_files_test.cpp:22", "build"], ["include", "absl/strings/str_cat.h", "cartographer_ros/cartographer_ros/src/dev/pbstream_trajectories_to_rosbag_main.cpp:21", "build"], ["include", "cartographer/transform/transform.h", "cartographer_ros/cartographer_ros/src/dev/pbstream_trajectories_to_rosbag_main.cpp:22", "build"], ["include", "geometry_msgs/TransformStamped.h", "cartographer_ros/cartographer_ros/src/dev/pbstream_trajectories_to_rosbag_main.cpp:25", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/dev/pbstream_trajectories_to_rosbag_main.cpp:26", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/dev/pbstream_trajectories_to_rosbag_main.cpp:27", "build"], ["include", "rosbag/bag.h", "cartographer_ros/cartographer_ros/src/dev/pbstream_trajectories_to_rosbag_main.cpp:28", "build"], ["include", "tf2_msgs/TFMessage.h", "cartographer_ros/cartographer_ros/src/dev/pbstream_trajectories_to_rosbag_main.cpp:29", "build"], ["include", "cartographer/common/time.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:17", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:20", "build"], ["include", "nav_msgs/Odometry.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:21", "build"], ["include", "ros/ros.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:22", "build"], ["include", "ros/time.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:23", "build"], ["include", "rosbag/bag.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:24", "build"], ["include", "rosbag/view.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:25", "build"], ["include", "sensor_msgs/Imu.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:26", "build"], ["include", "sensor_msgs/LaserScan.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:27", "build"], ["include", "sensor_msgs/MultiEchoLaserScan.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:28", "build"], ["include", "sensor_msgs/PointCloud2.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:29", "build"], ["include", "tf2_msgs/TFMessage.h", "cartographer_ros/cartographer_ros/src/dev/rosbag_publisher_main.cpp:30", "build"], ["include", "cartographer/common/math.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:23", "build"], ["include", "cartographer/io/proto_stream_deserializer.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:24", "build"], ["include", "cartographer/mapping/proto/pose_graph.pb.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:25", "build"], ["include", "cartographer/transform/transform_interpolation_buffer.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:26", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:29", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:30", "build"], ["include", "ros/ros.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:31", "build"], ["include", "ros/time.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:32", "build"], ["include", "rosbag/bag.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:33", "build"], ["include", "rosbag/view.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:34", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:35", "build"], ["include", "tf2_msgs/TFMessage.h", "cartographer_ros/cartographer_ros/src/dev/trajectory_comparison_main.cpp:36", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/map_builder_bridge.cpp:19", "build"], ["include", "cartographer/io/color.h", "cartographer_ros/cartographer_ros/src/map_builder_bridge.cpp:20", "build"], ["include", "cartographer/io/proto_stream.h", "cartographer_ros/cartographer_ros/src/map_builder_bridge.cpp:21", "build"], ["include", "cartographer_ros_msgs/msg/status_code.hpp", "cartographer_ros/cartographer_ros/src/map_builder_bridge.cpp:24", "build"], ["include", "cartographer_ros_msgs/msg/status_response.hpp", "cartographer_ros/cartographer_ros/src/map_builder_bridge.cpp:25", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/metrics/family_factory.cpp:19", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/metrics/internal/family.cpp:19", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/metrics/internal/histogram.cpp:22", "build"], ["include", "cartographer/metrics/histogram.h", "cartographer_ros/cartographer_ros/src/metrics/internal/metrics_test.cpp:21", "build"], ["include", "gtest/gtest.h", "cartographer_ros/cartographer_ros/src/metrics/internal/metrics_test.cpp:25", "build"], ["include", "cartographer/common/math.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:21", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:22", "build"], ["include", "cartographer/common/time.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:23", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:24", "build"], ["include", "cartographer/transform/proto/transform.pb.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:25", "build"], ["include", "cartographer/transform/transform.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:26", "build"], ["include", "geometry_msgs/msg/pose.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:28", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:29", "build"], ["include", "geometry_msgs/msg/transform.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:30", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:31", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:32", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:33", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:34", "build"], ["include", "pcl/point_cloud.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:35", "build"], ["include", "pcl/point_types.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:36", "build"], ["include", "pcl_conversions/pcl_conversions.h", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:37", "build"], ["include", "builtin_interfaces/msg/time.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:38", "build"], ["include", "sensor_msgs/msg/imu.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:40", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:41", "build"], ["include", "sensor_msgs/msg/multi_echo_laser_scan.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:42", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "cartographer_ros/cartographer_ros/src/msg_conversion.cpp:43", "build"], ["include", "cartographer/transform/rigid_transform_test_helpers.h", "cartographer_ros/cartographer_ros/src/msg_conversion_test.cpp:22", "build"], ["include", "gmock/gmock.h", "cartographer_ros/cartographer_ros/src/msg_conversion_test.cpp:24", "build"], ["include", "gtest/gtest.h", "cartographer_ros/cartographer_ros/src/msg_conversion_test.cpp:25", "build"], ["include", "sensor_msgs/LaserScan.h", "cartographer_ros/cartographer_ros/src/msg_conversion_test.cpp:26", "build"], ["include", "Eigen/Core", "cartographer_ros/cartographer_ros/src/node.cpp:23", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/node.cpp:24", "build"], ["include", "cartographer/common/configuration_file_resolver.h", "cartographer_ros/cartographer_ros/src/node.cpp:25", "build"], ["include", "cartographer/common/lua_parameter_dictionary.h", "cartographer_ros/cartographer_ros/src/node.cpp:26", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_ros/src/node.cpp:27", "build"], ["include", "cartographer/common/time.h", "cartographer_ros/cartographer_ros/src/node.cpp:28", "build"], ["include", "cartographer/mapping/pose_graph_interface.h", "cartographer_ros/cartographer_ros/src/node.cpp:29", "build"], ["include", "cartographer/mapping/proto/submap_visualization.pb.h", "cartographer_ros/cartographer_ros/src/node.cpp:30", "build"], ["include", "cartographer/metrics/register.h", "cartographer_ros/cartographer_ros/src/node.cpp:31", "build"], ["include", "cartographer/sensor/point_cloud.h", "cartographer_ros/cartographer_ros/src/node.cpp:32", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_ros/src/node.cpp:33", "build"], ["include", "cartographer/transform/transform.h", "cartographer_ros/cartographer_ros/src/node.cpp:34", "build"], ["include", "cartographer_ros_msgs/msg/status_code.hpp", "cartographer_ros/cartographer_ros/src/node.cpp:40", "build"], ["include", "cartographer_ros_msgs/msg/status_response.hpp", "cartographer_ros/cartographer_ros/src/node.cpp:41", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "cartographer_ros/cartographer_ros/src/node.cpp:42", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/node.cpp:43", "build"], ["include", "nav_msgs/msg/odometry.hpp", "cartographer_ros/cartographer_ros/src/node.cpp:44", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "cartographer_ros/cartographer_ros/src/node.cpp:46", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "cartographer_ros/cartographer_ros/src/node.cpp:47", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "cartographer_ros/cartographer_ros/src/node.cpp:48", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/node_constants.cpp:19", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/node_main.cpp:17", "build"], ["include", "cartographer/mapping/map_builder.h", "cartographer_ros/cartographer_ros/src/node_main.cpp:18", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/node_main.cpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/src/node_main.cpp:23", "build"], ["include", "tf2_ros/transform_listener.h", "cartographer_ros/cartographer_ros/src/node_main.cpp:24", "build"], ["include", "cartographer/common/configuration_file_resolver.h", "cartographer_ros/cartographer_ros/src/node_options.cpp:21", "build"], ["include", "cartographer/mapping/map_builder_interface.h", "cartographer_ros/cartographer_ros/src/node_options.cpp:22", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/node_options.cpp:23", "build"], ["include", "Eigen/Core", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:21", "build"], ["include", "Eigen/Geometry", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:22", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:23", "build"], ["include", "cairo/cairo.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:24", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:25", "build"], ["include", "cartographer/io/image.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:26", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:27", "build"], ["include", "cartographer/mapping/id.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:28", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:29", "build"], ["include", "cartographer_ros_msgs/msg/submap_entry.hpp", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:34", "build"], ["include", "cartographer_ros_msgs/msg/submap_list.hpp", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:35", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:36", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:37", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:39", "build"], ["include", "rclcpp/version.h", "cartographer_ros/cartographer_ros/src/occupancy_grid_node_main.cpp:40", "build"], ["include", "sys/resource.h", "cartographer_ros/cartographer_ros/src/offline_node.cpp:22", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/offline_node.cpp:31", "build"], ["include", "rosgraph_msgs/msg/clock.hpp", "cartographer_ros/cartographer_ros/src/offline_node.cpp:32", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "cartographer_ros/cartographer_ros/src/offline_node.cpp:33", "build"], ["include", "urdf/model.h", "cartographer_ros/cartographer_ros/src/offline_node.cpp:35", "build"], ["include", "urdf/model.hpp", "cartographer_ros/cartographer_ros/src/offline_node.cpp:37", "build"], ["include", "rclcpp/exceptions.hpp", "cartographer_ros/cartographer_ros/src/offline_node.cpp:39", "build"], ["include", "cartographer/mapping/map_builder.h", "cartographer_ros/cartographer_ros/src/offline_node_main.cpp:17", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/offline_node_main.cpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/src/offline_node_main.cpp:21", "build"], ["include", "cartographer/io/proto_stream.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:22", "build"], ["include", "cartographer/io/proto_stream_deserializer.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:23", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:24", "build"], ["include", "cartographer/mapping/2d/probability_grid.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:25", "build"], ["include", "cartographer/mapping/2d/submap_2d.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:26", "build"], ["include", "cartographer/mapping/3d/submap_3d.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:27", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:32", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:33", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/src/pbstream_map_publisher_main.cpp:35", "build"], ["include", "cartographer/io/proto_stream.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:20", "build"], ["include", "cartographer/io/proto_stream_deserializer.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:21", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:22", "build"], ["include", "cartographer/mapping/2d/probability_grid.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:23", "build"], ["include", "cartographer/mapping/2d/submap_2d.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:24", "build"], ["include", "cartographer/mapping/3d/submap_3d.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:25", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:27", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/src/pbstream_to_ros_map_main.cpp:29", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/playable_bag.cpp:19", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/playable_bag.cpp:21", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "cartographer_ros/cartographer_ros/src/playable_bag.cpp:22", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "cartographer_ros/cartographer_ros/src/playable_bag.cpp:23", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "cartographer_ros/cartographer_ros/src/playable_bag.cpp:24", "build"], ["include", "glog/log_severity.h", "cartographer_ros/cartographer_ros/src/ros_log_sink.cpp:24", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/ros_log_sink.cpp:25", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/ros_map_writing_points_processor.cpp:19", "build"], ["include", "cartographer/io/image.h", "cartographer_ros/cartographer_ros/src/ros_map_writing_points_processor.cpp:20", "build"], ["include", "cartographer/io/probability_grid_points_processor.h", "cartographer_ros/cartographer_ros/src/ros_map_writing_points_processor.cpp:21", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:23", "build"], ["include", "cartographer/common/histogram.h", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:24", "build"], ["include", "gflags/gflags.h", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:26", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:27", "build"], ["include", "nav_msgs/msg/odometry.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:29", "build"], ["include", "rosbag2_cpp/reader.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:30", "build"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:31", "build"], ["include", "sensor_msgs/msg/imu.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:32", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:33", "build"], ["include", "sensor_msgs/msg/multi_echo_laser_scan.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:34", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:35", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:36", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:37", "build"], ["include", "tf2_ros/buffer.h", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:38", "build"], ["include", "urdf/model.h", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:40", "build"], ["include", "urdf/model.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:42", "build"], ["include", "tf2/utils.hpp", "cartographer_ros/cartographer_ros/src/rosbag_validate_main.cpp:44", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/sensor_bridge.cpp:19", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/submap.cpp:19", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_ros/src/submap.cpp:20", "build"], ["include", "cartographer/transform/transform.h", "cartographer_ros/cartographer_ros/src/submap.cpp:21", "build"], ["include", "cartographer_ros_msgs/msg/status_code.hpp", "cartographer_ros/cartographer_ros/src/submap.cpp:23", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_ros/src/submap.cpp:24", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_ros/src/tf_bridge.cpp:19", "build"], ["include", "cartographer/common/time.h", "cartographer_ros/cartographer_ros/src/time_conversion.cpp:19", "build"], ["include", "builtin_interfaces/msg/time.hpp", "cartographer_ros/cartographer_ros/src/time_conversion.cpp:20", "build"], ["include", "cartographer/common/time.h", "cartographer_ros/cartographer_ros/src/time_conversion_test.cpp:21", "build"], ["include", "gtest/gtest.h", "cartographer_ros/cartographer_ros/src/time_conversion_test.cpp:22", "build"], ["include", "ros/ros.h", "cartographer_ros/cartographer_ros/src/time_conversion_test.cpp:23", "build"], ["include", "cartographer/mapping/trajectory_builder_interface.h", "cartographer_ros/cartographer_ros/src/trajectory_options.cpp:19", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_ros/src/trajectory_options.cpp:20", "build"], ["include", "cartographer/transform/transform.h", "cartographer_ros/cartographer_ros/src/trajectory_options.cpp:21", "build"], ["include", "glog/logging.h", "cartographer_ros/cartographer_ros/src/trajectory_options.cpp:23", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "cartographer_ros/cartographer_ros/src/urdf_reader.cpp:23", "build"], ["include", "urdf/model.h", "cartographer_ros/cartographer_ros/src/urdf_reader.cpp:25", "build"], ["include", "urdf/model.hpp", "cartographer_ros/cartographer_ros/src/urdf_reader.cpp:27", "build"]]
+  },
+  "cartographer_ros_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 85]],
+    "children": {
+     "author": 66,
+     "buildtool_depend": 70,
+     "depend": 73,
+     "description": 58,
+     "exec_depend": 77,
+     "export": 84,
+     "license": 62,
+     "maintainer": 61,
+     "member_of_group": 79,
+     "name": 19,
+     "test_depend": 81,
+     "url": 64,
+     "version": 57
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      70
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      71
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      73
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      74
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      75
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      77
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      81
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      82
+     ]
+    ],
+    "description": [[true, 58]],
+    "folder": "cartographer_ros_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 62]],
+    "line": 18,
+    "maintainer": [["Chris Lalancette", true, 61]],
+    "member_of_group": [["rosidl_interface_packages", null, 79]],
+    "metapackage": null,
+    "name": [["cartographer_ros_msgs", 19]],
+    "root": "package",
+    "url": [[null, 64]],
+    "version": [["2.0.9003", null, 57]]
+   },
+   "path": "cartographer_ros/cartographer_ros_msgs",
+   "refs": [["find_package", "ament_cmake", "cartographer_ros/cartographer_ros_msgs/CMakeLists.txt:30", "build"], ["find_package", "rosidl_default_generators", "cartographer_ros/cartographer_ros_msgs/CMakeLists.txt:31", "build"], ["find_package", "builtin_interfaces", "cartographer_ros/cartographer_ros_msgs/CMakeLists.txt:33", "build"], ["find_package", "geometry_msgs", "cartographer_ros/cartographer_ros_msgs/CMakeLists.txt:34", "build"], ["find_package", "std_msgs", "cartographer_ros/cartographer_ros_msgs/CMakeLists.txt:35", "build"]]
+  },
+  "cartographer_rviz": {
+   "compiles": true,
+   "include": {
+    "cartographer_rviz": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 86]],
+    "children": {
+     "author": 68,
+     "buildtool_depend": 72,
+     "depend": 74,
+     "description": 58,
+     "export": 85,
+     "license": 64,
+     "maintainer": 63,
+     "name": 19,
+     "url": 66,
+     "version": 57
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      72
+     ],
+     [
+      "depend",
+      "cartographer",
+      null,
+      {},
+      74
+     ],
+     [
+      "depend",
+      "cartographer_ros",
+      null,
+      {},
+      75
+     ],
+     [
+      "depend",
+      "cartographer_ros_msgs",
+      null,
+      {},
+      76
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      77
+     ],
+     [
+      "depend",
+      "libabsl-dev",
+      null,
+      {},
+      78
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      79
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      80
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      81
+     ],
+     [
+      "depend",
+      "rviz_ogre_vendor",
+      null,
+      {},
+      82
+     ],
+     [
+      "depend",
+      "rviz_rendering",
+      null,
+      {},
+      83
+     ]
+    ],
+    "description": [[true, 58]],
+    "folder": "cartographer_rviz",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 64]],
+    "line": 18,
+    "maintainer": [["Chris Lalancette", true, 63]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cartographer_rviz", 19]],
+    "root": "package",
+    "url": [[null, 66]],
+    "version": [["2.0.9003", null, 57]]
+   },
+   "path": "cartographer_ros/cartographer_rviz",
+   "refs": [["find_package", "ament_cmake", "cartographer_ros/cartographer_rviz/CMakeLists.txt:21", "build"], ["find_package", "cartographer", "cartographer_ros/cartographer_rviz/CMakeLists.txt:32", "build"], ["find_package", "absl", "cartographer_ros/cartographer_rviz/CMakeLists.txt:38", "build"], ["find_package", "cartographer_ros", "cartographer_ros/cartographer_rviz/CMakeLists.txt:39", "build"], ["find_package", "cartographer_ros_msgs", "cartographer_ros/cartographer_rviz/CMakeLists.txt:40", "build"], ["find_package", "Eigen3", "cartographer_ros/cartographer_rviz/CMakeLists.txt:41", "build"], ["find_package", "pluginlib", "cartographer_ros/cartographer_rviz/CMakeLists.txt:42", "build"], ["find_package", "rclcpp", "cartographer_ros/cartographer_rviz/CMakeLists.txt:43", "build"], ["find_package", "rviz_common", "cartographer_ros/cartographer_rviz/CMakeLists.txt:44", "build"], ["find_package", "rviz_ogre_vendor", "cartographer_ros/cartographer_rviz/CMakeLists.txt:45", "build"], ["find_package", "rviz_rendering", "cartographer_ros/cartographer_rviz/CMakeLists.txt:46", "build"], ["find_package", "Threads", "cartographer_ros/cartographer_rviz/CMakeLists.txt:50", "build"], ["include", "Eigen/Core", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:23", "build"], ["include", "Eigen/Geometry", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:24", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:27", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:28", "build"], ["include", "cartographer/mapping/id.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:29", "build"], ["include", "cartographer/transform/rigid_transform.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:30", "build"], ["include", "cartographer_ros/submap.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:31", "build"], ["include", "cartographer_ros_msgs/msg/submap_entry.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:32", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:33", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:35", "build"], ["include", "rviz_common/display_context.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:36", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:37", "build"], ["include", "rviz_rendering/objects/axes.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:38", "build"], ["include", "rviz_rendering/objects/movable_text.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:39", "build"], ["include", "rviz_common/properties/bool_property.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/drawable_submap.h:40", "build"], ["include", "Eigen/Core", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/ogre_slice.h:20", "build"], ["include", "Eigen/Geometry", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/ogre_slice.h:21", "build"], ["include", "cartographer/io/submap_painter.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/ogre_slice.h:29", "build"], ["include", "cartographer/mapping/id.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/ogre_slice.h:30", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:25", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:26", "build"], ["include", "cartographer_ros_msgs/msg/submap_list.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:27", "build"], ["include", "rviz_common/message_filter_display.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:29", "build"], ["include", "rviz_common/properties/bool_property.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:30", "build"], ["include", "rviz_common/properties/float_property.hpp", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:31", "build"], ["include", "tf2_ros/buffer.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:32", "build"], ["include", "tf2_ros/transform_listener.h", "cartographer_ros/cartographer_rviz/include/cartographer_rviz/submaps_display.h:33", "build"], ["include", "Eigen/Core", "cartographer_ros/cartographer_rviz/src/drawable_submap.cpp:24", "build"], ["include", "Eigen/Geometry", "cartographer_ros/cartographer_rviz/src/drawable_submap.cpp:25", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_rviz/src/drawable_submap.cpp:26", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_rviz/src/drawable_submap.cpp:27", "build"], ["include", "cartographer_ros/msg_conversion.h", "cartographer_ros/cartographer_rviz/src/drawable_submap.cpp:28", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_rviz/src/drawable_submap.cpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_rviz/src/drawable_submap.cpp:30", "build"], ["include", "cartographer/common/port.h", "cartographer_ros/cartographer_rviz/src/ogre_slice.cpp:27", "build"], ["include", "absl/memory/memory.h", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:20", "build"], ["include", "absl/synchronization/mutex.h", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:21", "build"], ["include", "cartographer/mapping/id.h", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:23", "build"], ["include", "cartographer_ros_msgs/msg/submap_list.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:24", "build"], ["include", "cartographer_ros_msgs/srv/submap_query.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:25", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:28", "build"], ["include", "rclcpp/version.h", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:29", "build"], ["include", "rviz_common/display_context.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:30", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:31", "build"], ["include", "rviz_common/properties/bool_property.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:32", "build"], ["include", "rviz_common/properties/string_property.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:33", "build"], ["include", "rviz_common/message_filter_display.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:34", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "cartographer_ros/cartographer_rviz/src/submaps_display.cpp:35", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "cartographer_ros",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ros2/cartographer_ros.git",
+ "version": "ros2",
+ "warn": 4
+}

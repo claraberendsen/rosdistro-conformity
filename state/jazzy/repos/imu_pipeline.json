@@ -1,0 +1,304 @@
+{
+ "commit": "d2e459ec0ec4a1dc66bdc0848073862aa612c144",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "imu_pipeline": {
+   "deny": [],
+   "fingerprint": "ac34863c7ed92d816cc5",
+   "unresolved": false,
+   "warn": []
+  },
+  "imu_processors": {
+   "deny": [],
+   "fingerprint": "275508fd1f7de75e9bc7",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["imu_pipeline/imu_processors/package.xml:2"], []]
+   ]
+  },
+  "imu_transformer": {
+   "deny": [],
+   "fingerprint": "3ced8a7cf100d11bf50e",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["imu_pipeline/imu_transformer/package.xml:2"], []],
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["imu_pipeline/imu_transformer/CMakeLists.txt:45"], ["geometry_msgs", "message_filters", "rclcpp", "rclcpp_components", "sensor_msgs", "tf2_geometry_msgs", "tf2_ros", "tf2_sensor_msgs"]],
+    ["transitive-only", "tf2", "build", "find_package, include", ["imu_pipeline/imu_transformer/CMakeLists.txt:18", "imu_pipeline/imu_transformer/include/imu_transformer/tf2_sensor_msgs.h:35", "imu_pipeline/imu_transformer/test/test_imu_transforms.cpp:12"], ["tf2_ros", "tf2_sensor_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "imu_pipeline": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 19,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 24,
+     "license": 8,
+     "maintainer": 16,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "imu_processors",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "imu_transformer",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "imu_pipeline",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8], ["GPL", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Paul Bovbel", true, 16], ["Tony Baltovski", true, 17]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["imu_pipeline", 4]],
+    "root": "package",
+    "url": [["website", 11], ["bugtracker", 12], ["repository", 13]],
+    "version": [["0.5.2", null, 5]]
+   },
+   "path": "imu_pipeline/imu_pipeline",
+   "refs": [["find_package", "ament_cmake", "imu_pipeline/imu_pipeline/CMakeLists.txt:4", "build"]]
+  },
+  "imu_processors": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 18,
+     "depend": 20,
+     "description": 5,
+     "export": 29,
+     "license": 7,
+     "maintainer": 14,
+     "name": 3,
+     "test_depend": 27,
+     "url": 9,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_cpplint",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "imu_processors",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Paul Bovbel", true, 14], ["Tony Baltovski", true, 15], ["Michael Ferguson", true, 16]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["imu_processors", 3]],
+    "root": "package",
+    "url": [["website", 9], ["bugtracker", 10], ["repository", 11]],
+    "version": [["0.5.2", null, 4]]
+   },
+   "path": "imu_pipeline/imu_processors",
+   "refs": [["find_package", "ament_cmake", "imu_pipeline/imu_processors/CMakeLists.txt:13", "build"], ["find_package", "geometry_msgs", "imu_pipeline/imu_processors/CMakeLists.txt:14", "build"], ["find_package", "nav_msgs", "imu_pipeline/imu_processors/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "imu_pipeline/imu_processors/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_components", "imu_pipeline/imu_processors/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "imu_pipeline/imu_processors/CMakeLists.txt:18", "build"], ["find_package", "tf2_ros", "imu_pipeline/imu_processors/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake_cpplint", "imu_pipeline/imu_processors/CMakeLists.txt:50", "test"], ["include", "geometry_msgs/msg/twist.hpp", "imu_pipeline/imu_processors/src/imu_bias_remover.cpp:35", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "imu_pipeline/imu_processors/src/imu_bias_remover.cpp:36", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "imu_pipeline/imu_processors/src/imu_bias_remover.cpp:37", "build"], ["include", "nav_msgs/msg/odometry.hpp", "imu_pipeline/imu_processors/src/imu_bias_remover.cpp:38", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_pipeline/imu_processors/src/imu_bias_remover.cpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_pipeline/imu_processors/src/imu_bias_remover.cpp:40", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "imu_pipeline/imu_processors/src/imu_bias_remover.cpp:207", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_pipeline/imu_processors/src/imu_integrator.cpp:34", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_pipeline/imu_processors/src/imu_integrator.cpp:35", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "imu_pipeline/imu_processors/src/imu_integrator.cpp:105", "build"]]
+  },
+  "imu_transformer": {
+   "compiles": true,
+   "include": {
+    "imu_transformer": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 18,
+     "depend": 20,
+     "description": 5,
+     "export": 30,
+     "license": 7,
+     "maintainer": 14,
+     "name": 3,
+     "test_depend": 27,
+     "url": 9,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2_sensor_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "geometry_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "imu_transformer",
+    "format": "2",
+    "group_depend": [],
+    "license": [["GPL", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Paul Bovbel", true, 14], ["Tony Baltovski", true, 15], ["Michael Ferguson", true, 16]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["imu_transformer", 3]],
+    "root": "package",
+    "url": [["website", 9], ["bugtracker", 10], ["repository", 11]],
+    "version": [["0.5.2", null, 4]]
+   },
+   "path": "imu_pipeline/imu_transformer",
+   "refs": [["find_package", "ament_cmake", "imu_pipeline/imu_transformer/CMakeLists.txt:13", "build"], ["find_package", "message_filters", "imu_pipeline/imu_transformer/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "imu_pipeline/imu_transformer/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_components", "imu_pipeline/imu_transformer/CMakeLists.txt:16", "build"], ["find_package", "sensor_msgs", "imu_pipeline/imu_transformer/CMakeLists.txt:17", "build"], ["find_package", "tf2", "imu_pipeline/imu_transformer/CMakeLists.txt:18", "build"], ["find_package", "tf2_ros", "imu_pipeline/imu_transformer/CMakeLists.txt:19", "build"], ["find_package", "tf2_sensor_msgs", "imu_pipeline/imu_transformer/CMakeLists.txt:20", "build"], ["find_package", "geometry_msgs", "imu_pipeline/imu_transformer/CMakeLists.txt:43", "test"], ["find_package", "tf2_geometry_msgs", "imu_pipeline/imu_transformer/CMakeLists.txt:44", "test"], ["find_package", "ament_cmake_gtest", "imu_pipeline/imu_transformer/CMakeLists.txt:45", "test"], ["include", "rclcpp/rclcpp.hpp", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:4", "build"], ["include", "tf2_ros/buffer.h", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:5", "build"], ["include", "tf2_ros/create_timer_ros.h", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:6", "build"], ["include", "tf2_ros/transform_listener.h", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:7", "build"], ["include", "tf2_ros/message_filter.h", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:8", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:9", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:10", "build"], ["include", "message_filters/subscriber.h", "imu_pipeline/imu_transformer/include/imu_transformer/imu_transformer.hpp:11", "build"], ["include", "tf2/convert.hpp", "imu_pipeline/imu_transformer/include/imu_transformer/tf2_sensor_msgs.h:35", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_pipeline/imu_transformer/include/imu_transformer/tf2_sensor_msgs.h:36", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "imu_pipeline/imu_transformer/include/imu_transformer/tf2_sensor_msgs.h:37", "build"], ["include", "Eigen/Eigen", "imu_pipeline/imu_transformer/include/imu_transformer/tf2_sensor_msgs.h:38", "build"], ["include", "Eigen/Geometry", "imu_pipeline/imu_transformer/include/imu_transformer/tf2_sensor_msgs.h:39", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "imu_pipeline/imu_transformer/src/imu_transformer.cpp:87", "build"], ["include", "gtest/gtest.h", "imu_pipeline/imu_transformer/test/test_imu_transforms.cpp:9", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "imu_pipeline/imu_transformer/test/test_imu_transforms.cpp:12", "test"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "imu_pipeline/imu_transformer/test/test_imu_transforms.cpp:13", "test"], ["include", "Eigen/Eigen", "imu_pipeline/imu_transformer/test/test_imu_transforms.cpp:15", "test"], ["include", "Eigen/Geometry", "imu_pipeline/imu_transformer/test/test_imu_transforms.cpp:16", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "imu_pipeline",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/ros-perception/imu_pipeline.git",
+ "version": "jazzy",
+ "warn": 4
+}

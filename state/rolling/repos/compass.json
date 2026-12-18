@@ -1,0 +1,985 @@
+{
+ "commit": "69857643d2d7b580eb2a6249f1f6be060628933a",
+ "core": false,
+ "deny": 1,
+ "extractor": 3,
+ "findings": {
+  "compass_conversions": {
+   "deny": [["undeclared-dependency", "tf2_sensor_msgs", "test", "find_package", "compass/compass_conversions/CMakeLists.txt:189"]],
+   "fingerprint": "692cadce42e8c081ca2a",
+   "unresolved": false,
+   "warn": []
+  },
+  "compass_interfaces": {
+   "deny": [],
+   "fingerprint": "5ecf00fc7000c36b350f",
+   "unresolved": false,
+   "warn": []
+  },
+  "magnetic_model": {
+   "deny": [],
+   "fingerprint": "52e3960f417ca941b25e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "find_package, include", ["compass/magnetic_model/CMakeLists.txt:8", "compass/magnetic_model/src/magnetic_model_manager.cpp:19", "compass/magnetic_model/src/magnetic_model_manager.cpp:21", "compass/magnetic_model/src/magnetic_model_manager.cpp:24"], ["cras_cpp_common", "rclcpp"]]
+   ]
+  },
+  "magnetometer_compass": {
+   "deny": [],
+   "fingerprint": "646ef9d85605337fc032",
+   "unresolved": false,
+   "warn": []
+  },
+  "magnetometer_pipeline": {
+   "deny": [],
+   "fingerprint": "6208fb41861a6d1eeaaa",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "find_package", ["compass/magnetometer_pipeline/CMakeLists.txt:9"], ["cras_cpp_common", "sensor_msgs", "tf2_eigen"]]
+   ]
+  }
+ },
+ "packages": {
+  "compass_conversions": {
+   "compiles": true,
+   "include": {
+    "compass_conversions": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 52]],
+    "children": {
+     "author": 18,
+     "build_depend": 23,
+     "buildtool_depend": 20,
+     "depend": 37,
+     "description": 8,
+     "exec_depend": 30,
+     "export": 51,
+     "license": 12,
+     "maintainer": 10,
+     "name": 6,
+     "test_depend": 47,
+     "url": 14,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gen_version_h",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "angles",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "geographiclib",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "magnetic_model",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "angles",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "geographiclib",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "magnetic_model",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "compass_interfaces",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "cras_cpp_common",
+      null,
+      {},
+      38
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      41
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      43
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      44
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      48
+     ],
+     [
+      "test_depend",
+      "cras_lint",
+      null,
+      {},
+      49
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "compass_conversions",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 5,
+    "maintainer": [["Martin Pecka", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["compass_conversions", 6]],
+    "root": "package",
+    "url": [["repository", 14], ["bugtracker", 15], ["website", 16]],
+    "version": [["4.0.1", null, 7]]
+   },
+   "path": "compass/compass_conversions",
+   "refs": [["find_package", "ament_cmake", "compass/compass_conversions/CMakeLists.txt:7", "build"], ["find_package", "angles", "compass/compass_conversions/CMakeLists.txt:8", "build"], ["find_package", "compass_interfaces", "compass/compass_conversions/CMakeLists.txt:9", "build"], ["find_package", "cras_cpp_common", "compass/compass_conversions/CMakeLists.txt:10", "build"], ["find_package", "geometry_msgs", "compass/compass_conversions/CMakeLists.txt:11", "build"], ["find_package", "magnetic_model", "compass/compass_conversions/CMakeLists.txt:12", "build"], ["find_package", "message_filters", "compass/compass_conversions/CMakeLists.txt:13", "build"], ["find_package", "pluginlib", "compass/compass_conversions/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "compass/compass_conversions/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_components", "compass/compass_conversions/CMakeLists.txt:16", "build"], ["find_package", "sensor_msgs", "compass/compass_conversions/CMakeLists.txt:17", "build"], ["find_package", "std_msgs", "compass/compass_conversions/CMakeLists.txt:18", "build"], ["find_package", "tf2", "compass/compass_conversions/CMakeLists.txt:19", "build"], ["find_package", "tf2_geometry_msgs", "compass/compass_conversions/CMakeLists.txt:20", "build"], ["find_package", "tf2_ros", "compass/compass_conversions/CMakeLists.txt:21", "build"], ["find_package", "cras_lint", "compass/compass_conversions/CMakeLists.txt:183", "test"], ["find_package", "ament_cmake_gtest", "compass/compass_conversions/CMakeLists.txt:187", "test"], ["find_package", "ament_cmake_ros", "compass/compass_conversions/CMakeLists.txt:188", "test"], ["find_package", "tf2_sensor_msgs", "compass/compass_conversions/CMakeLists.txt:189", "test"], ["include", "message_filters/subscriber.hpp", "compass/compass_conversions/cmake/message_filters_has_node_interfaces.cpp:10", "build"], ["include", "message_filters/subscriber.hpp", "compass/compass_conversions/cmake/message_filters_subscriber_base_is_template.cpp:10", "build"], ["include", "tf2_ros/create_timer_ros.hpp", "compass/compass_conversions/cmake/tf2_ros_has_node_interfaces.cpp:10", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:17", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:18", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:19", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:20", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:21", "build"], ["include", "message_filters/message_event.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:22", "build"], ["include", "rclcpp/generic_subscription.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:23", "build"], ["include", "rclcpp/node.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:24", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:25", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:26", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:27", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:28", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:29", "build"], ["include", "rclcpp/node_interfaces/node_topics_interface.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:30", "build"], ["include", "rclcpp/serialized_message.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:31", "build"], ["include", "rclcpp/time.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:32", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:33", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:34", "build"], ["include", "std_msgs/msg/header.hpp", "compass/compass_conversions/include/compass_conversions/compass_converter.hpp:35", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:17", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:18", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:19", "build"], ["include", "message_filters/subscriber.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:20", "build"], ["include", "rclcpp/node.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:21", "build"], ["include", "rclcpp/node_options.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:22", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:23", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:24", "build"], ["include", "std_msgs/msg/int32.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:25", "build"], ["include", "tf2_ros/buffer.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:26", "build"], ["include", "tf2_ros/message_filter.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:27", "build"], ["include", "tf2_ros/transform_listener.hpp", "compass/compass_conversions/include/compass_conversions/compass_transformer.hpp:28", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:17", "build"], ["include", "message_filters/connection.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:18", "build"], ["include", "message_filters/message_event.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:19", "build"], ["include", "message_filters/simple_filter.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:20", "build"], ["include", "message_filters/subscriber.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:21", "build"], ["include", "rclcpp/clock.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:22", "build"], ["include", "rclcpp/generic_subscription.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:23", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:24", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:25", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:26", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:27", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:28", "build"], ["include", "rclcpp/node_interfaces/node_topics_interface.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:29", "build"], ["include", "rclcpp/serialized_message.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:30", "build"], ["include", "rclcpp/subscription.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:31", "build"], ["include", "rclcpp/subscription_options.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:32", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:33", "build"], ["include", "std_msgs/msg/int32.hpp", "compass/compass_conversions/include/compass_conversions/message_filter.hpp:34", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/include/compass_conversions/tf2_compass_msgs.hpp:14", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "compass/compass_conversions/include/compass_conversions/tf2_compass_msgs.hpp:15", "build"], ["include", "tf2/convert.hpp", "compass/compass_conversions/include/compass_conversions/tf2_compass_msgs.hpp:16", "build"], ["include", "tf2/time.hpp", "compass/compass_conversions/include/compass_conversions/tf2_compass_msgs.hpp:17", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/include/compass_conversions/topic_names.hpp:20", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/include/compass_conversions/topic_names.hpp:21", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/include/compass_conversions/topic_names.hpp:22", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/include/compass_conversions/topic_names.hpp:23", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:19", "build"], ["include", "compass_interfaces/string_utils.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:20", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:21", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:22", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:23", "build"], ["include", "message_filters/subscriber.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:24", "build"], ["include", "rclcpp/logging.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:25", "build"], ["include", "rclcpp/node.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:27", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:28", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:29", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:30", "build"], ["include", "std_msgs/msg/int32.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:31", "build"], ["include", "tf2/exceptions.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:32", "build"], ["include", "tf2_ros/create_timer_ros.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:33", "build"], ["include", "tf2_ros/message_filter.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:34", "build"], ["include", "tf2_ros/transform_listener.hpp", "compass/compass_conversions/nodelets/compass_transformer.cpp:35", "build"], ["include", "GeographicLib/Constants.hpp", "compass/compass_conversions/src/compass_converter.cpp:18", "build"], ["include", "GeographicLib/UTMUPS.hpp", "compass/compass_conversions/src/compass_converter.cpp:19", "build"], ["include", "tl/expected.hpp", "compass/compass_conversions/src/compass_converter.cpp:20", "build"], ["include", "angles/angles.h", "compass/compass_conversions/src/compass_converter.cpp:22", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/src/compass_converter.cpp:25", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/compass_conversions/src/compass_converter.cpp:26", "build"], ["include", "cras_cpp_common/format.hpp", "compass/compass_conversions/src/compass_converter.cpp:27", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/src/compass_converter.cpp:28", "build"], ["include", "cras_cpp_common/tf2_utils.hpp", "compass/compass_conversions/src/compass_converter.cpp:29", "build"], ["include", "cras_cpp_common/time_utils.hpp", "compass/compass_conversions/src/compass_converter.cpp:30", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/src/compass_converter.cpp:31", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "compass/compass_conversions/src/compass_converter.cpp:32", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/src/compass_converter.cpp:33", "build"], ["include", "magnetic_model/magnetic_model.hpp", "compass/compass_conversions/src/compass_converter.cpp:34", "build"], ["include", "magnetic_model/magnetic_model_manager.hpp", "compass/compass_conversions/src/compass_converter.cpp:35", "build"], ["include", "message_filters/message_event.hpp", "compass/compass_conversions/src/compass_converter.cpp:36", "build"], ["include", "message_filters/message_traits.hpp", "compass/compass_conversions/src/compass_converter.cpp:37", "build"], ["include", "rclcpp/node.hpp", "compass/compass_conversions/src/compass_converter.cpp:38", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/compass_conversions/src/compass_converter.cpp:39", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "compass/compass_conversions/src/compass_converter.cpp:40", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/compass_conversions/src/compass_converter.cpp:41", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/compass_conversions/src/compass_converter.cpp:42", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "compass/compass_conversions/src/compass_converter.cpp:43", "build"], ["include", "rclcpp/node_interfaces/node_topics_interface.hpp", "compass/compass_conversions/src/compass_converter.cpp:44", "build"], ["include", "rclcpp/serialized_message.hpp", "compass/compass_conversions/src/compass_converter.cpp:45", "build"], ["include", "rclcpp/time.hpp", "compass/compass_conversions/src/compass_converter.cpp:46", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/src/compass_converter.cpp:47", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/src/compass_converter.cpp:48", "build"], ["include", "std_msgs/msg/header.hpp", "compass/compass_conversions/src/compass_converter.cpp:49", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "compass/compass_conversions/src/compass_converter.cpp:50", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "compass/compass_conversions/src/compass_converter.cpp:51", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/src/message_filter.cpp:16", "build"], ["include", "compass_interfaces/string_utils.hpp", "compass/compass_conversions/src/message_filter.cpp:17", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/src/message_filter.cpp:18", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/src/message_filter.cpp:19", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/src/message_filter.cpp:20", "build"], ["include", "message_filters/message_event.hpp", "compass/compass_conversions/src/message_filter.cpp:21", "build"], ["include", "message_filters/subscriber.hpp", "compass/compass_conversions/src/message_filter.cpp:22", "build"], ["include", "rclcpp/node_interfaces/get_node_clock_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:23", "build"], ["include", "rclcpp/node_interfaces/get_node_logging_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:24", "build"], ["include", "rclcpp/node_interfaces/get_node_topics_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:25", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:26", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:27", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/compass_conversions/src/message_filter.cpp:28", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:29", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:30", "build"], ["include", "rclcpp/node_interfaces/node_topics_interface.hpp", "compass/compass_conversions/src/message_filter.cpp:31", "build"], ["include", "rclcpp/qos.hpp", "compass/compass_conversions/src/message_filter.cpp:32", "build"], ["include", "rclcpp/serialization.hpp", "compass/compass_conversions/src/message_filter.cpp:33", "build"], ["include", "rclcpp/serialized_message.hpp", "compass/compass_conversions/src/message_filter.cpp:34", "build"], ["include", "rclcpp/subscription_options.hpp", "compass/compass_conversions/src/message_filter.cpp:35", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/src/message_filter.cpp:36", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/src/message_filter.cpp:37", "build"], ["include", "angles/angles.h", "compass/compass_conversions/src/tf2_compass_msgs.cpp:12", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/src/tf2_compass_msgs.cpp:14", "build"], ["include", "cras_cpp_common/tf2_utils.hpp", "compass/compass_conversions/src/tf2_compass_msgs.cpp:15", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "compass/compass_conversions/src/tf2_compass_msgs.cpp:16", "build"], ["include", "rclcpp/time.hpp", "compass/compass_conversions/src/tf2_compass_msgs.cpp:17", "build"], ["include", "tf2/time.hpp", "compass/compass_conversions/src/tf2_compass_msgs.cpp:18", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/src/topic_names.cpp:16", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/src/topic_names.cpp:17", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/src/topic_names.cpp:18", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/src/topic_names.cpp:19", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/src/topic_names.cpp:20", "build"], ["include", "gtest/gtest.h", "compass/compass_conversions/test/test_compass_converter.cpp:14", "test"], ["include", "angles/angles.h", "compass/compass_conversions/test/test_compass_converter.cpp:16", "test"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/test/test_compass_converter.cpp:18", "test"], ["include", "cras_cpp_common/time_utils.hpp", "compass/compass_conversions/test/test_compass_converter.cpp:19", "test"], ["include", "rclcpp/node.hpp", "compass/compass_conversions/test/test_compass_converter.cpp:20", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/test/test_compass_converter.cpp:21", "test"], ["include", "gtest/gtest.h", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:15", "test"], ["include", "angles/angles.h", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:17", "test"], ["include", "builtin_interfaces/msg/time.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:18", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:20", "test"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:21", "test"], ["include", "cras_cpp_common/test_utils.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:22", "test"], ["include", "cras_cpp_common/tf2_utils.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:23", "test"], ["include", "cras_cpp_common/time_utils.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:24", "test"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:25", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:26", "test"], ["include", "rclcpp/utilities.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:27", "test"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:28", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:29", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:30", "test"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:31", "test"], ["include", "tf2_ros/buffer.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:32", "test"], ["include", "tf2_ros/create_timer_ros.hpp", "compass/compass_conversions/test/test_compass_transformer_nodelet.cpp:33", "test"], ["include", "gtest/gtest.h", "compass/compass_conversions/test/test_message_filter.cpp:13", "test"], ["include", "angles/angles.h", "compass/compass_conversions/test/test_message_filter.cpp:15", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/test/test_message_filter.cpp:17", "test"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/test/test_message_filter.cpp:18", "test"], ["include", "cras_cpp_common/time_utils.hpp", "compass/compass_conversions/test/test_message_filter.cpp:19", "test"], ["include", "message_filters/message_event.hpp", "compass/compass_conversions/test/test_message_filter.cpp:20", "test"], ["include", "message_filters/simple_filter.hpp", "compass/compass_conversions/test/test_message_filter.cpp:21", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/compass_conversions/test/test_message_filter.cpp:22", "test"], ["include", "gtest/gtest.h", "compass/compass_conversions/test/test_tf2_compass_msgs.cpp:15", "test"], ["include", "angles/angles.h", "compass/compass_conversions/test/test_tf2_compass_msgs.cpp:17", "test"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_conversions/test/test_tf2_compass_msgs.cpp:19", "test"], ["include", "cras_cpp_common/time_utils.hpp", "compass/compass_conversions/test/test_tf2_compass_msgs.cpp:20", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "compass/compass_conversions/test/test_tf2_compass_msgs.cpp:21", "test"], ["include", "tf2/convert.hpp", "compass/compass_conversions/test/test_tf2_compass_msgs.cpp:22", "test"], ["include", "gtest/gtest.h", "compass/compass_conversions/test/test_topic_names.cpp:13", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_conversions/test/test_topic_names.cpp:16", "test"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/compass_conversions/test/test_topic_names.cpp:17", "test"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/compass_conversions/test/test_topic_names.cpp:18", "test"], ["include", "sensor_msgs/msg/imu.hpp", "compass/compass_conversions/test/test_topic_names.cpp:19", "test"]]
+  },
+  "compass_interfaces": {
+   "compiles": true,
+   "include": {
+    "compass_interfaces": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 18,
+     "buildtool_depend": 20,
+     "depend": 25,
+     "description": 8,
+     "exec_depend": 23,
+     "export": 33,
+     "license": 12,
+     "maintainer": 10,
+     "member_of_group": 31,
+     "name": 6,
+     "test_depend": 28,
+     "url": 14,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gen_version_h",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "cras_cpp_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "cras_lint",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "compass_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 5,
+    "maintainer": [["Martin Pecka", true, 10]],
+    "member_of_group": [["rosidl_interface_packages", null, 31]],
+    "metapackage": null,
+    "name": [["compass_interfaces", 6]],
+    "root": "package",
+    "url": [["repository", 14], ["bugtracker", 15], ["website", 16]],
+    "version": [["4.0.1", null, 7]]
+   },
+   "path": "compass/compass_interfaces",
+   "refs": [["find_package", "ament_cmake", "compass/compass_interfaces/CMakeLists.txt:7", "build"], ["find_package", "cras_cpp_common", "compass/compass_interfaces/CMakeLists.txt:8", "build"], ["find_package", "std_msgs", "compass/compass_interfaces/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "compass/compass_interfaces/CMakeLists.txt:11", "build"], ["find_package", "cras_lint", "compass/compass_interfaces/CMakeLists.txt:49", "test"], ["find_package", "ament_cmake_gtest", "compass/compass_interfaces/CMakeLists.txt:53", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_interfaces/include/compass_interfaces/string_utils.hpp:14", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_interfaces/src/string_utils.cpp:12", "build"], ["include", "cras_cpp_common/format.hpp", "compass/compass_interfaces/src/string_utils.cpp:14", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_interfaces/src/string_utils.cpp:15", "build"], ["include", "gtest/gtest.h", "compass/compass_interfaces/test/test_string_utils.cpp:10", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/compass_interfaces/test/test_string_utils.cpp:14", "test"], ["include", "cras_cpp_common/string_utils.hpp", "compass/compass_interfaces/test/test_string_utils.cpp:16", "test"]]
+  },
+  "magnetic_model": {
+   "compiles": true,
+   "include": {
+    "magnetic_model": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 19,
+     "build_depend": 29,
+     "buildtool_depend": 21,
+     "depend": 24,
+     "description": 8,
+     "exec_depend": 32,
+     "export": 38,
+     "license": 12,
+     "maintainer": 10,
+     "name": 6,
+     "test_depend": 35,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gen_version_h",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "cras_cpp_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "angles",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "geographiclib",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "angles",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "geographiclib",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "cras_lint",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "magnetic_model",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12], ["Public Domain", "share/data/magnetic/LICENSE", true, 13]],
+    "line": 5,
+    "maintainer": [["Martin Pecka", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["magnetic_model", 6]],
+    "root": "package",
+    "url": [["repository", 15], ["bugtracker", 16], ["website", 17]],
+    "version": [["4.0.1", null, 7]]
+   },
+   "path": "compass/magnetic_model",
+   "refs": [["find_package", "ament_cmake", "compass/magnetic_model/CMakeLists.txt:7", "build"], ["find_package", "ament_index_cpp", "compass/magnetic_model/CMakeLists.txt:8", "build"], ["find_package", "angles", "compass/magnetic_model/CMakeLists.txt:9", "build"], ["find_package", "cras_cpp_common", "compass/magnetic_model/CMakeLists.txt:10", "build"], ["find_package", "geometry_msgs", "compass/magnetic_model/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "compass/magnetic_model/CMakeLists.txt:12", "build"], ["find_package", "sensor_msgs", "compass/magnetic_model/CMakeLists.txt:13", "build"], ["find_package", "GeographicLib", "compass/magnetic_model/CMakeLists.txt:16", "build"], ["find_package", "cras_lint", "compass/magnetic_model/CMakeLists.txt:60", "test"], ["find_package", "ament_cmake_gtest", "compass/magnetic_model/CMakeLists.txt:64", "test"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:15", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:16", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:17", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:18", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:19", "build"], ["include", "rclcpp/time.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:20", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:21", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model.hpp:22", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model_manager.hpp:16", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model_manager.hpp:18", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model_manager.hpp:19", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model_manager.hpp:20", "build"], ["include", "rclcpp/time.hpp", "compass/magnetic_model/include/magnetic_model/magnetic_model_manager.hpp:21", "build"], ["include", "GeographicLib/Constants.hpp", "compass/magnetic_model/src/magnetic_model.cpp:14", "build"], ["include", "GeographicLib/MagneticModel.hpp", "compass/magnetic_model/src/magnetic_model.cpp:15", "build"], ["include", "angles/angles.h", "compass/magnetic_model/src/magnetic_model.cpp:17", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetic_model/src/magnetic_model.cpp:18", "build"], ["include", "cras_cpp_common/format.hpp", "compass/magnetic_model/src/magnetic_model.cpp:19", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/magnetic_model/src/magnetic_model.cpp:20", "build"], ["include", "cras_cpp_common/time_utils.hpp", "compass/magnetic_model/src/magnetic_model.cpp:21", "build"], ["include", "rclcpp/clock.hpp", "compass/magnetic_model/src/magnetic_model.cpp:23", "build"], ["include", "rclcpp/logger.hpp", "compass/magnetic_model/src/magnetic_model.cpp:24", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/magnetic_model/src/magnetic_model.cpp:25", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetic_model/src/magnetic_model.cpp:26", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetic_model/src/magnetic_model.cpp:27", "build"], ["include", "rclcpp/time.hpp", "compass/magnetic_model/src/magnetic_model.cpp:28", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetic_model/src/magnetic_model.cpp:29", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetic_model/src/magnetic_model.cpp:30", "build"], ["include", "GeographicLib/MagneticModel.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:17", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:19", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:21", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:24", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:26", "build"], ["include", "cras_cpp_common/format.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:27", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:28", "build"], ["include", "cras_cpp_common/time_utils.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:29", "build"], ["include", "rclcpp/logger.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:32", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:33", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:34", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:35", "build"], ["include", "rclcpp/time.hpp", "compass/magnetic_model/src/magnetic_model_manager.cpp:36", "build"], ["include", "gtest/gtest.h", "compass/magnetic_model/test/test_magnetic_model.cpp:15", "test"], ["include", "angles/angles.h", "compass/magnetic_model/test/test_magnetic_model.cpp:17", "test"], ["include", "cras_cpp_common/string_utils.hpp", "compass/magnetic_model/test/test_magnetic_model.cpp:18", "test"], ["include", "cras_cpp_common/test_utils.hpp", "compass/magnetic_model/test/test_magnetic_model.cpp:19", "test"], ["include", "cras_cpp_common/time_utils.hpp", "compass/magnetic_model/test/test_magnetic_model.cpp:20", "test"], ["include", "rclcpp/node.hpp", "compass/magnetic_model/test/test_magnetic_model.cpp:23", "test"]]
+  },
+  "magnetometer_compass": {
+   "compiles": true,
+   "include": {
+    "magnetometer_compass": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 59]],
+    "children": {
+     "author": 18,
+     "build_depend": 31,
+     "buildtool_depend": 20,
+     "depend": 23,
+     "description": 8,
+     "exec_depend": 42,
+     "export": 58,
+     "license": 12,
+     "maintainer": 10,
+     "name": 6,
+     "test_depend": 53,
+     "url": 14,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gen_version_h",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "cras_cpp_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "compass_interfaces",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "angles",
+      null,
+      {},
+      31
+     ],
+     [
+      "build_depend",
+      "compass_conversions",
+      null,
+      {},
+      32
+     ],
+     [
+      "build_depend",
+      "magnetometer_pipeline",
+      null,
+      {},
+      33
+     ],
+     [
+      "build_depend",
+      "message_filters",
+      null,
+      {},
+      34
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      35
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      36
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "build_depend",
+      "tf2",
+      null,
+      {},
+      38
+     ],
+     [
+      "build_depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      39
+     ],
+     [
+      "build_depend",
+      "tf2_sensor_msgs",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "angles",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "compass_conversions",
+      null,
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "magnetometer_pipeline",
+      null,
+      {},
+      44
+     ],
+     [
+      "exec_depend",
+      "message_filters",
+      null,
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      46
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      47
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      48
+     ],
+     [
+      "exec_depend",
+      "tf2",
+      null,
+      {},
+      49
+     ],
+     [
+      "exec_depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      50
+     ],
+     [
+      "exec_depend",
+      "tf2_sensor_msgs",
+      null,
+      {},
+      51
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      53
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      54
+     ],
+     [
+      "test_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      55
+     ],
+     [
+      "test_depend",
+      "cras_lint",
+      null,
+      {},
+      56
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "magnetometer_compass",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 5,
+    "maintainer": [["Martin Pecka", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["magnetometer_compass", 6]],
+    "root": "package",
+    "url": [["repository", 14], ["bugtracker", 15], ["website", 16]],
+    "version": [["4.0.1", null, 7]]
+   },
+   "path": "compass/magnetometer_compass",
+   "refs": [["find_package", "ament_cmake", "compass/magnetometer_compass/CMakeLists.txt:7", "build"], ["find_package", "angles", "compass/magnetometer_compass/CMakeLists.txt:8", "build"], ["find_package", "compass_conversions", "compass/magnetometer_compass/CMakeLists.txt:9", "build"], ["find_package", "compass_interfaces", "compass/magnetometer_compass/CMakeLists.txt:10", "build"], ["find_package", "cras_cpp_common", "compass/magnetometer_compass/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "compass/magnetometer_compass/CMakeLists.txt:12", "build"], ["find_package", "magnetometer_pipeline", "compass/magnetometer_compass/CMakeLists.txt:13", "build"], ["find_package", "message_filters", "compass/magnetometer_compass/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "compass/magnetometer_compass/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "compass/magnetometer_compass/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_components", "compass/magnetometer_compass/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "compass/magnetometer_compass/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "compass/magnetometer_compass/CMakeLists.txt:19", "build"], ["find_package", "tf2", "compass/magnetometer_compass/CMakeLists.txt:20", "build"], ["find_package", "tf2_geometry_msgs", "compass/magnetometer_compass/CMakeLists.txt:21", "build"], ["find_package", "tf2_ros", "compass/magnetometer_compass/CMakeLists.txt:22", "build"], ["find_package", "tf2_sensor_msgs", "compass/magnetometer_compass/CMakeLists.txt:23", "build"], ["find_package", "Eigen3", "compass/magnetometer_compass/CMakeLists.txt:25", "build"], ["find_package", "cras_lint", "compass/magnetometer_compass/CMakeLists.txt:158", "test"], ["find_package", "ament_cmake_gtest", "compass/magnetometer_compass/CMakeLists.txt:162", "test"], ["find_package", "ament_cmake_ros", "compass/magnetometer_compass/CMakeLists.txt:163", "test"], ["find_package", "tf2_sensor_msgs", "compass/magnetometer_compass/CMakeLists.txt:164", "test"], ["include", "tf2_ros/create_timer_ros.hpp", "compass/magnetometer_compass/cmake/tf2_ros_has_node_interfaces.cpp:10", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/cmake/tf2_sensor_msgs_has_imu.cpp:10", "build"], ["include", "tf2_sensor_msgs/tf2_sensor_msgs.hpp", "compass/magnetometer_compass/cmake/tf2_sensor_msgs_has_imu.cpp:11", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:14", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:15", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:16", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:17", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:18", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:19", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:20", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:21", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:22", "build"], ["include", "tf2_ros/buffer.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass.hpp:23", "build"], ["include", "compass_conversions/compass_converter.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:14", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:15", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:16", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:17", "build"], ["include", "magnetometer_pipeline/message_filter.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:20", "build"], ["include", "message_filters/subscriber.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:21", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:22", "build"], ["include", "message_filters/synchronizer.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:23", "build"], ["include", "rclcpp/node.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:24", "build"], ["include", "rclcpp/node_options.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:25", "build"], ["include", "rclcpp/publisher.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:26", "build"], ["include", "rclcpp/subscription.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:27", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:28", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:29", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:30", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:31", "build"], ["include", "tf2_ros/buffer.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:32", "build"], ["include", "tf2_ros/transform_listener.hpp", "compass/magnetometer_compass/include/magnetometer_compass/magnetometer_compass_nodelet.hpp:33", "build"], ["include", "tf2_sensor_msgs/tf2_sensor_msgs.hpp", "compass/magnetometer_compass/include/magnetometer_compass/tf2_sensor_msgs.hpp:45", "build"], ["include", "Eigen/Eigen", "compass/magnetometer_compass/include/magnetometer_compass/tf2_sensor_msgs.hpp:51", "build"], ["include", "Eigen/Geometry", "compass/magnetometer_compass/include/magnetometer_compass/tf2_sensor_msgs.hpp:52", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/include/magnetometer_compass/tf2_sensor_msgs.hpp:54", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_compass/include/magnetometer_compass/tf2_sensor_msgs.hpp:55", "build"], ["include", "tf2/convert.hpp", "compass/magnetometer_compass/include/magnetometer_compass/tf2_sensor_msgs.hpp:56", "build"], ["include", "tf2_ros/buffer_interface.hpp", "compass/magnetometer_compass/include/magnetometer_compass/tf2_sensor_msgs.hpp:57", "build"], ["include", "compass_conversions/compass_converter.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:13", "build"], ["include", "compass_conversions/message_filter.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:14", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:15", "build"], ["include", "cras_cpp_common/rate_limiter.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:16", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:17", "build"], ["include", "message_filters/subscriber.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:18", "build"], ["include", "rclcpp/node.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:19", "build"], ["include", "rclcpp/node_options.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:20", "build"], ["include", "rclcpp/publisher.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:21", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:22", "build"], ["include", "std_msgs/msg/int32.hpp", "compass/magnetometer_compass/include/magnetometer_compass/visualize_azimuth_nodelet.hpp:23", "build"], ["include", "compass_conversions/compass_converter.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:13", "build"], ["include", "compass_conversions/topic_names.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:14", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:15", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:16", "build"], ["include", "cras_cpp_common/tf2_utils.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:17", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:18", "build"], ["include", "geometry_msgs/msg/quaternion_stamped.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:19", "build"], ["include", "magnetometer_pipeline/message_filter.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:23", "build"], ["include", "message_filters/subscriber.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:24", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:25", "build"], ["include", "message_filters/synchronizer.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:26", "build"], ["include", "rclcpp/logger.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:27", "build"], ["include", "rclcpp/node.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:28", "build"], ["include", "rclcpp/node_options.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:29", "build"], ["include", "rclcpp/publisher.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:30", "build"], ["include", "rclcpp/subscription.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:31", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:32", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:33", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:34", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:35", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:36", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:37", "build"], ["include", "tf2_ros/buffer.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:38", "build"], ["include", "tf2_ros/create_timer_ros.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:39", "build"], ["include", "tf2_ros/transform_listener.hpp", "compass/magnetometer_compass/nodelets/magnetometer_compass_nodelet.cpp:40", "build"], ["include", "compass_conversions/compass_converter.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:14", "build"], ["include", "compass_conversions/message_filter.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:15", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:16", "build"], ["include", "cras_cpp_common/rate_limiter.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:17", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:18", "build"], ["include", "message_filters/subscriber.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:20", "build"], ["include", "rclcpp/logger.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:21", "build"], ["include", "rclcpp/node.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:22", "build"], ["include", "rclcpp/node_options.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:23", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:24", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:25", "build"], ["include", "std_msgs/msg/int32.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:26", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:27", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "compass/magnetometer_compass/nodelets/visualize_azimuth_nodelet.cpp:28", "build"], ["include", "angles/angles.h", "compass/magnetometer_compass/src/magnetometer_compass.cpp:15", "build"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:16", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:17", "build"], ["include", "cras_cpp_common/format.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:18", "build"], ["include", "cras_cpp_common/tf2_utils.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:19", "build"], ["include", "rclcpp/duration.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:22", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:23", "build"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:24", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:25", "build"], ["include", "tf2/exceptions.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:26", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:27", "build"], ["include", "tf2/time.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:28", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:29", "build"], ["include", "tf2_ros/buffer.hpp", "compass/magnetometer_compass/src/magnetometer_compass.cpp:30", "build"], ["include", "gtest/gtest.h", "compass/magnetometer_compass/test/test_magnetometer_compass.cpp:13", "test"], ["include", "builtin_interfaces/msg/time.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass.cpp:15", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass.cpp:16", "test"], ["include", "rclcpp/node.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass.cpp:18", "test"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass.cpp:19", "test"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass.cpp:20", "test"], ["include", "tf2_ros/buffer.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass.cpp:21", "test"], ["include", "Eigen/Core", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:18", "test"], ["include", "Eigen/LU", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:19", "test"], ["include", "gtest/gtest.h", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:20", "test"], ["include", "angles/angles.h", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:22", "test"], ["include", "builtin_interfaces/msg/time.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:23", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:24", "test"], ["include", "cras_cpp_common/test_utils.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:25", "test"], ["include", "cras_cpp_common/tf2_utils.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:26", "test"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:27", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:28", "test"], ["include", "rclcpp/publisher.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:31", "test"], ["include", "rclcpp/rclcpp.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:32", "test"], ["include", "rclcpp/subscription.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:33", "test"], ["include", "rclcpp/utilities.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:34", "test"], ["include", "sensor_msgs/msg/imu.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:35", "test"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:36", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:37", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:38", "test"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:39", "test"], ["include", "tf2_ros/buffer.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:40", "test"], ["include", "tf2_sensor_msgs/tf2_sensor_msgs.hpp", "compass/magnetometer_compass/test/test_magnetometer_compass_nodelet.cpp:41", "test"], ["include", "gtest/gtest.h", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:14", "test"], ["include", "compass_interfaces/msg/azimuth.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:16", "test"], ["include", "cras_cpp_common/string_utils.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:17", "test"], ["include", "cras_cpp_common/test_utils.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:18", "test"], ["include", "cras_cpp_common/time_utils.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:19", "test"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:20", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:22", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:23", "test"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "compass/magnetometer_compass/test/test_visualize_azimuth_nodelet.cpp:24", "test"]]
+  },
+  "magnetometer_pipeline": {
+   "compiles": true,
+   "include": {
+    "magnetometer_pipeline": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 47]],
+    "children": {
+     "author": 18,
+     "build_depend": 29,
+     "buildtool_depend": 20,
+     "depend": 24,
+     "description": 8,
+     "exec_depend": 34,
+     "export": 46,
+     "license": 12,
+     "maintainer": 10,
+     "name": 6,
+     "test_depend": 42,
+     "url": 14,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gen_version_h",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "cras_cpp_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      30
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      31
+     ],
+     [
+      "build_depend",
+      "tf2_eigen",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "std_srvs",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "tf2_eigen",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "cras_lint",
+      null,
+      {},
+      44
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "magnetometer_pipeline",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 5,
+    "maintainer": [["Martin Pecka", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["magnetometer_pipeline", 6]],
+    "root": "package",
+    "url": [["repository", 14], ["bugtracker", 15], ["website", 16]],
+    "version": [["4.0.1", null, 7]]
+   },
+   "path": "compass/magnetometer_pipeline",
+   "refs": [["find_package", "ament_cmake", "compass/magnetometer_pipeline/CMakeLists.txt:7", "build"], ["find_package", "cras_cpp_common", "compass/magnetometer_pipeline/CMakeLists.txt:8", "build"], ["find_package", "geometry_msgs", "compass/magnetometer_pipeline/CMakeLists.txt:9", "build"], ["find_package", "message_filters", "compass/magnetometer_pipeline/CMakeLists.txt:10", "build"], ["find_package", "pluginlib", "compass/magnetometer_pipeline/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "compass/magnetometer_pipeline/CMakeLists.txt:12", "build"], ["find_package", "rclcpp_components", "compass/magnetometer_pipeline/CMakeLists.txt:13", "build"], ["find_package", "sensor_msgs", "compass/magnetometer_pipeline/CMakeLists.txt:14", "build"], ["find_package", "tf2_eigen", "compass/magnetometer_pipeline/CMakeLists.txt:15", "build"], ["find_package", "Eigen3", "compass/magnetometer_pipeline/CMakeLists.txt:17", "build"], ["find_package", "cras_lint", "compass/magnetometer_pipeline/CMakeLists.txt:103", "test"], ["find_package", "ament_cmake_gtest", "compass/magnetometer_pipeline/CMakeLists.txt:107", "test"], ["find_package", "ament_cmake_ros", "compass/magnetometer_pipeline/CMakeLists.txt:108", "test"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/bias_remover.hpp:14", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/bias_remover.hpp:15", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/bias_remover.hpp:16", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/bias_remover.hpp:17", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/bias_remover.hpp:18", "build"], ["include", "message_filters/subscriber.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/magnetometer_bias_remover_nodelet.hpp:14", "build"], ["include", "rclcpp/node.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/magnetometer_bias_remover_nodelet.hpp:15", "build"], ["include", "rclcpp/node_options.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/magnetometer_bias_remover_nodelet.hpp:16", "build"], ["include", "rclcpp/publisher.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/magnetometer_bias_remover_nodelet.hpp:17", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/magnetometer_bias_remover_nodelet.hpp:18", "build"], ["include", "message_filters/connection.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:14", "build"], ["include", "message_filters/message_event.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:15", "build"], ["include", "message_filters/simple_filter.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:16", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:17", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:18", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:19", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:20", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/include/magnetometer_pipeline/message_filter.hpp:21", "build"], ["include", "message_filters/subscriber.hpp", "compass/magnetometer_pipeline/nodelets/magnetometer_bias_remover_nodelet.cpp:16", "build"], ["include", "rclcpp/node.hpp", "compass/magnetometer_pipeline/nodelets/magnetometer_bias_remover_nodelet.cpp:17", "build"], ["include", "rclcpp/node_options.hpp", "compass/magnetometer_pipeline/nodelets/magnetometer_bias_remover_nodelet.cpp:18", "build"], ["include", "rclcpp/publisher.hpp", "compass/magnetometer_pipeline/nodelets/magnetometer_bias_remover_nodelet.cpp:19", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "compass/magnetometer_pipeline/nodelets/magnetometer_bias_remover_nodelet.cpp:20", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/nodelets/magnetometer_bias_remover_nodelet.cpp:21", "build"], ["include", "Eigen/Core", "compass/magnetometer_pipeline/src/bias_remover.cpp:13", "build"], ["include", "cras_cpp_common/expected.hpp", "compass/magnetometer_pipeline/src/bias_remover.cpp:15", "build"], ["include", "cras_cpp_common/string_utils.hpp", "compass/magnetometer_pipeline/src/bias_remover.cpp:16", "build"], ["include", "rclcpp/logger.hpp", "compass/magnetometer_pipeline/src/bias_remover.cpp:18", "build"], ["include", "rclcpp/node_interfaces/node_interfaces.hpp", "compass/magnetometer_pipeline/src/bias_remover.cpp:19", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/src/bias_remover.cpp:20", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "compass/magnetometer_pipeline/src/bias_remover.cpp:21", "build"], ["include", "message_filters/message_event.hpp", "compass/magnetometer_pipeline/src/message_filter.cpp:13", "build"], ["include", "rclcpp/logging.hpp", "compass/magnetometer_pipeline/src/message_filter.cpp:14", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "compass/magnetometer_pipeline/src/message_filter.cpp:15", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "compass/magnetometer_pipeline/src/message_filter.cpp:16", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/src/message_filter.cpp:17", "build"], ["include", "gtest/gtest.h", "compass/magnetometer_pipeline/test/test_bias_remover.cpp:10", "test"], ["include", "rclcpp/logger.hpp", "compass/magnetometer_pipeline/test/test_bias_remover.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "compass/magnetometer_pipeline/test/test_bias_remover.cpp:17", "test"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/test/test_bias_remover.cpp:18", "test"], ["include", "gtest/gtest.h", "compass/magnetometer_pipeline/test/test_bias_remover_nodelet.cpp:15", "test"], ["include", "cras_cpp_common/test_utils.hpp", "compass/magnetometer_pipeline/test/test_bias_remover_nodelet.cpp:17", "test"], ["include", "rclcpp/rclcpp.hpp", "compass/magnetometer_pipeline/test/test_bias_remover_nodelet.cpp:19", "test"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/test/test_bias_remover_nodelet.cpp:20", "test"], ["include", "gtest/gtest.h", "compass/magnetometer_pipeline/test/test_message_filter.cpp:10", "test"], ["include", "message_filters/message_event.hpp", "compass/magnetometer_pipeline/test/test_message_filter.cpp:16", "test"], ["include", "message_filters/simple_filter.hpp", "compass/magnetometer_pipeline/test/test_message_filter.cpp:17", "test"], ["include", "rclcpp/rclcpp.hpp", "compass/magnetometer_pipeline/test/test_message_filter.cpp:18", "test"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "compass/magnetometer_pipeline/test/test_message_filter.cpp:19", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "compass",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ctu-vras/compass.git",
+ "version": "ros2",
+ "warn": 2
+}

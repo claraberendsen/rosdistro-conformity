@@ -1,0 +1,579 @@
+{
+ "commit": "85877cf51a87abf069eff7752b1f41de7baf98f8",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "qb_softhand_industry": {
+   "deny": [],
+   "fingerprint": "1c9ad00080efd5d2f758",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["qb_softhand_industry/qb_softhand_industry/package.xml:1"], []]
+   ]
+  },
+  "qb_softhand_industry_description": {
+   "deny": [],
+   "fingerprint": "d94f8cc9a2d9b9265141",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["qb_softhand_industry/qb_softhand_industry_description/package.xml:1"], []]
+   ]
+  },
+  "qb_softhand_industry_driver": {
+   "deny": [],
+   "fingerprint": "d17ce90012ab34d3a944",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["qb_softhand_industry/qb_softhand_industry_driver/package.xml:1"], []],
+    ["transitive-only", "qb_softhand_industry_msgs", "build", "include", ["qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:43"], ["qb_softhand_industry_srvs"]]
+   ]
+  },
+  "qb_softhand_industry_msgs": {
+   "deny": [],
+   "fingerprint": "96d91ec9f40378a484a0",
+   "unresolved": false,
+   "warn": []
+  },
+  "qb_softhand_industry_ros2_control": {
+   "deny": [],
+   "fingerprint": "6560402199f6869f26fd",
+   "unresolved": true,
+   "warn": []
+  },
+  "qb_softhand_industry_srvs": {
+   "deny": [],
+   "fingerprint": "7f848daa47e17c328508",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "qb_softhand_industry": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 13,
+     "description": 4,
+     "exec_depend": 15,
+     "export": 19,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "qb_softhand_industry_driver",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "qb_softhand_industry_description",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "qb_softhand_industry_ros2_control",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "qb_softhand_industry",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Support Team", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_softhand_industry", 2]],
+    "root": "package",
+    "url": [["repository", 11]],
+    "version": [["2.2.0", null, 3]]
+   },
+   "path": "qb_softhand_industry/qb_softhand_industry",
+   "refs": [["find_package", "ament_cmake", "qb_softhand_industry/qb_softhand_industry/CMakeLists.txt:3", "build"]]
+  },
+  "qb_softhand_industry_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": 16,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 17]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 13,
+     "description": 4,
+     "export": 15,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "qb_softhand_industry_description",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Support Team", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_softhand_industry_description", 2]],
+    "root": "package",
+    "url": [["repository", 11]],
+    "version": [["2.2.0", null, 3]]
+   },
+   "path": "qb_softhand_industry/qb_softhand_industry_description",
+   "refs": [["find_package", "ament_cmake", "qb_softhand_industry/qb_softhand_industry_description/CMakeLists.txt:3", "build"]]
+  },
+  "qb_softhand_industry_driver": {
+   "compiles": true,
+   "include": {
+    "qb_softhand_industry_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 13,
+     "depend": 14,
+     "description": 4,
+     "doc_depend": 19,
+     "export": 20,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "qb_softhand_industry_srvs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "qb_softhand_industry_driver",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Support Team", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_softhand_industry_driver", 2]],
+    "root": "package",
+    "url": [["repository", 11]],
+    "version": [["2.2.0", null, 3]]
+   },
+   "path": "qb_softhand_industry/qb_softhand_industry_driver",
+   "refs": [["find_package", "ament_cmake", "qb_softhand_industry/qb_softhand_industry_driver/CMakeLists.txt:3", "build"], ["find_package", "rclcpp", "qb_softhand_industry/qb_softhand_industry_driver/CMakeLists.txt:4", "build"], ["find_package", "qb_softhand_industry_srvs", "qb_softhand_industry/qb_softhand_industry_driver/CMakeLists.txt:5", "build"], ["include", "sys/types.h", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:34", "build"], ["include", "sys/socket.h", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:35", "build"], ["include", "netinet/in.h", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:36", "build"], ["include", "arpa/inet.h", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:37", "build"], ["include", "rclcpp/rclcpp.hpp", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:40", "build"], ["include", "qb_softhand_industry_msgs/msg/connection_state.hpp", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:43", "build"], ["include", "qb_softhand_industry_srvs/srv/get_measurements.hpp", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:44", "build"], ["include", "qb_softhand_industry_srvs/srv/set_command.hpp", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:45", "build"], ["include", "qb_softhand_industry_srvs/srv/set_commands.hpp", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:46", "build"], ["include", "qb_softhand_industry_srvs/srv/trigger.hpp", "qb_softhand_industry/qb_softhand_industry_driver/include/qb_softhand_industry_driver/qb_softhand_industry_communication_handler.h:47", "build"]]
+  },
+  "qb_softhand_industry_msgs": {
+   "compiles": false,
+   "include": {
+    "qb_softhand_industry_msgs": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": 25,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 17,
+     "depend": 20,
+     "description": 8,
+     "exec_depend": 22,
+     "export": 24,
+     "license": 13,
+     "maintainer": 12,
+     "member_of_group": 28,
+     "name": 6,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "qb_softhand_industry_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 13]],
+    "line": 5,
+    "maintainer": [["Support Team", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 28]],
+    "metapackage": null,
+    "name": [["qb_softhand_industry_msgs", 6]],
+    "root": "package",
+    "url": [["repository", 15]],
+    "version": [["2.2.0", null, 7]]
+   },
+   "path": "qb_softhand_industry/qb_softhand_industry_msgs",
+   "refs": [["find_package", "rosidl_default_generators", "qb_softhand_industry/qb_softhand_industry_msgs/CMakeLists.txt:6", "build"], ["find_package", "ament_cmake", "qb_softhand_industry/qb_softhand_industry_msgs/CMakeLists.txt:7", "build"], ["find_package", "std_msgs", "qb_softhand_industry/qb_softhand_industry_msgs/CMakeLists.txt:8", "build"], ["include", "qb_softhand_industry_msgs/msg/resource_data.hpp", "qb_softhand_industry/qb_softhand_industry_msgs/include/qb_softhand_industry_msgs/qb_softhand_industry_msgs.h:32", "build"], ["include", "qb_softhand_industry_msgs/msg/state.hpp", "qb_softhand_industry/qb_softhand_industry_msgs/include/qb_softhand_industry_msgs/qb_softhand_industry_msgs.h:33", "build"], ["include", "qb_softhand_industry_msgs/msg/state_stamped.hpp", "qb_softhand_industry/qb_softhand_industry_msgs/include/qb_softhand_industry_msgs/qb_softhand_industry_msgs.h:34", "build"]]
+  },
+  "qb_softhand_industry_ros2_control": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 37]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 36,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "test_depend": 34,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "transmission_interface",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "qb_softhand_industry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "qb_softhand_industry_srvs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "forward_command_controller",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ros2_controllers_test_nodes",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ros2controlcli",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      34
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "qb_softhand_industry_ros2_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Support Team", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["qb_softhand_industry_ros2_control", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.2.0", null, 5]]
+   },
+   "path": "qb_softhand_industry/qb_softhand_industry_ros2_control",
+   "refs": [["find_package", "ament_cmake", "qb_softhand_industry/qb_softhand_industry_ros2_control/CMakeLists.txt:20", "build"], ["find_package", "${Dependency}", "qb_softhand_industry/qb_softhand_industry_ros2_control/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_gtest", "qb_softhand_industry/qb_softhand_industry_ros2_control/CMakeLists.txt:66", "test"], ["include", "hardware_interface/handle.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:23", "build"], ["include", "hardware_interface/hardware_info.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:24", "build"], ["include", "hardware_interface/system_interface.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:25", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:26", "build"], ["include", "rclcpp/clock.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:27", "build"], ["include", "rclcpp/logger.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:28", "build"], ["include", "rclcpp/macros.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:30", "build"], ["include", "rclcpp_lifecycle/state.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:31", "build"], ["include", "transmission_interface/transmission.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:32", "build"], ["include", "qb_softhand_industry_msgs/msg/resource_data.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:34", "build"], ["include", "qb_softhand_industry_msgs/msg/state.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:35", "build"], ["include", "qb_softhand_industry_msgs/msg/state_stamped.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:36", "build"], ["include", "qb_softhand_industry_srvs/srv/get_measurements.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:37", "build"], ["include", "qb_softhand_industry_srvs/srv/set_command.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:38", "build"], ["include", "qb_softhand_industry_srvs/srv/set_commands.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:39", "build"], ["include", "qb_softhand_industry_srvs/srv/trigger.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/include/qb_softhand_industry_ros2_control/qb_softhand_industry_ros2_control.hpp:40", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/qb_softhand_industry_ros2_control.cpp:25", "build"], ["include", "rclcpp/clock.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/qb_softhand_industry_ros2_control.cpp:26", "build"], ["include", "rclcpp/logging.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/qb_softhand_industry_ros2_control.cpp:27", "build"], ["include", "transmission_interface/simple_transmission_loader.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/qb_softhand_industry_ros2_control.cpp:28", "build"], ["include", "transmission_interface/transmission.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/qb_softhand_industry_ros2_control.cpp:29", "build"], ["include", "transmission_interface/transmission_interface_exception.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/qb_softhand_industry_ros2_control.cpp:30", "build"], ["include", "pluginlib/class_list_macros.hpp", "qb_softhand_industry/qb_softhand_industry_ros2_control/hardware/qb_softhand_industry_ros2_control.cpp:425", "build"]]
+  },
+  "qb_softhand_industry_srvs": {
+   "compiles": false,
+   "include": {
+    "qb_softhand_industry_srvs": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": 26,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 17,
+     "depend": 20,
+     "description": 8,
+     "exec_depend": 23,
+     "export": 25,
+     "license": 13,
+     "maintainer": 12,
+     "member_of_group": 29,
+     "name": 6,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "qb_softhand_industry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "qb_softhand_industry_srvs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 13]],
+    "line": 5,
+    "maintainer": [["Support Team", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 29]],
+    "metapackage": null,
+    "name": [["qb_softhand_industry_srvs", 6]],
+    "root": "package",
+    "url": [["repository", 15]],
+    "version": [["2.2.0", null, 7]]
+   },
+   "path": "qb_softhand_industry/qb_softhand_industry_srvs",
+   "refs": [["find_package", "rosidl_default_generators", "qb_softhand_industry/qb_softhand_industry_srvs/CMakeLists.txt:6", "build"], ["find_package", "ament_cmake", "qb_softhand_industry/qb_softhand_industry_srvs/CMakeLists.txt:7", "build"], ["find_package", "std_srvs", "qb_softhand_industry/qb_softhand_industry_srvs/CMakeLists.txt:8", "build"], ["find_package", "qb_softhand_industry_msgs", "qb_softhand_industry/qb_softhand_industry_srvs/CMakeLists.txt:9", "build"], ["include", "qb_softhand_industry_srvs/srv/get_measurements.hpp", "qb_softhand_industry/qb_softhand_industry_srvs/include/qb_softhand_industry_srvs/qb_softhand_industry_srvs.h:32", "build"], ["include", "qb_softhand_industry_srvs/srv/set_command.hpp", "qb_softhand_industry/qb_softhand_industry_srvs/include/qb_softhand_industry_srvs/qb_softhand_industry_srvs.h:33", "build"], ["include", "qb_softhand_industry_srvs/srv/set_commands.hpp", "qb_softhand_industry/qb_softhand_industry_srvs/include/qb_softhand_industry_srvs/qb_softhand_industry_srvs.h:34", "build"], ["include", "qb_softhand_industry_srvs/srv/trigger.hpp", "qb_softhand_industry/qb_softhand_industry_srvs/include/qb_softhand_industry_srvs/qb_softhand_industry_srvs.h:35", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "qb_softhand_industry",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://bitbucket.org/qbrobotics/qbshin-ros.git",
+ "version": "production-humble",
+ "warn": 4
+}

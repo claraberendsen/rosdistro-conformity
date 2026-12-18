@@ -1,0 +1,738 @@
+{
+ "commit": "94d4be01954ec9555380fcf2c68ba9075ec6df0b",
+ "core": false,
+ "deny": 2,
+ "extractor": 3,
+ "findings": {
+  "compass_msgs": {
+   "deny": [],
+   "fingerprint": "803db4e11cad92be5a03",
+   "unresolved": false,
+   "warn": []
+  },
+  "fusioncore_core": {
+   "deny": [],
+   "fingerprint": "44553c35dbcf60ee4bbd",
+   "unresolved": false,
+   "warn": [
+    ["url-type", "documentation", "manifest", "unknown type", ["fusioncore/fusioncore_core/package.xml:12"], []]
+   ]
+  },
+  "fusioncore_datasets": {
+   "deny": [],
+   "fingerprint": "dfe5f97e3d83ed773ab1",
+   "unresolved": false,
+   "warn": []
+  },
+  "fusioncore_gazebo": {
+   "deny": [],
+   "fingerprint": "b18d97791ed2090a6ab4",
+   "unresolved": false,
+   "warn": []
+  },
+  "fusioncore_ros": {
+   "deny": [],
+   "fingerprint": "18e6a78e17789016dd73",
+   "unresolved": false,
+   "warn": [
+    ["url-type", "documentation", "manifest", "unknown type", ["fusioncore/fusioncore_ros/package.xml:12"], []]
+   ]
+  },
+  "fusioncore_ublox": {
+   "deny": [["undeclared-dependency", "ublox_msgs", "build", "find_package", "fusioncore/fusioncore_ublox/CMakeLists.txt:22"], ["undeclared-dependency", "ublox_msgs", "build", "include", "fusioncore/fusioncore_ublox/src/gnss_doppler_bridge.cpp:9"]],
+   "fingerprint": "e000dfc532b206bfcf3f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_pytest", "test", "find_package", ["fusioncore/fusioncore_ublox/CMakeLists.txt:36"], ["nav_msgs", "rclcpp", "std_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "compass_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 5,
+     "export": 20,
+     "license": 10,
+     "maintainer": 9,
+     "member_of_group": 18,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "compass_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Manan Kharwar", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 18]],
+    "metapackage": null,
+    "name": [["compass_msgs", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.5.1", null, 4]]
+   },
+   "path": "fusioncore/compass_msgs",
+   "refs": [["find_package", "ament_cmake", "fusioncore/compass_msgs/CMakeLists.txt:4", "build"], ["find_package", "rosidl_default_generators", "fusioncore/compass_msgs/CMakeLists.txt:5", "build"], ["find_package", "std_msgs", "fusioncore/compass_msgs/CMakeLists.txt:6", "build"]]
+  },
+  "fusioncore_core": {
+   "compiles": true,
+   "include": {
+    "fusioncore": {
+     "dirs": ["sensors"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 15,
+     "description": 6,
+     "export": 18,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "fusioncore_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Manan Kharwar", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fusioncore_core", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11], ["documentation", 12]],
+    "version": [["0.5.1", null, 5]]
+   },
+   "path": "fusioncore/fusioncore_core",
+   "refs": [["find_package", "ament_cmake", "fusioncore/fusioncore_core/CMakeLists.txt:17", "build"], ["find_package", "eigen3_cmake_module", "fusioncore/fusioncore_core/CMakeLists.txt:18", "build"], ["find_package", "Eigen3", "fusioncore/fusioncore_core/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake_gtest", "fusioncore/fusioncore_core/CMakeLists.txt:35", "test"], ["include", "Eigen/Dense", "fusioncore/fusioncore_core/include/fusioncore/sensors/encoder.hpp:4", "build"], ["include", "Eigen/Dense", "fusioncore/fusioncore_core/include/fusioncore/sensors/gnss.hpp:4", "build"], ["include", "Eigen/Dense", "fusioncore/fusioncore_core/include/fusioncore/sensors/imu.hpp:3", "build"], ["include", "Eigen/Dense", "fusioncore/fusioncore_core/include/fusioncore/sensors/magnetometer.hpp:4", "build"], ["include", "Eigen/Dense", "fusioncore/fusioncore_core/include/fusioncore/sensors/vslam.hpp:4", "build"], ["include", "Eigen/Dense", "fusioncore/fusioncore_core/include/fusioncore/state.hpp:3", "build"], ["include", "Eigen/Dense", "fusioncore/fusioncore_core/include/fusioncore/ukf.hpp:5", "build"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_attitude_observability.cpp:49", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_clock_skew.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_consistency.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_continuity_auto.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_encoder.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_encoder_scale_model.cpp:30", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_fixed_dt.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_fusioncore.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_gnss.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_gnss_coast.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_gnss_manager.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_gnss_reacquire.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_gnss_reanchor.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_heading_cross_check.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_heading_observable_distance.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_idle_drift.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_imu.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_magnetometer.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_observability.cpp:15", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_outcome_tally.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_sigma_rotation_relax.cpp:16", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_sweep.cpp:3", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_time_offset.cpp:14", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_track_heading_turn_gate.cpp:17", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_ukf.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_vslam.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_core/tests/test_zero_gyro_yaw.cpp:18", "test"]]
+  },
+  "fusioncore_datasets": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 9,
+     "export": 19,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      9
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "nav_msgs",
+      null,
+      {},
+      11
+     ],
+     [
+      "exec_depend",
+      "rosgraph_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "fusioncore_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "robot_localization",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "fusioncore_datasets",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Manan Kharwar", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fusioncore_datasets", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.5.1", null, 4]]
+   },
+   "path": "fusioncore/fusioncore_datasets",
+   "refs": [["find_package", "ament_cmake", "fusioncore/fusioncore_datasets/CMakeLists.txt:4", "build"]]
+  },
+  "fusioncore_gazebo": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 25,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "ros_gz_sim",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "ros_gz_bridge",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "fusioncore_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "robot_localization",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "nav_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "visualization_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "fusioncore_gazebo",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Manan Kharwar", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fusioncore_gazebo", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.5.1", null, 5]]
+   },
+   "path": "fusioncore/fusioncore_gazebo",
+   "refs": [["find_package", "ament_cmake", "fusioncore/fusioncore_gazebo/CMakeLists.txt:4", "build"]]
+  },
+  "fusioncore_ros": {
+   "compiles": true,
+   "include": {
+    "fusioncore_ros": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 62]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 17,
+     "description": 6,
+     "export": 61,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 21,
+     "name": 4,
+     "test_depend": 48,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geographic_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "gps_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "compass_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "fusioncore_core",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "proj",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "robot_localization",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      48
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      51
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      52
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      53
+     ],
+     [
+      "test_depend",
+      "ros2run",
+      null,
+      {},
+      56
+     ],
+     [
+      "test_depend",
+      "ros2node",
+      null,
+      {},
+      57
+     ],
+     [
+      "test_depend",
+      "ros2lifecycle",
+      null,
+      {},
+      58
+     ],
+     [
+      "test_depend",
+      "ros2param",
+      null,
+      {},
+      59
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "fusioncore_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Manan Kharwar", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 21]],
+    "metapackage": null,
+    "name": [["fusioncore_ros", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11], ["documentation", 12]],
+    "version": [["0.5.1", null, 5]]
+   },
+   "path": "fusioncore/fusioncore_ros",
+   "refs": [["find_package", "ament_cmake_auto", "fusioncore/fusioncore_ros/CMakeLists.txt:17", "build"], ["find_package", "Eigen3", "fusioncore/fusioncore_ros/CMakeLists.txt:21", "build"], ["find_package", "PROJ", "fusioncore/fusioncore_ros/CMakeLists.txt:22", "build"], ["find_package", "PkgConfig", "fusioncore/fusioncore_ros/CMakeLists.txt:25", "build"], ["find_package", "ament_cmake_gtest", "fusioncore/fusioncore_ros/CMakeLists.txt:57", "test"], ["find_package", "launch_testing_ament_cmake", "fusioncore/fusioncore_ros/CMakeLists.txt:82", "test"], ["find_package", "ament_cmake_pytest", "fusioncore/fusioncore_ros/CMakeLists.txt:94", "test"], ["include", "fusioncore/fusioncore.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:3", "build"], ["include", "fusioncore/motion_model.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:4", "build"], ["include", "fusioncore/sensors/gnss.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:5", "build"], ["include", "fusioncore/sensors/vslam.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:6", "build"], ["include", "fusioncore/sensors/magnetometer.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:9", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:10", "build"], ["include", "sensor_msgs/msg/imu.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:11", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:12", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:13", "build"], ["include", "sensor_msgs/msg/nav_sat_status.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:14", "build"], ["include", "gps_msgs/msg/gps_fix.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:15", "build"], ["include", "nav_msgs/msg/odometry.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:16", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:17", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:18", "build"], ["include", "tf2_ros/buffer.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:19", "build"], ["include", "tf2_ros/transform_listener.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:20", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:21", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:22", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:23", "build"], ["include", "compass_msgs/msg/azimuth.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:24", "build"], ["include", "rclcpp/executors/multi_threaded_executor.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:25", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:26", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:27", "build"], ["include", "diagnostic_msgs/msg/key_value.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:28", "build"], ["include", "std_srvs/srv/trigger.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:29", "build"], ["include", "robot_localization/srv/from_ll.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:32", "build"], ["include", "fusioncore_ros/msg/gnss_status.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:34", "build"], ["include", "fusioncore_ros/msg/filter_health.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:35", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:37", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "fusioncore/fusioncore_ros/src/fusion_node.cpp:38", "build"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_ros/tests/test_gnss_dop_gate_warning.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_ros/tests/test_gnss_frame.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_ros/tests/test_imu_orientation_validity.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_ros/tests/test_lever_arm_config.cpp:5", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_ros/tests/test_min_satellites_gate.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_ros/tests/test_proj_axis_order.cpp:1", "test"], ["include", "gtest/gtest.h", "fusioncore/fusioncore_ros/tests/test_stale_rate.cpp:7", "test"]]
+  },
+  "fusioncore_ublox": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 20,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "fusioncore_ublox",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Manan Kharwar", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["fusioncore_ublox", 4]],
+    "root": "package",
+    "url": [["website", 9]],
+    "version": [["0.5.1", null, 5]]
+   },
+   "path": "fusioncore/fusioncore_ublox",
+   "refs": [["find_package", "ament_cmake", "fusioncore/fusioncore_ublox/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "fusioncore/fusioncore_ublox/CMakeLists.txt:18", "build"], ["find_package", "nav_msgs", "fusioncore/fusioncore_ublox/CMakeLists.txt:19", "build"], ["find_package", "std_msgs", "fusioncore/fusioncore_ublox/CMakeLists.txt:20", "build"], ["find_package", "ublox_msgs", "fusioncore/fusioncore_ublox/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_pytest", "fusioncore/fusioncore_ublox/CMakeLists.txt:36", "test"], ["include", "rclcpp/rclcpp.hpp", "fusioncore/fusioncore_ublox/src/gnss_doppler_bridge.cpp:7", "build"], ["include", "nav_msgs/msg/odometry.hpp", "fusioncore/fusioncore_ublox/src/gnss_doppler_bridge.cpp:8", "build"], ["include", "ublox_msgs/msg/nav_pvt.hpp", "fusioncore/fusioncore_ublox/src/gnss_doppler_bridge.cpp:9", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "fusioncore",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/manankharwar/fusioncore.git",
+ "version": "main",
+ "warn": 3
+}

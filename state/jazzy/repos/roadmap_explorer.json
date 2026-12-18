@@ -1,0 +1,525 @@
+{
+ "commit": "203ff2602e1a1e41eec7ef663eacc21266e270c6",
+ "core": false,
+ "deny": 6,
+ "extractor": 3,
+ "findings": {
+  "roadmap_explorer": {
+   "deny": [["undeclared-dependency", "behaviortree_cpp_v3", "build", "find_package", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:72"], ["undeclared-dependency", "behaviortree_cpp_v3", "build", "include", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:43"], ["undeclared-dependency", "behaviortree_cpp_v3", "build", "include", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BaseBTPlugin.hpp:25"], ["undeclared-dependency", "behaviortree_cpp_v3", "test", "include", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_base_bt_plugin.cpp:8"], ["undeclared-dependency", "behaviortree_cpp_v3", "test", "include", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:9"], ["undeclared-dependency", "behaviortree_cpp_v3", "test", "include", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_log_iteration_plugin.cpp:8"]],
+   "fingerprint": "1c011cb8d26dab55c9e6",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "include", ["roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Parameters.hpp:36"], ["behaviortree_cpp", "nav2_behavior_tree", "nav2_costmap_2d", "nav2_map_server", "nav2_msgs", "nav2_navfn_planner", "nav2_theta_star_planner", "nav2_util", "pcl_ros", "pluginlib", "rclcpp", "rclcpp_action", "roadmap_explorer_msgs", "tf2_ros"]],
+    ["transitive-only", "eigen3_cmake_module", "build", "find_package", ["roadmap_explorer/roadmap_explorer/CMakeLists.txt:23"], ["nav2_behavior_tree", "nav2_costmap_2d", "nav2_map_server", "nav2_navfn_planner", "nav2_theta_star_planner", "nav2_util", "pcl_ros"]],
+    ["transitive-only", "nav_msgs", "build", "include", ["roadmap_explorer/roadmap_explorer/comparision_scripts/explored_map_counter.cpp:2", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Helpers.hpp:29", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:31", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/NavFn.hpp:32", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/ThetaStar.hpp:32", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:42", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:13"], ["nav2_behavior_tree", "nav2_costmap_2d", "nav2_map_server", "nav2_msgs", "nav2_navfn_planner", "nav2_theta_star_planner", "nav2_util"]],
+    ["transitive-only", "pcl_conversions", "build", "include", ["roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:42", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:34"], ["pcl_ros"]],
+    ["transitive-only", "rclcpp_components", "build", "include", ["roadmap_explorer/roadmap_explorer/src/ExplorationServer.cpp:334"], ["nav2_behavior_tree", "nav2_costmap_2d", "nav2_map_server", "nav2_navfn_planner", "nav2_theta_star_planner", "nav2_util", "pcl_ros", "tf2_ros"]],
+    ["transitive-only", "std_msgs", "build", "include", ["roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:7", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:38"], ["geometry_msgs", "nav2_behavior_tree", "nav2_costmap_2d", "nav2_map_server", "nav2_msgs", "nav2_navfn_planner", "nav2_theta_star_planner", "nav2_util", "pcl_ros", "roadmap_explorer_msgs", "sensor_msgs", "tf2", "tf2_ros", "visualization_msgs"]]
+   ]
+  },
+  "roadmap_explorer_msgs": {
+   "deny": [],
+   "fingerprint": "0b1e9a641a7cd75ef70c",
+   "unresolved": false,
+   "warn": []
+  },
+  "roadmap_explorer_rviz_plugins": {
+   "deny": [],
+   "fingerprint": "ea30bc376131ffc073c0",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "pluginlib", "build", "find_package, include", ["roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:19", "roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.cpp:3"], ["rviz_common"]],
+    ["transitive-only", "rclcpp_action", "build", "include", ["roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.hpp:24"], ["rviz_common"]]
+   ]
+  }
+ },
+ "packages": {
+  "roadmap_explorer": {
+   "compiles": true,
+   "include": {
+    "roadmap_explorer": {
+     "dirs": ["bt_plugins", "frontier_search", "information_gain", "planners", "util"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 50]],
+    "children": {
+     "build_depend": 40,
+     "buildtool_depend": 12,
+     "depend": 10,
+     "description": 5,
+     "export": 49,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 43,
+     "version": 4
+    },
+    "deps": [
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "nav2_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav2_costmap_2d",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "roadmap_explorer_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "pcl_ros",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "nav2_util",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "nav2_behavior_tree",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "nav2_navfn_planner",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "nav2_theta_star_planner",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "nav2_map_server",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "nlohmann-json-dev",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "behaviortree_cpp_v3",
+      "$ROS_DISTRO == 'humble'",
+      {},
+      36
+     ],
+     [
+      "depend",
+      "behaviortree_cpp",
+      "$ROS_DISTRO == 'jazzy'",
+      {},
+      37
+     ],
+     [
+      "depend",
+      "behaviortree_cpp",
+      "$ROS_DISTRO == 'kilted'",
+      {},
+      38
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      47
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "roadmap_explorer",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Suchetan Saravanan", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["roadmap_explorer", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 4]]
+   },
+   "path": "roadmap_explorer/roadmap_explorer",
+   "refs": [["find_package", "ament_cmake", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:4", "build"], ["find_package", "rclcpp", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:5", "build"], ["find_package", "rclcpp_action", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:6", "build"], ["find_package", "rosidl_default_generators", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:7", "build"], ["find_package", "geometry_msgs", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:8", "build"], ["find_package", "sensor_msgs", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:9", "build"], ["find_package", "action_msgs", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:10", "build"], ["find_package", "visualization_msgs", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:11", "build"], ["find_package", "nav2_msgs", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:12", "build"], ["find_package", "nav2_costmap_2d", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:13", "build"], ["find_package", "nav2_navfn_planner", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:14", "build"], ["find_package", "nav2_util", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:15", "build"], ["find_package", "nav2_map_server", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:16", "build"], ["find_package", "pcl_ros", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:17", "build"], ["find_package", "PCL", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:18", "build"], ["find_package", "tf2_ros", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:19", "build"], ["find_package", "tf2", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:20", "build"], ["find_package", "pluginlib", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:21", "build"], ["find_package", "roadmap_explorer_msgs", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:22", "build"], ["find_package", "eigen3_cmake_module", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:23", "build"], ["find_package", "Eigen3", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:24", "build"], ["find_package", "yaml-cpp", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:25", "build"], ["find_package", "nav2_behavior_tree", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:26", "build"], ["find_package", "Boost", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:27", "build"], ["find_package", "nlohmann_json", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:28", "build"], ["find_package", "behaviortree_cpp_v3", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:72", "build"], ["find_package", "behaviortree_cpp", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:75", "build"], ["find_package", "ament_cmake_gtest", "roadmap_explorer/roadmap_explorer/CMakeLists.txt:263", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:1", "build"], ["include", "tf2_ros/transform_listener.h", "roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:2", "build"], ["include", "tf2_ros/buffer.h", "roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:3", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:4", "build"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:5", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:6", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "roadmap_explorer/roadmap_explorer/comparision_scripts/exploration_path_followed_tf.cpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/comparision_scripts/explored_map_counter.cpp:1", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "roadmap_explorer/roadmap_explorer/comparision_scripts/explored_map_counter.cpp:2", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:27", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:28", "build"], ["include", "nav2_costmap_2d/layer.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:30", "build"], ["include", "nav2_costmap_2d/layered_costmap.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:31", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:32", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:33", "build"], ["include", "nav2_costmap_2d/footprint.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:34", "build"], ["include", "nav2_util/geometry_utils.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:35", "build"], ["include", "geometry_msgs/msg/polygon.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:37", "build"], ["include", "geometry_msgs/msg/quaternion.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:38", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:39", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:40", "build"], ["include", "pcl_conversions/pcl_conversions.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:42", "build"], ["include", "pcl/point_cloud.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:43", "build"], ["include", "pcl/point_types.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:44", "build"], ["include", "pcl_ros/impl/transforms.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:45", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:47", "build"], ["include", "tf2_ros/buffer.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:49", "build"], ["include", "tf2/LinearMath/Quaternion.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:50", "build"], ["include", "pluginlib/class_loader.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/CostAssigner.hpp:52", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:25", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:26", "build"], ["include", "rclcpp/parameter.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:27", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:29", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:30", "build"], ["include", "nav2_util/node_thread.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:31", "build"], ["include", "nav2_behavior_tree/plugins/control/pipeline_sequence.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:32", "build"], ["include", "nav2_behavior_tree/plugins/decorator/rate_controller.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:33", "build"], ["include", "nav2_behavior_tree/plugins/control/recovery_node.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:34", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:36", "build"], ["include", "geometry_msgs/msg/twist.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:37", "build"], ["include", "std_msgs/msg/int32.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:38", "build"], ["include", "pluginlib/class_loader.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:40", "build"], ["include", "behaviortree_cpp_v3/bt_factory.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:43", "build"], ["include", "behaviortree_cpp/bt_factory.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:45", "build"], ["include", "roadmap_explorer_msgs/action/explore.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationBT.hpp:61", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationServer.hpp:31", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationServer.hpp:32", "build"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationServer.hpp:33", "build"], ["include", "roadmap_explorer_msgs/action/explore.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationServer.hpp:36", "build"], ["include", "roadmap_explorer_msgs/srv/save_map_and_roadmap.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/ExplorationServer.hpp:37", "build"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Frontier.hpp:31", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Frontier.hpp:32", "build"], ["include", "nav2_util/geometry_utils.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Frontier.hpp:33", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/FullPathOptimizer.hpp:29", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/FullPathOptimizer.hpp:31", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/FullPathOptimizer.hpp:32", "build"], ["include", "Eigen/Core", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Helpers.hpp:25", "build"], ["include", "Eigen/Geometry", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Helpers.hpp:26", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Helpers.hpp:28", "build"], ["include", "nav_msgs/msg/path.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Helpers.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Nav2Interface.hpp:29", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Nav2Interface.hpp:30", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Nav2Interface.hpp:32", "build"], ["include", "tf2_ros/buffer.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Nav2Interface.hpp:33", "build"], ["include", "nav2_msgs/action/navigate_to_pose.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Nav2Interface.hpp:35", "build"], ["include", "yaml-cpp/yaml.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Parameters.hpp:32", "build"], ["include", "boost/any.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Parameters.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Parameters.hpp:35", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Parameters.hpp:36", "build"], ["include", "nav2_util/node_utils.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/Parameters.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:30", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:31", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:32", "build"], ["include", "tf2_ros/buffer.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:33", "build"], ["include", "tf2_ros/transform_listener.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:34", "build"], ["include", "tf2/utils.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:35", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:37", "build"], ["include", "nav2_map_server/map_io.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/SensorSimulator.hpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BTContext.hpp:26", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BTContext.hpp:27", "build"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BTContext.hpp:28", "build"], ["include", "tf2_ros/buffer.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BTContext.hpp:29", "build"], ["include", "behaviortree_cpp_v3/bt_factory.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BaseBTPlugin.hpp:25", "build"], ["include", "behaviortree_cpp/bt_factory.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BaseBTPlugin.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BaseBTPlugin.hpp:32", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BaseBTPlugin.hpp:33", "build"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/bt_plugins/BaseBTPlugin.hpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/frontier_search/BaseFrontierSearch.hpp:28", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/frontier_search/BaseFrontierSearch.hpp:29", "build"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/frontier_search/BaseFrontierSearch.hpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/frontier_search/PluginBFSearch.hpp:30", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/frontier_search/PluginBFSearch.hpp:32", "build"], ["include", "nav2_costmap_2d/cost_values.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/frontier_search/PluginBFSearch.hpp:33", "build"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/frontier_search/PluginBFSearch.hpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/information_gain/BaseInformationGain.hpp:28", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/information_gain/BaseInformationGain.hpp:29", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/information_gain/BaseInformationGain.hpp:30", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/information_gain/BaseInformationGain.hpp:31", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/information_gain/CountBasedGain.hpp:31", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/information_gain/CountBasedGain.hpp:32", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/information_gain/CountBasedGain.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/BasePlanner.hpp:28", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/BasePlanner.hpp:29", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/BasePlanner.hpp:30", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/BasePlanner.hpp:31", "build"], ["include", "nlohmann/json.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/FrontierRoadmap.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/FrontierRoadmap.hpp:39", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/FrontierRoadmap.hpp:41", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/FrontierRoadmap.hpp:42", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/FrontierRoadmap.hpp:44", "build"], ["include", "roadmap_explorer_msgs/msg/map_data.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/FrontierRoadmap.hpp:46", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/NavFn.hpp:30", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/NavFn.hpp:31", "build"], ["include", "nav_msgs/msg/path.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/NavFn.hpp:32", "build"], ["include", "nav2_navfn_planner/navfn.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/NavFn.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/ThetaStar.hpp:30", "build"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/ThetaStar.hpp:31", "build"], ["include", "nav_msgs/msg/path.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/planners/ThetaStar.hpp:32", "build"], ["include", "Eigen/Core", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/GeometryUtils.hpp:28", "build"], ["include", "Eigen/Geometry", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/GeometryUtils.hpp:29", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/GeometryUtils.hpp:31", "build"], ["include", "tf2/LinearMath/Quaternion.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/GeometryUtils.hpp:32", "build"], ["include", "tf2/LinearMath/Matrix3x3.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/GeometryUtils.hpp:33", "build"], ["include", "nav2_util/geometry_utils.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/GeometryUtils.hpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/Logger.hpp:32", "build"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/Logger.hpp:33", "build"], ["include", "Eigen/Dense", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:30", "build"], ["include", "pcl/point_cloud.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:32", "build"], ["include", "pcl/point_types.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:33", "build"], ["include", "pcl_conversions/pcl_conversions.h", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:36", "build"], ["include", "visualization_msgs/msg/marker.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:37", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:38", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:39", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:40", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:41", "build"], ["include", "nav_msgs/msg/path.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:42", "build"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:44", "build"], ["include", "nav2_costmap_2d/footprint.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:45", "build"], ["include", "nav2_costmap_2d/layer.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:46", "build"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/include/roadmap_explorer/util/RosVisualizer.hpp:47", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "roadmap_explorer/roadmap_explorer/src/ExplorationServer.cpp:334", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/BlacklistGoalPlugin.cpp:27", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/BlacklistGoalPlugin.cpp:28", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/CleanupRoadmapPlugin.cpp:26", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/CleanupRoadmapPlugin.cpp:27", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/LogIterationPlugin.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/OptimizeFullPathPlugin.cpp:25", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/OptimizeFullPathPlugin.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/ProcessFrontierCostsPlugin.cpp:25", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/ProcessFrontierCostsPlugin.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/SearchForFrontiersPlugin.cpp:26", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/SearchForFrontiersPlugin.cpp:27", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/SendNav2GoalPlugin.cpp:26", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/SendNav2GoalPlugin.cpp:27", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/UpdateBoundaryPlugin.cpp:25", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/UpdateBoundaryPlugin.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/UpdateRoadmapPlugin.cpp:25", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/src/bt_plugins/UpdateRoadmapPlugin.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/frontier_search/PluginBFSearch.cpp:393", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/information_gain/CountBasedGain.cpp:262", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/src/main.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/planners/EuclideanPlugin.cpp:80", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/planners/FrontierRoadmapPlugin.cpp:129", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/planners/NavFnPlugin.cpp:239", "build"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer/src/planners/RandomDistancePlugin.cpp:90", "build"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_base_bt_plugin.cpp:1", "test"], ["include", "behaviortree_cpp_v3/bt_factory.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_base_bt_plugin.cpp:8", "test"], ["include", "behaviortree_cpp/bt_factory.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_base_bt_plugin.cpp:10", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_base_bt_plugin.cpp:15", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_base_bt_plugin.cpp:16", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_base_bt_plugin.cpp:17", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:1", "test"], ["include", "pluginlib/class_loader.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:6", "test"], ["include", "behaviortree_cpp_v3/bt_factory.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:9", "test"], ["include", "behaviortree_cpp/bt_factory.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:11", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:16", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:17", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_bt_plugin_integration.cpp:18", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_log_iteration_plugin.cpp:1", "test"], ["include", "behaviortree_cpp_v3/bt_factory.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_log_iteration_plugin.cpp:8", "test"], ["include", "behaviortree_cpp/bt_factory.h", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_log_iteration_plugin.cpp:10", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_log_iteration_plugin.cpp:15", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_log_iteration_plugin.cpp:16", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/bt_plugins/test_log_iteration_plugin.cpp:17", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_base_frontier_search.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_base_frontier_search.cpp:5", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_base_frontier_search.cpp:6", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_base_frontier_search.cpp:7", "test"], ["include", "nav2_costmap_2d/cost_values.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_base_frontier_search.cpp:8", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_base_frontier_search.cpp:9", "test"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_base_frontier_search.cpp:10", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_frontier_bf_search.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_frontier_bf_search.cpp:9", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_frontier_bf_search.cpp:10", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_frontier_bf_search.cpp:11", "test"], ["include", "nav2_costmap_2d/cost_values.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_frontier_bf_search.cpp:12", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_frontier_bf_search.cpp:13", "test"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/tests/frontier_search/test_frontier_bf_search.cpp:14", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_base_information_gain.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_base_information_gain.cpp:9", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_base_information_gain.cpp:10", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_base_information_gain.cpp:11", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_base_information_gain.cpp:12", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_count_based_gain.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_count_based_gain.cpp:11", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_count_based_gain.cpp:12", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_count_based_gain.cpp:13", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/information_gain/test_count_based_gain.cpp:14", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:6", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:7", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:8", "test"], ["include", "nav2_costmap_2d/costmap_2d_ros.hpp", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:9", "test"], ["include", "nav2_costmap_2d/cost_values.hpp", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:10", "test"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:11", "test"], ["include", "geometry_msgs/msg/point32.hpp", "roadmap_explorer/roadmap_explorer/tests/other_tests/test_cost_assigner.cpp:12", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/test_astar.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/test_astar.cpp:7", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/test_frontier.cpp:1", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/utils/test_event_logger.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_event_logger.cpp:6", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/utils/test_general_utils.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_general_utils.cpp:5", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/utils/test_geometry_utils.cpp:1", "test"], ["include", "geometry_msgs/msg/quaternion.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_geometry_utils.cpp:6", "test"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_geometry_utils.cpp:7", "test"], ["include", "geometry_msgs/msg/pose.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_geometry_utils.cpp:8", "test"], ["include", "tf2/LinearMath/Quaternion.h", "roadmap_explorer/roadmap_explorer/tests/utils/test_geometry_utils.cpp:9", "test"], ["include", "tf2/LinearMath/Matrix3x3.h", "roadmap_explorer/roadmap_explorer/tests/utils/test_geometry_utils.cpp:10", "test"], ["include", "nav2_util/geometry_utils.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_geometry_utils.cpp:11", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/utils/test_helpers.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_helpers.cpp:8", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_helpers.cpp:9", "test"], ["include", "nav2_costmap_2d/cost_values.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_helpers.cpp:10", "test"], ["include", "gtest/gtest.h", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:8", "test"], ["include", "nav2_util/lifecycle_node.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:9", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:10", "test"], ["include", "geometry_msgs/msg/point.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:11", "test"], ["include", "geometry_msgs/msg/pose.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:12", "test"], ["include", "nav_msgs/msg/path.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:13", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:14", "test"], ["include", "visualization_msgs/msg/marker.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:15", "test"], ["include", "visualization_msgs/msg/marker_array.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:16", "test"], ["include", "geometry_msgs/msg/pose_array.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:17", "test"], ["include", "nav2_costmap_2d/costmap_2d.hpp", "roadmap_explorer/roadmap_explorer/tests/utils/test_ros_visualizer.cpp:18", "test"]]
+  },
+  "roadmap_explorer_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "build_depend": 17,
+     "buildtool_depend": 12,
+     "depend": 10,
+     "description": 5,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 20,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "roadmap_explorer_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Suchetan Saravanan", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 20]],
+    "metapackage": null,
+    "name": [["roadmap_explorer_msgs", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 4]]
+   },
+   "path": "roadmap_explorer/roadmap_explorer_msgs",
+   "refs": [["find_package", "ament_cmake", "roadmap_explorer/roadmap_explorer_msgs/CMakeLists.txt:5", "build"], ["find_package", "rclcpp", "roadmap_explorer/roadmap_explorer_msgs/CMakeLists.txt:6", "build"], ["find_package", "geometry_msgs", "roadmap_explorer/roadmap_explorer_msgs/CMakeLists.txt:7", "build"], ["find_package", "rosidl_default_generators", "roadmap_explorer/roadmap_explorer_msgs/CMakeLists.txt:8", "build"]]
+  },
+  "roadmap_explorer_rviz_plugins": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 8,
+     "build_depend": 19,
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 5,
+     "exec_depend": 22,
+     "export": 29,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 26,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rviz_rendering",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "roadmap_explorer_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "qtbase5-dev",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "libqt5-core",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "libqt5-gui",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "libqt5-widgets",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "roadmap_explorer_rviz_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Suchetan Saravanan", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["roadmap_explorer_rviz_plugins", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 4]]
+   },
+   "path": "roadmap_explorer/roadmap_explorer_rviz_plugins",
+   "refs": [["find_package", "ament_cmake", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:17", "build"], ["find_package", "geometry_msgs", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:18", "build"], ["find_package", "pluginlib", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:19", "build"], ["find_package", "Qt5", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:20", "build"], ["find_package", "rclcpp", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:21", "build"], ["find_package", "rviz_common", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:22", "build"], ["find_package", "rviz_rendering", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:23", "build"], ["find_package", "sensor_msgs", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:24", "build"], ["find_package", "roadmap_explorer_msgs", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:25", "build"], ["find_package", "ament_lint_auto", "roadmap_explorer/roadmap_explorer_rviz_plugins/CMakeLists.txt:66", "test"], ["include", "pluginlib/class_list_macros.hpp", "roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.cpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.hpp:23", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.hpp:24", "build"], ["include", "rviz_common/panel.hpp", "roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.hpp:25", "build"], ["include", "roadmap_explorer_msgs/action/explore.hpp", "roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.hpp:27", "build"], ["include", "roadmap_explorer_msgs/srv/save_map_and_roadmap.hpp", "roadmap_explorer/roadmap_explorer_rviz_plugins/src/panel.hpp:28", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "roadmap_explorer",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/suchetanrs/roadmap-explorer.git",
+ "version": "main",
+ "warn": 8
+}
