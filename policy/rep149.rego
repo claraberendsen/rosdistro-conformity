@@ -158,14 +158,14 @@ semver(s) if regex.match(`^[0-9]+\.[0-9]+\.[0-9]+$`, s)
 # ---- <maintainer>, <license>, <url>
 
 # maintainer: email="name@domain.tld" *(required)*
+# The extractor checks the address (name@domain) and passes only the result, true or
+# false, so the published state holds no email addresses.
 deny contains finding("maintainer-email", n, mt[0], mt[2], "no email",
-	sprintf("maintainer %q has no email attribute (required)", [mt[0]])) if {
+	sprintf("maintainer %q has no valid email attribute (required)", [mt[0]])) if {
 	some n in manifest_checked
 	some mt in pkgs[n].manifest.maintainer
-	not valid_email(mt[1])
+	mt[1] != true
 }
-
-valid_email(e) if regex.match(`^[^@\s]+@[^@\s]+$`, e)
 
 # license file="FILE": "A path relative to the package.xml file containing the full license text."
 deny contains finding("license-file", n, lic[1], lic[3], "file not found",
