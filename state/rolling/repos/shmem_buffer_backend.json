@@ -1,0 +1,539 @@
+{
+ "commit": "807d463b0373a61defc04cce3c8366b2cbbb665b",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "shmem_buffer": {
+   "deny": [],
+   "fingerprint": "517143b8c9b35ade58a5",
+   "unresolved": false,
+   "warn": []
+  },
+  "shmem_buffer_backend": {
+   "deny": [],
+   "fingerprint": "65e61d9767bbaaffef24",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rosidl_buffer", "build", "include", ["shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:35"], ["rosidl_buffer_backend", "rosidl_buffer_backend_registry", "rosidl_runtime_cpp", "rosidl_typesupport_cpp", "shmem_buffer", "shmem_buffer_backend_msgs"]]
+   ]
+  },
+  "shmem_buffer_backend_msgs": {
+   "deny": [],
+   "fingerprint": "583c762afbe5875cba9a",
+   "unresolved": false,
+   "warn": []
+  },
+  "shmem_buffer_backend_py": {
+   "deny": [],
+   "fingerprint": "7d4d4c30aaa25fe9e6b8",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "shmem_buffer": {
+   "compiles": true,
+   "include": {
+    "shmem_buffer": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 5,
+     "export": 22,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "test_depend": 18,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "shmem_buffer_backend_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rosidl_buffer",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "shmem_buffer",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["dskkato", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["shmem_buffer", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.1", null, 4]]
+   },
+   "path": "shmem_buffer_backend/shmem_buffer",
+   "refs": [["find_package", "ament_cmake", "shmem_buffer_backend/shmem_buffer/CMakeLists.txt:19", "build"], ["find_package", "rosidl_buffer", "shmem_buffer_backend/shmem_buffer/CMakeLists.txt:20", "build"], ["find_package", "shmem_buffer_backend_msgs", "shmem_buffer_backend/shmem_buffer/CMakeLists.txt:21", "build"], ["find_package", "rmw", "shmem_buffer_backend/shmem_buffer/CMakeLists.txt:22", "build"], ["find_package", "rcutils", "shmem_buffer_backend/shmem_buffer/CMakeLists.txt:23", "build"], ["find_package", "ament_lint_auto", "shmem_buffer_backend/shmem_buffer/CMakeLists.txt:80", "test"], ["find_package", "ament_cmake_gtest", "shmem_buffer_backend/shmem_buffer/CMakeLists.txt:84", "test"], ["include", "rosidl_buffer/buffer.hpp", "shmem_buffer_backend/shmem_buffer/include/shmem_buffer/shmem_buffer_api.hpp:26", "build"], ["include", "rosidl_buffer/buffer.hpp", "shmem_buffer_backend/shmem_buffer/include/shmem_buffer/shmem_buffer_handle.hpp:25", "build"], ["include", "rosidl_buffer/buffer_impl_base.hpp", "shmem_buffer_backend/shmem_buffer/include/shmem_buffer/shmem_buffer_impl.hpp:29", "build"], ["include", "rosidl_buffer/cpu_buffer_impl.hpp", "shmem_buffer_backend/shmem_buffer/include/shmem_buffer/shmem_buffer_impl.hpp:30", "build"], ["include", "linux/memfd.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:18", "build"], ["include", "sys/epoll.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:19", "build"], ["include", "sys/eventfd.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:20", "build"], ["include", "sys/mman.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:21", "build"], ["include", "sys/socket.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:22", "build"], ["include", "sys/stat.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:23", "build"], ["include", "sys/syscall.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:24", "build"], ["include", "sys/types.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:25", "build"], ["include", "sys/un.h", "shmem_buffer_backend/shmem_buffer/src/shmem_buffer_platform_linux.cpp:26", "build"], ["include", "gtest/gtest.h", "shmem_buffer_backend/shmem_buffer/test/test_shmem_buffer.cpp:15", "test"]]
+  },
+  "shmem_buffer_backend": {
+   "compiles": true,
+   "include": {
+    "shmem_buffer_backend": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 5,
+     "export": 34,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 22,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "shmem_buffer",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "shmem_buffer_backend_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rosidl_buffer_backend",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosidl_buffer_backend_registry",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosidl_runtime_cpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_cpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "rclcpp_components",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "shmem_buffer_backend",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["dskkato", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["shmem_buffer_backend", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.1", null, 4]]
+   },
+   "path": "shmem_buffer_backend/shmem_buffer_backend",
+   "refs": [["find_package", "ament_cmake_auto", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:20", "build"], ["find_package", "ament_lint_auto", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:47", "test"], ["find_package", "ament_cmake_gtest", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:51", "test"], ["find_package", "rclcpp", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:52", "test"], ["find_package", "rclcpp_components", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:53", "test"], ["find_package", "sensor_msgs", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:54", "test"], ["find_package", "std_msgs", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:55", "test"], ["find_package", "launch_testing_ament_cmake", "shmem_buffer_backend/shmem_buffer_backend/CMakeLists.txt:56", "test"], ["include", "shmem_buffer/host_endpoint_manager.hpp", "shmem_buffer_backend/shmem_buffer_backend/include/shmem_buffer_backend/shmem_buffer_backend.hpp:29", "build"], ["include", "rosidl_buffer_backend/buffer_backend.hpp", "shmem_buffer_backend/shmem_buffer_backend/include/shmem_buffer_backend/shmem_buffer_backend.hpp:30", "build"], ["include", "shmem_buffer/shmem_buffer.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:28", "build"], ["include", "shmem_buffer/shmem_buffer_impl.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:29", "build"], ["include", "shmem_buffer/shmem_buffer_ipc_manager.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:30", "build"], ["include", "shmem_buffer/shmem_buffer_memory_pool.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:31", "build"], ["include", "shmem_buffer_backend_msgs/msg/shmem_buffer_descriptor.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:33", "build"], ["include", "pluginlib/class_list_macros.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:34", "build"], ["include", "rosidl_buffer/buffer_impl_base.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:35", "build"], ["include", "rosidl_typesupport_cpp/message_type_support.hpp", "shmem_buffer_backend/shmem_buffer_backend/src/shmem_buffer_backend_plugin.cpp:36", "build"], ["include", "shmem_buffer/shmem_buffer_api.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_dso_publisher_node.cpp:22", "test"], ["include", "rclcpp/node.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_dso_publisher_node.cpp:23", "test"], ["include", "rclcpp/node_options.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_dso_publisher_node.cpp:24", "test"], ["include", "rclcpp/publisher.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_dso_publisher_node.cpp:25", "test"], ["include", "rclcpp/timer.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_dso_publisher_node.cpp:26", "test"], ["include", "rclcpp_components/register_node_macro.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_dso_publisher_node.cpp:27", "test"], ["include", "sensor_msgs/msg/image.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_dso_publisher_node.cpp:28", "test"], ["include", "rclcpp/node.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_relay_node.cpp:20", "test"], ["include", "rclcpp/node_options.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_relay_node.cpp:21", "test"], ["include", "rclcpp/publisher.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_relay_node.cpp:22", "test"], ["include", "rclcpp/subscription.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_relay_node.cpp:23", "test"], ["include", "rclcpp/subscription_options.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_relay_node.cpp:24", "test"], ["include", "rclcpp_components/register_node_macro.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_relay_node.cpp:25", "test"], ["include", "sensor_msgs/msg/image.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_relay_node.cpp:26", "test"], ["include", "shmem_buffer/shmem_buffer_api.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:23", "test"], ["include", "rclcpp/logging.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:24", "test"], ["include", "rclcpp/node.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:25", "test"], ["include", "rclcpp/node_options.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:26", "test"], ["include", "rclcpp/publisher.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:27", "test"], ["include", "rclcpp/subscription.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:28", "test"], ["include", "rclcpp/subscription_options.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:29", "test"], ["include", "rclcpp_components/register_node_macro.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:30", "test"], ["include", "sensor_msgs/msg/image.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:31", "test"], ["include", "std_msgs/msg/bool.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:32", "test"], ["include", "std_msgs/msg/u_int32.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/src/shared_image_subscriber_node.cpp:33", "test"], ["include", "gtest/gtest.h", "shmem_buffer_backend/shmem_buffer_backend/test/test_shmem_buffer_backend.cpp:15", "test"], ["include", "shmem_buffer/shmem_buffer_api.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/test_shmem_buffer_backend.cpp:24", "test"], ["include", "shmem_buffer/shmem_buffer_impl.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/test_shmem_buffer_backend.cpp:25", "test"], ["include", "shmem_buffer_backend_msgs/msg/shmem_buffer_descriptor.hpp", "shmem_buffer_backend/shmem_buffer_backend/test/test_shmem_buffer_backend.cpp:27", "test"]]
+  },
+  "shmem_buffer_backend_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "description": 5,
+     "exec_depend": 14,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 19,
+     "name": 3,
+     "test_depend": 16,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "shmem_buffer_backend_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["dskkato", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 19]],
+    "metapackage": null,
+    "name": [["shmem_buffer_backend_msgs", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.1", null, 4]]
+   },
+   "path": "shmem_buffer_backend/shmem_buffer_backend_msgs",
+   "refs": [["find_package", "ament_cmake", "shmem_buffer_backend/shmem_buffer_backend_msgs/CMakeLists.txt:12", "build"], ["find_package", "rosidl_default_generators", "shmem_buffer_backend/shmem_buffer_backend_msgs/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "shmem_buffer_backend/shmem_buffer_backend_msgs/CMakeLists.txt:20", "test"]]
+  },
+  "shmem_buffer_backend_py": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 5,
+     "exec_depend": 18,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 21,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "shmem_buffer",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pybind11-dev",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "python3-dev",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rosidl_buffer",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosidl_buffer_py",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rpyutils",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "python3-numpy",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "shmem_buffer_backend_py",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 2,
+    "maintainer": [["dskkato", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["shmem_buffer_backend_py", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.1", null, 4]]
+   },
+   "path": "shmem_buffer_backend/shmem_buffer_backend_py",
+   "refs": [["find_package", "ament_cmake", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:20", "build"], ["find_package", "ament_cmake_python", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:21", "build"], ["find_package", "shmem_buffer", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:22", "build"], ["find_package", "rosidl_buffer", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:23", "build"], ["find_package", "Python3", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:24", "build"], ["find_package", "pybind11", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:25", "build"], ["find_package", "ament_cmake_pytest", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:44", "test"], ["find_package", "ament_lint_auto", "shmem_buffer_backend/shmem_buffer_backend_py/CMakeLists.txt:46", "test"], ["include", "pybind11/pybind11.h", "shmem_buffer_backend/shmem_buffer_backend_py/src/shmem_buffer_py.cpp:15", "build"], ["include", "shmem_buffer/shmem_buffer_api.hpp", "shmem_buffer_backend/shmem_buffer_backend_py/src/shmem_buffer_py.cpp:24", "build"], ["include", "rosidl_buffer/buffer.hpp", "shmem_buffer_backend/shmem_buffer_backend_py/src/shmem_buffer_py.cpp:25", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "shmem_buffer_backend",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/dskkato/shmem_buffer_backend.git",
+ "version": "rolling",
+ "warn": 1
+}

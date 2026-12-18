@@ -1,0 +1,152 @@
+{
+ "commit": "44b18247b370acf187e097894ddf058deda1ed97",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ros2_pulse": {
+   "deny": [],
+   "fingerprint": "0fb82e3612edd72686d5",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "include", ["ros2_pulse/bench/stress_nodes.cpp:19", "ros2_pulse/bench/stress_nodes.cpp:20"], ["diagnostic_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "ros2_pulse": {
+   "compiles": true,
+   "include": {
+    "ros2_pulse": {
+     "dirs": ["core"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 50]],
+    "children": {
+     "buildtool_depend": 18,
+     "depend": 22,
+     "description": 6,
+     "export": 49,
+     "license": 13,
+     "maintainer": 12,
+     "name": 4,
+     "test_depend": 31,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "statistics_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rosgraph_monitor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "rcl",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ros2run",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "lttng-tools",
+      null,
+      {},
+      43
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros2_pulse",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Tanay Kedia", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros2_pulse", 4]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15], ["bugtracker", 16]],
+    "version": [["0.9.3", null, 5]]
+   },
+   "path": "ros2_pulse",
+   "refs": [["find_package", "Threads", "ros2_pulse/CMakeLists.txt:47", "build"], ["find_package", "GTest", "ros2_pulse/CMakeLists.txt:68", "build"], ["find_package", "ament_cmake", "ros2_pulse/CMakeLists.txt:76", "build"], ["find_package", "rclcpp", "ros2_pulse/CMakeLists.txt:108", "build"], ["find_package", "statistics_msgs", "ros2_pulse/CMakeLists.txt:109", "build"], ["find_package", "diagnostic_msgs", "ros2_pulse/CMakeLists.txt:112", "build"], ["find_package", "rosgraph_monitor_msgs", "ros2_pulse/CMakeLists.txt:119", "build"], ["find_package", "ament_cmake_gtest", "ros2_pulse/CMakeLists.txt:130", "test"], ["find_package", "rclcpp", "ros2_pulse/CMakeLists.txt:135", "test"], ["find_package", "std_msgs", "ros2_pulse/CMakeLists.txt:136", "test"], ["find_package", "rcl", "ros2_pulse/CMakeLists.txt:145", "test"], ["find_package", "ament_cmake_pytest", "ros2_pulse/CMakeLists.txt:153", "test"], ["include", "sys/resource.h", "ros2_pulse/bench/stress_nodes.cpp:9", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_pulse/bench/stress_nodes.cpp:18", "build"], ["include", "std_msgs/msg/byte_multi_array.hpp", "ros2_pulse/bench/stress_nodes.cpp:19", "build"], ["include", "std_msgs/msg/string.hpp", "ros2_pulse/bench/stress_nodes.cpp:20", "build"], ["include", "sys/stat.h", "ros2_pulse/src/bridge/pulse_bridge.cpp:52", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:65", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:66", "build"], ["include", "diagnostic_msgs/msg/key_value.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:67", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:68", "build"], ["include", "statistics_msgs/msg/metrics_message.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:69", "build"], ["include", "statistics_msgs/msg/statistic_data_point.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:70", "build"], ["include", "statistics_msgs/msg/statistic_data_type.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:71", "build"], ["include", "rosgraph_monitor_msgs/msg/topic_statistic.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:83", "build"], ["include", "rosgraph_monitor_msgs/msg/topic_statistics.hpp", "ros2_pulse/src/bridge/pulse_bridge.cpp:84", "build"], ["include", "sys/stat.h", "ros2_pulse/src/core/rate_spec.cpp:8", "build"], ["include", "sys/stat.h", "ros2_pulse/src/probe/interposers.cpp:36", "build"], ["include", "sys/wait.h", "ros2_pulse/test/integration/test_nodes.cpp:36", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_pulse/test/integration/test_nodes.cpp:45", "test"], ["include", "std_msgs/msg/string.hpp", "ros2_pulse/test/integration/test_nodes.cpp:46", "test"], ["include", "std_msgs/msg/u_int64.hpp", "ros2_pulse/test/integration/test_nodes.cpp:47", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/property/test_init_order.cpp:15", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/stress/test_concurrency.cpp:14", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_agnocast.cpp:22", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_diagnostics_mapper.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_domain_id.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_emit_predicate.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_env_config.cpp:9", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_gap_tracking.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_intra_publish.cpp:6", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_line_follower.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_loaned.cpp:18", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_log_check.cpp:8", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_log_reader.cpp:6", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_max_bytes_config.cpp:6", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_metrics_mapper.cpp:8", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_per_endpoint.cpp:14", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_rate_spec.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_registry_lifecycle.cpp:10", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_serialized_take.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_spec_io.cpp:8", "test"], ["include", "sys/stat.h", "ros2_pulse/test/unit/test_spec_io.cpp:11", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_stall_visibility.cpp:8", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_statistics_parity.cpp:9", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_take_receive.cpp:9", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_timer.cpp:13", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_tls_cache.cpp:8", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_topic_registry.cpp:5", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_topic_statistic_mapper.cpp:8", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_tracetools_version.cpp:6", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_window_format.cpp:8", "test"], ["include", "gtest/gtest.h", "ros2_pulse/test/unit/test_window_format_jsonl.cpp:15", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "ros2_pulse",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/TanayK07/ros2_pulse.git",
+ "version": "main",
+ "warn": 1
+}

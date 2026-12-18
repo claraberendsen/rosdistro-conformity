@@ -1,0 +1,765 @@
+{
+ "commit": "8a5f59df353af6b3f4b60cbcd1b97d40a5cd4f1f",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "diagnostic_aggregator": {
+   "deny": [],
+   "fingerprint": "151aef889552248608b7",
+   "unresolved": false,
+   "warn": []
+  },
+  "diagnostic_common_diagnostics": {
+   "deny": [],
+   "fingerprint": "1c513eb947a17c8b3c45",
+   "unresolved": false,
+   "warn": []
+  },
+  "diagnostic_remote_logging": {
+   "deny": [],
+   "fingerprint": "3846e30e4ba99197c576",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "rclcpp", "build", "include", ["diagnostics/diagnostic_remote_logging/include/diagnostic_remote_logging/influx_line_protocol.hpp:48", "diagnostics/diagnostic_remote_logging/include/diagnostic_remote_logging/influxdb_connector.hpp:52", "diagnostics/diagnostic_remote_logging/test/influx_line_protocol.cpp:43"], ["rclcpp_components"]]
+   ]
+  },
+  "diagnostic_updater": {
+   "deny": [],
+   "fingerprint": "4ae3ebb41fb9c621c477",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "build", "include", ["diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:51"], ["rclcpp", "rclpy"]]
+   ]
+  },
+  "diagnostics": {
+   "deny": [],
+   "fingerprint": "e9c1b9a4612b32cab586",
+   "unresolved": false,
+   "warn": []
+  },
+  "self_test": {
+   "deny": [],
+   "fingerprint": "04794307cb60079e9a45",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "diagnostic_aggregator": {
+   "compiles": true,
+   "include": {
+    "diagnostic_aggregator": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 14,
+     "build_depend": 21,
+     "buildtool_depend": 18,
+     "depend": 27,
+     "description": 6,
+     "export": 37,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 29,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "launch_pytest",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "diagnostic_aggregator",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Christian Henkel", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["diagnostic_aggregator", 4]],
+    "root": "package",
+    "url": [["website", 12]],
+    "version": [["4.5.7", null, 5]]
+   },
+   "path": "diagnostics/diagnostic_aggregator",
+   "refs": [["find_package", "ament_cmake", "diagnostics/diagnostic_aggregator/CMakeLists.txt:14", "build"], ["find_package", "diagnostic_msgs", "diagnostics/diagnostic_aggregator/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "diagnostics/diagnostic_aggregator/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "diagnostics/diagnostic_aggregator/CMakeLists.txt:17", "build"], ["find_package", "rcl_interfaces", "diagnostics/diagnostic_aggregator/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "diagnostics/diagnostic_aggregator/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "diagnostics/diagnostic_aggregator/CMakeLists.txt:77", "test"], ["find_package", "ament_cmake_pytest", "diagnostics/diagnostic_aggregator/CMakeLists.txt:81", "test"], ["find_package", "launch_testing_ament_cmake", "diagnostics/diagnostic_aggregator/CMakeLists.txt:82", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/aggregator.hpp:55", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/aggregator.hpp:56", "build"], ["include", "diagnostic_msgs/msg/key_value.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/aggregator.hpp:57", "build"], ["include", "diagnostic_msgs/srv/add_diagnostics.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/aggregator.hpp:58", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/aggregator.hpp:60", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer.hpp:50", "build"], ["include", "diagnostic_msgs/msg/key_value.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer.hpp:51", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer.hpp:53", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer_group.hpp:52", "build"], ["include", "diagnostic_msgs/msg/key_value.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer_group.hpp:53", "build"], ["include", "pluginlib/class_list_macros.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer_group.hpp:55", "build"], ["include", "pluginlib/class_loader.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer_group.hpp:56", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/analyzer_group.hpp:58", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/discard_analyzer.hpp:48", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer.hpp:54", "build"], ["include", "diagnostic_msgs/msg/key_value.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer.hpp:55", "build"], ["include", "pluginlib/class_list_macros.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer.hpp:57", "build"], ["include", "rclcpp/logger.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer.hpp:59", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer.hpp:60", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer_base.hpp:52", "build"], ["include", "diagnostic_msgs/msg/key_value.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer_base.hpp:53", "build"], ["include", "pluginlib/class_list_macros.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer_base.hpp:55", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/generic_analyzer_base.hpp:57", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.h", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/ignore_analyzer.hpp:49", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/ignore_analyzer.hpp:51", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/other_analyzer.hpp:49", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/status_item.hpp:49", "build"], ["include", "diagnostic_msgs/msg/key_value.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/status_item.hpp:50", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/include/diagnostic_aggregator/status_item.hpp:52", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/src/add_analyzer.cpp:39", "build"], ["include", "rcl_interfaces/srv/set_parameters_atomically.hpp", "diagnostics/diagnostic_aggregator/src/add_analyzer.cpp:40", "build"], ["include", "rcl_interfaces/msg/parameter.hpp", "diagnostics/diagnostic_aggregator/src/add_analyzer.cpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/src/aggregator_node.cpp:41", "build"], ["include", "rclcpp/parameter.hpp", "diagnostics/diagnostic_aggregator/src/generic_analyzer.cpp:45", "build"], ["include", "gtest/gtest.h", "diagnostics/diagnostic_aggregator/test/analyzer_loader.cpp:39", "test"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_aggregator/test/analyzer_loader.cpp:46", "test"]]
+  },
+  "diagnostic_common_diagnostics": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 38,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 25,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "diagnostic_updater",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "lm-sensors",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "python3-ntplib",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "python3-psutil",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "diagnostic_common_diagnostics",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Christian Henkel", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["diagnostic_common_diagnostics", 4]],
+    "root": "package",
+    "url": [["website", 12]],
+    "version": [["4.5.7", null, 5]]
+   },
+   "path": "diagnostics/diagnostic_common_diagnostics",
+   "refs": [["find_package", "ament_cmake", "diagnostics/diagnostic_common_diagnostics/CMakeLists.txt:10", "build"], ["find_package", "ament_cmake_python", "diagnostics/diagnostic_common_diagnostics/CMakeLists.txt:11", "build"], ["find_package", "ament_lint_auto", "diagnostics/diagnostic_common_diagnostics/CMakeLists.txt:25", "test"], ["find_package", "launch_testing_ament_cmake", "diagnostics/diagnostic_common_diagnostics/CMakeLists.txt:26", "test"], ["find_package", "ament_cmake_pytest", "diagnostics/diagnostic_common_diagnostics/CMakeLists.txt:27", "test"]]
+  },
+  "diagnostic_remote_logging": {
+   "compiles": true,
+   "include": {
+    "diagnostic_remote_logging": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 15,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 6,
+     "export": 26,
+     "license": 11,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 23,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "curl",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "diagnostic_remote_logging",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Daan Wijffels", true, 8], ["Christian Henkel", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["diagnostic_remote_logging", 4]],
+    "root": "package",
+    "url": [["website", 13]],
+    "version": [["4.5.7", null, 5]]
+   },
+   "path": "diagnostics/diagnostic_remote_logging",
+   "refs": [["find_package", "${dep}", "diagnostics/diagnostic_remote_logging/CMakeLists.txt:25", "build"], ["find_package", "ament_cmake_gtest", "diagnostics/diagnostic_remote_logging/CMakeLists.txt:59", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "diagnostics/diagnostic_remote_logging/include/diagnostic_remote_logging/influx_line_protocol.hpp:47", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_remote_logging/include/diagnostic_remote_logging/influx_line_protocol.hpp:48", "build"], ["include", "curl/curl.h", "diagnostics/diagnostic_remote_logging/include/diagnostic_remote_logging/influxdb_connector.hpp:46", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "diagnostics/diagnostic_remote_logging/include/diagnostic_remote_logging/influxdb_connector.hpp:50", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_remote_logging/include/diagnostic_remote_logging/influxdb_connector.hpp:52", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "diagnostics/diagnostic_remote_logging/src/influxdb_connector.cpp:209", "build"], ["include", "gtest/gtest.h", "diagnostics/diagnostic_remote_logging/test/influx_line_protocol.cpp:41", "test"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_remote_logging/test/influx_line_protocol.cpp:43", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "diagnostics/diagnostic_remote_logging/test/influx_line_protocol.cpp:45", "test"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/diagnostic_remote_logging/test/influx_line_protocol.cpp:46", "test"], ["include", "diagnostic_msgs/msg/key_value.hpp", "diagnostics/diagnostic_remote_logging/test/influx_line_protocol.cpp:47", "test"]]
+  },
+  "diagnostic_updater": {
+   "compiles": true,
+   "include": {
+    "diagnostic_updater": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 19,
+     "depend": 23,
+     "description": 6,
+     "export": 38,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 28,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "diagnostic_updater",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Christian Henkel", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["diagnostic_updater", 4]],
+    "root": "package",
+    "url": [["website", 12]],
+    "version": [["4.5.7", null, 5]]
+   },
+   "path": "diagnostics/diagnostic_updater",
+   "refs": [["find_package", "ament_cmake", "diagnostics/diagnostic_updater/CMakeLists.txt:14", "build"], ["find_package", "ament_cmake_ros", "diagnostics/diagnostic_updater/CMakeLists.txt:15", "build"], ["find_package", "ament_cmake_python", "diagnostics/diagnostic_updater/CMakeLists.txt:16", "build"], ["find_package", "diagnostic_msgs", "diagnostics/diagnostic_updater/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "diagnostics/diagnostic_updater/CMakeLists.txt:18", "build"], ["find_package", "rclpy", "diagnostics/diagnostic_updater/CMakeLists.txt:19", "build"], ["find_package", "std_msgs", "diagnostics/diagnostic_updater/CMakeLists.txt:20", "build"], ["find_package", "ament_lint_auto", "diagnostics/diagnostic_updater/CMakeLists.txt:57", "test"], ["find_package", "ament_cmake_gtest", "diagnostics/diagnostic_updater/CMakeLists.txt:62", "test"], ["find_package", "rclcpp_lifecycle", "diagnostics/diagnostic_updater/CMakeLists.txt:63", "test"], ["find_package", "ament_cmake_pytest", "diagnostics/diagnostic_updater/CMakeLists.txt:96", "test"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_status_wrapper.hpp:48", "build"], ["include", "rclcpp/logger.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_status_wrapper.hpp:50", "build"], ["include", "rclcpp/logging.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_status_wrapper.hpp:51", "build"], ["include", "builtin_interfaces/msg/time.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:44", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:46", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:47", "build"], ["include", "rcl/time.h", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:51", "build"], ["include", "rclcpp/node_interfaces/node_base_interface.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:53", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:54", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:55", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:56", "build"], ["include", "rclcpp/node_interfaces/node_timers_interface.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:57", "build"], ["include", "rclcpp/node_interfaces/node_topics_interface.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp:58", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/publisher.hpp:43", "build"], ["include", "rclcpp/clock.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/publisher.hpp:46", "build"], ["include", "rclcpp/publisher.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/publisher.hpp:47", "build"], ["include", "rclcpp/subscription.hpp", "diagnostics/diagnostic_updater/include/diagnostic_updater/publisher.hpp:48", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_updater/src/diagnostic_updater.cpp:37", "build"], ["include", "std_msgs/msg/bool.hpp", "diagnostics/diagnostic_updater/src/example.cpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_updater/src/example.cpp:39", "build"], ["include", "gtest/gtest.h", "diagnostics/diagnostic_updater/test/diagnostic_status_wrapper_test.cpp:35", "test"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/diagnostic_updater/test/diagnostic_status_wrapper_test.cpp:38", "test"], ["include", "gtest/gtest.h", "diagnostics/diagnostic_updater/test/diagnostic_updater_test.cpp:35", "test"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_updater/test/diagnostic_updater_test.cpp:45", "test"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "diagnostics/diagnostic_updater/test/diagnostic_updater_test.cpp:47", "test"], ["include", "gtest/gtest.h", "diagnostics/diagnostic_updater/test/status_msg_test.cpp:35", "test"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/diagnostic_updater/test/status_msg_test.cpp:39", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "diagnostics/diagnostic_updater/test/status_msg_test.cpp:41", "test"]]
+  },
+  "diagnostics": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 17,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 25,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "diagnostic_aggregator",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "diagnostic_common_diagnostics",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "diagnostic_remote_logging",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "diagnostic_updater",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "self_test",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "diagnostics",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Christian Henkel", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["diagnostics", 4]],
+    "root": "package",
+    "url": [["website", 12]],
+    "version": [["4.5.7", null, 5]]
+   },
+   "path": "diagnostics/diagnostics",
+   "refs": [["find_package", "ament_cmake", "diagnostics/diagnostics/CMakeLists.txt:9", "build"]]
+  },
+  "self_test": {
+   "compiles": true,
+   "include": {
+    "self_test": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 14,
+     "build_depend": 20,
+     "buildtool_depend": 18,
+     "depend": 22,
+     "description": 6,
+     "export": 30,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 26,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "self_test",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Christian Henkel", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["self_test", 4]],
+    "root": "package",
+    "url": [["website", 12]],
+    "version": [["4.5.7", null, 5]]
+   },
+   "path": "diagnostics/self_test",
+   "refs": [["find_package", "ament_cmake", "diagnostics/self_test/CMakeLists.txt:30", "build"], ["find_package", "diagnostic_msgs", "diagnostics/self_test/CMakeLists.txt:31", "build"], ["find_package", "diagnostic_updater", "diagnostics/self_test/CMakeLists.txt:32", "build"], ["find_package", "rclcpp", "diagnostics/self_test/CMakeLists.txt:33", "build"], ["find_package", "ament_lint_auto", "diagnostics/self_test/CMakeLists.txt:66", "test"], ["include", "diagnostic_msgs/srv/self_test.hpp", "diagnostics/self_test/example/selftest_example.cpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/self_test/example/selftest_example.cpp:35", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "diagnostics/self_test/include/self_test/test_runner.hpp:45", "build"], ["include", "diagnostic_msgs/srv/self_test.hpp", "diagnostics/self_test/include/self_test/test_runner.hpp:46", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "diagnostics/self_test/include/self_test/test_runner.hpp:48", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/self_test/include/self_test/test_runner.hpp:50", "build"], ["include", "diagnostic_msgs/srv/self_test.hpp", "diagnostics/self_test/src/run_selftest.cpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/self_test/src/run_selftest.cpp:40", "build"], ["include", "gtest/gtest.h", "diagnostics/self_test/test/error_selftest.cpp:35", "test"], ["include", "gtest/gtest.h", "diagnostics/self_test/test/exception_selftest.cpp:35", "test"], ["include", "gtest/gtest.h", "diagnostics/self_test/test/no_id_selftest.cpp:35", "test"], ["include", "gtest/gtest.h", "diagnostics/self_test/test/nominal_selftest.cpp:30", "test"], ["include", "gtest/gtest.h", "diagnostics/self_test/test/selftest_fixture.hpp:33", "test"], ["include", "rclcpp/rclcpp.hpp", "diagnostics/self_test/test/selftest_fixture.hpp:37", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "diagnostics",
+ "updated": "2026-12-16T02:26:33Z",
+ "url": "https://github.com/ros/diagnostics.git",
+ "version": "ros2",
+ "warn": 2
+}

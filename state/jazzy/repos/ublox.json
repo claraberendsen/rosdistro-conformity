@@ -1,0 +1,393 @@
+{
+ "commit": "3a3e1c253722b68e350a60aee6ef399d8c2304cb",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ublox": {
+   "deny": [],
+   "fingerprint": "1bc07ac0c1edf9697fe6",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ublox/ublox/package.xml:2"], []]
+   ]
+  },
+  "ublox_gps": {
+   "deny": [],
+   "fingerprint": "c94fec8060dbdc1c5d7b",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ublox/ublox_gps/package.xml:2"], []]
+   ]
+  },
+  "ublox_msgs": {
+   "deny": [],
+   "fingerprint": "6466d2e74a915ce5b0c9",
+   "unresolved": false,
+   "warn": []
+  },
+  "ublox_serialization": {
+   "deny": [],
+   "fingerprint": "cb4fec9139e476c4510c",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ublox/ublox_serialization/package.xml:2"], []]
+   ]
+  }
+ },
+ "packages": {
+  "ublox": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "author": 6,
+     "buildtool_depend": 12,
+     "description": 5,
+     "exec_depend": 13,
+     "export": 18,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "ublox_serialization",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "ublox_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "ublox_gps",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ublox",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Veronica Lane", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ublox", 3]],
+    "root": "package",
+    "url": [[null, 10]],
+    "version": [["3.0.0", null, 4]]
+   },
+   "path": "ublox/ublox",
+   "refs": [["find_package", "ament_cmake", "ublox/ublox/CMakeLists.txt:3", "build"]]
+  },
+  "ublox_gps": {
+   "compiles": true,
+   "include": {
+    "ublox_gps": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 5,
+     "export": 32,
+     "license": 12,
+     "maintainer": 9,
+     "name": 3,
+     "url": 13,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "asio",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nmea_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rtcm_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "ublox_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "ublox_serialization",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ublox_gps",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Gareth Cross", true, 9], ["Chao Qu", true, 10], ["Veronica Lane", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ublox_gps", 3]],
+    "root": "package",
+    "url": [[null, 13]],
+    "version": [["3.0.0", null, 4]]
+   },
+   "path": "ublox/ublox_gps",
+   "refs": [["find_package", "ament_cmake_ros", "ublox/ublox_gps/CMakeLists.txt:15", "build"], ["find_package", "asio", "ublox/ublox_gps/CMakeLists.txt:16", "build"], ["find_package", "diagnostic_msgs", "ublox/ublox_gps/CMakeLists.txt:17", "build"], ["find_package", "diagnostic_updater", "ublox/ublox_gps/CMakeLists.txt:18", "build"], ["find_package", "geometry_msgs", "ublox/ublox_gps/CMakeLists.txt:19", "build"], ["find_package", "nmea_msgs", "ublox/ublox_gps/CMakeLists.txt:20", "build"], ["find_package", "rcl_interfaces", "ublox/ublox_gps/CMakeLists.txt:21", "build"], ["find_package", "rclcpp", "ublox/ublox_gps/CMakeLists.txt:22", "build"], ["find_package", "rclcpp_components", "ublox/ublox_gps/CMakeLists.txt:23", "build"], ["find_package", "rtcm_msgs", "ublox/ublox_gps/CMakeLists.txt:24", "build"], ["find_package", "sensor_msgs", "ublox/ublox_gps/CMakeLists.txt:25", "build"], ["find_package", "std_msgs", "ublox/ublox_gps/CMakeLists.txt:26", "build"], ["find_package", "tf2", "ublox/ublox_gps/CMakeLists.txt:27", "build"], ["find_package", "ublox_msgs", "ublox/ublox_gps/CMakeLists.txt:28", "build"], ["find_package", "ublox_serialization", "ublox/ublox_gps/CMakeLists.txt:29", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:8", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:9", "build"], ["include", "sensor_msgs/msg/time_reference.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:10", "build"], ["include", "ublox_msgs/msg/esf_ins.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:12", "build"], ["include", "ublox_msgs/msg/esf_meas.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:13", "build"], ["include", "ublox_msgs/msg/esf_raw.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:14", "build"], ["include", "ublox_msgs/msg/esf_status.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:15", "build"], ["include", "ublox_msgs/msg/hnr_pvt.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:16", "build"], ["include", "ublox_msgs/msg/nav_att.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:17", "build"], ["include", "ublox_msgs/msg/tim_tm2.hpp", "ublox/ublox_gps/include/ublox_gps/adr_udr_product.hpp:18", "build"], ["include", "asio/buffer.hpp", "ublox/ublox_gps/include/ublox_gps/async_worker.hpp:40", "build"], ["include", "asio/error_code.hpp", "ublox/ublox_gps/include/ublox_gps/async_worker.hpp:41", "build"], ["include", "asio/io_service.hpp", "ublox/ublox_gps/include/ublox_gps/async_worker.hpp:42", "build"], ["include", "asio/placeholders.hpp", "ublox/ublox_gps/include/ublox_gps/async_worker.hpp:43", "build"], ["include", "asio/write.hpp", "ublox/ublox_gps/include/ublox_gps/async_worker.hpp:44", "build"], ["include", "asio/ip/udp.hpp", "ublox/ublox_gps/include/ublox_gps/async_worker.hpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/async_worker.hpp:47", "build"], ["include", "ublox_msgs/serialization.hpp", "ublox/ublox_gps/include/ublox_gps/callback.hpp:44", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/fix_diagnostic.hpp:7", "build"], ["include", "diagnostic_updater/publisher.hpp", "ublox/ublox_gps/include/ublox_gps/fix_diagnostic.hpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/gps.hpp:41", "build"], ["include", "ublox_msgs/serialization.hpp", "ublox/ublox_gps/include/ublox_gps/gps.hpp:44", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/hp_pos_rec_product.hpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/hp_pos_rec_product.hpp:9", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ublox/ublox_gps/include/ublox_gps/hp_pos_rec_product.hpp:10", "build"], ["include", "ublox_msgs/msg/nav_relposned9.hpp", "ublox/ublox_gps/include/ublox_gps/hp_pos_rec_product.hpp:12", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/hpg_ref_product.hpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/hpg_ref_product.hpp:8", "build"], ["include", "ublox_msgs/msg/nav_svin.hpp", "ublox/ublox_gps/include/ublox_gps/hpg_ref_product.hpp:10", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/hpg_rov_product.hpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/hpg_rov_product.hpp:7", "build"], ["include", "ublox_msgs/msg/nav_relposned.hpp", "ublox/ublox_gps/include/ublox_gps/hpg_rov_product.hpp:9", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/node.hpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/node.hpp:39", "build"], ["include", "ublox_msgs/msg/cfg_cfg.hpp", "ublox/ublox_gps/include/ublox_gps/node.hpp:41", "build"], ["include", "ublox_msgs/msg/cfg_dat.hpp", "ublox/ublox_gps/include/ublox_gps/node.hpp:42", "build"], ["include", "ublox_msgs/msg/inf.h", "ublox/ublox_gps/include/ublox_gps/node.hpp:43", "build"], ["include", "rtcm_msgs/msg/message.hpp", "ublox/ublox_gps/include/ublox_gps/node.hpp:44", "build"], ["include", "nmea_msgs/msg/sentence.hpp", "ublox/ublox_gps/include/ublox_gps/node.hpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_pa.hpp:44", "build"], ["include", "std_msgs/msg/u_int8_multi_array.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_pa.hpp:47", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_product.hpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_product.hpp:8", "build"], ["include", "ublox_msgs/msg/rxm_alm.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_product.hpp:10", "build"], ["include", "ublox_msgs/msg/rxm_eph.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_product.hpp:11", "build"], ["include", "ublox_msgs/msg/rxm_raw.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_product.hpp:12", "build"], ["include", "ublox_msgs/msg/rxm_sfrb.hpp", "ublox/ublox_gps/include/ublox_gps/raw_data_product.hpp:13", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/tim_product.hpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/tim_product.hpp:8", "build"], ["include", "sensor_msgs/msg/time_reference.hpp", "ublox/ublox_gps/include/ublox_gps/tim_product.hpp:9", "build"], ["include", "ublox_msgs/msg/rxm_rawx.hpp", "ublox/ublox_gps/include/ublox_gps/tim_product.hpp:11", "build"], ["include", "ublox_msgs/msg/rxm_sfrbx.hpp", "ublox/ublox_gps/include/ublox_gps/tim_product.hpp:12", "build"], ["include", "ublox_msgs/msg/tim_tm2.hpp", "ublox/ublox_gps/include/ublox_gps/tim_product.hpp:13", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware.hpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware.hpp:7", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:7", "build"], ["include", "geometry_msgs/msg/twist_with_covariance_stamped.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:9", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:10", "build"], ["include", "ublox_msgs/msg/cfg_nmea6.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:12", "build"], ["include", "ublox_msgs/msg/nav_posllh.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:13", "build"], ["include", "ublox_msgs/msg/nav_sol.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:14", "build"], ["include", "ublox_msgs/msg/nav_velned.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware6.hpp:15", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7.hpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7.hpp:8", "build"], ["include", "ublox_msgs/msg/cfg_nmea7.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7.hpp:10", "build"], ["include", "ublox_msgs/msg/mon_hw.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7.hpp:11", "build"], ["include", "ublox_msgs/msg/nav_pvt7.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7.hpp:12", "build"], ["include", "ublox_msgs/msg/nav_svinfo.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7.hpp:13", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7plus.hpp:7", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7plus.hpp:8", "build"], ["include", "geometry_msgs/msg/twist_with_covariance_stamped.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7plus.hpp:9", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7plus.hpp:10", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7plus.hpp:11", "build"], ["include", "ublox_msgs/msg/nav_pvt.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware7plus.hpp:13", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware8.hpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware8.hpp:8", "build"], ["include", "ublox_msgs/msg/cfg_nmea.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware8.hpp:10", "build"], ["include", "ublox_msgs/msg/mon_hw.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware8.hpp:11", "build"], ["include", "ublox_msgs/msg/nav_pvt.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware8.hpp:12", "build"], ["include", "ublox_msgs/msg/nav_sat.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware8.hpp:13", "build"], ["include", "ublox_msgs/msg/rxm_rtcm.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware8.hpp:14", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware9.hpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware9.hpp:8", "build"], ["include", "ublox_msgs/msg/cfg_valset.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware9.hpp:10", "build"], ["include", "ublox_msgs/msg/cfg_valset_cfgdata.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware9.hpp:11", "build"], ["include", "ublox_msgs/msg/nav_timegps.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware9.hpp:12", "build"], ["include", "ublox_msgs/msg/nav_timeutc.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_firmware9.hpp:13", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_topic_diagnostic.hpp:7", "build"], ["include", "diagnostic_updater/publisher.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_topic_diagnostic.hpp:8", "build"], ["include", "diagnostic_updater/update_functions.hpp", "ublox/ublox_gps/include/ublox_gps/ublox_topic_diagnostic.hpp:9", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "ublox/ublox_gps/include/ublox_gps/utils.hpp:11", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/include/ublox_gps/utils.hpp:12", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:9", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:10", "build"], ["include", "sensor_msgs/msg/time_reference.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:11", "build"], ["include", "ublox_msgs/msg/esf_ins.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:13", "build"], ["include", "ublox_msgs/msg/esf_meas.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:14", "build"], ["include", "ublox_msgs/msg/esf_raw.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:15", "build"], ["include", "ublox_msgs/msg/esf_status.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:16", "build"], ["include", "ublox_msgs/msg/hnr_pvt.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:17", "build"], ["include", "ublox_msgs/msg/nav_att.hpp", "ublox/ublox_gps/src/adr_udr_product.cpp:18", "build"], ["include", "asio/io_service.hpp", "ublox/ublox_gps/src/gps.cpp:36", "build"], ["include", "asio/serial_port.hpp", "ublox/ublox_gps/src/gps.cpp:37", "build"], ["include", "asio/serial_port_base.hpp", "ublox/ublox_gps/src/gps.cpp:38", "build"], ["include", "asio/ip/tcp.hpp", "ublox/ublox_gps/src/gps.cpp:39", "build"], ["include", "asio/ip/udp.hpp", "ublox/ublox_gps/src/gps.cpp:40", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/gps.cpp:42", "build"], ["include", "ublox_msgs/ublox_msgs.hpp", "ublox/ublox_gps/src/gps.cpp:45", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/hp_pos_rec_product.cpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/hp_pos_rec_product.cpp:8", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ublox/ublox_gps/src/hp_pos_rec_product.cpp:9", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "ublox/ublox_gps/src/hp_pos_rec_product.cpp:10", "build"], ["include", "ublox_msgs/msg/nav_relposned9.hpp", "ublox/ublox_gps/src/hp_pos_rec_product.cpp:12", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "ublox/ublox_gps/src/hpg_ref_product.cpp:8", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/hpg_ref_product.cpp:9", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/hpg_ref_product.cpp:10", "build"], ["include", "ublox_msgs/msg/cfg_tmode3.hpp", "ublox/ublox_gps/src/hpg_ref_product.cpp:12", "build"], ["include", "ublox_msgs/msg/nav_svin.hpp", "ublox/ublox_gps/src/hpg_ref_product.cpp:13", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "ublox/ublox_gps/src/hpg_rov_product.cpp:6", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/hpg_rov_product.cpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/hpg_rov_product.cpp:8", "build"], ["include", "ublox_msgs/msg/cfg_dgnss.hpp", "ublox/ublox_gps/src/hpg_rov_product.cpp:10", "build"], ["include", "ublox_msgs/msg/nav_relposned.hpp", "ublox/ublox_gps/src/hpg_rov_product.cpp:11", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/logger_node_pa.cpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/node.cpp:42", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ublox/ublox_gps/src/node.cpp:43", "build"], ["include", "ublox_msgs/msg/aid_alm.hpp", "ublox/ublox_gps/src/node.cpp:45", "build"], ["include", "ublox_msgs/msg/aid_eph.hpp", "ublox/ublox_gps/src/node.cpp:46", "build"], ["include", "ublox_msgs/msg/aid_hui.hpp", "ublox/ublox_gps/src/node.cpp:47", "build"], ["include", "ublox_msgs/msg/cfg_inf.hpp", "ublox/ublox_gps/src/node.cpp:48", "build"], ["include", "ublox_msgs/msg/cfg_inf_block.hpp", "ublox/ublox_gps/src/node.cpp:49", "build"], ["include", "ublox_msgs/msg/cfg_nav5.hpp", "ublox/ublox_gps/src/node.cpp:50", "build"], ["include", "ublox_msgs/msg/cfg_prt.hpp", "ublox/ublox_gps/src/node.cpp:51", "build"], ["include", "ublox_msgs/msg/inf.hpp", "ublox/ublox_gps/src/node.cpp:52", "build"], ["include", "ublox_msgs/msg/mon_ver.hpp", "ublox/ublox_gps/src/node.cpp:53", "build"], ["include", "ublox_msgs/msg/nav_clock.hpp", "ublox/ublox_gps/src/node.cpp:54", "build"], ["include", "ublox_msgs/msg/nav_cov.hpp", "ublox/ublox_gps/src/node.cpp:55", "build"], ["include", "ublox_msgs/msg/nav_posecef.hpp", "ublox/ublox_gps/src/node.cpp:56", "build"], ["include", "ublox_msgs/msg/nav_status.hpp", "ublox/ublox_gps/src/node.cpp:57", "build"], ["include", "nmea_msgs/msg/sentence.hpp", "ublox/ublox_gps/src/node.cpp:59", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/node_main.cpp:3", "build"], ["include", "sys/types.h", "ublox/ublox_gps/src/raw_data_pa.cpp:41", "build"], ["include", "sys/stat.h", "ublox/ublox_gps/src/raw_data_pa.cpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/raw_data_pa.cpp:44", "build"], ["include", "std_msgs/msg/multi_array_dimension.hpp", "ublox/ublox_gps/src/raw_data_pa.cpp:46", "build"], ["include", "std_msgs/msg/u_int8_multi_array.hpp", "ublox/ublox_gps/src/raw_data_pa.cpp:47", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/raw_data_product.cpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/raw_data_product.cpp:4", "build"], ["include", "ublox_msgs/msg/rxm_alm.hpp", "ublox/ublox_gps/src/raw_data_product.cpp:6", "build"], ["include", "ublox_msgs/msg/rxm_eph.hpp", "ublox/ublox_gps/src/raw_data_product.cpp:7", "build"], ["include", "ublox_msgs/msg/rxm_raw.hpp", "ublox/ublox_gps/src/raw_data_product.cpp:8", "build"], ["include", "ublox_msgs/msg/rxm_sfrb.hpp", "ublox/ublox_gps/src/raw_data_product.cpp:9", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/tim_product.cpp:7", "build"], ["include", "sensor_msgs/msg/time_reference.hpp", "ublox/ublox_gps/src/tim_product.cpp:8", "build"], ["include", "ublox_msgs/msg/rxm_rawx.hpp", "ublox/ublox_gps/src/tim_product.cpp:10", "build"], ["include", "ublox_msgs/msg/rxm_sfrbx.hpp", "ublox/ublox_gps/src/tim_product.cpp:11", "build"], ["include", "ublox_msgs/msg/tim_tm2.hpp", "ublox/ublox_gps/src/tim_product.cpp:12", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/ublox_firmware.cpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/ublox_firmware.cpp:4", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:6", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:7", "build"], ["include", "geometry_msgs/msg/twist_with_covariance_stamped.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:9", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:10", "build"], ["include", "sensor_msgs/msg/nav_sat_status.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:11", "build"], ["include", "ublox_msgs/msg/mon_hw6.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:13", "build"], ["include", "ublox_msgs/msg/nav_posllh.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:14", "build"], ["include", "ublox_msgs/msg/nav_sol.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:15", "build"], ["include", "ublox_msgs/msg/nav_svinfo.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:16", "build"], ["include", "ublox_msgs/msg/nav_velned.hpp", "ublox/ublox_gps/src/ublox_firmware6.cpp:17", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/ublox_firmware7.cpp:4", "build"], ["include", "sensor_msgs/msg/nav_sat_status.hpp", "ublox/ublox_gps/src/ublox_firmware7.cpp:6", "build"], ["include", "ublox_msgs/msg/cfg_gnss_block.hpp", "ublox/ublox_gps/src/ublox_firmware7.cpp:8", "build"], ["include", "ublox_msgs/msg/cfg_gnss.hpp", "ublox/ublox_gps/src/ublox_firmware7.cpp:9", "build"], ["include", "ublox_msgs/msg/mon_hw.hpp", "ublox/ublox_gps/src/ublox_firmware7.cpp:10", "build"], ["include", "ublox_msgs/msg/nav_pvt7.hpp", "ublox/ublox_gps/src/ublox_firmware7.cpp:11", "build"], ["include", "ublox_msgs/msg/nav_svinfo.hpp", "ublox/ublox_gps/src/ublox_firmware7.cpp:12", "build"], ["include", "sensor_msgs/msg/nav_sat_status.hpp", "ublox/ublox_gps/src/ublox_firmware8.cpp:8", "build"], ["include", "ublox_msgs/msg/cfg_gnss_block.hpp", "ublox/ublox_gps/src/ublox_firmware8.cpp:10", "build"], ["include", "ublox_msgs/msg/mon_hw.hpp", "ublox/ublox_gps/src/ublox_firmware8.cpp:11", "build"], ["include", "ublox_msgs/msg/nav_pvt.hpp", "ublox/ublox_gps/src/ublox_firmware8.cpp:12", "build"], ["include", "ublox_msgs/msg/nav_sat.hpp", "ublox/ublox_gps/src/ublox_firmware8.cpp:13", "build"], ["include", "ublox_msgs/msg/rxm_rtcm.hpp", "ublox/ublox_gps/src/ublox_firmware8.cpp:14", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ublox/ublox_gps/src/ublox_firmware9.cpp:5", "build"], ["include", "rclcpp/rclcpp.hpp", "ublox/ublox_gps/src/ublox_firmware9.cpp:6", "build"]]
+  },
+  "ublox_msgs": {
+   "compiles": true,
+   "include": {
+    "ublox_msgs": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 11,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "depend": 20,
+     "description": 6,
+     "export": 26,
+     "license": 13,
+     "maintainer": 12,
+     "member_of_group": 24,
+     "name": 4,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "ublox_serialization",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ublox_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Veronica Lane", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["ublox_msgs", 4]],
+    "root": "package",
+    "url": [[null, 14]],
+    "version": [["3.0.0", null, 5]]
+   },
+   "path": "ublox/ublox_msgs",
+   "refs": [["find_package", "ament_cmake_ros", "ublox/ublox_msgs/CMakeLists.txt:13", "build"], ["find_package", "rosidl_default_generators", "ublox/ublox_msgs/CMakeLists.txt:14", "build"], ["find_package", "sensor_msgs", "ublox/ublox_msgs/CMakeLists.txt:15", "build"], ["find_package", "std_msgs", "ublox/ublox_msgs/CMakeLists.txt:16", "build"], ["find_package", "ublox_serialization", "ublox/ublox_msgs/CMakeLists.txt:17", "build"], ["include", "ublox_serialization/serialization.hpp", "ublox/ublox_msgs/include/ublox_msgs/serialization.hpp:35", "build"], ["include", "ublox_msgs/msg/nav_att.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:32", "build"], ["include", "ublox_msgs/msg/nav_clock.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:33", "build"], ["include", "ublox_msgs/msg/nav_cov.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:34", "build"], ["include", "ublox_msgs/msg/nav_dgps.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:35", "build"], ["include", "ublox_msgs/msg/nav_dop.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:36", "build"], ["include", "ublox_msgs/msg/nav_posecef.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:37", "build"], ["include", "ublox_msgs/msg/nav_posllh.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:38", "build"], ["include", "ublox_msgs/msg/nav_relposned.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:39", "build"], ["include", "ublox_msgs/msg/nav_relposned9.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:40", "build"], ["include", "ublox_msgs/msg/nav_sbas.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:41", "build"], ["include", "ublox_msgs/msg/nav_sol.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:42", "build"], ["include", "ublox_msgs/msg/nav_pvt.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:43", "build"], ["include", "ublox_msgs/msg/nav_pvt7.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:44", "build"], ["include", "ublox_msgs/msg/nav_status.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:45", "build"], ["include", "ublox_msgs/msg/nav_sat.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:46", "build"], ["include", "ublox_msgs/msg/nav_svin.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:47", "build"], ["include", "ublox_msgs/msg/nav_svinfo.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:48", "build"], ["include", "ublox_msgs/msg/nav_timegps.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:49", "build"], ["include", "ublox_msgs/msg/nav_timeutc.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:50", "build"], ["include", "ublox_msgs/msg/nav_velecef.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:51", "build"], ["include", "ublox_msgs/msg/nav_velned.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:52", "build"], ["include", "ublox_msgs/msg/rxm_alm.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:54", "build"], ["include", "ublox_msgs/msg/rxm_eph.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:55", "build"], ["include", "ublox_msgs/msg/rxm_raw.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:56", "build"], ["include", "ublox_msgs/msg/rxm_rawsv.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:57", "build"], ["include", "ublox_msgs/msg/rxm_rawx.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:58", "build"], ["include", "ublox_msgs/msg/rxm_rawx_meas.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:59", "build"], ["include", "ublox_msgs/msg/rxm_rtcm.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:60", "build"], ["include", "ublox_msgs/msg/rxm_sfrb.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:61", "build"], ["include", "ublox_msgs/msg/rxm_sfrbx.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:62", "build"], ["include", "ublox_msgs/msg/rxm_svsi.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:63", "build"], ["include", "ublox_msgs/msg/inf.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:65", "build"], ["include", "ublox_msgs/msg/ack.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:66", "build"], ["include", "ublox_msgs/msg/cfg_ant.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:68", "build"], ["include", "ublox_msgs/msg/cfg_cfg.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:69", "build"], ["include", "ublox_msgs/msg/cfg_dat.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:70", "build"], ["include", "ublox_msgs/msg/cfg_dgnss.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:71", "build"], ["include", "ublox_msgs/msg/cfg_gnss.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:72", "build"], ["include", "ublox_msgs/msg/cfg_hnr.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:73", "build"], ["include", "ublox_msgs/msg/cfg_inf.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:74", "build"], ["include", "ublox_msgs/msg/cfg_inf_block.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:75", "build"], ["include", "ublox_msgs/msg/cfg_msg.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:76", "build"], ["include", "ublox_msgs/msg/cfg_nav5.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:77", "build"], ["include", "ublox_msgs/msg/cfg_navx5.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:78", "build"], ["include", "ublox_msgs/msg/cfg_nmea.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:79", "build"], ["include", "ublox_msgs/msg/cfg_nmea6.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:80", "build"], ["include", "ublox_msgs/msg/cfg_nmea7.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:81", "build"], ["include", "ublox_msgs/msg/cfg_prt.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:82", "build"], ["include", "ublox_msgs/msg/cfg_rate.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:83", "build"], ["include", "ublox_msgs/msg/cfg_rst.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:84", "build"], ["include", "ublox_msgs/msg/cfg_sbas.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:85", "build"], ["include", "ublox_msgs/msg/cfg_tmode3.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:86", "build"], ["include", "ublox_msgs/msg/cfg_usb.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:87", "build"], ["include", "ublox_msgs/msg/cfg_valdel.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:88", "build"], ["include", "ublox_msgs/msg/cfg_valget.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:89", "build"], ["include", "ublox_msgs/msg/cfg_valset.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:90", "build"], ["include", "ublox_msgs/msg/cfg_valset_cfgdata.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:91", "build"], ["include", "ublox_msgs/msg/upd_sos.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:93", "build"], ["include", "ublox_msgs/msg/upd_sos_ack.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:94", "build"], ["include", "ublox_msgs/msg/mon_gnss.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:96", "build"], ["include", "ublox_msgs/msg/mon_hw.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:97", "build"], ["include", "ublox_msgs/msg/mon_hw6.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:98", "build"], ["include", "ublox_msgs/msg/mon_ver.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:99", "build"], ["include", "ublox_msgs/msg/aid_alm.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:101", "build"], ["include", "ublox_msgs/msg/aid_eph.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:102", "build"], ["include", "ublox_msgs/msg/aid_hui.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:103", "build"], ["include", "ublox_msgs/msg/esf_ins.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:105", "build"], ["include", "ublox_msgs/msg/esf_meas.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:106", "build"], ["include", "ublox_msgs/msg/esf_raw.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:107", "build"], ["include", "ublox_msgs/msg/esf_status.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:108", "build"], ["include", "ublox_msgs/msg/esf_status_sens.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:109", "build"], ["include", "ublox_msgs/msg/mga_gal.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:111", "build"], ["include", "ublox_msgs/msg/hnr_pvt.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:113", "build"], ["include", "ublox_msgs/msg/tim_tm2.hpp", "ublox/ublox_msgs/include/ublox_msgs/ublox_msgs.hpp:115", "build"]]
+  },
+  "ublox_serialization": {
+   "compiles": false,
+   "include": {
+    "ublox_serialization": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 15,
+     "description": 5,
+     "export": 17,
+     "license": 12,
+     "maintainer": 11,
+     "name": 3,
+     "url": 13,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ublox_serialization",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Veronica Lane", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ublox_serialization", 3]],
+    "root": "package",
+    "url": [[null, 13]],
+    "version": [["3.0.0", null, 4]]
+   },
+   "path": "ublox/ublox_serialization",
+   "refs": [["find_package", "ament_cmake", "ublox/ublox_serialization/CMakeLists.txt:5", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ublox",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/KumarRobotics/ublox.git",
+ "version": "ros2",
+ "warn": 3
+}

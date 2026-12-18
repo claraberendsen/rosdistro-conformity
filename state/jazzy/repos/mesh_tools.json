@@ -1,0 +1,807 @@
+{
+ "commit": "3d84332c1d8e45b5fc2f0d72a8bc0f0810482155",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "label_manager": {
+   "deny": [],
+   "fingerprint": "569d9d4111d34cdebfbe",
+   "unresolved": false,
+   "warn": []
+  },
+  "mesh_msgs": {
+   "deny": [],
+   "fingerprint": "ecaa1f99a1a6811acc58",
+   "unresolved": false,
+   "warn": []
+  },
+  "mesh_msgs_conversions": {
+   "deny": [],
+   "fingerprint": "e91060fa442bc7a3cccd",
+   "unresolved": true,
+   "warn": []
+  },
+  "mesh_msgs_transform": {
+   "deny": [],
+   "fingerprint": "1b0074f4888f00e51969",
+   "unresolved": true,
+   "warn": []
+  },
+  "mesh_tools": {
+   "deny": [],
+   "fingerprint": "30076317bc9a4d96f59d",
+   "unresolved": false,
+   "warn": []
+  },
+  "rviz_mesh_tools_plugins": {
+   "deny": [],
+   "fingerprint": "b784ed928c212bf263b8",
+   "unresolved": true,
+   "warn": []
+  }
+ },
+ "packages": {
+  "label_manager": {
+   "compiles": true,
+   "include": {
+    "label_manager": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "depend": 18,
+     "description": 6,
+     "exec_depend": 25,
+     "export": 30,
+     "license": 9,
+     "maintainer": 8,
+     "member_of_group": 26,
+     "name": 4,
+     "test_depend": 28,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mesh_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "label_manager",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["label_manager", 4]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["2.1.1", null, 5]]
+   },
+   "path": "mesh_tools/label_manager",
+   "refs": [["find_package", "ament_cmake", "mesh_tools/label_manager/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "mesh_tools/label_manager/CMakeLists.txt:14", "build"], ["find_package", "rclcpp_action", "mesh_tools/label_manager/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_components", "mesh_tools/label_manager/CMakeLists.txt:16", "build"], ["find_package", "rosidl_default_generators", "mesh_tools/label_manager/CMakeLists.txt:17", "build"], ["find_package", "mesh_msgs", "mesh_tools/label_manager/CMakeLists.txt:18", "build"], ["find_package", "sensor_msgs", "mesh_tools/label_manager/CMakeLists.txt:19", "build"], ["find_package", "std_msgs", "mesh_tools/label_manager/CMakeLists.txt:20", "build"], ["include", "mesh_msgs/msg/mesh_face_cluster_stamped.hpp", "mesh_tools/label_manager/include/label_manager/manager.h:10", "build"], ["include", "mesh_msgs/srv/get_labeled_clusters.hpp", "mesh_tools/label_manager/include/label_manager/manager.h:11", "build"], ["include", "label_manager/srv/get_label_groups.hpp", "mesh_tools/label_manager/include/label_manager/manager.h:12", "build"], ["include", "label_manager/srv/get_labeled_cluster_group.hpp", "mesh_tools/label_manager/include/label_manager/manager.h:13", "build"], ["include", "label_manager/srv/delete_label.hpp", "mesh_tools/label_manager/include/label_manager/manager.h:14", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/label_manager/include/label_manager/manager.h:16", "build"], ["include", "mesh_msgs/msg/mesh_face_cluster.h", "mesh_tools/label_manager/src/manager.cpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/label_manager/src/manager_node.cpp:6", "build"]]
+  },
+  "mesh_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 18,
+     "depend": 21,
+     "description": 6,
+     "exec_depend": 25,
+     "export": 30,
+     "license": 9,
+     "maintainer": 8,
+     "member_of_group": 26,
+     "name": 4,
+     "test_depend": 28,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mesh_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["mesh_msgs", 4]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["2.1.1", null, 5]]
+   },
+   "path": "mesh_tools/mesh_msgs",
+   "refs": [["find_package", "ament_cmake", "mesh_tools/mesh_msgs/CMakeLists.txt:13", "build"], ["find_package", "rosidl_default_generators", "mesh_tools/mesh_msgs/CMakeLists.txt:14", "build"], ["find_package", "geometry_msgs", "mesh_tools/mesh_msgs/CMakeLists.txt:15", "build"], ["find_package", "sensor_msgs", "mesh_tools/mesh_msgs/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "mesh_tools/mesh_msgs/CMakeLists.txt:17", "build"]]
+  },
+  "mesh_msgs_conversions": {
+   "compiles": true,
+   "include": {
+    "mesh_msgs_conversions": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "depend": 16,
+     "description": 6,
+     "export": 25,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 22,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "lvr2",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mesh_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mesh_msgs_conversions",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD 3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mesh_msgs_conversions", 4]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["2.1.1", null, 5]]
+   },
+   "path": "mesh_tools/mesh_msgs_conversions",
+   "refs": [["find_package", "ament_cmake", "mesh_tools/mesh_msgs_conversions/CMakeLists.txt:28", "build"], ["find_package", "${dep}", "mesh_tools/mesh_msgs_conversions/CMakeLists.txt:30", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:38", "build"], ["include", "lvr2/geometry/BaseVector.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:40", "build"], ["include", "lvr2/types/PointBuffer.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:41", "build"], ["include", "lvr2/types/MeshBuffer.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:42", "build"], ["include", "lvr2/geometry/BaseMesh.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:43", "build"], ["include", "lvr2/attrmaps/AttrMaps.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:44", "build"], ["include", "lvr2/types/Model.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:46", "build"], ["include", "lvr2/io/DataStruct.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:47", "build"], ["include", "lvr2/io/ModelFactory.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:48", "build"], ["include", "lvr2/texture/Texture.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:50", "build"], ["include", "lvr2/geometry/BaseMesh.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:51", "build"], ["include", "lvr2/geometry/HalfEdgeMesh.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:52", "build"], ["include", "std_msgs/msg/string.h", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:54", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:55", "build"], ["include", "sensor_msgs/fill_image.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:56", "build"], ["include", "mesh_msgs/msg/mesh_face_cluster.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:58", "build"], ["include", "mesh_msgs/msg/mesh_material.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:59", "build"], ["include", "mesh_msgs/msg/mesh_triangle_indices.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:60", "build"], ["include", "mesh_msgs/msg/mesh_geometry.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:62", "build"], ["include", "mesh_msgs/msg/mesh_geometry_stamped.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:63", "build"], ["include", "mesh_msgs/msg/mesh_materials_stamped.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:64", "build"], ["include", "mesh_msgs/msg/mesh_vertex_colors.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:65", "build"], ["include", "mesh_msgs/msg/mesh_vertex_colors_stamped.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:66", "build"], ["include", "mesh_msgs/msg/mesh_vertex_costs_stamped.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:67", "build"], ["include", "mesh_msgs/msg/mesh_vertex_costs_sparse_stamped.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:68", "build"], ["include", "mesh_msgs/msg/mesh_vertex_tex_coords.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:69", "build"], ["include", "mesh_msgs/msg/mesh_material.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:70", "build"], ["include", "mesh_msgs/msg/mesh_texture.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:71", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "mesh_tools/mesh_msgs_conversions/include/mesh_msgs_conversions/conversions.h:73", "build"]]
+  },
+  "mesh_msgs_transform": {
+   "compiles": true,
+   "include": {
+    "mesh_msgs_transform": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 14,
+     "depend": 15,
+     "description": 6,
+     "export": 25,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 22,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mesh_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mesh_msgs_transform",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mesh_msgs_transform", 4]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["2.1.1", null, 5]]
+   },
+   "path": "mesh_tools/mesh_msgs_transform",
+   "refs": [["find_package", "ament_cmake", "mesh_tools/mesh_msgs_transform/CMakeLists.txt:21", "build"], ["find_package", "${dep}", "mesh_tools/mesh_msgs_transform/CMakeLists.txt:23", "build"], ["find_package", "Eigen3", "mesh_tools/mesh_msgs_transform/CMakeLists.txt:25", "build"], ["include", "tf2_ros/buffer.hpp", "mesh_tools/mesh_msgs_transform/include/mesh_msgs_transform/transforms.h:49", "build"], ["include", "mesh_msgs/msg/mesh_geometry_stamped.hpp", "mesh_tools/mesh_msgs_transform/include/mesh_msgs_transform/transforms.h:50", "build"], ["include", "Eigen/Dense", "mesh_tools/mesh_msgs_transform/src/transforms.cpp:46", "build"], ["include", "tf2_ros/transform_listener.hpp", "mesh_tools/mesh_msgs_transform/src/transforms.cpp:47", "build"], ["include", "geometry_msgs/msg/point.hpp", "mesh_tools/mesh_msgs_transform/src/transforms.cpp:48", "build"]]
+  },
+  "mesh_tools": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 14,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 21,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "mesh_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "mesh_msgs_transform",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "mesh_msgs_conversions",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rviz_mesh_tools_plugins",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mesh_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mesh_tools", 4]],
+    "root": "package",
+    "url": [[null, 11]],
+    "version": [["2.1.1", null, 5]]
+   },
+   "path": "mesh_tools/mesh_tools",
+   "refs": [["find_package", "ament_cmake", "mesh_tools/mesh_tools/CMakeLists.txt:3", "build"]]
+  },
+  "rviz_mesh_tools_plugins": {
+   "compiles": true,
+   "include": {
+    "rviz_mesh_tools_plugins": {
+     "dirs": ["kernels"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 62]],
+    "children": {
+     "author": 14,
+     "build_depend": 24,
+     "build_export_depend": 48,
+     "buildtool_depend": 22,
+     "depend": 26,
+     "description": 5,
+     "exec_depend": 49,
+     "export": 61,
+     "license": 11,
+     "maintainer": 10,
+     "name": 4,
+     "url": 13,
+     "version": 8
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "rviz_ogre_vendor",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "lvr2",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "rviz_rendering",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "resource_retriever",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "assimp-dev",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "mesh_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      38
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "ocl-icd-opencl-dev",
+      null,
+      {},
+      41
+     ],
+     [
+      "depend",
+      "opencl-headers",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "freeimage",
+      null,
+      {},
+      43
+     ],
+     [
+      "build_depend",
+      "qtbase5-dev",
+      "$ROS_DISTRO == humble",
+      {},
+      47
+     ],
+     [
+      "build_export_depend",
+      "qtbase5-dev",
+      "$ROS_DISTRO == humble",
+      {},
+      48
+     ],
+     [
+      "exec_depend",
+      "libqt5-widgets",
+      "$ROS_DISTRO == humble",
+      {},
+      49
+     ],
+     [
+      "exec_depend",
+      "libqt5-gui",
+      "$ROS_DISTRO == humble",
+      {},
+      50
+     ],
+     [
+      "exec_depend",
+      "libqt5-core",
+      "$ROS_DISTRO == humble",
+      {},
+      51
+     ],
+     [
+      "build_depend",
+      "qt-base-dev",
+      "$ROS_DISTRO != humble",
+      {},
+      54
+     ],
+     [
+      "build_export_depend",
+      "qt-base-dev",
+      "$ROS_DISTRO != humble",
+      {},
+      55
+     ],
+     [
+      "exec_depend",
+      "libqtwidgets",
+      "$ROS_DISTRO != humble",
+      {},
+      56
+     ],
+     [
+      "exec_depend",
+      "libqtgui",
+      "$ROS_DISTRO != humble",
+      {},
+      57
+     ],
+     [
+      "exec_depend",
+      "libqtcore",
+      "$ROS_DISTRO != humble",
+      {},
+      58
+     ],
+     [
+      "exec_depend",
+      "rviz_ogre_vendor",
+      null,
+      {},
+      59
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "rviz_mesh_tools_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Alexander Mock", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rviz_mesh_tools_plugins", 4]],
+    "root": "package",
+    "url": [[null, 13]],
+    "version": [["2.1.1", null, 8]]
+   },
+   "path": "mesh_tools/rviz_mesh_tools_plugins",
+   "refs": [["find_package", "ament_cmake", "mesh_tools/rviz_mesh_tools_plugins/CMakeLists.txt:40", "build"], ["find_package", "${dep}", "mesh_tools/rviz_mesh_tools_plugins/CMakeLists.txt:42", "build"], ["find_package", "rviz_ogre_vendor", "mesh_tools/rviz_mesh_tools_plugins/CMakeLists.txt:44", "build"], ["find_package", "assimp", "mesh_tools/rviz_mesh_tools_plugins/CMakeLists.txt:47", "build"], ["find_package", "lvr2", "mesh_tools/rviz_mesh_tools_plugins/CMakeLists.txt:50", "build"], ["find_package", "Qt${RVIZ_MESH_TOOLS_PLUGINS_QT_VERSION}", "mesh_tools/rviz_mesh_tools_plugins/CMakeLists.txt:59", "build"], ["include", "rviz_common/viewport_mouse_event.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:68", "build"], ["include", "rviz_common/visualization_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:69", "build"], ["include", "rviz_common/display.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:70", "build"], ["include", "rviz_rendering/geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:71", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:73", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:74", "build"], ["include", "rviz_common/tool.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:77", "build"], ["include", "rviz_common/tool_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:78", "build"], ["include", "rviz_common/display_group.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:79", "build"], ["include", "rviz_rendering/mesh_loader.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:84", "build"], ["include", "std_msgs/msg/int32.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:96", "build"], ["include", "geometry_msgs/msg/point32.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:97", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:98", "build"], ["include", "mesh_msgs/msg/mesh_geometry_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:99", "build"], ["include", "mesh_msgs/msg/mesh_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:100", "build"], ["include", "mesh_msgs/srv/get_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:101", "build"], ["include", "mesh_msgs/srv/get_labeled_clusters.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelDisplay.hpp:102", "build"], ["include", "rviz_common/panel.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelPanel.hpp:55", "build"], ["include", "rviz_common/tool_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelPanel.hpp:56", "build"], ["include", "mesh_msgs/msg/mesh_face_cluster.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelPanel.hpp:58", "build"], ["include", "rviz_common/viewport_mouse_event.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:66", "build"], ["include", "rviz_common/visualization_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:67", "build"], ["include", "rviz_rendering/geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:68", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:70", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:71", "build"], ["include", "rviz_common/display.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:72", "build"], ["include", "rviz_common/tool.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:74", "build"], ["include", "rviz_common/tool_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:75", "build"], ["include", "rviz_common/display_group.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:76", "build"], ["include", "mesh_msgs/msg/mesh_face_cluster_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:78", "build"], ["include", "rviz_rendering/mesh_loader.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:81", "build"], ["include", "mesh_msgs/msg/mesh_face_cluster_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:93", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelTool.hpp:97", "build"], ["include", "rviz_common/display.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelVisual.hpp:55", "build"], ["include", "mesh_msgs/msg/mesh_geometry_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelVisual.hpp:57", "build"], ["include", "mesh_msgs/msg/mesh_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/ClusterLabelVisual.hpp:58", "build"], ["include", "rviz_common/viewport_mouse_event.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/InteractionHelper.hpp:6", "build"], ["include", "rviz_common/viewport_mouse_event.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:68", "build"], ["include", "rviz_common/visualization_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:69", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:73", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:74", "build"], ["include", "rviz_common/display.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:75", "build"], ["include", "rviz_common/config.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:76", "build"], ["include", "rviz_common/tool.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:78", "build"], ["include", "rviz_common/tool_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:79", "build"], ["include", "rviz_common/display_group.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:80", "build"], ["include", "std_msgs/msg/int32.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:82", "build"], ["include", "geometry_msgs/msg/point32.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:83", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:84", "build"], ["include", "mesh_msgs/msg/mesh_geometry_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:85", "build"], ["include", "mesh_msgs/msg/mesh_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:86", "build"], ["include", "mesh_msgs/srv/get_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:87", "build"], ["include", "mesh_msgs/srv/get_labeled_clusters.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:88", "build"], ["include", "rviz_rendering/mesh_loader.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MapDisplay.hpp:91", "build"], ["include", "rviz_common/viewport_mouse_event.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:74", "build"], ["include", "rviz_common/visualization_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:75", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:76", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:77", "build"], ["include", "rviz_common/display.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:78", "build"], ["include", "rviz_common/ros_integration/ros_node_abstraction_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:79", "build"], ["include", "message_filters/subscriber.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:83", "build"], ["include", "message_filters/time_synchronizer.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:84", "build"], ["include", "message_filters/cache.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:85", "build"], ["include", "rviz_rendering/mesh_loader.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:91", "build"], ["include", "mesh_msgs/srv/get_vertex_colors.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:100", "build"], ["include", "mesh_msgs/srv/get_materials.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:101", "build"], ["include", "mesh_msgs/srv/get_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:102", "build"], ["include", "mesh_msgs/srv/get_texture.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:103", "build"], ["include", "mesh_msgs/srv/get_uui_ds.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:104", "build"], ["include", "mesh_msgs/msg/mesh_vertex_costs_sparse_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:106", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshDisplay.hpp:110", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshGoalTool.hpp:49", "build"], ["include", "rviz_common/properties/bool_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshGoalTool.hpp:50", "build"], ["include", "rviz_common/properties/string_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshGoalTool.hpp:51", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshGoalTool.hpp:52", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshGoalTool.hpp:58", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshPoseGuessTool.hpp:49", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshPoseGuessTool.hpp:50", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshPoseGuessTool.hpp:57", "build"], ["include", "rclcpp/qos.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshPoseGuessTool.hpp:58", "build"], ["include", "rviz_common/tool.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshPoseTool.hpp:54", "build"], ["include", "mesh_msgs/msg/mesh_geometry_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:56", "build"], ["include", "mesh_msgs/msg/mesh_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:57", "build"], ["include", "mesh_msgs/msg/mesh_vertex_colors_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:58", "build"], ["include", "mesh_msgs/msg/mesh_vertex_colors.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:59", "build"], ["include", "mesh_msgs/msg/mesh_vertex_costs_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:60", "build"], ["include", "mesh_msgs/msg/mesh_vertex_costs.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:61", "build"], ["include", "mesh_msgs/msg/mesh_materials_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:62", "build"], ["include", "mesh_msgs/msg/mesh_materials.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:63", "build"], ["include", "mesh_msgs/msg/mesh_material.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:64", "build"], ["include", "mesh_msgs/msg/mesh_texture.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:65", "build"], ["include", "sensor_msgs/msg/image.h", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:67", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:69", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MeshVisual.hpp:70", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/MessageFiltersCompat.hpp:8", "build"], ["include", "tf2_ros/message_filter.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/RVizMessageFilter.hpp:4", "build"], ["include", "rviz_common/transformation/frame_transformer.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/RVizMessageFilter.hpp:5", "build"], ["include", "rviz_common/properties/file_picker_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/include/rviz_mesh_tools_plugins/RvizFileProperty.hpp:53", "build"], ["include", "rviz_common/properties/bool_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:53", "build"], ["include", "rviz_common/properties/color_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:54", "build"], ["include", "rviz_common/properties/float_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:55", "build"], ["include", "rviz_common/properties/int_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:56", "build"], ["include", "rviz_common/properties/enum_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:57", "build"], ["include", "rviz_common/properties/string_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:58", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:60", "build"], ["include", "pluginlib/class_list_macros.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelDisplay.cpp:424", "build"], ["include", "rviz_common/tool_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelPanel.cpp:59", "build"], ["include", "pluginlib/class_list_macros.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelPanel.cpp:156", "build"], ["include", "rviz_common/properties/color_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:57", "build"], ["include", "rviz_common/render_panel.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:58", "build"], ["include", "rviz_common/view_controller.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:59", "build"], ["include", "rviz_common/interaction/selection_manager_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:60", "build"], ["include", "rviz_common/view_manager.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:61", "build"], ["include", "rviz_rendering/render_window.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:63", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:74", "build"], ["include", "pluginlib/class_list_macros.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelTool.cpp:875", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/ClusterLabelVisual.cpp:50", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/InteractionHelper.cpp:4", "build"], ["include", "rviz_common/render_panel.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/InteractionHelper.cpp:5", "build"], ["include", "rviz_rendering/render_window.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/InteractionHelper.cpp:6", "build"], ["include", "rviz_common/properties/bool_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:55", "build"], ["include", "rviz_common/properties/color_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:56", "build"], ["include", "rviz_common/properties/enum_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:57", "build"], ["include", "rviz_common/properties/float_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:58", "build"], ["include", "rviz_common/properties/int_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:59", "build"], ["include", "rviz_common/properties/string_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:60", "build"], ["include", "rviz_common/properties/tf_frame_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:61", "build"], ["include", "rviz_common/display_group.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:65", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:66", "build"], ["include", "assimp/Importer.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:68", "build"], ["include", "assimp/postprocess.h", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:69", "build"], ["include", "assimp/scene.h", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:70", "build"], ["include", "lvr2/io/deprecated/hdf5/MeshIO.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:76", "build"], ["include", "lvr2/io/deprecated/hdf5/PointCloudIO.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:77", "build"], ["include", "pluginlib/class_list_macros.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MapDisplay.cpp:908", "build"], ["include", "mesh_msgs/srv/get_vertex_colors.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:61", "build"], ["include", "mesh_msgs/srv/get_materials.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:62", "build"], ["include", "mesh_msgs/srv/get_geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:63", "build"], ["include", "mesh_msgs/srv/get_texture.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:64", "build"], ["include", "mesh_msgs/srv/get_uui_ds.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:65", "build"], ["include", "mesh_msgs/msg/mesh_vertex_colors_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:67", "build"], ["include", "mesh_msgs/msg/mesh_geometry_stamped.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:68", "build"], ["include", "rviz_common/properties/bool_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:71", "build"], ["include", "rviz_common/properties/color_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:72", "build"], ["include", "rviz_common/properties/float_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:73", "build"], ["include", "rviz_common/properties/int_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:74", "build"], ["include", "rviz_common/properties/ros_topic_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:75", "build"], ["include", "rviz_common/properties/qos_profile_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:76", "build"], ["include", "rviz_common/properties/enum_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:77", "build"], ["include", "rviz_common/properties/string_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:78", "build"], ["include", "rviz_common/display.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:80", "build"], ["include", "rclcpp/executor.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:82", "build"], ["include", "rmw/validate_full_topic_name.h", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:83", "build"], ["include", "lvr2/attrmaps/AttrMaps.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:85", "build"], ["include", "pluginlib/class_list_macros.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshDisplay.cpp:1490", "build"], ["include", "pluginlib/class_list_macros.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshGoalTool.cpp:48", "build"], ["include", "rviz_common/properties/bool_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseGuessTool.cpp:48", "build"], ["include", "rviz_common/properties/string_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseGuessTool.cpp:49", "build"], ["include", "rviz_common/properties/float_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseGuessTool.cpp:50", "build"], ["include", "rviz_common/properties/qos_profile_property.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseGuessTool.cpp:51", "build"], ["include", "pluginlib/class_list_macros.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseGuessTool.cpp:54", "build"], ["include", "rviz_rendering/geometry.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:54", "build"], ["include", "rviz_rendering/objects/arrow.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:55", "build"], ["include", "rviz_rendering/render_window.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:56", "build"], ["include", "rviz_common/viewport_mouse_event.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:60", "build"], ["include", "rviz_common/load_resource.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:61", "build"], ["include", "rviz_common/render_panel.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:62", "build"], ["include", "rviz_common/display_context.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:63", "build"], ["include", "rviz_common/view_controller.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:64", "build"], ["include", "rviz_common/interaction/selection_manager_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:68", "build"], ["include", "rviz_common/interaction/view_picker_iface.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshPoseTool.cpp:69", "build"], ["include", "rclcpp/rclcpp.hpp", "mesh_tools/rviz_mesh_tools_plugins/src/MeshVisual.cpp:69", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "mesh_tools",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/naturerobots/mesh_tools.git",
+ "version": "main",
+ "warn": 0
+}

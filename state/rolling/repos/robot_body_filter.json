@@ -1,0 +1,299 @@
+{
+ "commit": "7bd77ea7ea7cd159196a2c2c90db41f3a847c961",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "robot_body_filter": {
+   "deny": [],
+   "fingerprint": "88a339c48d98d91c46ce",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "eigen_stl_containers", "test", "include", ["robot_body_filter/test/utils.cpp:2"], ["geometric_shapes", "moveit_core", "moveit_ros_perception"]],
+    ["transitive-only", "pluginlib", "build", "include", ["robot_body_filter/src/RobotBodyFilter.cpp:8"], ["filters", "geometric_shapes", "laser_geometry", "moveit_core", "moveit_ros_perception", "pcl_conversions", "tf2", "tf2_eigen", "tf2_ros", "tf2_sensor_msgs", "urdf"]],
+    ["transitive-only", "std_srvs", "build", "include", ["robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:34"], ["moveit_core", "moveit_ros_perception"]]
+   ]
+  }
+ },
+ "packages": {
+  "robot_body_filter": {
+   "compiles": true,
+   "include": {
+    "robot_body_filter": {
+     "dirs": ["utils"],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 11,
+     "build_depend": 37,
+     "build_export_depend": 38,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 5,
+     "exec_depend": 39,
+     "export": 55,
+     "license": 7,
+     "maintainer": 15,
+     "name": 2,
+     "test_depend": 53,
+     "url": 9,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "dynamic_reconfigure",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "filters",
+      "$ROS_DISTRO != noetic",
+      {
+       "version_gte": "1.8.2"
+      },
+      20
+     ],
+     [
+      "depend",
+      "filters",
+      "$ROS_DISTRO == noetic",
+      {
+       "version_gte": "1.9.1"
+      },
+      21
+     ],
+     [
+      "depend",
+      "geometric_shapes",
+      "$ROS_DISTRO != noetic",
+      {
+       "version_gte": "0.6.6"
+      },
+      22
+     ],
+     [
+      "depend",
+      "geometric_shapes",
+      "$ROS_DISTRO == noetic",
+      {
+       "version_gte": "0.7.5"
+      },
+      23
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "laser_geometry",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "libpcl-all-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "moveit_ros_perception",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "roscpp",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "build_depend",
+      "message_generation",
+      null,
+      {},
+      37
+     ],
+     [
+      "build_export_depend",
+      "message_runtime",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "message_runtime",
+      null,
+      {},
+      39
+     ],
+     [
+      "build_depend",
+      "libfcl-dev",
+      "$ROS_DISTRO != noetic",
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "libfcl-dev",
+      "$ROS_DISTRO != noetic",
+      {},
+      42
+     ],
+     [
+      "build_depend",
+      "fcl",
+      "$ROS_DISTRO == noetic",
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "fcl",
+      "$ROS_DISTRO == noetic",
+      {},
+      44
+     ],
+     [
+      "build_depend",
+      "pcl_conversions",
+      null,
+      {},
+      46
+     ],
+     [
+      "exec_depend",
+      "pcl_conversions",
+      null,
+      {},
+      47
+     ],
+     [
+      "build_depend",
+      "pkg-config",
+      null,
+      {},
+      49
+     ],
+     [
+      "build_depend",
+      "tf2_eigen",
+      null,
+      {},
+      50
+     ],
+     [
+      "build_depend",
+      "tf2_sensor_msgs",
+      null,
+      {},
+      51
+     ],
+     [
+      "test_depend",
+      "rostest",
+      null,
+      {},
+      53
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "robot_body_filter",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 7]],
+    "line": 1,
+    "maintainer": [["Martin Pecka", true, 15]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robot_body_filter", 2]],
+    "root": "package",
+    "url": [["website", 9]],
+    "version": [["1.3.2", null, 3]]
+   },
+   "path": "robot_body_filter",
+   "refs": [["find_package", "catkin", "robot_body_filter/CMakeLists.txt:17", "build"], ["find_package", "PCL", "robot_body_filter/CMakeLists.txt:18", "build"], ["find_package", "Threads", "robot_body_filter/CMakeLists.txt:19", "build"], ["find_package", "PkgConfig", "robot_body_filter/CMakeLists.txt:21", "build"], ["find_package", "rostest", "robot_body_filter/CMakeLists.txt:98", "test"], ["include", "moveit/point_containment_filter/shape_mask.h", "robot_body_filter/include/robot_body_filter/RayCastingShapeMask.h:8", "build"], ["include", "geometric_shapes/body_operations.h", "robot_body_filter/include/robot_body_filter/RayCastingShapeMask.h:12", "build"], ["include", "ros/console.h", "robot_body_filter/include/robot_body_filter/RayCastingShapeMask.h:13", "build"], ["include", "Eigen/Core", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:10", "build"], ["include", "Eigen/Geometry", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:11", "build"], ["include", "pcl/filters/crop_box.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:13", "build"], ["include", "ros/ros.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:15", "build"], ["include", "sensor_msgs/LaserScan.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:18", "build"], ["include", "moveit/occupancy_map_monitor/occupancy_map_updater.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:20", "build"], ["include", "moveit/robot_model/aabb.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:21", "build"], ["include", "urdf/model.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:22", "build"], ["include", "laser_geometry/laser_geometry.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:23", "build"], ["include", "geometric_shapes/mesh_operations.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:24", "build"], ["include", "geometry_msgs/Point32.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:25", "build"], ["include", "geometry_msgs/PolygonStamped.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:26", "build"], ["include", "tf2_ros/buffer.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:27", "build"], ["include", "tf2_ros/transform_listener.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:28", "build"], ["include", "dynamic_reconfigure/Config.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:29", "build"], ["include", "robot_body_filter/SphereStamped.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:30", "build"], ["include", "robot_body_filter/OrientedBoundingBoxStamped.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:31", "build"], ["include", "geometry_msgs/PointStamped.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:32", "build"], ["include", "visualization_msgs/MarkerArray.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:33", "build"], ["include", "std_srvs/Trigger.h", "robot_body_filter/include/robot_body_filter/RobotBodyFilter.h:34", "build"], ["include", "ros/ros.h", "robot_body_filter/include/robot_body_filter/TfFramesWatchdog.h:9", "build"], ["include", "tf2_ros/buffer.h", "robot_body_filter/include/robot_body_filter/TfFramesWatchdog.h:10", "build"], ["include", "tf2_ros/transform_listener.h", "robot_body_filter/include/robot_body_filter/TfFramesWatchdog.h:11", "build"], ["include", "geometric_shapes/bodies.h", "robot_body_filter/include/robot_body_filter/utils/bodies.h:4", "build"], ["include", "geometric_shapes/aabb.h", "robot_body_filter/include/robot_body_filter/utils/bodies.h:5", "build"], ["include", "geometric_shapes/obb.h", "robot_body_filter/include/robot_body_filter/utils/bodies.h:8", "build"], ["include", "visualization_msgs/Marker.h", "robot_body_filter/include/robot_body_filter/utils/bodies.h:13", "build"], ["include", "sensor_msgs/PointCloud2.h", "robot_body_filter/include/robot_body_filter/utils/cloud-impl.hpp:3", "build"], ["include", "sensor_msgs/point_cloud2_iterator.h", "robot_body_filter/include/robot_body_filter/utils/cloud-impl.hpp:4", "build"], ["include", "sensor_msgs/PointCloud2.h", "robot_body_filter/include/robot_body_filter/utils/cloud.h:11", "build"], ["include", "sensor_msgs/point_cloud2_iterator.h", "robot_body_filter/include/robot_body_filter/utils/cloud.h:12", "build"], ["include", "pcl/filters/crop_box.h", "robot_body_filter/include/robot_body_filter/utils/crop_box.h:4", "build"], ["include", "rosconsole/macros_generated.h", "robot_body_filter/include/robot_body_filter/utils/filter_utils.hpp:4", "build"], ["include", "ros/common.h", "robot_body_filter/include/robot_body_filter/utils/filter_utils.hpp:5", "build"], ["include", "filters/filter_base.hpp", "robot_body_filter/include/robot_body_filter/utils/filter_utils.hpp:9", "build"], ["include", "filters/filter_base.h", "robot_body_filter/include/robot_body_filter/utils/filter_utils.hpp:11", "build"], ["include", "experimental/optional", "robot_body_filter/include/robot_body_filter/utils/optional.hpp:9", "build"], ["include", "urdf_model/types.h", "robot_body_filter/include/robot_body_filter/utils/shapes.h:4", "build"], ["include", "geometric_shapes/shapes.h", "robot_body_filter/include/robot_body_filter/utils/shapes.h:5", "build"], ["include", "ros/duration.h", "robot_body_filter/include/robot_body_filter/utils/string_utils.hpp:6", "build"], ["include", "ros/time.h", "robot_body_filter/include/robot_body_filter/utils/string_utils.hpp:7", "build"], ["include", "xmlrpcpp/XmlRpcValue.h", "robot_body_filter/include/robot_body_filter/utils/string_utils.hpp:13", "build"], ["include", "Eigen/Geometry", "robot_body_filter/include/robot_body_filter/utils/tf2_eigen.h:4", "build"], ["include", "geometry_msgs/Point32.h", "robot_body_filter/include/robot_body_filter/utils/tf2_eigen.h:5", "build"], ["include", "tf2_ros/buffer.h", "robot_body_filter/include/robot_body_filter/utils/tf2_sensor_msgs.h:5", "build"], ["include", "tf2_sensor_msgs/tf2_sensor_msgs.h", "robot_body_filter/include/robot_body_filter/utils/tf2_sensor_msgs.h:6", "build"], ["include", "ros/ros.h", "robot_body_filter/include/robot_body_filter/utils/time_utils.hpp:4", "build"], ["include", "Eigen/Geometry", "robot_body_filter/include/robot_body_filter/utils/urdf_eigen.hpp:4", "build"], ["include", "urdf_model/pose.h", "robot_body_filter/include/robot_body_filter/utils/urdf_eigen.hpp:5", "build"], ["include", "moveit/point_containment_filter/shape_mask.h", "robot_body_filter/src/RayCastingShapeMask.cpp:5", "build"], ["include", "geometric_shapes/body_operations.h", "robot_body_filter/src/RayCastingShapeMask.cpp:13", "build"], ["include", "ros/console.h", "robot_body_filter/src/RayCastingShapeMask.cpp:15", "build"], ["include", "pluginlib/class_list_macros.h", "robot_body_filter/src/RobotBodyFilter.cpp:8", "build"], ["include", "geometric_shapes/bodies.h", "robot_body_filter/src/RobotBodyFilter.cpp:10", "build"], ["include", "geometric_shapes/body_operations.h", "robot_body_filter/src/RobotBodyFilter.cpp:11", "build"], ["include", "geometric_shapes/shape_operations.h", "robot_body_filter/src/RobotBodyFilter.cpp:12", "build"], ["include", "geometric_shapes/shape_to_marker.h", "robot_body_filter/src/RobotBodyFilter.cpp:13", "build"], ["include", "sensor_msgs/point_cloud_conversion.h", "robot_body_filter/src/RobotBodyFilter.cpp:15", "build"], ["include", "sensor_msgs/point_cloud2_iterator.h", "robot_body_filter/src/RobotBodyFilter.cpp:16", "build"], ["include", "pcl_conversions/pcl_conversions.h", "robot_body_filter/src/RobotBodyFilter.cpp:18", "build"], ["include", "tf2/LinearMath/Transform.h", "robot_body_filter/src/RobotBodyFilter.cpp:19", "build"], ["include", "tf2_sensor_msgs/tf2_sensor_msgs.h", "robot_body_filter/src/RobotBodyFilter.cpp:20", "build"], ["include", "tf2_eigen/tf2_eigen.h", "robot_body_filter/src/RobotBodyFilter.cpp:21", "build"], ["include", "geometric_shapes/bodies.h", "robot_body_filter/src/utils/bodies.cpp:3", "build"], ["include", "geometric_shapes/mesh_operations.h", "robot_body_filter/src/utils/bodies.cpp:4", "build"], ["include", "sensor_msgs/point_cloud2_iterator.h", "robot_body_filter/src/utils/cloud.cpp:3", "build"], ["include", "pcl/filters/filter_indices.h", "robot_body_filter/src/utils/crop_box.cpp:2", "build"], ["include", "ros/ros.h", "robot_body_filter/src/utils/shapes.cpp:3", "build"], ["include", "geometric_shapes/mesh_operations.h", "robot_body_filter/src/utils/shapes.cpp:4", "build"], ["include", "urdf_model/model.h", "robot_body_filter/src/utils/shapes.cpp:5", "build"], ["include", "ros/ros.h", "robot_body_filter/src/utils/string_utils.cpp:3", "build"], ["include", "rosconsole/macros_generated.h", "robot_body_filter/src/utils/string_utils.cpp:4", "build"], ["include", "tf2_eigen/tf2_eigen.h", "robot_body_filter/src/utils/tf2_sensor_msgs.cpp:6", "build"], ["include", "Eigen/Geometry", "robot_body_filter/src/utils/tf2_sensor_msgs.cpp:8", "build"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_bodies.cpp:1", "test"], ["include", "geometric_shapes/mesh_operations.h", "robot_body_filter/test/test_bodies.cpp:4", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_cloud.cpp:1", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_filter_utils.cpp:1", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_ray_casting_shape_mask.cpp:1", "test"], ["include", "urdf_model/model.h", "robot_body_filter/test/test_ray_casting_shape_mask.cpp:5", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_robot_body_filter.cpp:1", "test"], ["include", "xmlrpcpp/XmlRpcValue.h", "robot_body_filter/test/test_robot_body_filter.cpp:4", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_set_utils.cpp:1", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_shapes.cpp:1", "test"], ["include", "urdf_model/model.h", "robot_body_filter/test/test_shapes.cpp:4", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_string_utils.cpp:1", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_tf2_eigen.cpp:1", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_tf2_sensor_msgs.cpp:1", "test"], ["include", "sensor_msgs/point_cloud2_iterator.h", "robot_body_filter/test/test_tf2_sensor_msgs.cpp:3", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_tf_frames_watchdog.cpp:1", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_time_utils.cpp:1", "test"], ["include", "ros/duration.h", "robot_body_filter/test/test_time_utils.cpp:3", "test"], ["include", "ros/time.h", "robot_body_filter/test/test_time_utils.cpp:4", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_urdf_eigen.cpp:1", "test"], ["include", "urdf_model/model.h", "robot_body_filter/test/test_urdf_eigen.cpp:3", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/test_xmlrpc_traits.cpp:1", "test"], ["include", "gtest/gtest.h", "robot_body_filter/test/utils.cpp:1", "test"], ["include", "eigen_stl_containers/eigen_stl_vector_container.h", "robot_body_filter/test/utils.cpp:2", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "robot_body_filter",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ctu-vras/robot_body_filter.git",
+ "version": "ros2",
+ "warn": 3
+}

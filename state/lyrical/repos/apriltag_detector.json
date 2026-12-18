@@ -1,0 +1,690 @@
+{
+ "commit": "46613b9eb949a22657034629a0b298c367f1bafc",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "apriltag_detector": {
+   "deny": [],
+   "fingerprint": "eb6798dd0cfc8a0f09f4",
+   "unresolved": false,
+   "warn": []
+  },
+  "apriltag_detector_mit": {
+   "deny": [],
+   "fingerprint": "bc0c160871f691e67a75",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "cv_bridge", "build", "find_package", ["apriltag_detector/apriltag_detector_mit/CMakeLists.txt:30"], ["apriltag_detector"]],
+    ["transitive-only", "image_transport", "build", "find_package", ["apriltag_detector/apriltag_detector_mit/CMakeLists.txt:31"], ["apriltag_detector"]]
+   ]
+  },
+  "apriltag_detector_umich": {
+   "deny": [],
+   "fingerprint": "9acff5c97bc08d9f9689",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "cv_bridge", "build", "find_package", ["apriltag_detector/apriltag_detector_umich/CMakeLists.txt:31"], ["apriltag_detector"]],
+    ["transitive-only", "image_transport", "build", "find_package", ["apriltag_detector/apriltag_detector_umich/CMakeLists.txt:32"], ["apriltag_detector"]],
+    ["transitive-only", "rclcpp_components", "build", "find_package", ["apriltag_detector/apriltag_detector_umich/CMakeLists.txt:35"], ["apriltag_detector"]]
+   ]
+  },
+  "apriltag_draw": {
+   "deny": [],
+   "fingerprint": "075679607b1260d53a42",
+   "unresolved": false,
+   "warn": []
+  },
+  "apriltag_tools": {
+   "deny": [],
+   "fingerprint": "e799f377f99a900fe759",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "apriltag_detector": {
+   "compiles": true,
+   "include": {
+    "apriltag_detector": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 9,
+     "depend": 11,
+     "description": 5,
+     "export": 26,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 20,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      9
+     ],
+     [
+      "depend",
+      "apriltag_msgs",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "ros_environment",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "apriltag_detector",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache2", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Bernd Pfrommer", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["apriltag_detector", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.1.0", null, 4]]
+   },
+   "path": "apriltag_detector/apriltag_detector",
+   "refs": [["find_package", "ament_cmake", "apriltag_detector/apriltag_detector/CMakeLists.txt:25", "build"], ["find_package", "apriltag_msgs", "apriltag_detector/apriltag_detector/CMakeLists.txt:26", "build"], ["find_package", "cv_bridge", "apriltag_detector/apriltag_detector/CMakeLists.txt:27", "build"], ["find_package", "image_transport", "apriltag_detector/apriltag_detector/CMakeLists.txt:28", "build"], ["find_package", "pluginlib", "apriltag_detector/apriltag_detector/CMakeLists.txt:29", "build"], ["find_package", "rclcpp", "apriltag_detector/apriltag_detector/CMakeLists.txt:30", "build"], ["find_package", "rclcpp_components", "apriltag_detector/apriltag_detector/CMakeLists.txt:31", "build"], ["find_package", "sensor_msgs", "apriltag_detector/apriltag_detector/CMakeLists.txt:32", "build"], ["find_package", "ament_cmake", "apriltag_detector/apriltag_detector/CMakeLists.txt:110", "test"], ["find_package", "ament_cmake_copyright", "apriltag_detector/apriltag_detector/CMakeLists.txt:111", "test"], ["find_package", "ament_cmake_cppcheck", "apriltag_detector/apriltag_detector/CMakeLists.txt:112", "test"], ["find_package", "ament_cmake_cpplint", "apriltag_detector/apriltag_detector/CMakeLists.txt:113", "test"], ["find_package", "ament_cmake_clang_format", "apriltag_detector/apriltag_detector/CMakeLists.txt:114", "test"], ["find_package", "ament_cmake_lint_cmake", "apriltag_detector/apriltag_detector/CMakeLists.txt:115", "test"], ["find_package", "ament_cmake_xmllint", "apriltag_detector/apriltag_detector/CMakeLists.txt:116", "test"], ["include", "apriltag_msgs/msg/april_tag_detection_array.hpp", "apriltag_detector/apriltag_detector/include/apriltag_detector/detector.hpp:19", "build"], ["include", "image_transport/image_transport.hpp", "apriltag_detector/apriltag_detector/include/apriltag_detector/detector_component.hpp:20", "build"], ["include", "pluginlib/class_loader.hpp", "apriltag_detector/apriltag_detector/include/apriltag_detector/detector_component.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_detector/include/apriltag_detector/detector_component.hpp:22", "build"], ["include", "sensor_msgs/msg/image.hpp", "apriltag_detector/apriltag_detector/include/apriltag_detector/detector_component.hpp:23", "build"], ["include", "cv_bridge/cv_bridge.hpp", "apriltag_detector/apriltag_detector/src/detector_component.cpp:18", "build"], ["include", "cv_bridge/cv_bridge.h", "apriltag_detector/apriltag_detector/src/detector_component.cpp:20", "build"], ["include", "image_transport/subscriber.hpp", "apriltag_detector/apriltag_detector/src/detector_component.cpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_detector/src/detector_component.cpp:23", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "apriltag_detector/apriltag_detector/src/detector_component.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_detector/src/detector_node.cpp:18", "build"]]
+  },
+  "apriltag_detector_mit": {
+   "compiles": true,
+   "include": {
+    "apriltag_detector_mit": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 9,
+     "depend": 14,
+     "description": 5,
+     "export": 26,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 22,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      9
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ros_environment",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "apriltag_detector",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "apriltag_mit",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "apriltag_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "apriltag_detector_mit",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache2", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Bernd Pfrommer", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["apriltag_detector_mit", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.1.0", null, 4]]
+   },
+   "path": "apriltag_detector/apriltag_detector_mit",
+   "refs": [["find_package", "ament_cmake", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:25", "build"], ["find_package", "ament_cmake_ros", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:26", "build"], ["find_package", "apriltag_detector", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:27", "build"], ["find_package", "apriltag_mit", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:28", "build"], ["find_package", "apriltag_msgs", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:29", "build"], ["find_package", "cv_bridge", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:30", "build"], ["find_package", "image_transport", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:31", "build"], ["find_package", "pluginlib", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:32", "build"], ["find_package", "rclcpp", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:33", "build"], ["find_package", "rclcpp_components", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:34", "build"], ["find_package", "sensor_msgs", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:35", "build"], ["find_package", "ament_cmake", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:74", "test"], ["find_package", "ament_cmake_copyright", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:75", "test"], ["find_package", "ament_cmake_cppcheck", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:76", "test"], ["find_package", "ament_cmake_cpplint", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:77", "test"], ["find_package", "ament_cmake_clang_format", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:78", "test"], ["find_package", "ament_cmake_flake8", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:79", "test"], ["find_package", "ament_cmake_lint_cmake", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:80", "test"], ["find_package", "ament_cmake_pep257", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:81", "test"], ["find_package", "ament_cmake_xmllint", "apriltag_detector/apriltag_detector_mit/CMakeLists.txt:82", "test"], ["include", "apriltag_detector/detector.hpp", "apriltag_detector/apriltag_detector_mit/include/apriltag_detector_mit/detector.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_detector_mit/include/apriltag_detector_mit/detector.hpp:21", "build"], ["include", "apriltag_mit/apriltag_mit.h", "apriltag_detector/apriltag_detector_mit/src/detector.cpp:16", "build"], ["include", "pluginlib/class_list_macros.hpp", "apriltag_detector/apriltag_detector_mit/src/detector.cpp:19", "build"]]
+  },
+  "apriltag_detector_umich": {
+   "compiles": true,
+   "include": {
+    "apriltag_detector_umich": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 9,
+     "depend": 14,
+     "description": 5,
+     "export": 26,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 22,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      9
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ros_environment",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "apriltag_detector",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "apriltag",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "apriltag_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "apriltag_detector_umich",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache2", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Bernd Pfrommer", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["apriltag_detector_umich", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.1.0", null, 4]]
+   },
+   "path": "apriltag_detector/apriltag_detector_umich",
+   "refs": [["find_package", "ament_cmake", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:26", "build"], ["find_package", "ament_cmake_ros", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:27", "build"], ["find_package", "apriltag", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:28", "build"], ["find_package", "apriltag_detector", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:29", "build"], ["find_package", "apriltag_msgs", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:30", "build"], ["find_package", "cv_bridge", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:31", "build"], ["find_package", "image_transport", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:32", "build"], ["find_package", "pluginlib", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:33", "build"], ["find_package", "rclcpp", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:34", "build"], ["find_package", "rclcpp_components", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:35", "build"], ["find_package", "sensor_msgs", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:36", "build"], ["find_package", "OpenCV", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:49", "build"], ["find_package", "ament_cmake", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:77", "test"], ["find_package", "ament_cmake_copyright", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:78", "test"], ["find_package", "ament_cmake_cppcheck", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:79", "test"], ["find_package", "ament_cmake_cpplint", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:80", "test"], ["find_package", "ament_cmake_clang_format", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:81", "test"], ["find_package", "ament_cmake_flake8", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:82", "test"], ["find_package", "ament_cmake_lint_cmake", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:83", "test"], ["find_package", "ament_cmake_pep257", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:84", "test"], ["find_package", "ament_cmake_xmllint", "apriltag_detector/apriltag_detector_umich/CMakeLists.txt:85", "test"], ["include", "apriltag_detector/detector.hpp", "apriltag_detector/apriltag_detector_umich/include/apriltag_detector_umich/detector.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_detector_umich/include/apriltag_detector_umich/detector.hpp:21", "build"], ["include", "apriltag_msgs/msg/april_tag_detection_array.hpp", "apriltag_detector/apriltag_detector_umich/include/apriltag_detector_umich/detector_impl.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_detector_umich/include/apriltag_detector_umich/detector_impl.hpp:20", "build"], ["include", "pluginlib/class_list_macros.hpp", "apriltag_detector/apriltag_detector_umich/src/detector.cpp:18", "build"], ["include", "opencv2/core/core.hpp", "apriltag_detector/apriltag_detector_umich/src/detector_impl.cpp:27", "build"], ["include", "pluginlib/class_list_macros.hpp", "apriltag_detector/apriltag_detector_umich/src/detector_impl.cpp:28", "build"]]
+  },
+  "apriltag_draw": {
+   "compiles": true,
+   "include": {
+    "apriltag_draw": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 9,
+     "depend": 12,
+     "description": 5,
+     "export": 24,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 19,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      9
+     ],
+     [
+      "buildtool_depend",
+      "ros_environment",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "apriltag_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "apriltag_draw",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache2", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Bernd Pfrommer", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["apriltag_draw", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.1.0", null, 4]]
+   },
+   "path": "apriltag_detector/apriltag_draw",
+   "refs": [["find_package", "ament_cmake", "apriltag_detector/apriltag_draw/CMakeLists.txt:25", "build"], ["find_package", "OpenCV", "apriltag_detector/apriltag_draw/CMakeLists.txt:26", "build"], ["find_package", "cv_bridge", "apriltag_detector/apriltag_draw/CMakeLists.txt:27", "build"], ["find_package", "image_transport", "apriltag_detector/apriltag_draw/CMakeLists.txt:28", "build"], ["find_package", "rclcpp", "apriltag_detector/apriltag_draw/CMakeLists.txt:29", "build"], ["find_package", "rclcpp_components", "apriltag_detector/apriltag_draw/CMakeLists.txt:30", "build"], ["find_package", "sensor_msgs", "apriltag_detector/apriltag_draw/CMakeLists.txt:31", "build"], ["find_package", "apriltag_msgs", "apriltag_detector/apriltag_draw/CMakeLists.txt:32", "build"], ["find_package", "ament_cmake", "apriltag_detector/apriltag_draw/CMakeLists.txt:110", "test"], ["find_package", "ament_cmake_copyright", "apriltag_detector/apriltag_draw/CMakeLists.txt:111", "test"], ["find_package", "ament_cmake_cppcheck", "apriltag_detector/apriltag_draw/CMakeLists.txt:112", "test"], ["find_package", "ament_cmake_cpplint", "apriltag_detector/apriltag_draw/CMakeLists.txt:113", "test"], ["find_package", "ament_cmake_clang_format", "apriltag_detector/apriltag_draw/CMakeLists.txt:114", "test"], ["find_package", "ament_cmake_flake8", "apriltag_detector/apriltag_draw/CMakeLists.txt:115", "test"], ["find_package", "ament_cmake_lint_cmake", "apriltag_detector/apriltag_draw/CMakeLists.txt:116", "test"], ["find_package", "ament_cmake_pep257", "apriltag_detector/apriltag_draw/CMakeLists.txt:117", "test"], ["find_package", "ament_cmake_xmllint", "apriltag_detector/apriltag_draw/CMakeLists.txt:118", "test"], ["include", "apriltag_msgs/msg/april_tag_detection_array.hpp", "apriltag_detector/apriltag_draw/include/apriltag_draw/apriltag_draw.hpp:19", "build"], ["include", "image_transport/image_transport.hpp", "apriltag_detector/apriltag_draw/include/apriltag_draw/apriltag_draw.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_draw/include/apriltag_draw/apriltag_draw.hpp:23", "build"], ["include", "sensor_msgs/msg/image.hpp", "apriltag_detector/apriltag_draw/include/apriltag_draw/apriltag_draw.hpp:24", "build"], ["include", "cv_bridge/cv_bridge.hpp", "apriltag_detector/apriltag_draw/src/apriltag_draw.cpp:18", "build"], ["include", "cv_bridge/cv_bridge.h", "apriltag_detector/apriltag_draw/src/apriltag_draw.cpp:20", "build"], ["include", "opencv2/core/core.hpp", "apriltag_detector/apriltag_draw/src/apriltag_draw.cpp:22", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "apriltag_detector/apriltag_draw/src/apriltag_draw.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "apriltag_detector/apriltag_draw/src/node.cpp:18", "build"]]
+  },
+  "apriltag_tools": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 9,
+     "depend": 12,
+     "description": 5,
+     "export": 23,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 18,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      9
+     ],
+     [
+      "buildtool_depend",
+      "ros_environment",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "apriltag_detector",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "apriltag_draw",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "apriltag_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rosbag2_transport",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "apriltag_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache2", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Bernd Pfrommer", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["apriltag_tools", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.1.0", null, 4]]
+   },
+   "path": "apriltag_detector/apriltag_tools",
+   "refs": [["find_package", "ament_cmake", "apriltag_detector/apriltag_tools/CMakeLists.txt:24", "build"], ["find_package", "OpenCV", "apriltag_detector/apriltag_tools/CMakeLists.txt:25", "build"], ["find_package", "apriltag_detector", "apriltag_detector/apriltag_tools/CMakeLists.txt:26", "build"], ["find_package", "apriltag_draw", "apriltag_detector/apriltag_tools/CMakeLists.txt:27", "build"], ["find_package", "apriltag_msgs", "apriltag_detector/apriltag_tools/CMakeLists.txt:28", "build"], ["find_package", "rclcpp", "apriltag_detector/apriltag_tools/CMakeLists.txt:29", "build"], ["find_package", "rosbag2_transport", "apriltag_detector/apriltag_tools/CMakeLists.txt:30", "build"], ["find_package", "ament_cmake", "apriltag_detector/apriltag_tools/CMakeLists.txt:55", "test"], ["find_package", "ament_cmake_copyright", "apriltag_detector/apriltag_tools/CMakeLists.txt:56", "test"], ["find_package", "ament_cmake_cppcheck", "apriltag_detector/apriltag_tools/CMakeLists.txt:57", "test"], ["find_package", "ament_cmake_cpplint", "apriltag_detector/apriltag_tools/CMakeLists.txt:58", "test"], ["find_package", "ament_cmake_clang_format", "apriltag_detector/apriltag_tools/CMakeLists.txt:59", "test"], ["find_package", "ament_cmake_flake8", "apriltag_detector/apriltag_tools/CMakeLists.txt:60", "test"], ["find_package", "ament_cmake_lint_cmake", "apriltag_detector/apriltag_tools/CMakeLists.txt:61", "test"], ["find_package", "ament_cmake_pep257", "apriltag_detector/apriltag_tools/CMakeLists.txt:62", "test"], ["find_package", "ament_cmake_xmllint", "apriltag_detector/apriltag_tools/CMakeLists.txt:63", "test"], ["include", "apriltag_detector/detector_component.hpp", "apriltag_detector/apriltag_tools/src/detect_from_bag.cpp:16", "build"], ["include", "apriltag_draw/apriltag_draw.hpp", "apriltag_detector/apriltag_tools/src/detect_from_bag.cpp:17", "build"], ["include", "rosbag2_transport/player.hpp", "apriltag_detector/apriltag_tools/src/detect_from_bag.cpp:18", "build"], ["include", "rosbag2_transport/recorder.hpp", "apriltag_detector/apriltag_tools/src/detect_from_bag.cpp:19", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "apriltag_detector",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/ros-misc-utilities/apriltag_detector.git",
+ "version": "release",
+ "warn": 5
+}

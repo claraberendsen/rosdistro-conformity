@@ -1,0 +1,121 @@
+# Daily: check every active ROS 2 distribution, commit state/, publish the site to Pages.
+#
+# Each run asks every repository for its commit and reads only the ones that moved; the
+# rest comes from state/ in this repository. The commit of state/ is the change log.
+#
+# One-time setup: Settings -> Pages -> Build and deployment -> Source: GitHub Actions.
+#
+# Security: the check job reads ~3,200 third-party repositories (as data, never built or
+# run). The token is therefore not stored in .git/config (persist-credentials: false) and
+# is handed only to the step that pushes state/. Pages permissions live on the deploy job.
+name: conformity
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+    inputs:
+      distros:
+        description: 'Distributions, space-separated (empty: every active ROS 2 distribution)'
+        required: false
+        default: ''
+      force:
+        description: 'Read every repository again (ignore the cache)'
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: conformity   # two runs must not write state/ at once
+  cancel-in-progress: false
+
+env:
+  OPA_VERSION: v1.23.3
+  OPA_SHA256: eb9f15fa31dcef64b0becae753dbd3e27ec6fe7641748614d4ea7903af50bd1c
+
+jobs:
+  check:
+    name: Check distributions and commit state/
+    # Not in forks: they'd clone every repository and push to their own copy
+    if: github.repository == 'claraberendsen/rosdistro-conformity'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: write   # commit state/
+    outputs:
+      site: ${{ steps.upload.outcome == 'success' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Install Python requirements and OPA
+        run: |
+          pip install -r requirements.txt
+          curl -fsSL -o "$RUNNER_TEMP/opa" \
+            "https://github.com/open-policy-agent/opa/releases/download/${OPA_VERSION}/opa_linux_amd64_static"
+          echo "${OPA_SHA256}  $RUNNER_TEMP/opa" | sha256sum --check --strict
+          chmod +x "$RUNNER_TEMP/opa"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Check distributions
+        id: run
+        continue-on-error: true   # still commit and publish the distributions that worked
+        env:
+          DISTROS: ${{ inputs.distros }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        # DISTROS is split into words on purpose
+        run: python3 -m conformity run --discard-sources $FORCE $DISTROS
+
+      - name: Commit state/
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add state
+          if git diff --cached --quiet; then
+            echo "state/ unchanged"
+            exit 0
+          fi
+          changed=$(git diff --cached --name-only -- 'state/*/repos/*.json' | wc -l)
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -q -m "state: ${changed} repository files changed"
+          # The token only lives in this step's environment, never on disk
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -c http.https://github.com/.extraheader="$auth" pull --rebase --quiet
+          git -c http.https://github.com/.extraheader="$auth" push
+
+      - name: Build the site
+        run: python3 -m conformity site --out _site
+
+      - id: upload
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
+        with:
+          path: _site
+
+      - name: Fail if a distribution failed
+        if: steps.run.outcome == 'failure'
+        run: |
+          echo "::error::at least one distribution could not be checked; see 'Check distributions'"
+          exit 1
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: check
+    # Also after a failed distribution, but only if a site was uploaded
+    if: ${{ !cancelled() && needs.check.outputs.site == 'true' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write      # deploy the site
+      id-token: write   # deploy-pages proves the deployment came from this workflow
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1

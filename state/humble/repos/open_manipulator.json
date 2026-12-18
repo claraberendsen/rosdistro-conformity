@@ -1,0 +1,829 @@
+{
+ "commit": "84b68b219a0fa30b223ad7e3c268d1f11fa43577",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "open_manipulator": {
+   "deny": [],
+   "fingerprint": "0680b85429aa68404471",
+   "unresolved": false,
+   "warn": []
+  },
+  "open_manipulator_x_bringup": {
+   "deny": [],
+   "fingerprint": "f61a00a5519e89101111",
+   "unresolved": false,
+   "warn": []
+  },
+  "open_manipulator_x_description": {
+   "deny": [],
+   "fingerprint": "7da8fa6d456949628022",
+   "unresolved": false,
+   "warn": []
+  },
+  "open_manipulator_x_gui": {
+   "deny": [],
+   "fingerprint": "ef8bfbfea97d7eb51e43",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "std_srvs", "build", "include", ["open_manipulator/open_manipulator_x_gui/include/open_manipulator_x_gui/qnode.hpp:33"], ["moveit_core", "moveit_ros_planning", "moveit_ros_planning_interface"]]
+   ]
+  },
+  "open_manipulator_x_moveit_config": {
+   "deny": [],
+   "fingerprint": "a0b8bc4173e68f6a9211",
+   "unresolved": false,
+   "warn": []
+  },
+  "open_manipulator_x_playground": {
+   "deny": [],
+   "fingerprint": "14438d1a016730e54d50",
+   "unresolved": false,
+   "warn": []
+  },
+  "open_manipulator_x_teleop": {
+   "deny": [],
+   "fingerprint": "9544220efbc5891afdd5",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp_action", "build", "find_package, include", ["open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:24", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:30"], ["open_manipulator_x_bringup", "open_manipulator_x_description", "open_manipulator_x_moveit_config"]],
+    ["transitive-only", "std_srvs", "build", "find_package, include", ["open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:23", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:31"], ["open_manipulator_x_bringup", "open_manipulator_x_moveit_config"]]
+   ]
+  }
+ },
+ "packages": {
+  "open_manipulator": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 21,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 28,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_bringup",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_description",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_gui",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_moveit_config",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_playground",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_teleop",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "open_manipulator",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["open_manipulator", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["3.0.4", null, 5]]
+   },
+   "path": "open_manipulator/open_manipulator",
+   "refs": [["find_package", "ament_cmake", "open_manipulator/open_manipulator/CMakeLists.txt:3", "build"]]
+  },
+  "open_manipulator_x_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 25,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "gazebo_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "ros2_control",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ros2_controllers",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "gripper_controllers",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_description",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "open_manipulator_x_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["open_manipulator_x_bringup", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["3.0.4", null, 5]]
+   },
+   "path": "open_manipulator/open_manipulator_x_bringup",
+   "refs": [["find_package", "ament_cmake", "open_manipulator/open_manipulator_x_bringup/CMakeLists.txt:10", "build"]]
+  },
+  "open_manipulator_x_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 21,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "open_manipulator_x_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["open_manipulator_x_description", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["3.0.4", null, 5]]
+   },
+   "path": "open_manipulator/open_manipulator_x_description",
+   "refs": [["find_package", "ament_cmake", "open_manipulator/open_manipulator_x_description/CMakeLists.txt:18", "build"]]
+  },
+  "open_manipulator_x_gui": {
+   "compiles": true,
+   "include": {
+    "open_manipulator_x_gui": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 16,
+     "depend": 17,
+     "description": 6,
+     "export": 30,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "qtbase5-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "qt5-qmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "libqt5-core",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "libqt5-gui",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "moveit_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "moveit_ros_planning",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "moveit_ros_planning_interface",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "open_manipulator_x_gui",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["open_manipulator_x_gui", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["3.0.4", null, 5]]
+   },
+   "path": "open_manipulator/open_manipulator_x_gui",
+   "refs": [["find_package", "ament_cmake", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:15", "build"], ["find_package", "geometry_msgs", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:17", "build"], ["find_package", "std_msgs", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:18", "build"], ["find_package", "sensor_msgs", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:19", "build"], ["find_package", "moveit_msgs", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:20", "build"], ["find_package", "moveit_ros_planning", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:21", "build"], ["find_package", "moveit_ros_planning_interface", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:22", "build"], ["find_package", "Eigen3", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:23", "build"], ["find_package", "Qt5", "open_manipulator/open_manipulator_x_gui/CMakeLists.txt:24", "build"], ["include", "eigen3/Eigen/Eigen", "open_manipulator/open_manipulator_x_gui/include/open_manipulator_x_gui/main_window.hpp:26", "build"], ["include", "gui_headers/ui_main_window.h", "open_manipulator/open_manipulator_x_gui/include/open_manipulator_x_gui/main_window.hpp:33", "build"], ["include", "moveit/move_group_interface/move_group_interface.h", "open_manipulator/open_manipulator_x_gui/include/open_manipulator_x_gui/qnode.hpp:20", "build"], ["include", "geometry_msgs/msg/pose.hpp", "open_manipulator/open_manipulator_x_gui/include/open_manipulator_x_gui/qnode.hpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "open_manipulator/open_manipulator_x_gui/include/open_manipulator_x_gui/qnode.hpp:32", "build"], ["include", "std_srvs/srv/set_bool.hpp", "open_manipulator/open_manipulator_x_gui/include/open_manipulator_x_gui/qnode.hpp:33", "build"]]
+  },
+  "open_manipulator_x_moveit_config": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 16,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 38,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_move_group",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "moveit_kinematics",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "moveit_planners",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "moveit_simple_controller_manager",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "moveit_configs_utils",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_move_group",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_visualization",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_warehouse",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "moveit_setup_assistant",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "open_manipulator_x_description",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "rviz_common",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "rviz_default_plugins",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "open_manipulator_x_moveit_config",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["open_manipulator_x_moveit_config", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["3.0.4", null, 5]]
+   },
+   "path": "open_manipulator/open_manipulator_x_moveit_config",
+   "refs": [["find_package", "ament_cmake", "open_manipulator/open_manipulator_x_moveit_config/CMakeLists.txt:10", "build"]]
+  },
+  "open_manipulator_x_playground": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 16,
+     "depend": 17,
+     "description": 6,
+     "export": 19,
+     "license": 11,
+     "maintainer": 10,
+     "name": 4,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "moveit_ros_planning_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "open_manipulator_x_playground",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["open_manipulator_x_playground", 4]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["3.0.4", null, 5]]
+   },
+   "path": "open_manipulator/open_manipulator_x_playground",
+   "refs": [["find_package", "ament_cmake", "open_manipulator/open_manipulator_x_playground/CMakeLists.txt:14", "build"], ["find_package", "moveit_ros_planning_interface", "open_manipulator/open_manipulator_x_playground/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "open_manipulator/open_manipulator_x_playground/CMakeLists.txt:16", "build"], ["include", "moveit/move_group_interface/move_group_interface.h", "open_manipulator/open_manipulator_x_playground/src/hello_moveit.cpp:17", "build"], ["include", "rclcpp/rclcpp.hpp", "open_manipulator/open_manipulator_x_playground/src/hello_moveit.cpp:23", "build"]]
+  },
+  "open_manipulator_x_teleop": {
+   "compiles": true,
+   "include": {
+    "open_manipulator_x_teleop": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 15,
+     "depend": 16,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "open_manipulator_x_bringup",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "open_manipulator_x_moveit_config",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "open_manipulator_x_description",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "control_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "open_manipulator_x_teleop",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["open_manipulator_x_teleop", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["3.0.4", null, 5]]
+   },
+   "path": "open_manipulator/open_manipulator_x_teleop",
+   "refs": [["find_package", "ament_cmake", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:15", "build"], ["find_package", "open_manipulator_x_bringup", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:16", "build"], ["find_package", "open_manipulator_x_moveit_config", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:17", "build"], ["find_package", "open_manipulator_x_description", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:18", "build"], ["find_package", "geometry_msgs", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:19", "build"], ["find_package", "nav_msgs", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:20", "build"], ["find_package", "control_msgs", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:21", "build"], ["find_package", "sensor_msgs", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:22", "build"], ["find_package", "std_srvs", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:23", "build"], ["find_package", "rclcpp_action", "open_manipulator/open_manipulator_x_teleop/CMakeLists.txt:24", "build"], ["include", "control_msgs/msg/joint_jog.hpp", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:25", "build"], ["include", "control_msgs/msg/gripper_command.hpp", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:26", "build"], ["include", "control_msgs/action/gripper_command.hpp", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:27", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:29", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:30", "build"], ["include", "std_srvs/srv/trigger.hpp", "open_manipulator/open_manipulator_x_teleop/include/open_manipulator_x_teleop/open_manipulator_x_teleop.hpp:31", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "open_manipulator",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/ROBOTIS-GIT/open_manipulator.git",
+ "version": "humble",
+ "warn": 3
+}

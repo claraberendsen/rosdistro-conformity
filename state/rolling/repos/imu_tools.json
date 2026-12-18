@@ -1,0 +1,496 @@
+{
+ "commit": "32cc3da50c37deab6214f5e6c15de3ff407ef1ae",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "imu_complementary_filter": {
+   "deny": [],
+   "fingerprint": "56c6ac693e0904805327",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["imu_tools/imu_complementary_filter/package.xml:2"], []]
+   ]
+  },
+  "imu_filter_madgwick": {
+   "deny": [],
+   "fingerprint": "c4840d41fd78dbc238f4",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "message_filters", "build", "include", ["imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:34", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:35", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:36"], ["tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "rclcpp_components", "build", "find_package, include", ["imu_tools/imu_filter_madgwick/CMakeLists.txt:10", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:631"], ["tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "std_msgs", "build", "find_package, include", ["imu_tools/imu_filter_madgwick/CMakeLists.txt:11", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:27", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:29"], ["geometry_msgs", "nav_msgs", "sensor_msgs", "tf2_geometry_msgs", "tf2_ros", "visualization_msgs"]],
+    ["transitive-only", "tf2", "build", "include", ["imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:39", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:30", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:31", "imu_tools/imu_filter_madgwick/src/stateless_orientation.cpp:26", "imu_tools/imu_filter_madgwick/src/stateless_orientation.cpp:27", "imu_tools/imu_filter_madgwick/test/test_helpers.h:6"], ["tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  },
+  "imu_tools": {
+   "deny": [],
+   "fingerprint": "6ffa724873b4ff53df30",
+   "unresolved": false,
+   "warn": []
+  },
+  "rviz_imu_plugin": {
+   "deny": [],
+   "fingerprint": "fb015f5e3a082ddb3894",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "imu_complementary_filter": {
+   "compiles": true,
+   "include": {
+    "imu_complementary_filter": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 11,
+     "build_depend": 14,
+     "buildtool_depend": 13,
+     "description": 5,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 21,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "geometry_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "message_filters",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "tf2",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "tf2_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "imu_complementary_filter",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Martin G\u00fcnther", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["imu_complementary_filter", 3]],
+    "root": "package",
+    "url": [[null, 10]],
+    "version": [["2.2.6", null, 4]]
+   },
+   "path": "imu_tools/imu_complementary_filter",
+   "refs": [["find_package", "ament_cmake", "imu_tools/imu_complementary_filter/CMakeLists.txt:8", "build"], ["find_package", "geometry_msgs", "imu_tools/imu_complementary_filter/CMakeLists.txt:9", "build"], ["find_package", "message_filters", "imu_tools/imu_complementary_filter/CMakeLists.txt:10", "build"], ["find_package", "rclcpp", "imu_tools/imu_complementary_filter/CMakeLists.txt:11", "build"], ["find_package", "sensor_msgs", "imu_tools/imu_complementary_filter/CMakeLists.txt:12", "build"], ["find_package", "std_msgs", "imu_tools/imu_complementary_filter/CMakeLists.txt:13", "build"], ["find_package", "tf2", "imu_tools/imu_complementary_filter/CMakeLists.txt:14", "build"], ["find_package", "tf2_ros", "imu_tools/imu_complementary_filter/CMakeLists.txt:15", "build"], ["find_package", "ament_cmake_gtest", "imu_tools/imu_complementary_filter/CMakeLists.txt:75", "test"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:37", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:38", "build"], ["include", "message_filters/subscriber.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:39", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:40", "build"], ["include", "message_filters/synchronizer.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:41", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:42", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:43", "build"], ["include", "std_msgs/msg/bool.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:44", "build"], ["include", "tf2/transform_datatypes.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:45", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:46", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "imu_tools/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h:47", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "imu_tools/imu_complementary_filter/src/complementary_filter_ros.cpp:36", "build"], ["include", "tf2/convert.hpp", "imu_tools/imu_complementary_filter/src/complementary_filter_ros.cpp:37", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "imu_tools/imu_complementary_filter/src/complementary_filter_ros.cpp:38", "build"], ["include", "tf2/LinearMath/Transform.hpp", "imu_tools/imu_complementary_filter/src/complementary_filter_ros.cpp:39", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "imu_tools/imu_complementary_filter/src/complementary_filter_ros.cpp:40", "build"], ["include", "gtest/gtest.h", "imu_tools/imu_complementary_filter/test/complementary_filter_ros_test.cpp:5", "test"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/imu_complementary_filter/test/complementary_filter_ros_test.cpp:13", "test"], ["include", "sensor_msgs/msg/imu.hpp", "imu_tools/imu_complementary_filter/test/complementary_filter_ros_test.cpp:14", "test"], ["include", "gtest/gtest.h", "imu_tools/imu_complementary_filter/test/complementary_filter_test.cpp:5", "test"]]
+  },
+  "imu_filter_madgwick": {
+   "compiles": true,
+   "include": {
+    "imu_filter_madgwick": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 29,
+     "license": 9,
+     "maintainer": 12,
+     "name": 4,
+     "test_depend": 27,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "imu_filter_madgwick",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL-3.0-or-later", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Martin G\u00fcnther", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["imu_filter_madgwick", 4]],
+    "root": "package",
+    "url": [["repository", 10]],
+    "version": [["2.2.6", null, 5]]
+   },
+   "path": "imu_tools/imu_filter_madgwick",
+   "refs": [["find_package", "ament_cmake", "imu_tools/imu_filter_madgwick/CMakeLists.txt:8", "build"], ["find_package", "rclcpp", "imu_tools/imu_filter_madgwick/CMakeLists.txt:9", "build"], ["find_package", "rclcpp_components", "imu_tools/imu_filter_madgwick/CMakeLists.txt:10", "build"], ["find_package", "std_msgs", "imu_tools/imu_filter_madgwick/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "imu_tools/imu_filter_madgwick/CMakeLists.txt:12", "build"], ["find_package", "tf2_geometry_msgs", "imu_tools/imu_filter_madgwick/CMakeLists.txt:13", "build"], ["find_package", "tf2_ros", "imu_tools/imu_filter_madgwick/CMakeLists.txt:14", "build"], ["find_package", "sensor_msgs", "imu_tools/imu_filter_madgwick/CMakeLists.txt:15", "build"], ["find_package", "ament_cmake_gtest", "imu_tools/imu_filter_madgwick/CMakeLists.txt:68", "test"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/base_node.hpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:26", "build"], ["include", "std_msgs/msg/string.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:27", "build"], ["include", "tf2_ros/buffer.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:29", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:30", "build"], ["include", "tf2_ros/transform_listener.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:31", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:32", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:33", "build"], ["include", "message_filters/subscriber.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:34", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:35", "build"], ["include", "message_filters/synchronizer.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:36", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:37", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:38", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h:39", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/stateless_orientation.h:28", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "imu_tools/imu_filter_madgwick/include/imu_filter_madgwick/stateless_orientation.h:29", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/imu_filter_madgwick/src/imu_filter_node.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:28", "build"], ["include", "std_msgs/msg/string.hpp", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:29", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:30", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:31", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "imu_tools/imu_filter_madgwick/src/imu_filter_ros.cpp:631", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "imu_tools/imu_filter_madgwick/src/stateless_orientation.cpp:26", "build"], ["include", "tf2/convert.hpp", "imu_tools/imu_filter_madgwick/src/stateless_orientation.cpp:27", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "imu_tools/imu_filter_madgwick/src/stateless_orientation.cpp:28", "build"], ["include", "gtest/gtest.h", "imu_tools/imu_filter_madgwick/test/test_helpers.h:5", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "imu_tools/imu_filter_madgwick/test/test_helpers.h:6", "test"]]
+  },
+  "imu_tools": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 4,
+     "exec_depend": 15,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "imu_complementary_filter",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "imu_filter_madgwick",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rviz_imu_plugin",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "imu_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8], ["GPL-3.0-or-later", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Martin G\u00fcnther", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["imu_tools", 2]],
+    "root": "package",
+    "url": [["repository", 11]],
+    "version": [["2.2.6", null, 3]]
+   },
+   "path": "imu_tools/imu_tools",
+   "refs": [["find_package", "ament_cmake", "imu_tools/imu_tools/CMakeLists.txt:3", "build"]]
+  },
+  "rviz_imu_plugin": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "author": 11,
+     "build_depend": 16,
+     "buildtool_depend": 14,
+     "depend": 18,
+     "description": 6,
+     "exec_depend": 28,
+     "export": 33,
+     "license": 9,
+     "maintainer": 12,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "qt-base-dev",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rviz_ogre_vendor",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rviz_rendering",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "libqtcore",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "libqtgui",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "libqtopengl",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "libqtwidgets",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rviz_imu_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Martin G\u00fcnther", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rviz_imu_plugin", 4]],
+    "root": "package",
+    "url": [["repository", 10]],
+    "version": [["2.2.6", null, 5]]
+   },
+   "path": "imu_tools/rviz_imu_plugin",
+   "refs": [["find_package", "ament_cmake", "imu_tools/rviz_imu_plugin/CMakeLists.txt:13", "build"], ["find_package", "message_filters", "imu_tools/rviz_imu_plugin/CMakeLists.txt:14", "build"], ["find_package", "Qt6", "imu_tools/rviz_imu_plugin/CMakeLists.txt:15", "build"], ["find_package", "Qt5", "imu_tools/rviz_imu_plugin/CMakeLists.txt:17", "build"], ["find_package", "rviz_common", "imu_tools/rviz_imu_plugin/CMakeLists.txt:19", "build"], ["find_package", "rviz_ogre_vendor", "imu_tools/rviz_imu_plugin/CMakeLists.txt:20", "build"], ["find_package", "rviz_rendering", "imu_tools/rviz_imu_plugin/CMakeLists.txt:21", "build"], ["find_package", "sensor_msgs", "imu_tools/rviz_imu_plugin/CMakeLists.txt:22", "build"], ["find_package", "tf2", "imu_tools/rviz_imu_plugin/CMakeLists.txt:23", "build"], ["find_package", "tf2_ros", "imu_tools/rviz_imu_plugin/CMakeLists.txt:24", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/rviz_imu_plugin/src/imu_acc_visual.cpp:37", "build"], ["include", "rviz_common/logging.hpp", "imu_tools/rviz_imu_plugin/src/imu_acc_visual.cpp:38", "build"], ["include", "rviz_rendering/objects/arrow.hpp", "imu_tools/rviz_imu_plugin/src/imu_acc_visual.cpp:39", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_tools/rviz_imu_plugin/src/imu_acc_visual.h:33", "build"], ["include", "rviz_common/display.hpp", "imu_tools/rviz_imu_plugin/src/imu_acc_visual.h:34", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/rviz_imu_plugin/src/imu_axes_visual.cpp:36", "build"], ["include", "rviz_rendering/objects/axes.hpp", "imu_tools/rviz_imu_plugin/src/imu_axes_visual.cpp:39", "build"], ["include", "rviz_common/logging.hpp", "imu_tools/rviz_imu_plugin/src/imu_axes_visual.cpp:40", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_tools/rviz_imu_plugin/src/imu_axes_visual.h:34", "build"], ["include", "rviz_common/display.hpp", "imu_tools/rviz_imu_plugin/src/imu_axes_visual.h:35", "build"], ["include", "rviz_common/properties/status_property.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.cpp:33", "build"], ["include", "rviz_common/logging.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.cpp:34", "build"], ["include", "pluginlib/class_list_macros.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.cpp:304", "build"], ["include", "message_filters/subscriber.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:34", "build"], ["include", "tf2_ros/message_filter.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:35", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:36", "build"], ["include", "rviz_common/display.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:37", "build"], ["include", "rviz_common/properties/property.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:38", "build"], ["include", "rviz_common/message_filter_display.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:39", "build"], ["include", "tf2_ros/transform_listener.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:40", "build"], ["include", "rviz_common/properties/bool_property.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:42", "build"], ["include", "rviz_common/properties/float_property.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:43", "build"], ["include", "rviz_common/properties/color_property.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:44", "build"], ["include", "rviz_common/properties/ros_topic_property.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:45", "build"], ["include", "rviz_common/display_group.hpp", "imu_tools/rviz_imu_plugin/src/imu_display.h:46", "build"], ["include", "rclcpp/rclcpp.hpp", "imu_tools/rviz_imu_plugin/src/imu_orientation_visual.cpp:36", "build"], ["include", "rviz_rendering/objects/shape.hpp", "imu_tools/rviz_imu_plugin/src/imu_orientation_visual.cpp:38", "build"], ["include", "rviz_common/logging.hpp", "imu_tools/rviz_imu_plugin/src/imu_orientation_visual.cpp:39", "build"], ["include", "sensor_msgs/msg/imu.hpp", "imu_tools/rviz_imu_plugin/src/imu_orientation_visual.h:33", "build"], ["include", "rviz_common/display.hpp", "imu_tools/rviz_imu_plugin/src/imu_orientation_visual.h:34", "build"], ["include", "rviz_common/properties/status_property.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.cpp:33", "build"], ["include", "rviz_common/logging.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.cpp:34", "build"], ["include", "pluginlib/class_list_macros.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.cpp:158", "build"], ["include", "message_filters/subscriber.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:34", "build"], ["include", "tf2_ros/message_filter.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:35", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:36", "build"], ["include", "rviz_common/display.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:37", "build"], ["include", "rviz_common/properties/property.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:38", "build"], ["include", "rviz_common/message_filter_display.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:39", "build"], ["include", "tf2_ros/transform_listener.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:40", "build"], ["include", "rviz_common/properties/bool_property.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:42", "build"], ["include", "rviz_common/properties/float_property.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:43", "build"], ["include", "rviz_common/properties/color_property.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:44", "build"], ["include", "rviz_common/properties/ros_topic_property.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:45", "build"], ["include", "rviz_common/display_group.hpp", "imu_tools/rviz_imu_plugin/src/mag_display.h:46", "build"], ["include", "rviz_rendering/objects/arrow.hpp", "imu_tools/rviz_imu_plugin/src/mag_visual.cpp:35", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "imu_tools/rviz_imu_plugin/src/mag_visual.h:33", "build"], ["include", "rviz_common/display.hpp", "imu_tools/rviz_imu_plugin/src/mag_visual.h:34", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "imu_tools",
+ "updated": "2026-12-18T12:29:40Z",
+ "url": "https://github.com/CCNYRoboticsLab/imu_tools.git",
+ "version": "rolling",
+ "warn": 5
+}

@@ -1,0 +1,166 @@
+{
+ "commit": "886e494053069dc34282e312463940c5f120000d",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "nerian_stereo": {
+   "deny": [],
+   "fingerprint": "bb4eedfc0b076eb72bfb",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "nerian_stereo_ros2", "manifest", "folder name", ["nerian_stereo_ros2/package.xml:4"], []],
+    ["transitive-only", "geometry_msgs", "build", "include", ["nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:37"], ["cv_bridge", "sensor_msgs", "stereo_msgs", "tf2", "tf2_ros"]],
+    ["transitive-only", "rclcpp", "build", "find_package, include", ["nerian_stereo_ros2/CMakeLists.txt:43", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:29", "nerian_stereo_ros2/src/nerian_stereo_node.cpp:22"], ["tf2_ros"]],
+    ["transitive-only", "rclcpp_action", "build", "find_package", ["nerian_stereo_ros2/CMakeLists.txt:44"], ["tf2_ros"]],
+    ["transitive-only", "tf2_msgs", "build", "include", ["nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:30"], ["tf2_ros"]]
+   ]
+  }
+ },
+ "packages": {
+  "nerian_stereo": {
+   "compiles": true,
+   "include": {
+    "nerian_stereo": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 27,
+     "export": 30,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 28,
+     "name": 4,
+     "test_depend": 24,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "stereo_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "nerian_stereo_ros2",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Konstantin Schauwecker", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 28]],
+    "metapackage": null,
+    "name": [["nerian_stereo", 4]],
+    "root": "package",
+    "url": [["website", 10]],
+    "version": [["1.2.1", null, 5]]
+   },
+   "path": "nerian_stereo_ros2",
+   "refs": [["find_package", "ament_cmake", "nerian_stereo_ros2/CMakeLists.txt:42", "build"], ["find_package", "rclcpp", "nerian_stereo_ros2/CMakeLists.txt:43", "build"], ["find_package", "rclcpp_action", "nerian_stereo_ros2/CMakeLists.txt:44", "build"], ["find_package", "rosidl_default_generators", "nerian_stereo_ros2/CMakeLists.txt:45", "build"], ["find_package", "std_msgs", "nerian_stereo_ros2/CMakeLists.txt:46", "build"], ["find_package", "cv_bridge", "nerian_stereo_ros2/CMakeLists.txt:47", "build"], ["find_package", "std_msgs", "nerian_stereo_ros2/CMakeLists.txt:48", "build"], ["find_package", "sensor_msgs", "nerian_stereo_ros2/CMakeLists.txt:49", "build"], ["find_package", "stereo_msgs", "nerian_stereo_ros2/CMakeLists.txt:50", "build"], ["find_package", "tf2_ros", "nerian_stereo_ros2/CMakeLists.txt:51", "build"], ["find_package", "OpenCV", "nerian_stereo_ros2/CMakeLists.txt:53", "build"], ["find_package", "ament_lint_auto", "nerian_stereo_ros2/CMakeLists.txt:56", "test"], ["include", "visiontransfer/asynctransfer.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:23", "build"], ["include", "visiontransfer/reconstruct3d.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:24", "build"], ["include", "visiontransfer/deviceparameters.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:25", "build"], ["include", "visiontransfer/exceptions.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:26", "build"], ["include", "visiontransfer/datachannelservice.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:27", "build"], ["include", "rclcpp/rclcpp.hpp", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:29", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:30", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:32", "build"], ["include", "sensor_msgs/msg/image.hpp", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:33", "build"], ["include", "tf2/LinearMath/Quaternion.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:34", "build"], ["include", "tf2/LinearMath/Matrix3x3.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:35", "build"], ["include", "tf2_ros/transform_broadcaster.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:36", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:37", "build"], ["include", "cv_bridge/cv_bridge.h", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:39", "build"], ["include", "opencv2/opencv.hpp", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:40", "build"], ["include", "nerian_stereo/msg/stereo_camera_info.hpp", "nerian_stereo_ros2/include/nerian_stereo/nerian_stereo_node.h:45", "build"], ["include", "rclcpp/rclcpp.hpp", "nerian_stereo_ros2/src/nerian_stereo_node.cpp:22", "build"], ["include", "std_msgs/msg/string.hpp", "nerian_stereo_ros2/src/nerian_stereo_node.cpp:23", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "nerian_stereo_ros2",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/nerian-vision/nerian_stereo_ros2.git",
+ "version": "default",
+ "warn": 5
+}

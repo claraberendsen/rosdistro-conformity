@@ -1,0 +1,410 @@
+{
+ "commit": "879c824bcea78bfdb089de74e2973062a924ac5b",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "play_motion_builder": {
+   "deny": [],
+   "fingerprint": "e0f832262044ef2715df",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:28"], ["play_motion2", "rclcpp", "rclcpp_action"]],
+    ["transitive-only", "std_msgs", "build", "include", ["play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:31", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:42"], ["play_motion2", "rclcpp", "rclcpp_action", "sensor_msgs"]]
+   ]
+  },
+  "play_motion_builder_msgs": {
+   "deny": [],
+   "fingerprint": "23332b38508e80bae250",
+   "unresolved": false,
+   "warn": []
+  },
+  "rqt_play_motion_builder": {
+   "deny": [],
+   "fingerprint": "fdfcd933979c545496a0",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "play_motion_builder": {
+   "compiles": true,
+   "include": {
+    "play_motion_builder": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 5,
+     "export": 25,
+     "license": 9,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 21,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "yaml-cpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "play_motion_builder_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "play_motion2",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "play_motion2_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "play_motion_builder",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["davidfernandez", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["play_motion_builder", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.1", null, 4]]
+   },
+   "path": "play_motion_builder/play_motion_builder",
+   "refs": [["find_package", "ament_cmake_auto", "play_motion_builder/play_motion_builder/CMakeLists.txt:4", "build"], ["include", "yaml-cpp/yaml.h", "play_motion_builder/play_motion_builder/include/play_motion_builder/motion_model.hpp:24", "build"], ["include", "play_motion2_msgs/msg/motion.hpp", "play_motion_builder/play_motion_builder/include/play_motion_builder/motion_model.hpp:26", "build"], ["include", "rclcpp/logger.hpp", "play_motion_builder/play_motion_builder/include/play_motion_builder/motion_model.hpp:28", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "play_motion_builder/play_motion_builder/include/play_motion_builder/motion_model.hpp:30", "build"], ["include", "boost/property_tree/ptree.hpp", "play_motion_builder/play_motion_builder/src/motion_model.cpp:24", "build"], ["include", "boost/property_tree/xml_parser.hpp", "play_motion_builder/play_motion_builder/src/motion_model.cpp:25", "build"], ["include", "rclcpp/logging.hpp", "play_motion_builder/play_motion_builder/src/motion_model.cpp:27", "build"], ["include", "play_motion_builder_msgs/msg/frame.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:19", "build"], ["include", "play_motion2_msgs/msg/motion.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:21", "build"], ["include", "rclcpp/executors.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:23", "build"], ["include", "rclcpp/wait_for_message.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:24", "build"], ["include", "rclcpp_action/create_client.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:25", "build"], ["include", "rclcpp_action/create_server.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:26", "build"], ["include", "rcl_interfaces/srv/get_parameters.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:28", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:30", "build"], ["include", "std_msgs/msg/string.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.cpp:31", "build"], ["include", "play_motion_builder_msgs/action/build_motion.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:22", "build"], ["include", "play_motion_builder_msgs/action/run_motion.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:23", "build"], ["include", "play_motion_builder_msgs/srv/change_joints.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:24", "build"], ["include", "play_motion_builder_msgs/srv/edit_motion.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:25", "build"], ["include", "play_motion_builder_msgs/srv/list_joint_groups.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:26", "build"], ["include", "play_motion_builder_msgs/srv/store_motion.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:27", "build"], ["include", "play_motion2/client.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:31", "build"], ["include", "play_motion2_msgs/action/play_motion2.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:33", "build"], ["include", "play_motion2_msgs/msg/motion.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:34", "build"], ["include", "play_motion2_msgs/srv/get_motion_info.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:35", "build"], ["include", "rclcpp_action/client.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:37", "build"], ["include", "rclcpp_action/server.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:38", "build"], ["include", "rclcpp/callback_group.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:39", "build"], ["include", "rclcpp/node.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:40", "build"], ["include", "std_msgs/msg/string.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder.hpp:42", "build"], ["include", "rclcpp/executors/multi_threaded_executor.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder_node.cpp:17", "build"], ["include", "rclcpp/utilities.hpp", "play_motion_builder/play_motion_builder/src/play_motion_builder_node.cpp:18", "build"], ["include", "ros/ros.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:15", "test"], ["include", "gtest/gtest.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:16", "test"], ["include", "play_motion_builder_msgs/BuildMotionAction.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:18", "test"], ["include", "play_motion_builder_msgs/RunMotionAction.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:19", "test"], ["include", "play_motion_builder_msgs/EditMotion.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:20", "test"], ["include", "play_motion_builder_msgs/StoreMotion.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:21", "test"], ["include", "play_motion_builder_msgs/ChangeJoints.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:22", "test"], ["include", "actionlib/client/simple_action_client.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:24", "test"], ["include", "sensor_msgs/JointState.h", "play_motion_builder/play_motion_builder/test/test_motion_builder.cpp:25", "test"], ["include", "play_motion_builder/motion_model.h", "play_motion_builder/play_motion_builder/test/test_motion_model.cpp:15", "test"], ["include", "ros/ros.h", "play_motion_builder/play_motion_builder/test/test_motion_model.cpp:16", "test"], ["include", "gtest/gtest.h", "play_motion_builder/play_motion_builder/test/test_motion_model.cpp:17", "test"]]
+  },
+  "play_motion_builder_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "build_depend": 15,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 5,
+     "exec_depend": 18,
+     "export": 24,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 23,
+     "name": 3,
+     "test_depend": 21,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "play_motion_builder_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["davidfernandez", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 23]],
+    "metapackage": null,
+    "name": [["play_motion_builder_msgs", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.1", null, 4]]
+   },
+   "path": "play_motion_builder/play_motion_builder_msgs",
+   "refs": [["find_package", "ament_cmake", "play_motion_builder/play_motion_builder_msgs/CMakeLists.txt:4", "build"], ["find_package", "builtin_interfaces", "play_motion_builder/play_motion_builder_msgs/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "play_motion_builder/play_motion_builder_msgs/CMakeLists.txt:6", "build"]]
+  },
+  "rqt_play_motion_builder": {
+   "compiles": true,
+   "include": {
+    "rqt_play_motion_builder": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "build_depend": 19,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 5,
+     "exec_depend": 26,
+     "export": 32,
+     "license": 9,
+     "maintainer": 7,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "play_motion_builder",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rqt_gui_cpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "class_loader",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "play_motion_builder_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "play_motion2_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "pluginlib",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "qtbase5-dev",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "sensor_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "play_motion_builder_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "play_motion2_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "pluginlib",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rqt_gui",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "rqt_play_motion_builder",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 2,
+    "maintainer": [["davidfernandez", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rqt_play_motion_builder", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.1", null, 4]]
+   },
+   "path": "play_motion_builder/rqt_play_motion_builder",
+   "refs": [["find_package", "ament_cmake_auto", "play_motion_builder/rqt_play_motion_builder/CMakeLists.txt:4", "build"], ["find_package", "Qt5Widgets", "play_motion_builder/rqt_play_motion_builder/CMakeLists.txt:5", "build"], ["include", "play_motion_builder_msgs/srv/store_motion.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/properties_dialog.hpp:16", "build"], ["include", "rclcpp/node.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/properties_dialog.hpp:18", "build"], ["include", "rqt_gui_cpp/plugin.h", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:4", "build"], ["include", "play_motion_builder_msgs/action/build_motion.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:9", "build"], ["include", "play_motion_builder_msgs/action/run_motion.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:10", "build"], ["include", "play_motion_builder_msgs/srv/change_joints.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:11", "build"], ["include", "play_motion_builder_msgs/srv/edit_motion.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:12", "build"], ["include", "play_motion_builder_msgs/srv/list_joint_groups.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:13", "build"], ["include", "play_motion2_msgs/srv/get_motion_info.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:14", "build"], ["include", "play_motion2_msgs/srv/list_motions.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:15", "build"], ["include", "play_motion2_msgs/msg/motion.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:16", "build"], ["include", "rclcpp_action/client.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:18", "build"], ["include", "rclcpp/client.hpp", "play_motion_builder/rqt_play_motion_builder/include/rqt_play_motion_builder/rqt_play_motion_builder.hpp:19", "build"], ["include", "rclcpp/executors.hpp", "play_motion_builder/rqt_play_motion_builder/src/properties_dialog.cpp:5", "build"], ["include", "play_motion_builder_msgs/srv/list_joint_groups.hpp", "play_motion_builder/rqt_play_motion_builder/src/rqt_play_motion_builder.cpp:7", "build"], ["include", "play_motion_builder_msgs/srv/change_joints.hpp", "play_motion_builder/rqt_play_motion_builder/src/rqt_play_motion_builder.cpp:8", "build"], ["include", "rclcpp_action/create_client.hpp", "play_motion_builder/rqt_play_motion_builder/src/rqt_play_motion_builder.cpp:10", "build"], ["include", "pluginlib/class_list_macros.hpp", "play_motion_builder/rqt_play_motion_builder/src/rqt_play_motion_builder.cpp:766", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "play_motion_builder",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/pal-robotics/play_motion_builder.git",
+ "version": "humble-devel",
+ "warn": 2
+}

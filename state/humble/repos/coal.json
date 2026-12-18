@@ -1,0 +1,177 @@
+{
+ "commit": "dfe836c3e29361482caab6e98ab3ec975e046600",
+ "core": false,
+ "deny": 3,
+ "extractor": 3,
+ "findings": {
+  "coal": {
+   "deny": [["undeclared-dependency", "nanoeigenpy", "build", "include", "coal/python-nb/fwd.h:12"], ["undeclared-dependency", "nanoeigenpy", "build", "include", "coal/python-nb/math.cc:14"], ["undeclared-dependency", "octomap", "build", "include", "coal/include/coal/octree.h:45"]],
+   "fingerprint": "a820903a105b1b5dbe6f",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "coal": {
+   "compiles": true,
+   "include": {
+    "coal": {
+     "dirs": ["BV", "BVH", "broadphase", "contact_patch", "internal", "math", "mesh_loader", "narrowphase", "serialization", "shape", "third_party"],
+     "files": true
+    },
+    "hpp": {
+     "dirs": ["fcl"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 41]],
+    "children": {
+     "build_depend": 17,
+     "buildtool_depend": 39,
+     "depend": 25,
+     "description": 5,
+     "doc_depend": 23,
+     "exec_depend": 37,
+     "export": 40,
+     "license": 13,
+     "maintainer": 8,
+     "name": 3,
+     "url": 15,
+     "version": 4
+    },
+    "deps": [
+     [
+      "build_depend",
+      "git",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "doxygen",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "jrl_cmakemodules",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "python3-lxml",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      22
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      23
+     ],
+     [
+      "doc_depend",
+      "python3-lxml",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      24
+     ],
+     [
+      "depend",
+      "python3",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      25
+     ],
+     [
+      "depend",
+      "python3-numpy",
+      "$ROS_PYTHON_VERSION == 3",
+      {},
+      26
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "assimp",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "liboctomap-dev",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "eigenpy",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      37
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "coal",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Joseph Mirabel", true, 8], ["Justin Carpentier", true, 9], ["Louis Montaut", true, 10], ["Wolfgang Merkt", true, 11], ["Guilhem Saurel", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["coal", 3]],
+    "root": "package",
+    "url": [["website", 15]],
+    "version": [["3.0.4", null, 4]]
+   },
+   "path": "coal",
+   "refs": [["find_package", "jrl-cmakemodules", "coal/CMakeLists.txt:94", "build"], ["find_package", "Qhull", "coal/CMakeLists.txt:220", "build"], ["find_package", "assimp", "coal/CMakeLists.txt:223", "build"], ["find_package", "Python", "coal/CMakeLists.txt:532", "build"], ["include", "boost/python.hpp", "coal/doc/python/doxygen-boost.hh:8", "build"], ["include", "boost/preprocessor/repetition.hpp", "coal/doc/python/doxygen.hh:4", "build"], ["include", "boost/preprocessor/punctuation/comma_if.hpp", "coal/doc/python/doxygen.hh:5", "build"], ["include", "boost/mpl/void.hpp", "coal/doc/python/doxygen.hh:7", "build"], ["include", "boost/math/constants/constants.hpp", "coal/include/coal/BV/RSS.h:44", "build"], ["include", "coal/config.hh", "coal/include/coal/BVH/BVH_front.h:43", "build"], ["include", "boost/core/span.hpp", "coal/include/coal/alloca.h:41", "build"], ["include", "coal/warning.hh", "coal/include/coal/broadphase/detail/hierarchy_tree.h:45", "build"], ["include", "coal/config.hh", "coal/include/coal/collision_data.h:49", "build"], ["include", "coal/deprecated.hh", "coal/include/coal/collision_object.h:44", "build"], ["include", "coal/tracy.hh", "coal/include/coal/contact_patch/contact_patch_solver.hxx:45", "build"], ["include", "coal/config.hh", "coal/include/coal/contact_patch/polygon_convex_hull.h:10", "build"], ["include", "Eigen/Core", "coal/include/coal/data_types.h:42", "build"], ["include", "Eigen/Geometry", "coal/include/coal/data_types.h:43", "build"], ["include", "coal/config.hh", "coal/include/coal/data_types.h:45", "build"], ["include", "coal/deprecated.hh", "coal/include/coal/data_types.h:46", "build"], ["include", "coal/config.hh", "coal/include/coal/fwd.hh:46", "build"], ["include", "coal/deprecated.hh", "coal/include/coal/fwd.hh:47", "build"], ["include", "coal/warning.hh", "coal/include/coal/fwd.hh:48", "build"], ["include", "coal/tracy.hh", "coal/include/coal/internal/shape_shape_contact_patch_func.h:46", "build"], ["include", "coal/tracy.hh", "coal/include/coal/internal/shape_shape_func.h:50", "build"], ["include", "boost/log/trivial.hpp", "coal/include/coal/logging.h:42", "build"], ["include", "coal/config.hh", "coal/include/coal/mesh_loader/assimp.h:42", "build"], ["include", "coal/config.hh", "coal/include/coal/mesh_loader/loader.h:42", "build"], ["include", "octomap/octomap.h", "coal/include/coal/octree.h:45", "build"], ["include", "boost/serialization/nvp.hpp", "coal/include/coal/serialization/archive.h:12", "build"], ["include", "boost/archive/text_iarchive.hpp", "coal/include/coal/serialization/archive.h:13", "build"], ["include", "boost/archive/text_oarchive.hpp", "coal/include/coal/serialization/archive.h:14", "build"], ["include", "boost/archive/xml_iarchive.hpp", "coal/include/coal/serialization/archive.h:15", "build"], ["include", "boost/archive/xml_oarchive.hpp", "coal/include/coal/serialization/archive.h:16", "build"], ["include", "boost/archive/binary_iarchive.hpp", "coal/include/coal/serialization/archive.h:17", "build"], ["include", "boost/archive/binary_oarchive.hpp", "coal/include/coal/serialization/archive.h:18", "build"], ["include", "boost/asio/streambuf.hpp", "coal/include/coal/serialization/archive.h:34", "build"], ["include", "boost/asio/streambuf.hpp", "coal/include/coal/serialization/archive.h:41", "build"], ["include", "boost/iostreams/device/array.hpp", "coal/include/coal/serialization/archive.h:44", "build"], ["include", "boost/iostreams/stream.hpp", "coal/include/coal/serialization/archive.h:45", "build"], ["include", "boost/iostreams/stream_buffer.hpp", "coal/include/coal/serialization/archive.h:46", "build"], ["include", "boost/math/special_functions/nonfinite_num_facets.hpp", "coal/include/coal/serialization/archive.h:49", "build"], ["include", "Eigen/Dense", "coal/include/coal/serialization/eigen.h:22", "build"], ["include", "boost/serialization/split_free.hpp", "coal/include/coal/serialization/eigen.h:24", "build"], ["include", "boost/serialization/vector.hpp", "coal/include/coal/serialization/eigen.h:25", "build"], ["include", "boost/serialization/array.hpp", "coal/include/coal/serialization/eigen.h:26", "build"], ["include", "boost/archive/text_iarchive.hpp", "coal/include/coal/serialization/fwd.h:10", "build"], ["include", "boost/archive/text_oarchive.hpp", "coal/include/coal/serialization/fwd.h:11", "build"], ["include", "boost/archive/xml_iarchive.hpp", "coal/include/coal/serialization/fwd.h:12", "build"], ["include", "boost/archive/xml_oarchive.hpp", "coal/include/coal/serialization/fwd.h:13", "build"], ["include", "boost/archive/binary_iarchive.hpp", "coal/include/coal/serialization/fwd.h:14", "build"], ["include", "boost/archive/binary_oarchive.hpp", "coal/include/coal/serialization/fwd.h:15", "build"], ["include", "boost/serialization/split_free.hpp", "coal/include/coal/serialization/fwd.h:17", "build"], ["include", "boost/serialization/shared_ptr.hpp", "coal/include/coal/serialization/fwd.h:18", "build"], ["include", "boost/serialization/export.hpp", "coal/include/coal/serialization/fwd.h:19", "build"], ["include", "boost/serialization/string.hpp", "coal/include/coal/serialization/octree.h:11", "build"], ["include", "boost/math/constants/constants.hpp", "coal/include/coal/shape/geometric_shape_to_BVH_model.h:43", "build"], ["include", "boost/math/constants/constants.hpp", "coal/include/coal/shape/geometric_shapes.h:44", "build"], ["include", "coal/config.hh", "coal/include/hpp/fcl/coal.hpp:4", "build"], ["include", "coal/deprecated.hh", "coal/include/hpp/fcl/coal.hpp:5", "build"], ["include", "coal/config.hh", "coal/include/hpp/fcl/config.hh:2", "build"], ["include", "coal/deprecated.hh", "coal/include/hpp/fcl/deprecated.hh:2", "build"], ["include", "coal/narrowphase/support_functions.hxx", "coal/include/hpp/fcl/narrowphase/support_functions.hxx:2", "build"], ["include", "coal/warning.hh", "coal/include/hpp/fcl/warning.hh:2", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/broadphase/broadphase.cc:50", "build"], ["include", "doxygen_autodoc/coal/broadphase/default_broadphase_callbacks.h", "coal/python/broadphase/broadphase.cc:52", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/broadphase/broadphase_callbacks.hh:38", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/broadphase/broadphase_callbacks.hh:46", "build"], ["include", "doxygen_autodoc/coal/broadphase/broadphase_callbacks.h", "coal/python/broadphase/broadphase_callbacks.hh:47", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/broadphase/broadphase_collision_manager.hh:38", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/broadphase/broadphase_collision_manager.hh:47", "build"], ["include", "doxygen_autodoc/coal/broadphase/broadphase_collision_manager.h", "coal/python/broadphase/broadphase_collision_manager.hh:48", "build"], ["include", "boost/algorithm/string/replace.hpp", "coal/python/broadphase/broadphase_collision_manager.hh:51", "build"], ["include", "boost/type_index.hpp", "coal/python/broadphase/broadphase_collision_manager.hh:52", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/coal.cc:35", "build"], ["include", "doxygen_autodoc/coal/mesh_loader/loader.h", "coal/python/coal.cc:48", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/collision-geometries.cc:35", "build"], ["include", "eigenpy/eigen-to-python.hpp", "coal/python/collision-geometries.cc:36", "build"], ["include", "eigenpy/id.hpp", "coal/python/collision-geometries.cc:39", "build"], ["include", "doxygen_autodoc/coal/BVH/BVH_model.h", "coal/python/collision-geometries.cc:67", "build"], ["include", "doxygen_autodoc/coal/BV/AABB.h", "coal/python/collision-geometries.cc:68", "build"], ["include", "doxygen_autodoc/coal/hfield.h", "coal/python/collision-geometries.cc:69", "build"], ["include", "doxygen_autodoc/coal/shape/geometric_shapes.h", "coal/python/collision-geometries.cc:70", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/collision-geometries.cc:71", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/collision.cc:35", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/collision.cc:51", "build"], ["include", "doxygen_autodoc/coal/collision_data.h", "coal/python/collision.cc:52", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/contact_patch.cc:35", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/contact_patch.cc:48", "build"], ["include", "doxygen_autodoc/coal/collision_data.h", "coal/python/contact_patch.cc:49", "build"], ["include", "boost/python.hpp", "coal/python/deprecation.hh:9", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/distance.cc:35", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/distance.cc:53", "build"], ["include", "doxygen_autodoc/coal/collision_data.h", "coal/python/distance.cc:54", "build"], ["include", "boost/python.hpp", "coal/python/fwd.hh:19", "build"], ["include", "boost/python/suite/indexing/vector_indexing_suite.hpp", "coal/python/fwd.hh:20", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/gjk.cc:35", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/gjk.cc:43", "build"], ["include", "doxygen_autodoc/coal/narrowphase/gjk.h", "coal/python/gjk.cc:44", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/math.cc:35", "build"], ["include", "eigenpy/geometry.hpp", "coal/python/math.cc:36", "build"], ["include", "doxygen_autodoc/coal/math/transform.h", "coal/python/math.cc:49", "build"], ["include", "eigenpy/std-vector.hpp", "coal/python/octree.cc:4", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/octree.cc:10", "build"], ["include", "doxygen_autodoc/coal/octree.h", "coal/python/octree.cc:11", "build"], ["include", "boost/python.hpp", "coal/python/pickle.hh:8", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/pickle.hh:9", "build"], ["include", "boost/archive/text_oarchive.hpp", "coal/python/pickle.hh:11", "build"], ["include", "boost/archive/text_iarchive.hpp", "coal/python/pickle.hh:12", "build"], ["include", "boost/python.hpp", "coal/python/printable.hh:10", "build"], ["include", "boost/python.hpp", "coal/python/serializable.hh:10", "build"], ["include", "eigenpy/eigenpy.hpp", "coal/python/traversal-stats.cc:5", "build"], ["include", "doxygen_autodoc/functions.h", "coal/python/traversal-stats.cc:12", "build"], ["include", "doxygen_autodoc/coal/traversal_stats.h", "coal/python/traversal-stats.cc:13", "build"], ["include", "boost/python.hpp", "coal/python/utils/std-pair.hh:8", "build"], ["include", "coal/config.hh", "coal/python/version.cc:5", "build"], ["include", "boost/preprocessor/stringize.hpp", "coal/python/version.cc:7", "build"], ["include", "nanobind/operators.h", "coal/python-nb/aabb.cc:13", "build"], ["include", "nanobind/stl/pair.h", "coal/python-nb/broadphase/broadphase.cc:17", "build"], ["include", "nanobind/trampoline.h", "coal/python-nb/broadphase/broadphase_callbacks_collision_manager.hh:11", "build"], ["include", "nanobind/stl/function.h", "coal/python-nb/broadphase/broadphase_callbacks_collision_manager.hh:12", "build"], ["include", "nanobind/stl/shared_ptr.h", "coal/python-nb/bvh.cc:13", "build"], ["include", "nanobind/operators.h", "coal/python-nb/collision-geometries.cc:12", "build"], ["include", "nanobind/stl/shared_ptr.h", "coal/python-nb/collision-geometries.cc:13", "build"], ["include", "nanobind/operators.h", "coal/python-nb/collision.cc:15", "build"], ["include", "nanobind/operators.h", "coal/python-nb/contact_patch.cc:13", "build"], ["include", "nanobind/operators.h", "coal/python-nb/distance.cc:12", "build"], ["include", "nanobind/nanobind.h", "coal/python-nb/fwd.h:6", "build"], ["include", "nanobind/eigen/dense.h", "coal/python-nb/fwd.h:7", "build"], ["include", "nanobind/stl/bind_vector.h", "coal/python-nb/fwd.h:8", "build"], ["include", "nanobind/stl/string.h", "coal/python-nb/fwd.h:9", "build"], ["include", "nanobind/stl/shared_ptr.h", "coal/python-nb/fwd.h:10", "build"], ["include", "nanoeigenpy/fwd.hpp", "coal/python-nb/fwd.h:12", "build"], ["include", "nanobind/operators.h", "coal/python-nb/math.cc:13", "build"], ["include", "nanoeigenpy/geometry.hpp", "coal/python-nb/math.cc:14", "build"], ["include", "coal/config.hh", "coal/python-nb/module.cc:3", "build"], ["include", "boost/archive/text_oarchive.hpp", "coal/python-nb/pickle.hh:6", "build"], ["include", "boost/archive/text_iarchive.hpp", "coal/python-nb/pickle.hh:7", "build"], ["include", "nanobind/stl/string.h", "coal/python-nb/pickle.hh:11", "build"], ["include", "coal/tracy.hh", "coal/src/broadphase/broadphase_SSaP.cpp:39", "build"], ["include", "coal/tracy.hh", "coal/src/broadphase/broadphase_SaP.cpp:39", "build"], ["include", "coal/tracy.hh", "coal/src/broadphase/broadphase_bruteforce.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/broadphase/broadphase_dynamic_AABB_tree.cpp:39", "build"], ["include", "coal/tracy.hh", "coal/src/collision.cpp:43", "build"], ["include", "coal/tracy.hh", "coal/src/contact_patch.cpp:40", "build"], ["include", "coal/tracy.hh", "coal/src/distance/box_capsule.cpp:7", "build"], ["include", "coal/tracy.hh", "coal/src/distance/box_halfspace.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/box_plane.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/box_sphere.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/capsule_capsule.cpp:38", "build"], ["include", "coal/tracy.hh", "coal/src/distance/capsule_halfspace.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/capsule_plane.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/cone_halfspace.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/cone_plane.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/convex_halfspace.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/convex_plane.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/cylinder_halfspace.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/cylinder_plane.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/ellipsoid_halfspace.cpp:43", "build"], ["include", "coal/tracy.hh", "coal/src/distance/ellipsoid_plane.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/halfspace_halfspace.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/halfspace_plane.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/plane_plane.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/sphere_capsule.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/sphere_cylinder.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/sphere_halfspace.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/sphere_plane.cpp:45", "build"], ["include", "coal/tracy.hh", "coal/src/distance/sphere_sphere.cpp:43", "build"], ["include", "coal/tracy.hh", "coal/src/distance/triangle_halfspace.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/triangle_plane.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/triangle_sphere.cpp:42", "build"], ["include", "coal/tracy.hh", "coal/src/distance/triangle_triangle.cpp:43", "build"], ["include", "coal/tracy.hh", "coal/src/distance.cpp:43", "build"], ["include", "assimp/defs.h", "coal/src/mesh_loader/assimp.cpp:43", "build"], ["include", "assimp/DefaultLogger.hpp", "coal/src/mesh_loader/assimp.cpp:50", "build"], ["include", "assimp/IOStream.hpp", "coal/src/mesh_loader/assimp.cpp:51", "build"], ["include", "assimp/IOSystem.hpp", "coal/src/mesh_loader/assimp.cpp:52", "build"], ["include", "assimp/Importer.hpp", "coal/src/mesh_loader/assimp.cpp:53", "build"], ["include", "assimp/postprocess.h", "coal/src/mesh_loader/assimp.cpp:54", "build"], ["include", "assimp/scene.h", "coal/src/mesh_loader/assimp.cpp:55", "build"], ["include", "boost/filesystem.hpp", "coal/src/mesh_loader/loader.cpp:40", "build"], ["include", "coal/tracy.hh", "coal/src/narrowphase/gjk.cpp:46", "build"], ["include", "libqhullcpp/QhullError.h", "coal/src/shape/geometric_shapes.cpp:42", "build"], ["include", "libqhullcpp/QhullFacet.h", "coal/src/shape/geometric_shapes.cpp:43", "build"], ["include", "libqhullcpp/QhullLinkedList.h", "coal/src/shape/geometric_shapes.cpp:44", "build"], ["include", "libqhullcpp/QhullVertex.h", "coal/src/shape/geometric_shapes.cpp:45", "build"], ["include", "libqhullcpp/QhullVertexSet.h", "coal/src/shape/geometric_shapes.cpp:46", "build"], ["include", "libqhullcpp/QhullRidge.h", "coal/src/shape/geometric_shapes.cpp:47", "build"], ["include", "libqhullcpp/Qhull.h", "coal/src/shape/geometric_shapes.cpp:48", "build"], ["include", "boost/test/included/unit_test.hpp", "coal/test/accelerated_gjk.cpp:38", "test"], ["include", "Eigen/Geometry", "coal/test/accelerated_gjk.cpp:40", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/alloca.cpp:6", "test"], ["include", "boost/filesystem.hpp", "coal/test/benchmark.cpp:17", "test"], ["include", "fcl_resources/config.h", "coal/test/benchmark.cpp:25", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/box_box_collision.cpp:2", "test"], ["include", "Eigen/Geometry", "coal/test/box_box_collision.cpp:4", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/box_box_distance.cpp:41", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/broadphase.cpp:39", "test"], ["include", "coal/config.hh", "coal/test/broadphase.cpp:41", "test"], ["include", "sparsehash/sparse_hash_map", "coal/test/broadphase.cpp:48", "test"], ["include", "sparsehash/dense_hash_map", "coal/test/broadphase.cpp:49", "test"], ["include", "boost/math/constants/constants.hpp", "coal/test/broadphase.cpp:53", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/broadphase_collision_1.cpp:39", "test"], ["include", "boost/math/constants/constants.hpp", "coal/test/broadphase_collision_1.cpp:53", "test"], ["include", "sparsehash/sparse_hash_map", "coal/test/broadphase_collision_1.cpp:56", "test"], ["include", "sparsehash/dense_hash_map", "coal/test/broadphase_collision_1.cpp:57", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/broadphase_collision_2.cpp:39", "test"], ["include", "sparsehash/sparse_hash_map", "coal/test/broadphase_collision_2.cpp:54", "test"], ["include", "sparsehash/dense_hash_map", "coal/test/broadphase_collision_2.cpp:55", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/broadphase_dynamic_AABB_tree.cpp:40", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/bvh_bvh_triangle_consistency.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/bvh_models.cpp:39", "test"], ["include", "boost/filesystem.hpp", "coal/test/bvh_models.cpp:40", "test"], ["include", "fcl_resources/config.h", "coal/test/bvh_models.cpp:42", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/capsule_box_1.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/capsule_box_2.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/capsule_box_contact_patch.cpp:2", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/capsule_box_distance.cpp:5", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/capsule_capsule.cpp:39", "test"], ["include", "boost/mpl/vector.hpp", "coal/test/collision.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/collision.cpp:41", "test"], ["include", "boost/assign/list_of.hpp", "coal/test/collision.cpp:43", "test"], ["include", "fcl_resources/config.h", "coal/test/collision.cpp:67", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/collision_node_asserts.cpp:3", "test"], ["include", "boost/math/constants/constants.hpp", "coal/test/collision_node_asserts.cpp:4", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/collision_object.cpp:44", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/contact_patch.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/convex.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/distance.cpp:41", "test"], ["include", "boost/filesystem.hpp", "coal/test/distance.cpp:42", "test"], ["include", "fcl_resources/config.h", "coal/test/distance.cpp:51", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/distance_lower_bound.cpp:36", "test"], ["include", "boost/filesystem.hpp", "coal/test/distance_lower_bound.cpp:37", "test"], ["include", "fcl_resources/config.h", "coal/test/distance_lower_bound.cpp:47", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/distance_upper_bound.cpp:39", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/frontlist.cpp:39", "test"], ["include", "fcl_resources/config.h", "coal/test/frontlist.cpp:47", "test"], ["include", "boost/filesystem.hpp", "coal/test/frontlist.cpp:48", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/geometric_shapes.cpp:40", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/gjk.cpp:39", "test"], ["include", "Eigen/Geometry", "coal/test/gjk.cpp:41", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/gjk_asserts.cpp:3", "test"], ["include", "boost/math/constants/constants.hpp", "coal/test/gjk_asserts.cpp:4", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/gjk_convergence_criterion.cpp:38", "test"], ["include", "boost/test/tools/old/interface.hpp", "coal/test/gjk_convergence_criterion.cpp:39", "test"], ["include", "Eigen/Geometry", "coal/test/gjk_convergence_criterion.cpp:41", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/hfields.cpp:38", "test"], ["include", "boost/filesystem.hpp", "coal/test/hfields.cpp:39", "test"], ["include", "fcl_resources/config.h", "coal/test/hfields.cpp:41", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/leaf_bv.cpp:39", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/math.cpp:40", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/normal_and_nearest_points.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/octree.cpp:40", "test"], ["include", "boost/filesystem.hpp", "coal/test/octree.cpp:41", "test"], ["include", "fcl_resources/config.h", "coal/test/octree.cpp:52", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/patch_simplifier.cpp:7", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/polygon_convex_hull.cpp:41", "test"], ["include", "boost/filesystem.hpp", "coal/test/profiling.cpp:17", "test"], ["include", "fcl_resources/config.h", "coal/test/profiling.cpp:28", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/security_margin.cpp:36", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/serialization.cpp:37", "test"], ["include", "fcl_resources/config.h", "coal/test/serialization.cpp:67", "test"], ["include", "boost/archive/tmpdir.hpp", "coal/test/serialization.cpp:69", "test"], ["include", "boost/filesystem.hpp", "coal/test/serialization.cpp:70", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/shape_inflation.cpp:36", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/shape_mesh_consistency.cpp:39", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/simple.cpp:2", "test"], ["include", "fcl_resources/config.h", "coal/test/simple.cpp:7", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/support_functions.cpp:36", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/swept_sphere_radius.cpp:38", "test"], ["include", "boost/test/included/unit_test.hpp", "coal/test/traversal_stats.cpp:36", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "coal",
+ "updated": "2026-12-18T12:23:07Z",
+ "url": "https://github.com/coal-library/coal.git",
+ "version": "devel",
+ "warn": 0
+}

@@ -1,0 +1,1308 @@
+{
+ "commit": "e19e186c3768bf8f8c86c752d4d57182dc4e68ea",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "lttngpy": {
+   "deny": [],
+   "fingerprint": "d6578b60a50bed9dfdf7",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros2trace": {
+   "deny": [],
+   "fingerprint": "1f97556d9844cb966151",
+   "unresolved": false,
+   "warn": []
+  },
+  "test_ros2trace": {
+   "deny": [],
+   "fingerprint": "f3202894018f5727cd66",
+   "unresolved": false,
+   "warn": []
+  },
+  "test_tracetools": {
+   "deny": [],
+   "fingerprint": "3ab2dd4d23685ebda3e1",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcutils", "test", "include", ["ros2_tracing/test_tracetools/src/test_lifecycle_client.cpp:27"], ["lifecycle_msgs", "rclcpp", "rclcpp_lifecycle", "rcpputils", "std_msgs", "std_srvs", "tracetools_test"]]
+   ]
+  },
+  "test_tracetools_launch": {
+   "deny": [],
+   "fingerprint": "add6b9ca2c19f4316b17",
+   "unresolved": false,
+   "warn": []
+  },
+  "tracetools": {
+   "deny": [],
+   "fingerprint": "b14b81834a2c051d35b1",
+   "unresolved": false,
+   "warn": []
+  },
+  "tracetools_launch": {
+   "deny": [],
+   "fingerprint": "2a1130d52faca47f3880",
+   "unresolved": false,
+   "warn": []
+  },
+  "tracetools_read": {
+   "deny": [],
+   "fingerprint": "12ecbc6a9f007096ca08",
+   "unresolved": false,
+   "warn": []
+  },
+  "tracetools_test": {
+   "deny": [],
+   "fingerprint": "9bf1517a7fd2070444a4",
+   "unresolved": false,
+   "warn": []
+  },
+  "tracetools_trace": {
+   "deny": [],
+   "fingerprint": "977141bf9ef0708151e5",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "lttngpy": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 12,
+     "build_depend": 20,
+     "buildtool_depend": 14,
+     "depend": 18,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 29,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "python_cmake_module",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "liblttng-ctl-dev",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "pybind11_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rpyutils",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "lttngpy",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["lttngpy", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/lttngpy",
+   "refs": [["find_package", "python_cmake_module", "ros2_tracing/lttngpy/CMakeLists.txt:20", "build"], ["find_package", "PythonExtra", "ros2_tracing/lttngpy/CMakeLists.txt:21", "build"], ["find_package", "ament_cmake", "ros2_tracing/lttngpy/CMakeLists.txt:27", "build"], ["find_package", "Python3", "ros2_tracing/lttngpy/CMakeLists.txt:40", "build"], ["find_package", "pybind11_vendor", "ros2_tracing/lttngpy/CMakeLists.txt:48", "build"], ["find_package", "pybind11", "ros2_tracing/lttngpy/CMakeLists.txt:49", "build"], ["find_package", "PkgConfig", "ros2_tracing/lttngpy/CMakeLists.txt:52", "build"], ["find_package", "ament_lint_auto", "ros2_tracing/lttngpy/CMakeLists.txt:124", "test"], ["find_package", "ament_cmake_gtest", "ros2_tracing/lttngpy/CMakeLists.txt:128", "test"], ["find_package", "ament_cmake_pytest", "ros2_tracing/lttngpy/CMakeLists.txt:129", "test"], ["include", "lttngpy/config.hpp", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:15", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:18", "build"], ["include", "pybind11/pybind11.h", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:20", "build"], ["include", "pybind11/stl.h", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:21", "build"], ["include", "lttngpy/channel.hpp", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:24", "build"], ["include", "lttngpy/event.hpp", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:25", "build"], ["include", "lttngpy/lttng.hpp", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:26", "build"], ["include", "lttngpy/session.hpp", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:27", "build"], ["include", "lttngpy/status.hpp", "ros2_tracing/lttngpy/src/lttngpy/_lttngpy_pybind11.cpp:29", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/channel.cpp:15", "build"], ["include", "lttngpy/channel.hpp", "ros2_tracing/lttngpy/src/lttngpy/channel.cpp:20", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/channel.hpp:18", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/context_app.cpp:15", "build"], ["include", "lttngpy/context_app.hpp", "ros2_tracing/lttngpy/src/lttngpy/context_app.cpp:20", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/context_lttng.cpp:15", "build"], ["include", "lttngpy/config.hpp", "ros2_tracing/lttngpy/src/lttngpy/context_lttng.cpp:21", "build"], ["include", "lttngpy/context_lttng.hpp", "ros2_tracing/lttngpy/src/lttngpy/context_lttng.cpp:22", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/context_lttng.hpp:18", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/context_perf.cpp:15", "build"], ["include", "lttngpy/context_perf.hpp", "ros2_tracing/lttngpy/src/lttngpy/context_perf.cpp:22", "build"], ["include", "lttngpy/utils.hpp", "ros2_tracing/lttngpy/src/lttngpy/context_perf.cpp:23", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/context_perf.hpp:18", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/event.cpp:15", "build"], ["include", "lttngpy/context_app.hpp", "ros2_tracing/lttngpy/src/lttngpy/event.cpp:24", "build"], ["include", "lttngpy/context_lttng.hpp", "ros2_tracing/lttngpy/src/lttngpy/event.cpp:25", "build"], ["include", "lttngpy/context_perf.hpp", "ros2_tracing/lttngpy/src/lttngpy/event.cpp:26", "build"], ["include", "lttngpy/event.hpp", "ros2_tracing/lttngpy/src/lttngpy/event.cpp:27", "build"], ["include", "lttngpy/utils.hpp", "ros2_tracing/lttngpy/src/lttngpy/event.cpp:28", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/event.hpp:18", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/lttng.cpp:15", "build"], ["include", "lttngpy/lttng.hpp", "ros2_tracing/lttngpy/src/lttngpy/lttng.cpp:17", "build"], ["include", "lttng/lttng.h", "ros2_tracing/lttngpy/src/lttngpy/session.cpp:15", "build"], ["include", "lttngpy/session.hpp", "ros2_tracing/lttngpy/src/lttngpy/session.cpp:21", "build"], ["include", "lttngpy/config.hpp", "ros2_tracing/lttngpy/src/lttngpy/status.cpp:15", "build"], ["include", "lttngpy/status.hpp", "ros2_tracing/lttngpy/src/lttngpy/status.cpp:16", "build"], ["include", "gtest/gtest.h", "ros2_tracing/lttngpy/test/test_context_app.cpp:15", "test"], ["include", "lttngpy/context_app.hpp", "ros2_tracing/lttngpy/test/test_context_app.cpp:19", "test"], ["include", "lttngpy/utils.hpp", "ros2_tracing/lttngpy/test/test_context_app.cpp:20", "test"], ["include", "gtest/gtest.h", "ros2_tracing/lttngpy/test/test_context_lttng.cpp:15", "test"], ["include", "lttng/event.h", "ros2_tracing/lttngpy/test/test_context_lttng.cpp:16", "test"], ["include", "lttngpy/context_lttng.hpp", "ros2_tracing/lttngpy/test/test_context_lttng.cpp:20", "test"], ["include", "gtest/gtest.h", "ros2_tracing/lttngpy/test/test_context_perf.cpp:15", "test"], ["include", "lttng/event.h", "ros2_tracing/lttngpy/test/test_context_perf.cpp:16", "test"], ["include", "lttngpy/context_perf.hpp", "ros2_tracing/lttngpy/test/test_context_perf.cpp:20", "test"], ["include", "lttngpy/utils.hpp", "ros2_tracing/lttngpy/test/test_context_perf.cpp:21", "test"]]
+  },
+  "ros2trace": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 26]],
+    "children": {
+     "author": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 25,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 18,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "ros2cli",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "tracetools_trace",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_mypy",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros2trace",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo L\u00fctkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros2trace", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/ros2trace",
+   "refs": []
+  },
+  "test_ros2trace": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 38]],
+    "children": {
+     "author": 12,
+     "description": 6,
+     "export": 37,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 14,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_mypy",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "lttngpy",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ros2run",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ros2trace",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "test_tracetools",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "tracetools",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "tracetools_read",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "tracetools_test",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "tracetools_trace",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "test_tracetools_launch",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "test_ros2trace",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["test_ros2trace", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/test_ros2trace",
+   "refs": []
+  },
+  "test_tracetools": {
+   "compiles": true,
+   "include": {
+    "test_tracetools": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 50]],
+    "children": {
+     "author": 13,
+     "build_export_depend": 23,
+     "buildtool_depend": 15,
+     "description": 6,
+     "export": 49,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 31,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_export_depend",
+      "liblttng-ust-dev",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_export_depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_export_depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_export_depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_export_depend",
+      "rcpputils",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_export_depend",
+      "std_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_export_depend",
+      "std_srvs",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_mypy",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "liblttng-ust-dev",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "python3-pytest-cov",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "rcpputils",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "rmw_implementation_cmake",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "std_srvs",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "tracetools",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "tracetools_test",
+      null,
+      {},
+      47
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "test_tracetools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo Luetkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["test_tracetools", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/test_tracetools",
+   "refs": [["find_package", "ament_cmake", "ros2_tracing/test_tracetools/CMakeLists.txt:14", "test"], ["find_package", "PkgConfig", "ros2_tracing/test_tracetools/CMakeLists.txt:29", "test"], ["find_package", "lifecycle_msgs", "ros2_tracing/test_tracetools/CMakeLists.txt:36", "test"], ["find_package", "rclcpp", "ros2_tracing/test_tracetools/CMakeLists.txt:37", "test"], ["find_package", "rclcpp_lifecycle", "ros2_tracing/test_tracetools/CMakeLists.txt:38", "test"], ["find_package", "rcpputils", "ros2_tracing/test_tracetools/CMakeLists.txt:39", "test"], ["find_package", "std_msgs", "ros2_tracing/test_tracetools/CMakeLists.txt:40", "test"], ["find_package", "std_srvs", "ros2_tracing/test_tracetools/CMakeLists.txt:41", "test"], ["find_package", "PkgConfig", "ros2_tracing/test_tracetools/CMakeLists.txt:46", "test"], ["find_package", "ament_lint_auto", "ros2_tracing/test_tracetools/CMakeLists.txt:183", "test"], ["find_package", "tracetools", "ros2_tracing/test_tracetools/CMakeLists.txt:188", "test"], ["find_package", "ament_cmake_gtest", "ros2_tracing/test_tracetools/CMakeLists.txt:189", "test"], ["find_package", "ament_cmake_pytest", "ros2_tracing/test_tracetools/CMakeLists.txt:200", "test"], ["find_package", "rmw_implementation_cmake", "ros2_tracing/test_tracetools/CMakeLists.txt:201", "test"], ["include", "lttng/tracef.h", "ros2_tracing/test_tracetools/src/mark_process.cpp:16", "test"], ["include", "lttng/ust-version.h", "ros2_tracing/test_tracetools/src/mark_process.cpp:17", "test"], ["include", "rcpputils/env.hpp", "ros2_tracing/test_tracetools/src/mark_process.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_generic_ping.cpp:19", "test"], ["include", "std_msgs/msg/string.hpp", "ros2_tracing/test_tracetools/src/test_generic_ping.cpp:20", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_generic_pong.cpp:18", "test"], ["include", "std_msgs/msg/string.hpp", "ros2_tracing/test_tracetools/src/test_generic_pong.cpp:19", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_intra.cpp:17", "test"], ["include", "std_msgs/msg/string.hpp", "ros2_tracing/test_tracetools/src/test_intra.cpp:18", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_tracing/test_tracetools/src/test_lifecycle_client.cpp:22", "test"], ["include", "lifecycle_msgs/msg/transition.hpp", "ros2_tracing/test_tracetools/src/test_lifecycle_client.cpp:23", "test"], ["include", "lifecycle_msgs/srv/change_state.hpp", "ros2_tracing/test_tracetools/src/test_lifecycle_client.cpp:24", "test"], ["include", "lifecycle_msgs/srv/get_state.hpp", "ros2_tracing/test_tracetools/src/test_lifecycle_client.cpp:25", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_lifecycle_client.cpp:26", "test"], ["include", "rcutils/logging_macros.h", "ros2_tracing/test_tracetools/src/test_lifecycle_client.cpp:27", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_lifecycle_node.cpp:17", "test"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_tracing/test_tracetools/src/test_lifecycle_node.cpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_ping.cpp:18", "test"], ["include", "std_msgs/msg/string.hpp", "ros2_tracing/test_tracetools/src/test_ping.cpp:19", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_pong.cpp:17", "test"], ["include", "std_msgs/msg/string.hpp", "ros2_tracing/test_tracetools/src/test_pong.cpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_publisher.cpp:18", "test"], ["include", "std_msgs/msg/string.hpp", "ros2_tracing/test_tracetools/src/test_publisher.cpp:19", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_service.cpp:17", "test"], ["include", "std_srvs/srv/empty.hpp", "ros2_tracing/test_tracetools/src/test_service.cpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_service_ping.cpp:18", "test"], ["include", "std_srvs/srv/empty.hpp", "ros2_tracing/test_tracetools/src/test_service_ping.cpp:19", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_service_pong.cpp:17", "test"], ["include", "std_srvs/srv/empty.hpp", "ros2_tracing/test_tracetools/src/test_service_pong.cpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_tracing/test_tracetools/src/test_timer.cpp:18", "test"], ["include", "gtest/gtest.h", "ros2_tracing/test_tracetools/test/test_utils.cpp:15", "test"], ["include", "tracetools/utils.hpp", "ros2_tracing/test_tracetools/test/test_utils.cpp:21", "test"]]
+  },
+  "test_tracetools_launch": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 30]],
+    "children": {
+     "author": 13,
+     "description": 6,
+     "export": 29,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 15,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_mypy",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "launch_xml",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "launch_yaml",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "test_tracetools",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "tracetools_launch",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "tracetools_trace",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "test_tracetools_launch",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo Luetkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["test_tracetools_launch", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/test_tracetools_launch",
+   "refs": []
+  },
+  "tracetools": {
+   "compiles": true,
+   "include": {
+    "tracetools": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 16,
+     "depend": 21,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 29,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 25,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_gen_version_h",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "liblttng-ust-dev",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "lttng-tools",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tracetools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo Luetkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tracetools", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/tracetools",
+   "refs": [["find_package", "ament_cmake_gen_version_h", "ros2_tracing/tracetools/CMakeLists.txt:16", "build"], ["find_package", "ament_cmake_ros", "ros2_tracing/tracetools/CMakeLists.txt:17", "build"], ["find_package", "PkgConfig", "ros2_tracing/tracetools/CMakeLists.txt:36", "build"], ["find_package", "ament_lint_auto", "ros2_tracing/tracetools/CMakeLists.txt:175", "test"], ["find_package", "ament_cmake_gtest", "ros2_tracing/tracetools/CMakeLists.txt:179", "test"], ["include", "lttng/tracepoint.h", "ros2_tracing/tracetools/include/tracetools/tp_call.h:30", "build"], ["include", "tracetools/version.h", "ros2_tracing/tracetools/include/tracetools/tp_call.h:35", "build"], ["include", "lttng/tracepoint-event.h", "ros2_tracing/tracetools/include/tracetools/tp_call.h:514", "build"], ["include", "tracetools/config.h", "ros2_tracing/tracetools/include/tracetools/tracetools.h:34", "build"], ["include", "tracetools/config.h", "ros2_tracing/tracetools/include/tracetools/utils.hpp:21", "build"], ["include", "tracetools/config.h", "ros2_tracing/tracetools/src/status.c:19", "build"], ["include", "tracetools/config.h", "ros2_tracing/tracetools/src/status_tool.c:15", "build"], ["include", "tracetools/config.h", "ros2_tracing/tracetools/src/utils.cpp:15", "build"], ["include", "gtest/gtest.h", "ros2_tracing/tracetools/test/test_status.cpp:15", "test"], ["include", "tracetools/config.h", "ros2_tracing/tracetools/test/test_status.cpp:17", "test"]]
+  },
+  "tracetools_launch": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 27]],
+    "children": {
+     "author": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 26,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "tracetools_trace",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_mypy",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tracetools_launch",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo Luetkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tracetools_launch", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/tracetools_launch",
+   "refs": []
+  },
+  "tracetools_read": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 25]],
+    "children": {
+     "author": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 24,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "python3-babeltrace",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_mypy",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tracetools_read",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo Luetkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tracetools_read", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/tracetools_read",
+   "refs": []
+  },
+  "tracetools_test": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 29]],
+    "children": {
+     "author": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 28,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "tracetools_launch",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "tracetools_read",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "tracetools_trace",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_mypy",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tracetools_test",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo Luetkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tracetools_test", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/tracetools_test",
+   "refs": []
+  },
+  "tracetools_trace": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 27]],
+    "children": {
+     "author": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 26,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "lttngpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "procps",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "python3-packaging",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_mypy",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tracetools_trace",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7], ["Ingo Luetkebohle", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tracetools_trace", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["8.2.7", null, 5]]
+   },
+   "path": "ros2_tracing/tracetools_trace",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "ros2_tracing",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/ros2/ros2_tracing.git",
+ "version": "jazzy",
+ "warn": 1
+}

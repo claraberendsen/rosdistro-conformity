@@ -1,0 +1,920 @@
+{
+ "commit": "0f4eaded8633cae3dabf1ad3bb2d491a153ffc1d",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "mapoi": {
+   "deny": [],
+   "fingerprint": "6925d4b66dee85a8bc28",
+   "unresolved": false,
+   "warn": []
+  },
+  "mapoi_interfaces": {
+   "deny": [],
+   "fingerprint": "8a3cc55cdde3571948eb",
+   "unresolved": false,
+   "warn": []
+  },
+  "mapoi_rviz_plugins": {
+   "deny": [],
+   "fingerprint": "c24b3d4a66379de12620",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "class_loader", "build", "include", ["mapoi/mapoi_rviz_plugins/src/mapoi_panel.cpp:2", "mapoi/mapoi_rviz_plugins/src/poi_editor.cpp:4"], ["rviz_common", "rviz_default_plugins"]],
+    ["transitive-only", "pluginlib", "build", "include", ["mapoi/mapoi_rviz_plugins/src/mapoi_pose_tool.cpp:66"], ["rviz_common", "rviz_default_plugins"]],
+    ["transitive-only", "rclcpp", "build", "include", ["mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:4", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_pose_tool.hpp:20", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:4", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:5"], ["rviz_common", "rviz_default_plugins"]],
+    ["transitive-only", "std_msgs", "build", "include", ["mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:12", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:13", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:14", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:13"], ["geometry_msgs", "mapoi_interfaces", "rviz_common", "rviz_default_plugins", "tf2"]]
+   ]
+  },
+  "mapoi_server": {
+   "deny": [],
+   "fingerprint": "f2f62e1bb77efa35b8ba",
+   "unresolved": false,
+   "warn": []
+  },
+  "mapoi_turtlebot3_example": {
+   "deny": [],
+   "fingerprint": "7b1fd5fb09188642e0ef",
+   "unresolved": false,
+   "warn": []
+  },
+  "mapoi_webui": {
+   "deny": [],
+   "fingerprint": "f8df42a25cbbf6a772f5",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "mapoi": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 29,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "mapoi_server",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "mapoi_interfaces",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "mapoi_rviz_plugins",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "mapoi_webui",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mapoi",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Shunsuke Kimura", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mapoi", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "mapoi/mapoi",
+   "refs": [["find_package", "ament_cmake", "mapoi/mapoi/CMakeLists.txt:6", "build"]]
+  },
+  "mapoi_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 11,
+     "build_depend": 17,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 19,
+     "name": 4,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mapoi_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Shunsuke Kimura", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 19]],
+    "metapackage": null,
+    "name": [["mapoi_interfaces", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "mapoi/mapoi_interfaces",
+   "refs": [["find_package", "geometry_msgs", "mapoi/mapoi_interfaces/CMakeLists.txt:8", "build"], ["find_package", "builtin_interfaces", "mapoi/mapoi_interfaces/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "mapoi/mapoi_interfaces/CMakeLists.txt:10", "build"]]
+  },
+  "mapoi_rviz_plugins": {
+   "compiles": true,
+   "include": {
+    "mapoi_rviz_plugins": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 11,
+     "build_depend": 15,
+     "build_export_depend": 16,
+     "buildtool_depend": 13,
+     "depend": 14,
+     "description": 6,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 26,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "qt-base-dev",
+      "$ROS_DISTRO == 'lyrical'",
+      {},
+      15
+     ],
+     [
+      "build_export_depend",
+      "qt-base-dev",
+      "$ROS_DISTRO == 'lyrical'",
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "qtbase5-dev",
+      "$ROS_DISTRO != 'lyrical'",
+      {},
+      17
+     ],
+     [
+      "build_export_depend",
+      "qtbase5-dev",
+      "$ROS_DISTRO != 'lyrical'",
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rviz_default_plugins",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "mapoi_interfaces",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mapoi_rviz_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Shunsuke Kimura", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mapoi_rviz_plugins", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "mapoi/mapoi_rviz_plugins",
+   "refs": [["find_package", "ament_cmake_auto", "mapoi/mapoi_rviz_plugins/CMakeLists.txt:4", "build"], ["find_package", "Qt6", "mapoi/mapoi_rviz_plugins/CMakeLists.txt:16", "build"], ["find_package", "Qt5", "mapoi/mapoi_rviz_plugins/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake_gtest", "mapoi/mapoi_rviz_plugins/CMakeLists.txt:62", "test"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:4", "build"], ["include", "rviz_common/panel.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:9", "build"], ["include", "rviz_common/display_context.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:10", "build"], ["include", "geometry_msgs/msg/pose.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:11", "build"], ["include", "std_msgs/msg/bool.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:12", "build"], ["include", "std_msgs/msg/int8.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:13", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:14", "build"], ["include", "mapoi_interfaces/msg/point_of_interest.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:15", "build"], ["include", "mapoi_interfaces/msg/poi_event.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:16", "build"], ["include", "mapoi_interfaces/srv/request_initial_pose.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:17", "build"], ["include", "mapoi_interfaces/msg/navigation_backend_status.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:18", "build"], ["include", "mapoi_interfaces/msg/localization_backend_status.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:19", "build"], ["include", "mapoi_interfaces/srv/get_pois_info.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:20", "build"], ["include", "mapoi_interfaces/srv/get_maps_info.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:21", "build"], ["include", "mapoi_interfaces/srv/get_route_pois.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:22", "build"], ["include", "mapoi_interfaces/srv/get_routes_info.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_panel.hpp:23", "build"], ["include", "rviz_default_plugins/tools/pose/pose_tool.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_pose_tool.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_pose_tool.hpp:20", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_pose_tool.hpp:21", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/mapoi_pose_tool.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:4", "build"], ["include", "rclcpp/parameter_client.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:5", "build"], ["include", "rviz_common/panel.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:9", "build"], ["include", "rviz_common/display_context.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:10", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:11", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:13", "build"], ["include", "std_srvs/srv/trigger.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:14", "build"], ["include", "mapoi_interfaces/msg/point_of_interest.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:15", "build"], ["include", "mapoi_interfaces/srv/select_map.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:16", "build"], ["include", "mapoi_interfaces/srv/get_pois_info.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:17", "build"], ["include", "mapoi_interfaces/srv/get_maps_info.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:18", "build"], ["include", "mapoi_interfaces/srv/get_tag_definitions.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:19", "build"], ["include", "yaml-cpp/yaml.h", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor.hpp:21", "build"], ["include", "geometry_msgs/msg/pose.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor_helpers.hpp:13", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor_helpers.hpp:14", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "mapoi/mapoi_rviz_plugins/include/mapoi_rviz_plugins/poi_editor_helpers.hpp:15", "build"], ["include", "class_loader/class_loader.hpp", "mapoi/mapoi_rviz_plugins/src/mapoi_panel.cpp:2", "build"], ["include", "rviz_common/display_context.hpp", "mapoi/mapoi_rviz_plugins/src/mapoi_pose_tool.cpp:21", "build"], ["include", "rviz_common/load_resource.hpp", "mapoi/mapoi_rviz_plugins/src/mapoi_pose_tool.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "mapoi/mapoi_rviz_plugins/src/mapoi_pose_tool.cpp:66", "build"], ["include", "class_loader/class_loader.hpp", "mapoi/mapoi_rviz_plugins/src/poi_editor.cpp:4", "build"], ["include", "gtest/gtest.h", "mapoi/mapoi_rviz_plugins/test/test_config_path_update_policy.cpp:10", "test"], ["include", "gtest/gtest.h", "mapoi/mapoi_rviz_plugins/test/test_mapoi_panel_helpers.cpp:4", "test"], ["include", "gtest/gtest.h", "mapoi/mapoi_rviz_plugins/test/test_poi_editor_helpers.cpp:5", "test"], ["include", "gtest/gtest.h", "mapoi/mapoi_rviz_plugins/test/test_poi_editor_validation.cpp:5", "test"]]
+  },
+  "mapoi_server": {
+   "compiles": true,
+   "include": {
+    "mapoi_server": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 51]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 40,
+     "export": 50,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 42,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "nav2_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "mapoi_interfaces",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "gazebo_msgs",
+      "$ROS_DISTRO == 'humble'",
+      {},
+      33
+     ],
+     [
+      "depend",
+      "ros_gz_interfaces",
+      "$ROS_DISTRO != 'humble'",
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "ros_gz_bridge",
+      "$ROS_DISTRO != 'humble'",
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      48
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mapoi_server",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Shunsuke Kimura", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mapoi_server", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "mapoi/mapoi_server",
+   "refs": [["find_package", "ament_cmake_auto", "mapoi/mapoi_server/CMakeLists.txt:4", "build"], ["find_package", "yaml-cpp", "mapoi/mapoi_server/CMakeLists.txt:9", "build"], ["find_package", "gazebo_msgs", "mapoi/mapoi_server/CMakeLists.txt:42", "build"], ["find_package", "ros_gz_interfaces", "mapoi/mapoi_server/CMakeLists.txt:60", "build"], ["find_package", "ament_cmake_gtest", "mapoi/mapoi_server/CMakeLists.txt:82", "test"], ["find_package", "ament_cmake_pytest", "mapoi/mapoi_server/CMakeLists.txt:83", "test"], ["find_package", "launch_testing_ament_cmake", "mapoi/mapoi_server/CMakeLists.txt:84", "test"], ["include", "yaml-cpp/yaml.h", "mapoi/mapoi_server/include/mapoi_server/initial_pose_resolver.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_amcl_localization_bridge.hpp:8", "build"], ["include", "geometry_msgs/msg/pose.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_amcl_localization_bridge.hpp:9", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_amcl_localization_bridge.hpp:10", "build"], ["include", "mapoi_interfaces/msg/initial_pose_request.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_amcl_localization_bridge.hpp:12", "build"], ["include", "mapoi_interfaces/msg/localization_backend_status.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_amcl_localization_bridge.hpp:13", "build"], ["include", "mapoi_interfaces/srv/get_pois_info.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_amcl_localization_bridge.hpp:14", "build"], ["include", "mapoi_interfaces/msg/point_of_interest.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_amcl_localization_bridge.hpp:15", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gazebo_bridge.hpp:11", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gazebo_bridge.hpp:12", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gazebo_bridge.hpp:13", "build"], ["include", "gazebo_msgs/srv/spawn_entity.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gazebo_bridge.hpp:14", "build"], ["include", "gazebo_msgs/srv/delete_entity.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gazebo_bridge.hpp:15", "build"], ["include", "mapoi_interfaces/msg/initial_pose_request.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gazebo_bridge.hpp:17", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gz_bridge.hpp:11", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gz_bridge.hpp:12", "build"], ["include", "ros_gz_interfaces/srv/spawn_entity.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gz_bridge.hpp:13", "build"], ["include", "ros_gz_interfaces/srv/delete_entity.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gz_bridge.hpp:14", "build"], ["include", "ros_gz_interfaces/srv/set_entity_pose.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gz_bridge.hpp:15", "build"], ["include", "mapoi_interfaces/msg/initial_pose_request.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_gz_bridge.hpp:17", "build"], ["include", "gtest/gtest.h", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:5", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:18", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:19", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:20", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:21", "build"], ["include", "geometry_msgs/msg/twist.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:22", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:23", "build"], ["include", "nav2_msgs/action/follow_waypoints.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:24", "build"], ["include", "nav2_msgs/action/navigate_to_pose.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:25", "build"], ["include", "nav2_msgs/srv/load_map.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:26", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:27", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:28", "build"], ["include", "tf2_ros/buffer.h", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:29", "build"], ["include", "tf2_ros/transform_listener.h", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:30", "build"], ["include", "mapoi_interfaces/srv/get_pois_info.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:32", "build"], ["include", "mapoi_interfaces/srv/get_route_pois.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:33", "build"], ["include", "mapoi_interfaces/srv/select_map.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:34", "build"], ["include", "mapoi_interfaces/srv/get_tag_definitions.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:35", "build"], ["include", "mapoi_interfaces/msg/point_of_interest.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:36", "build"], ["include", "mapoi_interfaces/msg/poi_event.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:37", "build"], ["include", "mapoi_interfaces/srv/request_initial_pose.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:38", "build"], ["include", "mapoi_interfaces/msg/navigation_backend_status.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_nav2_bridge.hpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:16", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:17", "build"], ["include", "visualization_msgs/msg/marker.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:18", "build"], ["include", "geometry_msgs/msg/pose.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:19", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:20", "build"], ["include", "yaml-cpp/yaml.h", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:22", "build"], ["include", "mapoi_interfaces/srv/get_pois_info.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:23", "build"], ["include", "mapoi_interfaces/srv/get_routes_info.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:24", "build"], ["include", "mapoi_interfaces/srv/get_route_pois.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:25", "build"], ["include", "mapoi_interfaces/msg/point_of_interest.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_rviz2_publisher.hpp:26", "build"], ["include", "yaml-cpp/yaml.h", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:9", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:11", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:12", "build"], ["include", "std_srvs/srv/trigger.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:13", "build"], ["include", "mapoi_interfaces/srv/get_pois_info.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:15", "build"], ["include", "mapoi_interfaces/srv/get_route_pois.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:16", "build"], ["include", "mapoi_interfaces/msg/point_of_interest.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:17", "build"], ["include", "mapoi_interfaces/msg/initial_pose_request.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:18", "build"], ["include", "mapoi_interfaces/srv/get_maps_info.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:19", "build"], ["include", "mapoi_interfaces/srv/get_routes_info.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:20", "build"], ["include", "mapoi_interfaces/srv/select_map.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:21", "build"], ["include", "mapoi_interfaces/srv/request_initial_pose.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:22", "build"], ["include", "mapoi_interfaces/srv/get_tag_definitions.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:23", "build"], ["include", "mapoi_interfaces/msg/tag_definition.hpp", "mapoi/mapoi_server/include/mapoi_server/mapoi_server.hpp:24", "build"], ["include", "yaml-cpp/yaml.h", "mapoi/mapoi_server/src/mapoi_gazebo_bridge.cpp:29", "build"], ["include", "yaml-cpp/yaml.h", "mapoi/mapoi_server/src/mapoi_gz_bridge.cpp:29", "build"], ["include", "ros_gz_interfaces/msg/entity.hpp", "mapoi/mapoi_server/src/mapoi_gz_bridge.cpp:30", "build"], ["include", "gtest/gtest.h", "mapoi/mapoi_server/test/test_initial_pose_resolver.cpp:4", "test"], ["include", "yaml-cpp/yaml.h", "mapoi/mapoi_server/test/test_initial_pose_resolver.cpp:5", "test"], ["include", "gtest/gtest.h", "mapoi/mapoi_server/test/test_map_state_store.cpp:5", "test"], ["include", "gtest/gtest.h", "mapoi/mapoi_server/test/test_nav2_bridge_unit.cpp:5", "test"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_server/test/test_nav2_bridge_unit.cpp:6", "test"], ["include", "gtest/gtest.h", "mapoi/mapoi_server/test/test_system_tags_contract.cpp:1", "test"]]
+  },
+  "mapoi_turtlebot3_example": {
+   "compiles": true,
+   "include": {
+    "mapoi_turtlebot3_example": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 42,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 37,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "turtlebot3",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_gazebo",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_navigation2",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ros_gz_sim",
+      "$ROS_DISTRO != 'humble'",
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "mapoi_server",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "mapoi_webui",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "mapoi_rviz_plugins",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "nav2_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "mapoi_interfaces",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "python3-yaml",
+      null,
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mapoi_turtlebot3_example",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Shunsuke Kimura", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mapoi_turtlebot3_example", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "mapoi/mapoi_turtlebot3_example",
+   "refs": [["find_package", "ament_cmake_auto", "mapoi/mapoi_turtlebot3_example/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_pytest", "mapoi/mapoi_turtlebot3_example/CMakeLists.txt:55", "test"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/camera_node.hpp:11", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/camera_node.hpp:12", "build"], ["include", "mapoi_interfaces/msg/poi_event.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/camera_node.hpp:13", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/follow_waypoints_client.hpp:3", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/follow_waypoints_client.hpp:4", "build"], ["include", "nav2_msgs/action/follow_waypoints.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/follow_waypoints_client.hpp:5", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/follow_waypoints_client.hpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/navigate_to_pose_client.hpp:6", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/navigate_to_pose_client.hpp:7", "build"], ["include", "nav2_msgs/action/navigate_to_pose.hpp", "mapoi/mapoi_turtlebot3_example/include/mapoi_turtlebot3_example/navigate_to_pose_client.hpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/src/audio_guide_node.cpp:17", "build"], ["include", "mapoi_interfaces/msg/poi_event.hpp", "mapoi/mapoi_turtlebot3_example/src/audio_guide_node.cpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/src/get_maps_info_client.cpp:1", "build"], ["include", "mapoi_interfaces/srv/get_maps_info.hpp", "mapoi/mapoi_turtlebot3_example/src/get_maps_info_client.cpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/src/get_pois_info_client.cpp:1", "build"], ["include", "geometry_msgs/msg/pose.hpp", "mapoi/mapoi_turtlebot3_example/src/get_pois_info_client.cpp:2", "build"], ["include", "mapoi_interfaces/srv/get_pois_info.hpp", "mapoi/mapoi_turtlebot3_example/src/get_pois_info_client.cpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/src/mapoi_switch_map_client.cpp:1", "build"], ["include", "std_msgs/msg/string.hpp", "mapoi/mapoi_turtlebot3_example/src/mapoi_switch_map_client.cpp:2", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "mapoi/mapoi_turtlebot3_example/src/navigate_to_pose_client.cpp:2", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "mapoi/mapoi_turtlebot3_example/src/navigate_to_pose_client.cpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "mapoi/mapoi_turtlebot3_example/src/print_initialpose.cpp:4", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "mapoi/mapoi_turtlebot3_example/src/print_initialpose.cpp:5", "build"]]
+  },
+  "mapoi_webui": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 16,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 34,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 30,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mapoi_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "python3-flask",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "python3-pil",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "python3-yaml",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "mapoi_server",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mapoi_webui",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Shunsuke Kimura", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mapoi_webui", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "mapoi/mapoi_webui",
+   "refs": [["find_package", "ament_cmake", "mapoi/mapoi_webui/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "mapoi/mapoi_webui/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_pytest", "mapoi/mapoi_webui/CMakeLists.txt:22", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "mapoi",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/shimz-robotics/mapoi.git",
+ "version": "main",
+ "warn": 4
+}

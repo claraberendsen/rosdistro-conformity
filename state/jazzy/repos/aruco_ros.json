@@ -1,0 +1,337 @@
+{
+ "commit": "2872a002ce29362896ed55e28e00abb763335235",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "aruco": {
+   "deny": [],
+   "fingerprint": "8ba2a83c10653f8ef493",
+   "unresolved": false,
+   "warn": []
+  },
+  "aruco_msgs": {
+   "deny": [],
+   "fingerprint": "e8bf75485dc7aa719f52",
+   "unresolved": false,
+   "warn": []
+  },
+  "aruco_ros": {
+   "deny": [],
+   "fingerprint": "124e4aecc52ae1bd6e1d",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "rcpputils", "build", "include", ["aruco_ros/aruco_ros/src/marker_publish.cpp:50", "aruco_ros/aruco_ros/src/simple_double.cpp:53", "aruco_ros/aruco_ros/src/simple_single.cpp:51"], ["aruco", "aruco_msgs", "cv_bridge", "geometry_msgs", "image_transport", "rclcpp", "sensor_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros", "visualization_msgs"]],
+    ["transitive-only", "std_msgs", "build", "include", ["aruco_ros/aruco_ros/src/marker_publish.cpp:52"], ["aruco", "aruco_msgs", "cv_bridge", "geometry_msgs", "image_transport", "sensor_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros", "visualization_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "aruco": {
+   "compiles": true,
+   "include": {
+    "aruco": {
+     "dirs": ["fractallabelers"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "depend": 16,
+     "description": 5,
+     "export": 19,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "aruco",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Sai Kishor Kothakota", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["aruco", 3]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["5.0.6", null, 4]]
+   },
+   "path": "aruco_ros/aruco",
+   "refs": [["find_package", "ament_cmake", "aruco_ros/aruco/CMakeLists.txt:11", "build"], ["find_package", "Eigen3", "aruco_ros/aruco/CMakeLists.txt:12", "build"], ["find_package", "OpenCV", "aruco_ros/aruco/CMakeLists.txt:13", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/aruco_cvversioning.h:19", "build"], ["include", "opencv2/imgproc.hpp", "aruco_ros/aruco/include/aruco/aruco_cvversioning.h:21", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/cameraparameters.h:20", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/dictionary.h:22", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/dictionary_based.h:23", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/include/aruco/fractallabelers/fractalmarker.h:6", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/include/aruco/fractallabelers/fractalmarkerset.h:3", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/include/aruco/fractallabelers/fractalposetracker.h:1", "build"], ["include", "opencv2/core.hpp", "aruco_ros/aruco/include/aruco/ippe.h:38", "build"], ["include", "opencv2/calib3d.hpp", "aruco_ros/aruco/include/aruco/ippe.h:39", "build"], ["include", "Eigen/Core", "aruco_ros/aruco/include/aruco/levmarq.h:19", "build"], ["include", "Eigen/Cholesky", "aruco_ros/aruco/include/aruco/levmarq.h:20", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/marker.h:22", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/markerdetector.h:21", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/include/aruco/markerdetector.h:31", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/markerdetector_impl.h:21", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/include/aruco/markerdetector_impl.h:31", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/markerlabeler.h:22", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/markermap.h:23", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/include/aruco/posetracker.h:26", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/cameraparameters.cpp:18", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/src/aruco/cameraparameters.cpp:19", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/cvdrawingutils.cpp:16", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/src/aruco/cvdrawingutils.cpp:17", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/src/aruco/dictionary.cpp:23", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/src/aruco/dictionary_based.cpp:31", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/fractaldetector.cpp:17", "build"], ["include", "fractallabelers/fractallabeler.h", "aruco_ros/aruco/src/aruco/fractallabelers/fractallabeler.cpp:1", "build"], ["include", "fractallabelers/fractalmarker.h", "aruco_ros/aruco/src/aruco/fractallabelers/fractalmarker.cpp:1", "build"], ["include", "fractallabelers/fractalmarkerset.h", "aruco_ros/aruco/src/aruco/fractallabelers/fractalmarkerset.cpp:1", "build"], ["include", "fractallabelers/fractalposetracker.h", "aruco_ros/aruco/src/aruco/fractallabelers/fractalposetracker.cpp:1", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/fractallabelers/fractalposetracker.cpp:8", "build"], ["include", "opencv2/imgproc.hpp", "aruco_ros/aruco/src/aruco/ippe.cpp:18", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/marker.cpp:22", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/src/aruco/marker.cpp:23", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/src/aruco/markerdetector.cpp:22", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/src/aruco/markerdetector.cpp:23", "build"], ["include", "opencv2/features2d/features2d.hpp", "aruco_ros/aruco/src/aruco/markerdetector.cpp:24", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/markerdetector.cpp:25", "build"], ["include", "opencv2/core/core.hpp", "aruco_ros/aruco/src/aruco/markerdetector_impl.cpp:22", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/src/aruco/markerdetector_impl.cpp:23", "build"], ["include", "opencv2/features2d/features2d.hpp", "aruco_ros/aruco/src/aruco/markerdetector_impl.cpp:24", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/markerdetector_impl.cpp:25", "build"], ["include", "opencv2/calib3d/calib3d.hpp", "aruco_ros/aruco/src/aruco/markermap.cpp:20", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "aruco_ros/aruco/src/aruco/markermap.cpp:21", "build"], ["include", "opencv2/calib3d.hpp", "aruco_ros/aruco/src/aruco/posetracker.cpp:34", "build"]]
+  },
+  "aruco_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 7,
+     "build_depend": 20,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 5,
+     "exec_depend": 21,
+     "export": 25,
+     "license": 8,
+     "maintainer": 6,
+     "member_of_group": 23,
+     "name": 3,
+     "test_depend": 17,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "aruco_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Sai Kishor Kothakota", true, 6]],
+    "member_of_group": [["rosidl_interface_packages", null, 23]],
+    "metapackage": null,
+    "name": [["aruco_msgs", 3]],
+    "root": "package",
+    "url": [["website", 10]],
+    "version": [["5.0.6", null, 4]]
+   },
+   "path": "aruco_ros/aruco_msgs",
+   "refs": [["find_package", "ament_cmake", "aruco_ros/aruco_msgs/CMakeLists.txt:9", "build"], ["find_package", "std_msgs", "aruco_ros/aruco_msgs/CMakeLists.txt:10", "build"], ["find_package", "geometry_msgs", "aruco_ros/aruco_msgs/CMakeLists.txt:11", "build"], ["find_package", "rosidl_default_generators", "aruco_ros/aruco_msgs/CMakeLists.txt:12", "build"], ["find_package", "ament_lint_auto", "aruco_ros/aruco_msgs/CMakeLists.txt:21", "test"]]
+  },
+  "aruco_ros": {
+   "compiles": true,
+   "include": {
+    "aruco_ros": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 5,
+     "export": 34,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 31,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "aruco",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "aruco_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "aruco_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Sai Kishor Kothakota", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["aruco_ros", 3]],
+    "root": "package",
+    "url": [["website", 11], ["website", 15]],
+    "version": [["5.0.6", null, 4]]
+   },
+   "path": "aruco_ros/aruco_ros",
+   "refs": [["find_package", "ament_cmake", "aruco_ros/aruco_ros/CMakeLists.txt:26", "build"], ["find_package", "${Dependency}", "aruco_ros/aruco_ros/CMakeLists.txt:28", "build"], ["find_package", "ament_lint_auto", "aruco_ros/aruco_ros/CMakeLists.txt:148", "test"], ["include", "aruco/aruco.h", "aruco_ros/aruco_ros/include/aruco_ros/aruco_ros_utils.hpp:8", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "aruco_ros/aruco_ros/include/aruco_ros/aruco_ros_utils.hpp:9", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "aruco_ros/aruco_ros/include/aruco_ros/aruco_ros_utils.hpp:10", "build"], ["include", "sensor_msgs/msg/image.hpp", "aruco_ros/aruco_ros/include/aruco_ros/aruco_ros_utils.hpp:11", "build"], ["include", "tf2/LinearMath/Transform.hpp", "aruco_ros/aruco_ros/include/aruco_ros/aruco_ros_utils.hpp:12", "build"], ["include", "tf2/transform_datatypes.hpp", "aruco_ros/aruco_ros/include/aruco_ros/aruco_ros_utils.hpp:13", "build"], ["include", "visualization_msgs/msg/marker.hpp", "aruco_ros/aruco_ros/include/aruco_ros/aruco_ros_utils.hpp:14", "build"], ["include", "cv_bridge/cv_bridge.hpp", "aruco_ros/aruco_ros/src/aruco_ros_utils.cpp:7", "build"], ["include", "cv_bridge/cv_bridge.h", "aruco_ros/aruco_ros/src/aruco_ros_utils.cpp:9", "build"], ["include", "opencv4/opencv2/calib3d.hpp", "aruco_ros/aruco_ros/src/aruco_ros_utils.cpp:11", "build"], ["include", "rclcpp/logging.hpp", "aruco_ros/aruco_ros/src/aruco_ros_utils.cpp:12", "build"], ["include", "tf2/transform_datatypes.hpp", "aruco_ros/aruco_ros/src/aruco_ros_utils.cpp:13", "build"], ["include", "aruco/aruco.h", "aruco_ros/aruco_ros/src/marker_publish.cpp:37", "build"], ["include", "aruco/cvdrawingutils.h", "aruco_ros/aruco_ros/src/marker_publish.cpp:38", "build"], ["include", "aruco_msgs/msg/marker_array.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:40", "build"], ["include", "cv_bridge/cv_bridge.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:43", "build"], ["include", "cv_bridge/cv_bridge.h", "aruco_ros/aruco_ros/src/marker_publish.cpp:45", "build"], ["include", "image_transport/image_transport.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:47", "build"], ["include", "rclcpp/rclcpp.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:48", "build"], ["include", "rclcpp/wait_for_message.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:49", "build"], ["include", "rcpputils/asserts.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:50", "build"], ["include", "sensor_msgs/image_encodings.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:51", "build"], ["include", "std_msgs/msg/u_int32_multi_array.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:52", "build"], ["include", "tf2_ros/transform_listener.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:53", "build"], ["include", "tf2_ros/buffer.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:54", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "aruco_ros/aruco_ros/src/marker_publish.cpp:55", "build"], ["include", "aruco/aruco.h", "aruco_ros/aruco_ros/src/simple_double.cpp:39", "build"], ["include", "aruco/cvdrawingutils.h", "aruco_ros/aruco_ros/src/simple_double.cpp:40", "build"], ["include", "cv_bridge/cv_bridge.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:44", "build"], ["include", "cv_bridge/cv_bridge.h", "aruco_ros/aruco_ros/src/simple_double.cpp:46", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:48", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:49", "build"], ["include", "image_transport/image_transport.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:50", "build"], ["include", "opencv2/core/utility.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:51", "build"], ["include", "rclcpp/rclcpp.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:52", "build"], ["include", "rcpputils/asserts.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:53", "build"], ["include", "sensor_msgs/image_encodings.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:54", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:55", "build"], ["include", "tf2_ros/buffer.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:56", "build"], ["include", "tf2_ros/transform_listener.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:57", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:58", "build"], ["include", "visualization_msgs/msg/marker.hpp", "aruco_ros/aruco_ros/src/simple_double.cpp:59", "build"], ["include", "aruco/aruco.h", "aruco_ros/aruco_ros/src/simple_single.cpp:38", "build"], ["include", "aruco/cvdrawingutils.h", "aruco_ros/aruco_ros/src/simple_single.cpp:39", "build"], ["include", "cv_bridge/cv_bridge.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:43", "build"], ["include", "cv_bridge/cv_bridge.h", "aruco_ros/aruco_ros/src/simple_single.cpp:45", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:47", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:48", "build"], ["include", "image_transport/image_transport.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:49", "build"], ["include", "rclcpp/rclcpp.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:50", "build"], ["include", "rcpputils/asserts.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:51", "build"], ["include", "sensor_msgs/image_encodings.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:52", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:53", "build"], ["include", "tf2_ros/buffer.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:54", "build"], ["include", "tf2_ros/transform_listener.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:55", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:56", "build"], ["include", "visualization_msgs/msg/marker.hpp", "aruco_ros/aruco_ros/src/simple_single.cpp:57", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "aruco_ros",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/pal-robotics/aruco_ros.git",
+ "version": "humble-devel",
+ "warn": 2
+}

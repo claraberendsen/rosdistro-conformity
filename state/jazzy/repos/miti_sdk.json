@@ -1,0 +1,265 @@
+{
+ "commit": "4b76218280c889694685c37232adc3a87cd15aee",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "libmiti": {
+   "deny": [],
+   "fingerprint": "96a5aeb59eb55daa5a83",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "core", "manifest", "folder name", ["miti_sdk/core/package.xml:3"], []]
+   ]
+  },
+  "miti_bridge": {
+   "deny": [],
+   "fingerprint": "fc38646c2a3d5be6c369",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "build", "include", ["miti_sdk/ros/miti_bridge/src/generic_client.cpp:6"], ["launch_ros", "rclcpp", "ros2launch"]]
+   ]
+  }
+ },
+ "packages": {
+  "libmiti": {
+   "compiles": true,
+   "include": {
+    "miti": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 19]],
+    "children": {
+     "build_depend": 12,
+     "buildtool_depend": 10,
+     "depend": 15,
+     "description": 5,
+     "export": 18,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 16,
+     "url": 8,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      11
+     ],
+     [
+      "build_depend",
+      "boost",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "nlohmann-json-dev",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "libturbojpeg",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "gtest",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 7]],
+    "line": 2,
+    "maintainer": [["MITI Contributors", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["libmiti", 3]],
+    "root": "package",
+    "url": [["repository", 8]],
+    "version": [["0.1.4", null, 4]]
+   },
+   "path": "miti_sdk/core",
+   "refs": [["find_package", "Boost", "miti_sdk/core/CMakeLists.txt:23", "build"], ["find_package", "nlohmann_json", "miti_sdk/core/CMakeLists.txt:24", "build"], ["find_package", "Threads", "miti_sdk/core/CMakeLists.txt:25", "build"], ["find_package", "PkgConfig", "miti_sdk/core/CMakeLists.txt:28", "build"], ["include", "nlohmann/json.hpp", "miti_sdk/core/src/protocol.hpp:10", "build"], ["include", "boost/asio.hpp", "miti_sdk/core/src/server_impl.hpp:12", "build"], ["include", "boost/beast/core.hpp", "miti_sdk/core/src/server_impl.hpp:13", "build"], ["include", "boost/beast/http.hpp", "miti_sdk/core/src/server_impl.hpp:14", "build"], ["include", "boost/beast/websocket.hpp", "miti_sdk/core/src/server_impl.hpp:15", "build"], ["include", "nlohmann/json.hpp", "miti_sdk/core/src/server_impl.hpp:16", "build"], ["include", "netinet/in.h", "miti_sdk/core/src/session.cpp:4", "build"], ["include", "netinet/tcp.h", "miti_sdk/core/src/session.cpp:5", "build"], ["include", "sys/socket.h", "miti_sdk/core/src/session.cpp:6", "build"], ["include", "nlohmann/json.hpp", "miti_sdk/core/src/transforms.hpp:10", "build"], ["include", "gtest/gtest.h", "miti_sdk/core/tests/assets_test.cpp:1", "test"], ["include", "gtest/gtest.h", "miti_sdk/core/tests/protocol_test.cpp:1", "test"], ["include", "gtest/gtest.h", "miti_sdk/core/tests/scheduler_test.cpp:1", "test"], ["include", "gtest/gtest.h", "miti_sdk/core/tests/server_test.cpp:3", "test"], ["include", "boost/asio.hpp", "miti_sdk/core/tests/server_test.cpp:12", "test"], ["include", "boost/beast/core.hpp", "miti_sdk/core/tests/server_test.cpp:13", "test"], ["include", "boost/beast/websocket.hpp", "miti_sdk/core/tests/server_test.cpp:14", "test"], ["include", "nlohmann/json.hpp", "miti_sdk/core/tests/server_test.cpp:15", "test"], ["include", "gtest/gtest.h", "miti_sdk/core/tests/transforms_test.cpp:1", "test"]]
+  },
+  "miti_bridge": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "build_depend": 13,
+     "buildtool_depend": 10,
+     "depend": 14,
+     "description": 5,
+     "exec_depend": 21,
+     "export": 30,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 24,
+     "url": 8,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "libmiti",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosgraph_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "std_srvs",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "tf2_msgs",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "miti_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 7]],
+    "line": 2,
+    "maintainer": [["MITI Contributors", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["miti_bridge", 3]],
+    "root": "package",
+    "url": [["repository", 8]],
+    "version": [["0.1.4", null, 4]]
+   },
+   "path": "miti_sdk/ros/miti_bridge",
+   "refs": [["find_package", "ament_cmake", "miti_sdk/ros/miti_bridge/CMakeLists.txt:10", "build"], ["find_package", "libmiti", "miti_sdk/ros/miti_bridge/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "miti_sdk/ros/miti_bridge/CMakeLists.txt:12", "build"], ["find_package", "ament_index_cpp", "miti_sdk/ros/miti_bridge/CMakeLists.txt:13", "build"], ["find_package", "rcpputils", "miti_sdk/ros/miti_bridge/CMakeLists.txt:14", "build"], ["find_package", "rmw", "miti_sdk/ros/miti_bridge/CMakeLists.txt:15", "build"], ["find_package", "rosidl_typesupport_introspection_cpp", "miti_sdk/ros/miti_bridge/CMakeLists.txt:16", "build"], ["find_package", "rosgraph_msgs", "miti_sdk/ros/miti_bridge/CMakeLists.txt:17", "build"], ["find_package", "ament_cmake_gtest", "miti_sdk/ros/miti_bridge/CMakeLists.txt:44", "test"], ["include", "ament_index_cpp/get_resources.hpp", "miti_sdk/ros/miti_bridge/src/bridge.cpp:7", "build"], ["include", "rcpputils/env.hpp", "miti_sdk/ros/miti_bridge/src/bridge.cpp:8", "build"], ["include", "miti/server.hpp", "miti_sdk/ros/miti_bridge/src/bridge.hpp:16", "build"], ["include", "rclcpp/rclcpp.hpp", "miti_sdk/ros/miti_bridge/src/bridge.hpp:17", "build"], ["include", "rosgraph_msgs/msg/clock.hpp", "miti_sdk/ros/miti_bridge/src/bridge.hpp:18", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "miti_sdk/ros/miti_bridge/src/definitions.cpp:10", "build"], ["include", "miti/server.hpp", "miti_sdk/ros/miti_bridge/src/definitions.hpp:10", "build"], ["include", "rcl/client.h", "miti_sdk/ros/miti_bridge/src/generic_client.cpp:6", "build"], ["include", "rclcpp/typesupport_helpers.hpp", "miti_sdk/ros/miti_bridge/src/generic_client.cpp:7", "build"], ["include", "rcpputils/shared_library.hpp", "miti_sdk/ros/miti_bridge/src/generic_client.cpp:8", "build"], ["include", "rmw/rmw.h", "miti_sdk/ros/miti_bridge/src/generic_client.cpp:9", "build"], ["include", "rmw/serialized_message.h", "miti_sdk/ros/miti_bridge/src/generic_client.cpp:10", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "miti_sdk/ros/miti_bridge/src/generic_client.cpp:11", "build"], ["include", "rclcpp/rclcpp.hpp", "miti_sdk/ros/miti_bridge/src/generic_client.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "miti_sdk/ros/miti_bridge/src/main.cpp:6", "build"], ["include", "gtest/gtest.h", "miti_sdk/ros/miti_bridge/test/definitions_test.cpp:1", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "miti_sdk",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/hiran-t/MITI-sdk.git",
+ "version": "main",
+ "warn": 2
+}

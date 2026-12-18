@@ -1,0 +1,875 @@
+{
+ "commit": "54b74a14d63672a6882505aa7bc89a874b328089",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "joy": {
+   "deny": [],
+   "fingerprint": "0b8723bf4065e37759db",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["joystick_drivers/joy/package.xml:3"], []]
+   ]
+  },
+  "joy_linux": {
+   "deny": [],
+   "fingerprint": "55f755b72fd57b590f5c",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["joystick_drivers/joy_linux/package.xml:3"], []]
+   ]
+  },
+  "joystick_drivers": {
+   "deny": [],
+   "fingerprint": "8e6e37214efcc1f54cd7",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["joystick_drivers/joystick_drivers/package.xml:1"], []],
+    ["url-type", "development", "manifest", "unknown type", ["joystick_drivers/joystick_drivers/package.xml:12"], []]
+   ]
+  },
+  "ps3joy": {
+   "deny": [],
+   "fingerprint": "ff95f81390c28c1c1585",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["joystick_drivers/ps3joy/package.xml:1"], []],
+    ["url-type", "development", "manifest", "unknown type", ["joystick_drivers/ps3joy/package.xml:22"], []]
+   ]
+  },
+  "sdl2_vendor": {
+   "deny": [],
+   "fingerprint": "db03578a5547aebf54d5",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["joystick_drivers/sdl2_vendor/package.xml:3"], []]
+   ]
+  },
+  "spacenav": {
+   "deny": [],
+   "fingerprint": "3f22db2de7508aee11a2",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["joystick_drivers/spacenav/package.xml:1"], []],
+    ["url-type", "development", "manifest", "unknown type", ["joystick_drivers/spacenav/package.xml:10"], []]
+   ]
+  },
+  "wiimote": {
+   "deny": [],
+   "fingerprint": "da00e4f9f628a5cfafc0",
+   "unresolved": false,
+   "warn": []
+  },
+  "wiimote_msgs": {
+   "deny": [],
+   "fingerprint": "62737d5329717e1138d9",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "joy": {
+   "compiles": true,
+   "include": {
+    "joy": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 23,
+     "depend": 25,
+     "description": 7,
+     "export": 33,
+     "license": 12,
+     "maintainer": 11,
+     "name": 4,
+     "test_depend": 30,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "sdl2_vendor",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "joy",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Chris Lalancette", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["joy", 4]],
+    "root": "package",
+    "url": [["repository", 13], ["bugtracker", 14]],
+    "version": [["3.3.0", null, 5]]
+   },
+   "path": "joystick_drivers/joy",
+   "refs": [["find_package", "ament_cmake_ros", "joystick_drivers/joy/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "joystick_drivers/joy/CMakeLists.txt:14", "build"], ["find_package", "rclcpp_components", "joystick_drivers/joy/CMakeLists.txt:15", "build"], ["find_package", "sdl2_vendor", "joystick_drivers/joy/CMakeLists.txt:16", "build"], ["find_package", "sdl2_custom", "joystick_drivers/joy/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "joystick_drivers/joy/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "joystick_drivers/joy/CMakeLists.txt:79", "test"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/joy/include/joy/game_controller.hpp:42", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/joy/include/joy/game_controller.hpp:43", "build"], ["include", "sensor_msgs/msg/joy_feedback.hpp", "joystick_drivers/joy/include/joy/game_controller.hpp:44", "build"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/joy/include/joy/joy.hpp:40", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/joy/include/joy/joy.hpp:41", "build"], ["include", "sensor_msgs/msg/joy_feedback.hpp", "joystick_drivers/joy/include/joy/joy.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/joy/src/game_controller.cpp:42", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "joystick_drivers/joy/src/game_controller.cpp:43", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/joy/src/game_controller.cpp:44", "build"], ["include", "sensor_msgs/msg/joy_feedback.hpp", "joystick_drivers/joy/src/game_controller.cpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/joy/src/joy.cpp:41", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "joystick_drivers/joy/src/joy.cpp:42", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/joy/src/joy.cpp:43", "build"], ["include", "sensor_msgs/msg/joy_feedback.hpp", "joystick_drivers/joy/src/joy.cpp:44", "build"]]
+  },
+  "joy_linux": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 38]],
+    "children": {
+     "author": 20,
+     "buildtool_depend": 27,
+     "depend": 29,
+     "description": 7,
+     "export": 37,
+     "license": 17,
+     "maintainer": 16,
+     "name": 4,
+     "test_depend": 34,
+     "url": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "joy_linux",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 17]],
+    "line": 3,
+    "maintainer": [["Chris Lalancette", true, 16]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["joy_linux", 4]],
+    "root": "package",
+    "url": [["repository", 18], ["bugtracker", 19]],
+    "version": [["3.3.0", null, 5]]
+   },
+   "path": "joystick_drivers/joy_linux",
+   "refs": [["find_package", "ament_cmake", "joystick_drivers/joy_linux/CMakeLists.txt:13", "build"], ["find_package", "diagnostic_msgs", "joystick_drivers/joy_linux/CMakeLists.txt:14", "build"], ["find_package", "diagnostic_updater", "joystick_drivers/joy_linux/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "joystick_drivers/joy_linux/CMakeLists.txt:16", "build"], ["find_package", "sensor_msgs", "joystick_drivers/joy_linux/CMakeLists.txt:17", "build"], ["find_package", "ament_lint_auto", "joystick_drivers/joy_linux/CMakeLists.txt:38", "test"], ["include", "linux/input.h", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:35", "build"], ["include", "linux/joystick.h", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:36", "build"], ["include", "sys/stat.h", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:38", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:47", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:48", "build"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:49", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:50", "build"], ["include", "sensor_msgs/msg/joy_feedback_array.hpp", "joystick_drivers/joy_linux/src/joy_linux_node.cpp:51", "build"]]
+  },
+  "joystick_drivers": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "buildtool_depend": 17,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 24,
+     "license": 4,
+     "maintainer": 15,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "joy",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ps3joy",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "spacenav_node",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "wiimote",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "joystick_drivers",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 4]],
+    "line": 1,
+    "maintainer": [["Jonathan Bohren", true, 15]],
+    "member_of_group": [],
+    "metapackage": 25,
+    "name": [["joystick_drivers", 2]],
+    "root": "package",
+    "url": [["website", 11], ["development", 12], ["bugtracker", 13]],
+    "version": [["2.0.0", null, 3]]
+   },
+   "path": "joystick_drivers/joystick_drivers",
+   "refs": [["find_package", "catkin", "joystick_drivers/joystick_drivers/CMakeLists.txt:3", "build"]]
+  },
+  "ps3joy": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [],
+    "children": {
+     "author": 17,
+     "build_depend": 27,
+     "buildtool_depend": 25,
+     "depend": 29,
+     "description": 6,
+     "license": 4,
+     "maintainer": 16,
+     "name": 2,
+     "url": 21,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "roslint",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "bluez",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "joystick",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "libusb-dev",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "python-bluez",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "rosgraph",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "rospy",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ps3joy",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 4]],
+    "line": 1,
+    "maintainer": [["Jonathan Bohren", true, 16]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ps3joy", 2]],
+    "root": "package",
+    "url": [["website", 21], ["development", 22], ["bugtracker", 23]],
+    "version": [["2.0.0", null, 3]]
+   },
+   "path": "joystick_drivers/ps3joy",
+   "refs": [["find_package", "PkgConfig", "joystick_drivers/ps3joy/CMakeLists.txt:4", "build"], ["find_package", "catkin", "joystick_drivers/ps3joy/CMakeLists.txt:16", "build"]]
+  },
+  "sdl2_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 15]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 14,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "sdl2",
+      null,
+      {},
+      12
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "sdl2_vendor",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Chris Lalancette", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["sdl2_vendor", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.3.0", null, 5]]
+   },
+   "path": "joystick_drivers/sdl2_vendor",
+   "refs": [["find_package", "ament_cmake", "joystick_drivers/sdl2_vendor/CMakeLists.txt:8", "build"], ["find_package", "sdl2_custom", "joystick_drivers/sdl2_vendor/CMakeLists.txt:12", "build"]]
+  },
+  "spacenav": {
+   "compiles": true,
+   "include": {
+    "spacenav": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 18,
+     "depend": 20,
+     "description": 5,
+     "exec_depend": 26,
+     "export": 31,
+     "license": 4,
+     "maintainer": 13,
+     "name": 2,
+     "test_depend": 28,
+     "url": 9,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "libspnav-dev",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "spacenavd",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "spacenav",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 4]],
+    "line": 1,
+    "maintainer": [["Jonathan Bohren", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["spacenav", 2]],
+    "root": "package",
+    "url": [["website", 9], ["development", 10], ["bugtracker", 11]],
+    "version": [["3.3.0", null, 3]]
+   },
+   "path": "joystick_drivers/spacenav",
+   "refs": [["find_package", "ament_cmake", "joystick_drivers/spacenav/CMakeLists.txt:15", "build"], ["find_package", "geometry_msgs", "joystick_drivers/spacenav/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "joystick_drivers/spacenav/CMakeLists.txt:17", "build"], ["find_package", "rclcpp_components", "joystick_drivers/spacenav/CMakeLists.txt:18", "build"], ["find_package", "sensor_msgs", "joystick_drivers/spacenav/CMakeLists.txt:19", "build"], ["find_package", "SPNAV", "joystick_drivers/spacenav/CMakeLists.txt:20", "build"], ["find_package", "ament_lint_auto", "joystick_drivers/spacenav/CMakeLists.txt:65", "test"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/spacenav/include/spacenav/spacenav.hpp:34", "build"], ["include", "geometry_msgs/msg/twist.hpp", "joystick_drivers/spacenav/include/spacenav/spacenav.hpp:36", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "joystick_drivers/spacenav/include/spacenav/spacenav.hpp:37", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "joystick_drivers/spacenav/include/spacenav/spacenav.hpp:38", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/spacenav/include/spacenav/spacenav.hpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/spacenav/src/spacenav.cpp:43", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "joystick_drivers/spacenav/src/spacenav.cpp:44", "build"]]
+  },
+  "wiimote": {
+   "compiles": true,
+   "include": {
+    "wiimote": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 52]],
+    "children": {
+     "author": 26,
+     "build_depend": 33,
+     "buildtool_depend": 30,
+     "depend": 38,
+     "description": 8,
+     "exec_depend": 34,
+     "export": 51,
+     "license": 20,
+     "maintainer": 19,
+     "name": 6,
+     "test_depend": 47,
+     "url": 22,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      30
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "build_depend",
+      "libbluetooth-dev",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "libbluetooth",
+      null,
+      {},
+      34
+     ],
+     [
+      "build_depend",
+      "cwiid-dev",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "cwiid",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      38
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      41
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      43
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      44
+     ],
+     [
+      "depend",
+      "wiimote_msgs",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      48
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      49
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "wiimote",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL", null, false, 20]],
+    "line": 5,
+    "maintainer": [["Jonathan Bohren", true, 19]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["wiimote", 6]],
+    "root": "package",
+    "url": [["website", 22], ["repository", 23], ["bugtracker", 24]],
+    "version": [["3.3.0", null, 7]]
+   },
+   "path": "joystick_drivers/wiimote",
+   "refs": [["find_package", "ament_cmake", "joystick_drivers/wiimote/CMakeLists.txt:20", "build"], ["find_package", "geometry_msgs", "joystick_drivers/wiimote/CMakeLists.txt:21", "build"], ["find_package", "rclcpp", "joystick_drivers/wiimote/CMakeLists.txt:22", "build"], ["find_package", "rclcpp_components", "joystick_drivers/wiimote/CMakeLists.txt:23", "build"], ["find_package", "rclcpp_lifecycle", "joystick_drivers/wiimote/CMakeLists.txt:24", "build"], ["find_package", "sensor_msgs", "joystick_drivers/wiimote/CMakeLists.txt:25", "build"], ["find_package", "std_msgs", "joystick_drivers/wiimote/CMakeLists.txt:26", "build"], ["find_package", "std_srvs", "joystick_drivers/wiimote/CMakeLists.txt:27", "build"], ["find_package", "wiimote_msgs", "joystick_drivers/wiimote/CMakeLists.txt:28", "build"], ["find_package", "ament_lint_auto", "joystick_drivers/wiimote/CMakeLists.txt:79", "test"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/wiimote/include/wiimote/teleop_wiimote.hpp:31", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "joystick_drivers/wiimote/include/wiimote/teleop_wiimote.hpp:32", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/wiimote/include/wiimote/teleop_wiimote.hpp:33", "build"], ["include", "sensor_msgs/msg/joy_feedback_array.hpp", "joystick_drivers/wiimote/include/wiimote/teleop_wiimote.hpp:34", "build"], ["include", "geometry_msgs/msg/twist.hpp", "joystick_drivers/wiimote/include/wiimote/teleop_wiimote.hpp:35", "build"], ["include", "wiimote_msgs/msg/state.hpp", "joystick_drivers/wiimote/include/wiimote/teleop_wiimote.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:45", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:46", "build"], ["include", "sensor_msgs/msg/imu.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:47", "build"], ["include", "sensor_msgs/msg/joy.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:48", "build"], ["include", "sensor_msgs/msg/joy_feedback_array.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:49", "build"], ["include", "std_msgs/msg/bool.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:50", "build"], ["include", "std_srvs/srv/empty.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:51", "build"], ["include", "wiimote_msgs/msg/state.hpp", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:52", "build"], ["include", "bluetooth/bluetooth.h", "joystick_drivers/wiimote/include/wiimote/wiimote_controller.hpp:54", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "joystick_drivers/wiimote/src/teleop_wiimote.cpp:564", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "joystick_drivers/wiimote/src/wiimote_controller.cpp:1694", "build"]]
+  },
+  "wiimote_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 19,
+     "buildtool_depend": 24,
+     "depend": 30,
+     "description": 8,
+     "exec_depend": 28,
+     "export": 38,
+     "license": 13,
+     "maintainer": 12,
+     "member_of_group": 37,
+     "name": 6,
+     "test_depend": 34,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      24
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "wiimote_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 5,
+    "maintainer": [["Jonathan Bohren", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 37]],
+    "metapackage": null,
+    "name": [["wiimote_msgs", 6]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["3.3.0", null, 7]]
+   },
+   "path": "joystick_drivers/wiimote_msgs",
+   "refs": [["find_package", "ament_cmake", "joystick_drivers/wiimote_msgs/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake_auto", "joystick_drivers/wiimote_msgs/CMakeLists.txt:20", "build"], ["find_package", "ament_lint_auto", "joystick_drivers/wiimote_msgs/CMakeLists.txt:31", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "joystick_drivers",
+ "updated": "2026-12-18T12:25:34Z",
+ "url": "https://github.com/ros-drivers/joystick_drivers.git",
+ "version": "ros2",
+ "warn": 9
+}

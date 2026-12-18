@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>package.xml conformity: ROS 2 distributions</title>
+<style>
+  :root {
+    --surface: #ffffff; --surface-2: #f6f6f6; --text: #191919; --text-2: #666666;
+    --grid: #e7e7e7; --series: #257de0; --series-hover: #1b64b8; --critical: #dc3c3d; --focus: #257de0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --surface: #191919; --surface-2: #222222; --text: #efefef; --text-2: #9c9c9c;
+            --grid: #303030; --series: #338ced; --series-hover: #5ea6f2; --focus: #338ced; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--text);
+         font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 28px 24px 64px; }
+  h1 { font-size: 22px; margin: 0 0 4px; font-weight: 600; }
+  .crumb { margin: 0 0 10px; font-size: 13px; }
+  .crumb a { color: var(--series); }
+  .delta-up { color: var(--critical); font-weight: 600; }
+  .delta-down { color: var(--text-2); }
+  .run h3 { font-size: 14px; margin: 22px 0 6px; font-weight: 600; }
+  .run ul { margin: 4px 0 0; padding-left: 18px; }
+  .err { color: var(--critical); }
+  h2 { font-size: 16px; margin: 32px 0 4px; font-weight: 600; }
+  .sub { color: var(--text-2); margin: 0 0 16px; }
+  .muted { color: var(--text-2); }
+  a { color: var(--series); }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+  .seg { display: inline-flex; border: 1px solid var(--grid); border-radius: 6px; overflow: hidden; }
+  .seg button { font: inherit; border: 0; background: var(--surface); color: var(--text-2); padding: 6px 12px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--grid); }
+  .seg button[aria-pressed="true"] { background: var(--surface-2); color: var(--text); font-weight: 600; }
+  input[type=search] { font: inherit; padding: 6px 10px; border: 1px solid var(--grid); border-radius: 6px;
+         background: var(--surface); color: var(--text); min-width: 260px; }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+  .card { background: var(--surface-2); border-radius: 8px; padding: 14px 16px; }
+  .card h3 { margin: 0 0 8px; font-size: 16px; display: flex; justify-content: space-between; align-items: baseline; }
+  .card h3 small { color: var(--text-2); font-weight: 400; font-size: 12px; }
+  .card .v { font-size: 26px; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .card .l { color: var(--text-2); font-size: 12.5px; }
+  .card dl { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; margin: 10px 0 8px; font-size: 13px; }
+  .card dt { color: var(--text-2); }
+  .card dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+  .chart { margin-top: 6px; }
+  .bar-row { display: grid; grid-template-columns: 110px 1fr; align-items: center; height: 26px; border-radius: 4px; }
+  .bar-row:hover { background: var(--surface-2); }
+  .bar-name { color: var(--text-2); text-align: right; padding-right: 10px; font-size: 12.5px; }
+  .bar-track { display: flex; align-items: center; height: 100%; border-left: 1px solid var(--grid); }
+  .bar { height: 14px; background: var(--series); border-radius: 0 4px 4px 0; min-width: 2px; }
+  .bar-row:hover .bar { background: var(--series-hover); }
+  .bar-val { margin-left: 6px; font-size: 12px; font-variant-numeric: tabular-nums; }
+  .tooltip { position: fixed; pointer-events: none; background: var(--surface); color: var(--text);
+             border: 1px solid var(--grid); border-radius: 6px; padding: 8px 10px; font-size: 12.5px;
+             box-shadow: 0 4px 16px rgba(0,0,0,.12); display: none; z-index: 10; min-width: 170px; }
+  .tooltip .t { font-weight: 600; margin-bottom: 4px; }
+  .tooltip .r { display: flex; justify-content: space-between; gap: 16px; }
+  .tooltip .r b { font-variant-numeric: tabular-nums; }
+  .tooltip .r span { color: var(--text-2); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--grid); text-align: left; }
+  th { color: var(--text-2); font-weight: 500; font-size: 12.5px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.zero { color: var(--text-2); }
+  td.hit a { font-weight: 600; }
+  td.hit a::before { content: "✕ "; color: var(--critical); font-weight: 600; }
+  td.absent { color: var(--text-2); }
+  .core-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid var(--series);
+              color: var(--series); border-radius: 999px; font-size: 11px; line-height: 16px; vertical-align: 1px; }
+  .count { color: var(--text-2); font-size: 12.5px; margin-left: auto; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>package.xml conformity: ROS 2 distributions</h1>
+  <p class="sub">Every source repository of each distribution, checked against REP 149 (package manifest format 3) and for dependencies the code uses but package.xml doesn't declare. Open a distribution's report for its findings, fixes and dependency graphs.</p>
+  <div class="row">
+    <span class="muted">Show</span>
+    <span class="seg" id="scope" role="group" aria-label="Repositories in scope">
+      <button data-v="all" aria-pressed="true">all repositories</button>
+      <button data-v="core" aria-pressed="false">ROS 2 core</button>
+      <button data-v="other" aria-pressed="false">not core</button>
+    </span>
+  </div>
+  <section class="cards" id="cards" aria-label="Distributions"></section>
+
+  <h2 id="charttitle">Deny findings per distribution</h2>
+  <div class="chart" id="chart" role="list"></div>
+
+  <h2>Per repository</h2>
+  <p class="sub">Repositories with findings in at least one distribution. A number links to that distribution's report, filtered to the repository; <span class="mono">·</span> means the repository isn't in that distribution. <span class="mono">—</span>: no results for that distribution. A finding present in one distribution and gone in another usually means a fix that hasn't been backported.</p>
+  <div class="row">
+    <input type="search" id="q" placeholder="Search repository…" aria-label="Search repository">
+    <span class="seg" id="sev" role="group" aria-label="Severity">
+      <button data-v="deny" aria-pressed="true">deny</button>
+      <button data-v="warn" aria-pressed="false">warn</button>
+    </span>
+    <span class="count" id="count"></span>
+  </div>
+  <table>
+    <thead><tr id="mhead"></tr></thead>
+    <tbody id="matrix"></tbody>
+  </table>
+
+  <h2>Recent changes</h2>
+  <p class="sub">Repositories whose commit or findings changed, newest first, over every distribution. Each run asks every repository for its commit and reads again only the ones that moved; the rest come from the cache in <span class="mono">state/</span>.</p>
+  <table>
+    <thead><tr><th>Checked</th><th>Distribution</th><th>Repository</th><th>Commit</th><th class="num">deny</th><th class="num">warn</th></tr></thead>
+    <tbody id="recent"></tbody>
+  </table>
+</main>
+<div class="tooltip" id="tip" role="tooltip"></div>
+
+<script type="application/json" id="data">/*DATA*/null</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const $ = id => document.getElementById(id);
+  const fmt = n => n.toLocaleString('en-US');
+  // Names come from upstream repositories: textContent only
+  function el(tag, props = {}, ...kids) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(props)) {
+      if (k === 'text') e.textContent = v;
+      else if (k === 'class') e.className = v;
+      else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v);
+    }
+    for (const k of kids) if (k != null) e.append(k);
+    return e;
+  }
+  const state = {scope: 'all', sev: 'deny', q: ''};
+  const RUNS = D.runs || {};
+  const when = t => t ? t.replace('T', ' ').replace('Z', ' UTC') : '—';
+  function lastRun(d) {
+    const l = (RUNS[d] || {}).last_run;
+    return l ? `checked ${when(l.finished)} · ${l.read} read, ${l.evaluated} evaluated` : '';
+  }
+  const delta = ([a, b]) => {
+    if (a == null) return el('span', {text: b == null ? '' : `${fmt(b)} (new)`});
+    if (b == null) return el('span', {text: 'removed'});
+    if (a === b) return el('span', {class: 'muted', text: fmt(b)});
+    return el('span', {class: b > a ? 'delta-up' : 'delta-down', text: `${fmt(a)} → ${fmt(b)}`});
+  };
+  function renderRecent() {
+    const rows = [];
+    for (const d of distros) {
+      for (const run of ((RUNS[d] || {}).history || [])) {
+        if (run.changes.every(c => c.commit[0] == null)) continue;   // a first run: everything is new
+        for (const c of run.changes) {
+          const info = (R[d] && R[d].repos[c.repo]) || {core: false};
+          if (inScope(info) && (!state.q || c.repo.toLowerCase().includes(state.q))) rows.push([run.time, d, c, info]);
+        }
+      }
+    }
+    rows.sort((a, b) => b[0].localeCompare(a[0]) || a[1].localeCompare(b[1]) || a[2].repo.localeCompare(b[2].repo));
+    $('recent').replaceChildren(...(rows.length ? rows.slice(0, 100).map(([t, d, c, info]) => {
+      const base = (info.url || '').replace(/\.git$/, '');
+      const [a, b] = c.commit;
+      const commit = a && b && a !== b && /^https:\/\/github\.com\//.test(base)
+        ? el('a', {href: `${base}/compare/${a}...${b}`, target: '_blank', rel: 'noopener noreferrer', class: 'mono', text: `${a.slice(0, 7)}…${b.slice(0, 7)}`})
+        : el('span', {class: 'mono', text: (b || a || '').slice(0, 12)});
+      return el('tr', {},
+        el('td', {class: 'mono', text: when(t)}), el('td', {text: d}),
+        el('td', {}, el('a', {href: `${d}/index.html#repo=${encodeURIComponent(c.repo)}`, text: c.repo}), info.core ? el('span', {class: 'core-tag', text: 'core'}) : null),
+        el('td', {}, commit, c.error ? el('div', {class: 'err', text: '⚠ ' + c.error}) : null),
+        el('td', {class: 'num'}, delta(c.deny)), el('td', {class: 'num'}, delta(c.warn)));
+    }) : [el('tr', {}, el('td', {colspan: '6', class: 'muted', text: 'No changes since the first run.'}))]));
+  }
+  const distros = D.distros, R = D.results;
+  const isCore = name => distros.some(d => R[d] && R[d].repos[name] && R[d].repos[name].core);
+  const inScope = (info) => state.scope === 'all' || (!!info.core === (state.scope === 'core'));
+
+  function stats(d) {
+    const repos = Object.values(R[d].repos).filter(inScope);
+    const sum = k => repos.reduce((a, i) => a + (k === 'untrusted' ? i.untrusted.length : i[k]), 0);
+    const pkgs = sum('packages'), untrusted = sum('untrusted');
+    return {repos: repos.length, clean: repos.filter(i => i.deny === 0).length, packages: pkgs,
+            deny: sum('deny'), warn: sum('warn'), fresh: sum('new_violations'),
+            trusted: pkgs ? (pkgs - untrusted) / pkgs : null};
+  }
+
+  function renderCards() {
+    $('cards').replaceChildren(...distros.map(d => {
+      if (!R[d]) return el('div', {class: 'card'}, el('h3', {text: d}), el('p', {class: 'muted', text: 'No results: the check failed or did not run for this distribution.'}));
+      const s = stats(d);
+      return el('div', {class: 'card'},
+        el('h3', {}, el('span', {text: d}), el('small', {text: `${fmt(s.repos)} repositories`})),
+        el('div', {class: 'v', text: fmt(s.deny)}), el('div', {class: 'l', text: 'deny findings (undeclared dependencies, cycles, REP 149 manifest rules)'}),
+        el('dl', {},
+          el('dt', {text: 'repositories with no deny'}), el('dd', {text: `${fmt(s.clean)} / ${fmt(s.repos)}`}),
+          el('dt', {text: 'packages'}), el('dd', {text: fmt(s.packages)}),
+          el('dt', {text: 'warnings'}), el('dd', {text: fmt(s.warn)}),
+          el('dt', {text: 'deny not in baseline'}), el('dd', {text: fmt(s.fresh)}),
+          el('dt', {text: 'conforming packages', title: 'No deny finding and no find_package() through a CMake variable'}), el('dd', {text: s.trusted == null ? '—' : `${(s.trusted * 100).toFixed(1)}%`})),
+        el('div', {}, el('a', {href: `${d}/index.html`, text: 'report'}), el('span', {class: 'muted', text: ' · '}),
+          el('a', {href: `${d}/data.json`, text: 'data'})),
+        el('p', {class: 'muted', style: 'margin:8px 0 0;font-size:12px', text: lastRun(d)}));
+    }));
+  }
+
+  // One series (deny per distribution): one hue, values at the bar ends, tooltip with the rest
+  const tip = $('tip');
+  function renderChart() {
+    const rows = distros.filter(d => R[d]).map(d => [d, stats(d)]);
+    const max = Math.max(1, ...rows.map(([, s]) => s.deny));
+    $('charttitle').textContent = `Deny findings per distribution${state.scope === 'core' ? ', ROS 2 core' : state.scope === 'other' ? ', not core' : ''}`;
+    $('chart').replaceChildren(...rows.map(([d, s]) => {
+      const show = (x, y) => {
+        tip.replaceChildren(el('div', {class: 't', text: d}),
+          ...[['deny', s.deny], ['warn', s.warn], ['repositories with no deny', `${fmt(s.clean)} / ${fmt(s.repos)}`], ['packages', s.packages]]
+            .map(([k, v]) => el('div', {class: 'r'}, el('b', {text: typeof v === 'number' ? fmt(v) : v}), el('span', {text: k}))));
+        tip.style.display = 'block';
+        tip.style.left = Math.min(x + 14, innerWidth - tip.offsetWidth - 8) + 'px';
+        tip.style.top = Math.min(y + 14, innerHeight - tip.offsetHeight - 8) + 'px';
+      };
+      return el('div', {class: 'bar-row', role: 'listitem', tabindex: '0', 'aria-label': `${d}: ${s.deny} deny findings`,
+        onpointermove: e => show(e.clientX, e.clientY), onpointerleave: () => { tip.style.display = 'none'; },
+        onfocus: e => { const b = e.target.getBoundingClientRect(); show(b.left + 110, b.bottom); }, onblur: () => { tip.style.display = 'none'; }},
+        el('div', {class: 'bar-name', text: d}),
+        el('div', {class: 'bar-track'}, el('div', {class: 'bar', style: `width:${s.deny / max * 88}%`}), el('span', {class: 'bar-val', text: fmt(s.deny)})));
+    }));
+  }
+
+  function renderMatrix() {
+    const k = state.sev;
+    $('mhead').replaceChildren(el('th', {text: 'Repository'}), ...distros.map(d => el('th', {class: 'num', text: d})), el('th', {class: 'num', text: 'total'}));
+    const names = new Set();
+    for (const d of distros) if (R[d]) for (const [n, i] of Object.entries(R[d].repos)) if (i[k] > 0 && inScope(i)) names.add(n);
+    const total = n => distros.reduce((a, d) => a + ((R[d] && R[d].repos[n]) ? R[d].repos[n][k] : 0), 0);
+    const rows = [...names].filter(n => !state.q || n.toLowerCase().includes(state.q))
+      .sort((a, b) => total(b) - total(a) || a.localeCompare(b));
+    $('count').textContent = `${fmt(rows.length)} repositories`;
+    $('matrix').replaceChildren(...rows.map(n => el('tr', {},
+      el('td', {}, n, isCore(n) ? el('span', {class: 'core-tag', text: 'core'}) : null),
+      ...distros.map(d => {
+        if (!R[d]) return el('td', {class: 'num absent', text: '—', title: `no results for ${d}`});
+        const i = R[d].repos[n];
+        if (!i) return el('td', {class: 'num absent', text: '·', title: `not in ${d}`});
+        if (!i[k]) return el('td', {class: 'num zero', text: '0'});
+        return el('td', {class: 'num hit'}, el('a', {href: `${d}/index.html#repo=${encodeURIComponent(n)}`, text: fmt(i[k]),
+          title: `${n} in ${d}: ${i[k]} ${k}`}));
+      }),
+      el('td', {class: 'num', text: fmt(total(n))}))));
+  }
+
+  for (const id of ['scope', 'sev']) {
+    $(id).addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      for (const x of $(id).children) x.setAttribute('aria-pressed', String(x === b));
+      state[id] = b.dataset.v; render();
+    });
+  }
+  $('q').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); renderMatrix(); renderRecent(); });
+  const hasCore = distros.some(d => R[d] && Object.values(R[d].repos).some(i => i.core));
+  if (!hasCore) $('scope').parentElement.hidden = true;
+  function render() { renderCards(); renderChart(); renderMatrix(); renderRecent(); }
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1349 @@
+{
+ "commit": "47a399294ff9d06a6458e50e0713dcfed60d0425",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ros_gz": {
+   "deny": [],
+   "fingerprint": "39e6dcd4805ddbab441b",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros_gz_bridge": {
+   "deny": [],
+   "fingerprint": "9c9a3b8183fdb0e5740a",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "rcutils", "test", "include", ["ros_gz/ros_gz_bridge/test/bridge_config.cpp:19"], ["actuator_msgs", "builtin_interfaces", "geometry_msgs", "gps_msgs", "launch_ros", "marine_acoustic_msgs", "nav_msgs", "rcl_interfaces", "rclcpp", "rclcpp_components", "ros_gz_interfaces", "rosgraph_msgs", "sensor_msgs", "std_msgs", "tf2_msgs", "trajectory_msgs", "vision_msgs"]]
+   ]
+  },
+  "ros_gz_image": {
+   "deny": [],
+   "fingerprint": "ffb954fb11fda7e64f8b",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros_gz_interfaces": {
+   "deny": [],
+   "fingerprint": "1fa0de5ab282dc05060b",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros_gz_point_cloud": {
+   "deny": [],
+   "fingerprint": "27b0de39c1d05e35c6d4",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros_gz_sim": {
+   "deny": [],
+   "fingerprint": "a1fadd8e5e0445fc2ec4",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["ros_gz/ros_gz_sim/CMakeLists.txt:278"], ["launch_ros", "rclcpp", "rclcpp_action", "rclcpp_components", "rclpy", "ros_gz_bridge", "tf2", "tf2_ros"]],
+    ["transitive-only", "rosgraph_msgs", "test", "include", ["ros_gz/ros_gz_sim/test/test_stopwatch.cpp:27"], ["launch_ros", "rclcpp", "rclcpp_action", "rclcpp_components", "rclpy", "ros_gz_bridge", "tf2_ros"]]
+   ]
+  },
+  "ros_gz_sim_demos": {
+   "deny": [],
+   "fingerprint": "f058db9192142b96cf32",
+   "unresolved": false,
+   "warn": []
+  },
+  "test_ros_gz_bridge": {
+   "deny": [],
+   "fingerprint": "f1f02f1c16cdcc55a14d",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "ros_gz": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 15,
+     "description": 8,
+     "exec_depend": 17,
+     "export": 27,
+     "license": 11,
+     "maintainer": 9,
+     "name": 6,
+     "test_depend": 24,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "ros_gz_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "ros_gz_sim",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "ros_gz_sim_demos",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ros_gz_image",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ros_gz_interfaces",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ros_gz_point_cloud",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "ros_gz",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Alejandro Hernandez", true, 9], ["Carlos Ag\u00fcero", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros_gz", 6]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 7]]
+   },
+   "path": "ros_gz/ros_gz",
+   "refs": [["find_package", "ament_cmake", "ros_gz/ros_gz/CMakeLists.txt:3", "build"], ["find_package", "ament_lint_auto", "ros_gz/ros_gz/CMakeLists.txt:6", "test"]]
+  },
+  "ros_gz_bridge": {
+   "compiles": true,
+   "include": {
+    "ros_gz_bridge": {
+     "dirs": ["convert"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 52]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 16,
+     "buildtool_export_depend": 18,
+     "depend": 21,
+     "description": 6,
+     "export": 51,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 45,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "actuator_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "gps_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "launch",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "launch_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "marine_acoustic_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "ros_gz_interfaces",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "rosgraph_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "rosidl_pycommon",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "trajectory_msgs",
+      null,
+      {},
+      38
+     ],
+     [
+      "depend",
+      "vision_msgs",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "gz_msgs_vendor",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "gz_transport_vendor",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      48
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      49
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros_gz_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Alejandro Hernandez", true, 7], ["Carlos Ag\u00fcero", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros_gz_bridge", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 5]]
+   },
+   "path": "ros_gz/ros_gz_bridge",
+   "refs": [["find_package", "ament_cmake", "ros_gz/ros_gz_bridge/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_ros_core", "ros_gz/ros_gz_bridge/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "ros_gz/ros_gz_bridge/CMakeLists.txt:10", "build"], ["find_package", "rclcpp_components", "ros_gz/ros_gz_bridge/CMakeLists.txt:11", "build"], ["find_package", "yaml_cpp_vendor", "ros_gz/ros_gz_bridge/CMakeLists.txt:12", "build"], ["find_package", "yaml-cpp", "ros_gz/ros_gz_bridge/CMakeLists.txt:13", "build"], ["find_package", "gz_transport_vendor", "ros_gz/ros_gz_bridge/CMakeLists.txt:15", "build"], ["find_package", "gz-transport", "ros_gz/ros_gz_bridge/CMakeLists.txt:16", "build"], ["find_package", "gz_msgs_vendor", "ros_gz/ros_gz_bridge/CMakeLists.txt:18", "build"], ["find_package", "gz-msgs", "ros_gz/ros_gz_bridge/CMakeLists.txt:19", "build"], ["find_package", "${package_name}", "ros_gz/ros_gz_bridge/CMakeLists.txt:49", "build"], ["find_package", "Python3", "ros_gz/ros_gz_bridge/CMakeLists.txt:67", "build"], ["find_package", "ament_lint_auto", "ros_gz/ros_gz_bridge/CMakeLists.txt:198", "test"], ["find_package", "ament_cmake_gtest", "ros_gz/ros_gz_bridge/CMakeLists.txt:201", "test"], ["find_package", "launch_testing_ament_cmake", "ros_gz/ros_gz_bridge/CMakeLists.txt:202", "test"], ["include", "rclcpp/qos.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/bridge_config.hpp:22", "build"], ["include", "ros_gz_bridge/visibility_control.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/bridge_config.hpp:24", "build"], ["include", "gz/msgs/actuators.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/actuator_msgs.hpp:19", "build"], ["include", "actuator_msgs/msg/actuators.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/actuator_msgs.hpp:22", "build"], ["include", "gz/msgs/time.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/builtin_interfaces.hpp:18", "build"], ["include", "builtin_interfaces/msg/time.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/builtin_interfaces.hpp:20", "build"], ["include", "gz/msgs/quaternion.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:19", "build"], ["include", "gz/msgs/vector3d.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:20", "build"], ["include", "gz/msgs/pose.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:21", "build"], ["include", "gz/msgs/pose_with_covariance.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:22", "build"], ["include", "gz/msgs/pose_v.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:23", "build"], ["include", "gz/msgs/twist.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:24", "build"], ["include", "gz/msgs/twist_with_covariance.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:25", "build"], ["include", "gz/msgs/wrench.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:26", "build"], ["include", "geometry_msgs/msg/point.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:29", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:30", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:31", "build"], ["include", "geometry_msgs/msg/pose_with_covariance.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:32", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:33", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:34", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:35", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:36", "build"], ["include", "geometry_msgs/msg/twist.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:37", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:38", "build"], ["include", "geometry_msgs/msg/twist_with_covariance.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:39", "build"], ["include", "geometry_msgs/msg/twist_with_covariance_stamped.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:40", "build"], ["include", "geometry_msgs/msg/wrench.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:41", "build"], ["include", "geometry_msgs/msg/wrench_stamped.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/geometry_msgs.hpp:42", "build"], ["include", "gz/msgs/navsat.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/gps_msgs.hpp:19", "build"], ["include", "gps_msgs/msg/gps_fix.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/gps_msgs.hpp:22", "build"], ["include", "gz/msgs/dvl_velocity_tracking.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/marine_acoustic_msgs.hpp:19", "build"], ["include", "marine_acoustic_msgs/msg/dvl.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/marine_acoustic_msgs.hpp:22", "build"], ["include", "gz/msgs/odometry.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/nav_msgs.hpp:19", "build"], ["include", "gz/msgs/odometry_with_covariance.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/nav_msgs.hpp:20", "build"], ["include", "nav_msgs/msg/odometry.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/nav_msgs.hpp:23", "build"], ["include", "gz/msgs/any.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/rcl_interfaces.hpp:19", "build"], ["include", "rcl_interfaces/msg/parameter.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/rcl_interfaces.hpp:22", "build"], ["include", "rcl_interfaces/msg/parameter_type.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/rcl_interfaces.hpp:23", "build"], ["include", "rcl_interfaces/msg/parameter_value.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/rcl_interfaces.hpp:24", "build"], ["include", "gz/msgs/air_speed.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:19", "build"], ["include", "gz/msgs/altimeter.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:20", "build"], ["include", "gz/msgs/contact.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:21", "build"], ["include", "gz/msgs/contacts.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:22", "build"], ["include", "gz/msgs/dataframe.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:23", "build"], ["include", "gz/msgs/entity.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:24", "build"], ["include", "gz/msgs/entity_factory.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:25", "build"], ["include", "gz/msgs/entity_wrench.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:26", "build"], ["include", "gz/msgs/float_v.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:27", "build"], ["include", "gz/msgs/gui_camera.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:28", "build"], ["include", "gz/msgs/joint_wrench.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:29", "build"], ["include", "gz/msgs/light.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:30", "build"], ["include", "gz/msgs/logical_camera_image.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:31", "build"], ["include", "gz/msgs/log_playback_stats.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:32", "build"], ["include", "gz/msgs/material_color.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:33", "build"], ["include", "gz/msgs/param.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:34", "build"], ["include", "gz/msgs/param_v.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:35", "build"], ["include", "gz/msgs/sensor_noise.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:36", "build"], ["include", "gz/msgs/stringmsg_v.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:37", "build"], ["include", "gz/msgs/track_visual.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:38", "build"], ["include", "gz/msgs/video_record.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:39", "build"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:40", "build"], ["include", "gz/msgs/world_stats.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:41", "build"], ["include", "ros_gz_interfaces/msg/air_speed.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:44", "build"], ["include", "ros_gz_interfaces/msg/altimeter.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:45", "build"], ["include", "ros_gz_interfaces/msg/contact.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:46", "build"], ["include", "ros_gz_interfaces/msg/contacts.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:47", "build"], ["include", "ros_gz_interfaces/msg/dataframe.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:48", "build"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:49", "build"], ["include", "ros_gz_interfaces/msg/entity_factory.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:50", "build"], ["include", "ros_gz_interfaces/msg/entity_wrench.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:51", "build"], ["include", "ros_gz_interfaces/msg/float32_array.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:52", "build"], ["include", "ros_gz_interfaces/msg/gui_camera.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:53", "build"], ["include", "ros_gz_interfaces/msg/joint_wrench.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:54", "build"], ["include", "ros_gz_interfaces/msg/light.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:55", "build"], ["include", "ros_gz_interfaces/msg/logical_camera_image.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:56", "build"], ["include", "ros_gz_interfaces/msg/log_playback_statistics.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:57", "build"], ["include", "ros_gz_interfaces/msg/material_color.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:58", "build"], ["include", "ros_gz_interfaces/msg/param_vec.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:59", "build"], ["include", "ros_gz_interfaces/msg/sensor_noise.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:60", "build"], ["include", "ros_gz_interfaces/msg/string_vec.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:61", "build"], ["include", "ros_gz_interfaces/msg/track_visual.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:62", "build"], ["include", "ros_gz_interfaces/msg/video_record.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:63", "build"], ["include", "ros_gz_interfaces/msg/world_control.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:64", "build"], ["include", "ros_gz_interfaces/msg/world_statistics.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/ros_gz_interfaces.hpp:65", "build"], ["include", "gz/msgs/clock.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/rosgraph_msgs.hpp:19", "build"], ["include", "rosgraph_msgs/msg/clock.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/rosgraph_msgs.hpp:22", "build"], ["include", "gz/msgs/battery_state.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:19", "build"], ["include", "gz/msgs/camera_info.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:20", "build"], ["include", "gz/msgs/fluid_pressure.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:21", "build"], ["include", "gz/msgs/image.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:22", "build"], ["include", "gz/msgs/imu.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:23", "build"], ["include", "gz/msgs/joy.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:24", "build"], ["include", "gz/msgs/laserscan.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:25", "build"], ["include", "gz/msgs/magnetometer.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:26", "build"], ["include", "gz/msgs/model.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:27", "build"], ["include", "gz/msgs/navsat.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:28", "build"], ["include", "gz/msgs/pointcloud_packed.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:29", "build"], ["include", "sensor_msgs/msg/battery_state.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:32", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:33", "build"], ["include", "sensor_msgs/msg/fluid_pressure.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:34", "build"], ["include", "sensor_msgs/msg/image.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:35", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:36", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:37", "build"], ["include", "sensor_msgs/msg/joy.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:38", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:39", "build"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:40", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:41", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:42", "build"], ["include", "sensor_msgs/msg/range.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/sensor_msgs.hpp:43", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:19", "build"], ["include", "gz/msgs/color.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:20", "build"], ["include", "gz/msgs/empty.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:21", "build"], ["include", "gz/msgs/float.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:22", "build"], ["include", "gz/msgs/double.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:23", "build"], ["include", "gz/msgs/header.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:24", "build"], ["include", "gz/msgs/int32.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:25", "build"], ["include", "gz/msgs/uint32.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:26", "build"], ["include", "gz/msgs/stringmsg.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:27", "build"], ["include", "std_msgs/msg/bool.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:30", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:31", "build"], ["include", "std_msgs/msg/empty.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:32", "build"], ["include", "std_msgs/msg/float32.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:33", "build"], ["include", "std_msgs/msg/float64.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:34", "build"], ["include", "std_msgs/msg/header.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:35", "build"], ["include", "std_msgs/msg/int32.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:36", "build"], ["include", "std_msgs/msg/u_int32.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:37", "build"], ["include", "std_msgs/msg/string.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/std_msgs.hpp:38", "build"], ["include", "gz/msgs/pose_v.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/tf2_msgs.hpp:19", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/tf2_msgs.hpp:22", "build"], ["include", "gz/msgs/joint_trajectory.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/trajectory_msgs.hpp:19", "build"], ["include", "trajectory_msgs/msg/joint_trajectory.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/trajectory_msgs.hpp:22", "build"], ["include", "gz/msgs/annotated_axis_aligned_2d_box_v.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/vision_msgs.hpp:19", "build"], ["include", "gz/msgs/annotated_oriented_3d_box_v.pb.h", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/vision_msgs.hpp:20", "build"], ["include", "vision_msgs/msg/detection2_d_array.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/vision_msgs.hpp:23", "build"], ["include", "vision_msgs/msg/detection3_d_array.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert/vision_msgs.hpp:24", "build"], ["include", "ros_gz_bridge/visibility_control.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/convert_decl.hpp:18", "build"], ["include", "gz/msgs/config.hh", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/ros_gz_bridge.hpp:22", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/ros_gz_bridge.hpp:23", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/ros_gz_bridge.hpp:24", "build"], ["include", "ros_gz_bridge/visibility_control.hpp", "ros_gz/ros_gz_bridge/include/ros_gz_bridge/ros_gz_bridge.hpp:26", "build"], ["include", "yaml-cpp/exceptions.h", "ros_gz/ros_gz_bridge/src/bridge_config.cpp:15", "build"], ["include", "yaml-cpp/yaml.h", "ros_gz/ros_gz_bridge/src/bridge_config.cpp:16", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/src/bridge_config.cpp:24", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/src/bridge_handle.hpp:21", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_bridge/src/bridge_handle.hpp:22", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/src/bridge_handle_gz_to_ros.hpp:20", "build"], ["include", "rclcpp/subscription_base.hpp", "ros_gz/ros_gz_bridge/src/bridge_handle_gz_to_ros.hpp:21", "build"], ["include", "gz/transport/TopicUtils.hh", "ros_gz/ros_gz_bridge/src/bridge_handle_ros_to_gz.cpp:17", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/src/bridge_handle_ros_to_gz.hpp:18", "build"], ["include", "rclcpp/subscription_base.hpp", "ros_gz/ros_gz_bridge/src/bridge_handle_ros_to_gz.hpp:19", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/actuator_msgs.cpp:15", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/geometry_msgs.cpp:15", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/gps_msgs.cpp:17", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/src/convert/gps_msgs_TEST.cpp:20", "build"], ["include", "rclcpp/logger.hpp", "ros_gz/ros_gz_bridge/src/convert/logging.hpp:26", "build"], ["include", "rclcpp/logging.hpp", "ros_gz/ros_gz_bridge/src/convert/logging.hpp:27", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/src/convert/logging_TEST.cpp:15", "build"], ["include", "convert/logging.hpp", "ros_gz/ros_gz_bridge/src/convert/logging_TEST.cpp:21", "build"], ["include", "gz/msgs/dvl_velocity_tracking.pb.h", "ros_gz/ros_gz_bridge/src/convert/marine_acoustic_msgs.cpp:15", "build"], ["include", "gz/math/Vector3.hh", "ros_gz/ros_gz_bridge/src/convert/marine_acoustic_msgs.cpp:19", "build"], ["include", "gz/msgs/convert/Vector3.hh", "ros_gz/ros_gz_bridge/src/convert/marine_acoustic_msgs.cpp:20", "build"], ["include", "marine_acoustic_msgs/msg/dvl.hpp", "ros_gz/ros_gz_bridge/src/convert/marine_acoustic_msgs.cpp:21", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/marine_acoustic_msgs.cpp:22", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/nav_msgs.cpp:15", "build"], ["include", "convert/logging.hpp", "ros_gz/ros_gz_bridge/src/convert/rcl_interfaces.cpp:20", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/src/convert/rcl_interfaces_TEST.cpp:15", "build"], ["include", "convert/logging.hpp", "ros_gz/ros_gz_bridge/src/convert/ros_gz_interfaces.cpp:17", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/src/convert/ros_gz_interfaces_TEST.cpp:15", "build"], ["include", "rclcpp/time.hpp", "ros_gz/ros_gz_bridge/src/convert/rosgraph_msgs.cpp:15", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/rosgraph_msgs.cpp:17", "build"], ["include", "sensor_msgs/image_encodings.hpp", "ros_gz/ros_gz_bridge/src/convert/sensor_msgs.cpp:19", "build"], ["include", "convert/logging.hpp", "ros_gz/ros_gz_bridge/src/convert/sensor_msgs.cpp:21", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/sensor_msgs.cpp:22", "build"], ["include", "gz/msgs/config.hh", "ros_gz/ros_gz_bridge/src/convert/sensor_msgs.cpp:25", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/src/convert/sensor_msgs_TEST.cpp:23", "build"], ["include", "sensor_msgs/image_encodings.hpp", "ros_gz/ros_gz_bridge/src/convert/sensor_msgs_TEST.cpp:31", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/std_msgs.cpp:15", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/tf2_msgs.cpp:15", "build"], ["include", "rclcpp/time.hpp", "ros_gz/ros_gz_bridge/src/convert/trajectory_msgs.cpp:15", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/trajectory_msgs.cpp:17", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/utils.cpp:15", "build"], ["include", "convert/utils.hpp", "ros_gz/ros_gz_bridge/src/convert/vision_msgs.cpp:17", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/src/factory.hpp:28", "build"], ["include", "gz/transport/SubscribeOptions.hh", "ros_gz/ros_gz_bridge/src/factory.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/src/factory.hpp:32", "build"], ["include", "rclcpp/subscription_options.hpp", "ros_gz/ros_gz_bridge/src/factory.hpp:33", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/src/factory_interface.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/src/factory_interface.hpp:25", "build"], ["include", "ros_gz_bridge/visibility_control.hpp", "ros_gz/ros_gz_bridge/src/factory_interface.hpp:28", "build"], ["include", "ros_gz_bridge/visibility_control.hpp", "ros_gz/ros_gz_bridge/src/get_factory.hpp:23", "build"], ["include", "ros_gz_bridge/visibility_control.hpp", "ros_gz/ros_gz_bridge/src/get_mappings.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/src/parameter_bridge.cpp:22", "build"], ["include", "rclcpp/expand_topic_or_service_name.hpp", "ros_gz/ros_gz_bridge/src/ros_gz_bridge.cpp:25", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros_gz/ros_gz_bridge/src/ros_gz_bridge.cpp:354", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:15", "build"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:16", "build"], ["include", "gz/msgs/entity.pb.h", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:17", "build"], ["include", "gz/msgs/entity_factory.pb.h", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:18", "build"], ["include", "gz/msgs/pose.pb.h", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:19", "build"], ["include", "service_factories/ros_gz_interfaces.hpp", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:24", "build"], ["include", "ros_gz_interfaces/srv/control_world.hpp", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:25", "build"], ["include", "ros_gz_interfaces/srv/delete_entity.hpp", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:26", "build"], ["include", "ros_gz_interfaces/srv/spawn_entity.hpp", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:27", "build"], ["include", "ros_gz_interfaces/srv/set_entity_pose.hpp", "ros_gz/ros_gz_bridge/src/service_factories/ros_gz_interfaces.cpp:28", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/src/service_factory.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/src/service_factory.hpp:25", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/src/service_factory_interface.hpp:21", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_bridge/src/service_factory_interface.hpp:23", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_bridge/src/service_factory_interface.hpp:24", "build"], ["include", "ros_gz_bridge/visibility_control.hpp", "ros_gz/ros_gz_bridge/src/service_factory_interface.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/src/static_bridge.cpp:18", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/bridge_config.cpp:15", "test"], ["include", "rcutils/logging.h", "ros_gz/ros_gz_bridge/test/bridge_config.cpp:19", "test"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_bridge/test/serverclient/gz_server.cpp:15", "test"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_bridge/test/serverclient/gz_server.cpp:16", "test"], ["include", "gz/transport.hh", "ros_gz/ros_gz_bridge/test/serverclient/gz_server.cpp:24", "test"], ["include", "utils/test_utils.hpp", "ros_gz/ros_gz_bridge/test/serverclient/gz_server.cpp:26", "test"], ["include", "utils/gz_test_msg.hpp", "ros_gz/ros_gz_bridge/test/serverclient/gz_server.cpp:27", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/serverclient/ros_client.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/serverclient/ros_client.cpp:20", "test"], ["include", "ros_gz_interfaces/srv/control_world.hpp", "ros_gz/ros_gz_bridge/test/serverclient/ros_client.cpp:22", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:22", "test"], ["include", "sensor_msgs/msg/imu.hpp", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:23", "test"], ["include", "sensor_msgs/msg/image.hpp", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:24", "test"], ["include", "std_msgs/msg/bool.hpp", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:25", "test"], ["include", "utils/test_utils.hpp", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:27", "test"], ["include", "utils/ros_test_msg.hpp", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:28", "test"], ["include", "ros_gz_interfaces/srv/control_world.hpp", "ros_gz/ros_gz_bridge/test/subscribers/launch_action_subscriber.cpp:30", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/subscribers/ros_subscriber/ros_gz_interfaces_subscriber.cpp:16", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/subscribers/ros_subscriber.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/subscribers/ros_subscriber.hpp:21", "test"], ["include", "utils/test_utils.hpp", "ros_gz/ros_gz_bridge/test/subscribers/ros_subscriber.hpp:22", "test"], ["include", "utils/ros_test_msg.hpp", "ros_gz/ros_gz_bridge/test/subscribers/ros_subscriber.hpp:23", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/test_bridge_node.cpp:15", "test"], ["include", "gz/msgs/stringmsg.pb.h", "ros_gz/ros_gz_bridge/test/test_bridge_node.cpp:16", "test"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_bridge/test/test_bridge_node.cpp:29", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/test_bridge_node.cpp:30", "test"], ["include", "std_msgs/msg/string.hpp", "ros_gz/ros_gz_bridge/test/test_bridge_node.cpp:32", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/test_gid_filtering.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/test_gid_filtering.cpp:26", "test"], ["include", "std_msgs/msg/string.hpp", "ros_gz/ros_gz_bridge/test/test_gid_filtering.cpp:27", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/test_intra_process.cpp:15", "test"], ["include", "gz/msgs/image.pb.h", "ros_gz/ros_gz_bridge/test/test_intra_process.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/test_intra_process.cpp:28", "test"], ["include", "sensor_msgs/msg/image.hpp", "ros_gz/ros_gz_bridge/test/test_intra_process.cpp:29", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/test_node_lifetime.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/test_node_lifetime.cpp:19", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/test_service_only_config.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/test_service_only_config.cpp:19", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.cpp:15", "test"], ["include", "gz/msgs/dvl_beam_state.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.cpp:16", "test"], ["include", "gz/msgs/dvl_kinematic_estimate.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.cpp:17", "test"], ["include", "gz/msgs/dvl_range_estimate.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.cpp:18", "test"], ["include", "gz/msgs/dvl_tracking_target.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.cpp:19", "test"], ["include", "gz/msgs/dvl_velocity_tracking.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.cpp:20", "test"], ["include", "gz/msgs/actuators.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:18", "test"], ["include", "gz/msgs/air_speed.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:19", "test"], ["include", "gz/msgs/altimeter.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:20", "test"], ["include", "gz/msgs/any.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:21", "test"], ["include", "gz/msgs/axis.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:22", "test"], ["include", "gz/msgs/battery_state.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:23", "test"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:24", "test"], ["include", "gz/msgs/camera_info.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:25", "test"], ["include", "gz/msgs/clock.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:26", "test"], ["include", "gz/msgs/color.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:27", "test"], ["include", "gz/msgs/contact.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:28", "test"], ["include", "gz/msgs/contacts.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:29", "test"], ["include", "gz/msgs/dvl_velocity_tracking.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:30", "test"], ["include", "gz/msgs/double.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:31", "test"], ["include", "gz/msgs/empty.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:32", "test"], ["include", "gz/msgs/entity.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:33", "test"], ["include", "gz/msgs/entity_factory.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:34", "test"], ["include", "gz/msgs/entity_wrench.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:35", "test"], ["include", "gz/msgs/dataframe.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:36", "test"], ["include", "gz/msgs/float.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:37", "test"], ["include", "gz/msgs/fluid_pressure.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:38", "test"], ["include", "gz/msgs/gui_camera.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:39", "test"], ["include", "gz/msgs/header.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:40", "test"], ["include", "gz/msgs/image.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:41", "test"], ["include", "gz/msgs/imu.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:42", "test"], ["include", "gz/msgs/int32.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:43", "test"], ["include", "gz/msgs/joint_trajectory.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:44", "test"], ["include", "gz/msgs/joint_wrench.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:45", "test"], ["include", "gz/msgs/joy.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:46", "test"], ["include", "gz/msgs/laserscan.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:47", "test"], ["include", "gz/msgs/light.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:48", "test"], ["include", "gz/msgs/logical_camera_image.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:49", "test"], ["include", "gz/msgs/log_playback_stats.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:50", "test"], ["include", "gz/msgs/magnetometer.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:51", "test"], ["include", "gz/msgs/material_color.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:52", "test"], ["include", "gz/msgs/model.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:53", "test"], ["include", "gz/msgs/navsat.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:54", "test"], ["include", "gz/msgs/odometry.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:55", "test"], ["include", "gz/msgs/odometry_with_covariance.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:56", "test"], ["include", "gz/msgs/param.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:57", "test"], ["include", "gz/msgs/param_v.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:58", "test"], ["include", "gz/msgs/pointcloud_packed.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:59", "test"], ["include", "gz/msgs/pose.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:60", "test"], ["include", "gz/msgs/pose_with_covariance.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:61", "test"], ["include", "gz/msgs/pose_v.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:62", "test"], ["include", "gz/msgs/quaternion.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:63", "test"], ["include", "gz/msgs/sensor_noise.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:64", "test"], ["include", "gz/msgs/stringmsg.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:65", "test"], ["include", "gz/msgs/stringmsg_v.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:66", "test"], ["include", "gz/msgs/track_visual.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:67", "test"], ["include", "gz/msgs/twist.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:68", "test"], ["include", "gz/msgs/twist_with_covariance.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:69", "test"], ["include", "gz/msgs/uint32.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:70", "test"], ["include", "gz/msgs/vector3d.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:71", "test"], ["include", "gz/msgs/video_record.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:72", "test"], ["include", "gz/msgs/wrench.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:73", "test"], ["include", "gz/msgs/annotated_axis_aligned_2d_box_v.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:74", "test"], ["include", "gz/msgs/annotated_oriented_3d_box_v.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:75", "test"], ["include", "gz/msgs/world_stats.pb.h", "ros_gz/ros_gz_bridge/test/utils/gz_test_msg.hpp:76", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.cpp:17", "test"], ["include", "marine_acoustic_msgs/msg/dvl.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.cpp:25", "test"], ["include", "gz/msgs/config.hh", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.cpp:27", "test"], ["include", "builtin_interfaces/msg/time.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:21", "test"], ["include", "std_msgs/msg/bool.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:23", "test"], ["include", "std_msgs/msg/color_rgba.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:24", "test"], ["include", "std_msgs/msg/empty.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:25", "test"], ["include", "std_msgs/msg/float32.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:26", "test"], ["include", "std_msgs/msg/float64.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:27", "test"], ["include", "std_msgs/msg/int32.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:28", "test"], ["include", "std_msgs/msg/u_int32.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:29", "test"], ["include", "std_msgs/msg/header.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:30", "test"], ["include", "std_msgs/msg/string.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:31", "test"], ["include", "actuator_msgs/msg/actuators.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:32", "test"], ["include", "geometry_msgs/msg/point.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:33", "test"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:34", "test"], ["include", "geometry_msgs/msg/pose_array.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:35", "test"], ["include", "geometry_msgs/msg/pose_with_covariance.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:36", "test"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:37", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:38", "test"], ["include", "geometry_msgs/msg/transform.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:39", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:40", "test"], ["include", "geometry_msgs/msg/twist.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:41", "test"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:42", "test"], ["include", "geometry_msgs/msg/twist_with_covariance.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:43", "test"], ["include", "geometry_msgs/msg/twist_with_covariance_stamped.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:44", "test"], ["include", "geometry_msgs/msg/quaternion.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:45", "test"], ["include", "geometry_msgs/msg/vector3.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:46", "test"], ["include", "geometry_msgs/msg/wrench.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:47", "test"], ["include", "geometry_msgs/msg/wrench_stamped.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:48", "test"], ["include", "gps_msgs/msg/gps_fix.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:49", "test"], ["include", "marine_acoustic_msgs/msg/dvl.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:50", "test"], ["include", "nav_msgs/msg/odometry.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:51", "test"], ["include", "ros_gz_interfaces/msg/air_speed.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:52", "test"], ["include", "ros_gz_interfaces/msg/altimeter.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:53", "test"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:54", "test"], ["include", "ros_gz_interfaces/msg/entity_factory.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:55", "test"], ["include", "ros_gz_interfaces/msg/entity_wrench.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:56", "test"], ["include", "ros_gz_interfaces/msg/gui_camera.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:57", "test"], ["include", "ros_gz_interfaces/msg/joint_wrench.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:58", "test"], ["include", "ros_gz_interfaces/msg/contact.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:59", "test"], ["include", "ros_gz_interfaces/msg/contacts.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:60", "test"], ["include", "ros_gz_interfaces/msg/float32_array.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:61", "test"], ["include", "ros_gz_interfaces/msg/dataframe.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:62", "test"], ["include", "ros_gz_interfaces/msg/light.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:63", "test"], ["include", "ros_gz_interfaces/msg/logical_camera_image.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:64", "test"], ["include", "ros_gz_interfaces/msg/log_playback_statistics.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:65", "test"], ["include", "ros_gz_interfaces/msg/material_color.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:66", "test"], ["include", "ros_gz_interfaces/msg/param_vec.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:67", "test"], ["include", "ros_gz_interfaces/msg/sensor_noise.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:68", "test"], ["include", "ros_gz_interfaces/msg/string_vec.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:69", "test"], ["include", "ros_gz_interfaces/msg/track_visual.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:70", "test"], ["include", "ros_gz_interfaces/msg/video_record.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:71", "test"], ["include", "ros_gz_interfaces/msg/world_statistics.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:72", "test"], ["include", "rosgraph_msgs/msg/clock.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:73", "test"], ["include", "sensor_msgs/msg/battery_state.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:74", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:75", "test"], ["include", "sensor_msgs/msg/fluid_pressure.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:76", "test"], ["include", "sensor_msgs/msg/image.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:77", "test"], ["include", "sensor_msgs/msg/imu.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:78", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:79", "test"], ["include", "sensor_msgs/msg/joy.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:80", "test"], ["include", "sensor_msgs/msg/laser_scan.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:81", "test"], ["include", "sensor_msgs/msg/magnetic_field.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:82", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:83", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:84", "test"], ["include", "sensor_msgs/msg/point_field.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:85", "test"], ["include", "sensor_msgs/msg/range.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:86", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:87", "test"], ["include", "trajectory_msgs/msg/joint_trajectory.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:88", "test"], ["include", "rcl_interfaces/msg/parameter_value.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:89", "test"], ["include", "vision_msgs/msg/detection2_d_array.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:90", "test"], ["include", "vision_msgs/msg/detection3_d_array.hpp", "ros_gz/ros_gz_bridge/test/utils/ros_test_msg.hpp:91", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_bridge/test/utils/test_utils.hpp:22", "test"]]
+  },
+  "ros_gz_image": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 4,
+     "export": 25,
+     "license": 5,
+     "maintainer": 6,
+     "name": 2,
+     "test_depend": 22,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ros_gz_bridge",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "gz_msgs_vendor",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "gz_transport_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "ros_gz_image",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 5]],
+    "line": 1,
+    "maintainer": [["Alejandro Hernandez", true, 6], ["Carlos Ag\u00fcero", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros_gz_image", 2]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 3]]
+   },
+   "path": "ros_gz/ros_gz_image",
+   "refs": [["find_package", "ament_cmake", "ros_gz/ros_gz_image/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros_core", "ros_gz/ros_gz_image/CMakeLists.txt:10", "build"], ["find_package", "image_transport", "ros_gz/ros_gz_image/CMakeLists.txt:11", "build"], ["find_package", "ros_gz_bridge", "ros_gz/ros_gz_image/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "ros_gz/ros_gz_image/CMakeLists.txt:13", "build"], ["find_package", "sensor_msgs", "ros_gz/ros_gz_image/CMakeLists.txt:14", "build"], ["find_package", "gz_transport_vendor", "ros_gz/ros_gz_image/CMakeLists.txt:16", "build"], ["find_package", "gz-transport", "ros_gz/ros_gz_image/CMakeLists.txt:17", "build"], ["find_package", "gz_msgs_vendor", "ros_gz/ros_gz_image/CMakeLists.txt:19", "build"], ["find_package", "gz-msgs", "ros_gz/ros_gz_image/CMakeLists.txt:20", "build"], ["find_package", "ament_lint_auto", "ros_gz/ros_gz_image/CMakeLists.txt:45", "test"], ["find_package", "ament_cmake_gtest", "ros_gz/ros_gz_image/CMakeLists.txt:49", "test"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_image/src/image_bridge.cpp:26", "build"], ["include", "image_transport/image_transport.hpp", "ros_gz/ros_gz_image/src/image_bridge.cpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_image/src/image_bridge.cpp:28", "build"], ["include", "ros_gz_bridge/convert.hpp", "ros_gz/ros_gz_image/src/image_bridge.cpp:29", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_image/test/test_image_bridge_teardown.cpp:20", "test"], ["include", "gz/msgs/image.pb.h", "ros_gz/ros_gz_image/test/test_image_bridge_teardown.cpp:21", "test"], ["include", "sys/wait.h", "ros_gz/ros_gz_image/test/test_image_bridge_teardown.cpp:25", "test"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_image/test/test_image_bridge_teardown.cpp:34", "test"]]
+  },
+  "ros_gz_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 6,
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 4,
+     "exec_depend": 18,
+     "export": 22,
+     "license": 5,
+     "maintainer": 8,
+     "member_of_group": 21,
+     "name": 2,
+     "test_depend": 20,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "ros_gz_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 5]],
+    "line": 1,
+    "maintainer": [["Alejandro Hernandez", true, 8], ["Carlos Ag\u00fcero", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 21]],
+    "metapackage": null,
+    "name": [["ros_gz_interfaces", 2]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 3]]
+   },
+   "path": "ros_gz/ros_gz_interfaces",
+   "refs": [["find_package", "ament_cmake", "ros_gz/ros_gz_interfaces/CMakeLists.txt:8", "build"], ["find_package", "builtin_interfaces", "ros_gz/ros_gz_interfaces/CMakeLists.txt:9", "build"], ["find_package", "rcl_interfaces", "ros_gz/ros_gz_interfaces/CMakeLists.txt:10", "build"], ["find_package", "std_msgs", "ros_gz/ros_gz_interfaces/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "ros_gz/ros_gz_interfaces/CMakeLists.txt:12", "build"], ["find_package", "rosidl_default_generators", "ros_gz/ros_gz_interfaces/CMakeLists.txt:13", "build"]]
+  },
+  "ros_gz_point_cloud": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 14,
+     "depend": 17,
+     "description": 7,
+     "export": 33,
+     "license": 10,
+     "maintainer": 8,
+     "name": 5,
+     "test_depend": 29,
+     "version": 6
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "point_cloud_transport",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "gz_common_vendor",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "gz_math_vendor",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "gz_msgs_vendor",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "gz_plugin_vendor",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "gz_rendering_vendor",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "gz_sim_vendor",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "gz_transport_vendor",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "ros_gz_point_cloud",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 4,
+    "maintainer": [["Alejandro Hernandez", true, 8], ["Carlos Ag\u00fcero", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros_gz_point_cloud", 5]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 6]]
+   },
+   "path": "ros_gz/ros_gz_point_cloud",
+   "refs": [["find_package", "ament_cmake", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros_core", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:10", "build"], ["find_package", "point_cloud_transport", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:12", "build"], ["find_package", "sensor_msgs", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:13", "build"], ["find_package", "gz_common_vendor", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:15", "build"], ["find_package", "gz-common", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:16", "build"], ["find_package", "gz_math_vendor", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:17", "build"], ["find_package", "gz-math", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:18", "build"], ["find_package", "gz_msgs_vendor", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:19", "build"], ["find_package", "gz-msgs", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:20", "build"], ["find_package", "gz_plugin_vendor", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:21", "build"], ["find_package", "gz-plugin", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:22", "build"], ["find_package", "gz_rendering_vendor", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:23", "build"], ["find_package", "gz-rendering", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:24", "build"], ["find_package", "gz_sim_vendor", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:25", "build"], ["find_package", "gz-sim", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:26", "build"], ["find_package", "gz_transport_vendor", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:27", "build"], ["find_package", "gz-transport", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:28", "build"], ["find_package", "ament_lint_auto", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:65", "test"], ["find_package", "ament_cmake_gtest", "ros_gz/ros_gz_point_cloud/CMakeLists.txt:68", "test"], ["include", "gz/msgs/image.pb.h", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:17", "build"], ["include", "gz/msgs/laserscan.pb.h", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:18", "build"], ["include", "gz/common/Event.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:32", "build"], ["include", "gz/math/Helpers.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:33", "build"], ["include", "gz/plugin/Register.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:34", "build"], ["include", "gz/rendering/DepthCamera.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:35", "build"], ["include", "gz/rendering/GpuRays.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:36", "build"], ["include", "gz/rendering/RenderEngine.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:37", "build"], ["include", "gz/rendering/RenderingIface.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:38", "build"], ["include", "gz/rendering/Scene.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:39", "build"], ["include", "gz/sim/components/DepthCamera.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:40", "build"], ["include", "gz/sim/components/GpuLidar.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:41", "build"], ["include", "gz/sim/components/RgbdCamera.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:42", "build"], ["include", "gz/sim/components/Sensor.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:43", "build"], ["include", "gz/sim/Util.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:44", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:45", "build"], ["include", "point_cloud_transport/point_cloud_transport.hpp", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:47", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:48", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:49", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "ros_gz/ros_gz_point_cloud/src/point_cloud.cpp:50", "build"], ["include", "gz/sim/System.hh", "ros_gz/ros_gz_point_cloud/src/point_cloud.hpp:19", "build"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_point_cloud/test/rgba_TEST.cpp:15", "test"]]
+  },
+  "ros_gz_sim": {
+   "compiles": true,
+   "include": {
+    "ros_gz_sim": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 63]],
+    "children": {
+     "author": 16,
+     "build_depend": 27,
+     "buildtool_depend": 21,
+     "buildtool_export_depend": 23,
+     "depend": 30,
+     "description": 7,
+     "exec_depend": 48,
+     "export": 62,
+     "license": 13,
+     "maintainer": 10,
+     "name": 5,
+     "test_depend": 55,
+     "version": 6
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      23
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "cli11",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "gz_math_vendor",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "gz_msgs_vendor",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "gz_sim_vendor",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "gz_transport_vendor",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      38
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "ros_gz_interfaces",
+      null,
+      {},
+      41
+     ],
+     [
+      "depend",
+      "simulation_interfaces",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      43
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      44
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      48
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      49
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      50
+     ],
+     [
+      "exec_depend",
+      "python3-catkin-pkg-modules",
+      null,
+      {},
+      51
+     ],
+     [
+      "exec_depend",
+      "ros_gz_bridge",
+      null,
+      {},
+      52
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      55
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      56
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      57
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      58
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      59
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      60
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "ros_gz_sim",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 13]],
+    "line": 4,
+    "maintainer": [["Alejandro Hernandez", true, 10], ["Carlos Ag\u00fcero", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros_gz_sim", 5]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 6]]
+   },
+   "path": "ros_gz/ros_gz_sim",
+   "refs": [["find_package", "CLI11", "ros_gz/ros_gz_sim/CMakeLists.txt:10", "build"], ["find_package", "ament_cmake", "ros_gz/ros_gz_sim/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_ros_core", "ros_gz/ros_gz_sim/CMakeLists.txt:12", "build"], ["find_package", "ament_index_cpp", "ros_gz/ros_gz_sim/CMakeLists.txt:13", "build"], ["find_package", "builtin_interfaces", "ros_gz/ros_gz_sim/CMakeLists.txt:14", "build"], ["find_package", "geometry_msgs", "ros_gz/ros_gz_sim/CMakeLists.txt:15", "build"], ["find_package", "gz_math_vendor", "ros_gz/ros_gz_sim/CMakeLists.txt:16", "build"], ["find_package", "gz-math", "ros_gz/ros_gz_sim/CMakeLists.txt:17", "build"], ["find_package", "gz_msgs_vendor", "ros_gz/ros_gz_sim/CMakeLists.txt:18", "build"], ["find_package", "gz-msgs", "ros_gz/ros_gz_sim/CMakeLists.txt:19", "build"], ["find_package", "gz_sim_vendor", "ros_gz/ros_gz_sim/CMakeLists.txt:20", "build"], ["find_package", "gz-sim", "ros_gz/ros_gz_sim/CMakeLists.txt:21", "build"], ["find_package", "gz_transport_vendor", "ros_gz/ros_gz_sim/CMakeLists.txt:22", "build"], ["find_package", "gz-transport", "ros_gz/ros_gz_sim/CMakeLists.txt:23", "build"], ["find_package", "rclcpp", "ros_gz/ros_gz_sim/CMakeLists.txt:24", "build"], ["find_package", "rclcpp_action", "ros_gz/ros_gz_sim/CMakeLists.txt:25", "build"], ["find_package", "rclcpp_components", "ros_gz/ros_gz_sim/CMakeLists.txt:26", "build"], ["find_package", "rcpputils", "ros_gz/ros_gz_sim/CMakeLists.txt:27", "build"], ["find_package", "ros_gz_interfaces", "ros_gz/ros_gz_sim/CMakeLists.txt:28", "build"], ["find_package", "simulation_interfaces", "ros_gz/ros_gz_sim/CMakeLists.txt:29", "build"], ["find_package", "std_msgs", "ros_gz/ros_gz_sim/CMakeLists.txt:30", "build"], ["find_package", "tf2", "ros_gz/ros_gz_sim/CMakeLists.txt:31", "build"], ["find_package", "tf2_ros", "ros_gz/ros_gz_sim/CMakeLists.txt:32", "build"], ["find_package", "ament_lint_auto", "ros_gz/ros_gz_sim/CMakeLists.txt:274", "test"], ["find_package", "ament_cmake_gtest", "ros_gz/ros_gz_sim/CMakeLists.txt:278", "test"], ["find_package", "launch_testing_ament_cmake", "ros_gz/ros_gz_sim/CMakeLists.txt:279", "test"], ["find_package", "ament_cmake_pytest", "ros_gz/ros_gz_sim/CMakeLists.txt:383", "test"], ["include", "rclcpp/clock.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/Stopwatch.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/delete_entity.hpp:24", "build"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/delete_entity.hpp:25", "build"], ["include", "ros_gz_interfaces/srv/delete_entity.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/delete_entity.hpp:26", "build"], ["include", "gz/utils/ImplPtr.hh", "ros_gz/ros_gz_sim/include/ros_gz_sim/gz_simulation_interfaces.hpp:20", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/gz_simulation_interfaces.hpp:21", "build"], ["include", "gz/utils/ImplPtr.hh", "ros_gz/ros_gz_sim/include/ros_gz_sim/gzserver.hpp:18", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/gzserver.hpp:19", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/set_entity_pose.hpp:24", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/set_entity_pose.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/set_entity_pose.hpp:26", "build"], ["include", "ros_gz_interfaces/srv/set_entity_pose.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/set_entity_pose.hpp:27", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/set_entity_pose.hpp:28", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/set_entity_pose.hpp:29", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/spawn_entity.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/spawn_entity.hpp:27", "build"], ["include", "ros_gz_interfaces/srv/spawn_entity.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/spawn_entity.hpp:28", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/spawn_entity.hpp:29", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "ros_gz/ros_gz_sim/include/ros_gz_sim/spawn_entity.hpp:30", "build"], ["include", "rclcpp/clock.hpp", "ros_gz/ros_gz_sim/src/Stopwatch.cpp:20", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/create.cpp:15", "build"], ["include", "gz/msgs/entity.pb.h", "ros_gz/ros_gz_sim/src/create.cpp:16", "build"], ["include", "gz/msgs/entity_factory_with_ns.pb.h", "ros_gz/ros_gz_sim/src/create.cpp:17", "build"], ["include", "CLI/CLI.hpp", "ros_gz/ros_gz_sim/src/create.cpp:30", "build"], ["include", "gz/math/Pose3.hh", "ros_gz/ros_gz_sim/src/create.cpp:32", "build"], ["include", "gz/msgs/Utility.hh", "ros_gz/ros_gz_sim/src/create.cpp:33", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/src/create.cpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/create.cpp:36", "build"], ["include", "rcpputils/scope_exit.hpp", "ros_gz/ros_gz_sim/src/create.cpp:37", "build"], ["include", "std_msgs/msg/string.hpp", "ros_gz/ros_gz_sim/src/create.cpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/delete_entity.cpp:21", "build"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_sim/src/delete_entity.cpp:22", "build"], ["include", "ros_gz_interfaces/srv/delete_entity.hpp", "ros_gz/ros_gz_sim/src/delete_entity.cpp:23", "build"], ["include", "CLI/CLI.hpp", "ros_gz/ros_gz_sim/src/delete_entity_main.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/delete_entity_main.cpp:22", "build"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_sim/src/delete_entity_main.cpp:23", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/actions/simulate_steps.cpp:17", "build"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/actions/simulate_steps.cpp:18", "build"], ["include", "simulation_interfaces/action/simulate_steps.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/actions/simulate_steps.cpp:28", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/actions/simulate_steps.hpp:21", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/actions/simulate_steps.hpp:22", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:17", "build"], ["include", "gz/msgs/details/world_stats.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:18", "build"], ["include", "gz/msgs/empty.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:19", "build"], ["include", "gz/msgs/world_control_state.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:20", "build"], ["include", "gz/msgs/world_stats.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:21", "build"], ["include", "gz/msgs/scene.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:22", "build"], ["include", "gz/sim/Util.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:37", "build"], ["include", "gz/sim/components/AngularVelocity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:38", "build"], ["include", "gz/sim/components/CanonicalLink.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:39", "build"], ["include", "gz/sim/components/LinearVelocity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:40", "build"], ["include", "gz/sim/components/Pose.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:41", "build"], ["include", "rclcpp/logging.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.cpp:42", "build"], ["include", "gz/msgs/world_stats.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:18", "build"], ["include", "gz/msgs/serialized_map.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:19", "build"], ["include", "gz/msgs/stringmsg_v.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:20", "build"], ["include", "gz/msgs/world_control_state.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:21", "build"], ["include", "gz/math/Pose3.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:33", "build"], ["include", "gz/sim/Entity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:34", "build"], ["include", "gz/sim/EntityComponentManager.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:35", "build"], ["include", "gz/sim/Util.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:36", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:38", "build"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gazebo_proxy.hpp:39", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:25", "build"], ["include", "gz/sim/components/Name.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:26", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:27", "build"], ["include", "gz/sim/components/SemanticCategory.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:28", "build"], ["include", "gz/sim/components/SemanticTags.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:29", "build"], ["include", "simulation_interfaces/msg/entity_category.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:31", "build"], ["include", "simulation_interfaces/msg/entity_filters.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:32", "build"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:33", "build"], ["include", "simulation_interfaces/msg/tags_filter.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.cpp:34", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.hpp:22", "build"], ["include", "gz/sim/components/Name.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.hpp:23", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.hpp:24", "build"], ["include", "gz/sim/components/SemanticCategory.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.hpp:25", "build"], ["include", "gz/sim/components/SemanticTags.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.hpp:26", "build"], ["include", "simulation_interfaces/msg/entity_filters.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.hpp:28", "build"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_entity_filters.hpp:29", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:17", "build"], ["include", "gz/msgs/entity.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:18", "build"], ["include", "gz/msgs/stringmsg_v.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:19", "build"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:20", "build"], ["include", "gz/msgs/world_stats.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:21", "build"], ["include", "gz/math/Pose3.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:28", "build"], ["include", "gz/sim/Util.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:29", "build"], ["include", "gz/sim/components/Model.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:30", "build"], ["include", "gz/sim/components/Name.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:31", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:33", "build"], ["include", "rclcpp/utilities.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:34", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:35", "build"], ["include", "rclcpp_action/server.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/gz_simulation_interfaces.cpp:36", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/handler_base.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/handler_base.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/delete_entity.cpp:17", "build"], ["include", "simulation_interfaces/srv/delete_entity.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/delete_entity.cpp:22", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/delete_entity.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/delete_entity.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:17", "build"], ["include", "gz/sim/Entity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:23", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:24", "build"], ["include", "gz/sim/components/Model.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:25", "build"], ["include", "gz/sim/components/Name.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:26", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:27", "build"], ["include", "gz/sim/components/SemanticCategory.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:28", "build"], ["include", "gz/sim/components/SemanticTags.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:29", "build"], ["include", "simulation_interfaces/msg/bounds.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:30", "build"], ["include", "simulation_interfaces/msg/entity_category.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:31", "build"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:32", "build"], ["include", "simulation_interfaces/msg/tags_filter.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:33", "build"], ["include", "simulation_interfaces/srv/get_entities.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.cpp:34", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.hpp:20", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.hpp:21", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.hpp:22", "build"], ["include", "simulation_interfaces/msg/entity_filters.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.hpp:23", "build"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities.hpp:24", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities_states.cpp:17", "build"], ["include", "gz/sim/components/Model.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities_states.cpp:21", "build"], ["include", "gz/sim/components/Name.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities_states.cpp:22", "build"], ["include", "simulation_interfaces/msg/bounds.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities_states.cpp:23", "build"], ["include", "simulation_interfaces/srv/get_entities_states.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities_states.cpp:24", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities_states.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entities_states.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:17", "build"], ["include", "gz/msgs/serialized_map.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:18", "build"], ["include", "gz/msgs/world_control_state.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:19", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:23", "build"], ["include", "gz/sim/components/Model.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:24", "build"], ["include", "gz/sim/components/Name.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:25", "build"], ["include", "gz/sim/components/SemanticCategory.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:26", "build"], ["include", "gz/sim/components/SemanticDescription.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:27", "build"], ["include", "gz/sim/components/SemanticTags.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:28", "build"], ["include", "simulation_interfaces/srv/get_entity_info.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.cpp:31", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_info.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:17", "build"], ["include", "gz/sim/Entity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:23", "build"], ["include", "gz/sim/Link.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:24", "build"], ["include", "gz/sim/Model.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:25", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:26", "build"], ["include", "gz/sim/Util.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:27", "build"], ["include", "gz/sim/components/AngularVelocity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:28", "build"], ["include", "gz/sim/components/CanonicalLink.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:29", "build"], ["include", "gz/sim/components/LinearVelocity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:30", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:31", "build"], ["include", "gz/sim/components/Pose.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:32", "build"], ["include", "simulation_interfaces/srv/get_entity_state.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.cpp:36", "build"], ["include", "gz/msgs/details/world_stats.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.hpp:18", "build"], ["include", "gz/sim/EntityComponentManager.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.hpp:23", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.hpp:24", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.hpp:25", "build"], ["include", "simulation_interfaces/msg/entity_state.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.hpp:26", "build"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_entity_state.hpp:27", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulation_state.cpp:17", "build"], ["include", "simulation_interfaces/srv/get_simulation_state.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulation_state.cpp:22", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulation_state.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulation_state.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulator_features.cpp:17", "build"], ["include", "simulation_interfaces/srv/get_simulator_features.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulator_features.cpp:22", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulator_features.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/get_simulator_features.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/reset_simulation.cpp:17", "build"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/reset_simulation.cpp:18", "build"], ["include", "simulation_interfaces/srv/reset_simulation.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/reset_simulation.cpp:24", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/reset_simulation.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/reset_simulation.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:17", "build"], ["include", "gz/msgs/serialized_map.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:18", "build"], ["include", "gz/msgs/world_control_state.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:19", "build"], ["include", "gz/sim/Model.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:27", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:28", "build"], ["include", "gz/sim/Util.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:29", "build"], ["include", "gz/sim/components/AngularVelocityCmd.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:30", "build"], ["include", "gz/sim/components/LinearVelocityCmd.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:31", "build"], ["include", "gz/sim/components/PoseCmd.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:32", "build"], ["include", "simulation_interfaces/srv/set_entity_state.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.cpp:36", "build"], ["include", "gz/sim/EntityComponentManager.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.hpp:21", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.hpp:22", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.hpp:23", "build"], ["include", "simulation_interfaces/msg/entity_state.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.hpp:24", "build"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_entity_state.hpp:25", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_simulation_state.cpp:17", "build"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_simulation_state.cpp:18", "build"], ["include", "simulation_interfaces/srv/set_simulation_state.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_simulation_state.cpp:24", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_simulation_state.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/set_simulation_state.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:17", "build"], ["include", "gz/msgs/entity_factory_with_ns.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:18", "build"], ["include", "gz/msgs/stringmsg.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:19", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:27", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:28", "build"], ["include", "gz/sim/components/Name.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:29", "build"], ["include", "gz/sim/components/ParentEntity.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:30", "build"], ["include", "gz/sim/components/World.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:31", "build"], ["include", "sdf/Actor.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:32", "build"], ["include", "sdf/Light.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:33", "build"], ["include", "sdf/Model.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:34", "build"], ["include", "sdf/Root.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:35", "build"], ["include", "simulation_interfaces/srv/spawn_entity.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.cpp:38", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/spawn_entity.hpp:21", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/step_simulation.cpp:17", "build"], ["include", "gz/msgs/world_control.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/step_simulation.cpp:18", "build"], ["include", "simulation_interfaces/srv/step_simulation.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/step_simulation.cpp:24", "build"], ["include", "rclcpp/node.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/step_simulation.hpp:20", "build"], ["include", "rclcpp/service.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/services/step_simulation.hpp:21", "build"], ["include", "gz/math/Pose3.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.cpp:17", "build"], ["include", "gz/math/Vector3.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.cpp:18", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.cpp:20", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.cpp:21", "build"], ["include", "gz/msgs/time.pb.h", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.hpp:18", "build"], ["include", "gz/math/Pose3.hh", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.hpp:20", "build"], ["include", "simulation_interfaces/msg/entity_state.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.hpp:21", "build"], ["include", "builtin_interfaces/msg/time.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.hpp:23", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.hpp:24", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "ros_gz/ros_gz_sim/src/gz_simulation_interfaces/utils.hpp:25", "build"], ["include", "gz/common/Console.hh", "ros_gz/ros_gz_sim/src/gzserver.cpp:21", "build"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/src/gzserver.cpp:22", "build"], ["include", "gz/sim/ServerConfig.hh", "ros_gz/ros_gz_sim/src/gzserver.cpp:23", "build"], ["include", "gz/sim/SystemLoader.hh", "ros_gz/ros_gz_sim/src/gzserver.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/gzserver.cpp:25", "build"], ["include", "rclcpp/utilities.hpp", "ros_gz/ros_gz_sim/src/gzserver.cpp:26", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros_gz/ros_gz_sim/src/gzserver.cpp:27", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/src/remove.cpp:15", "build"], ["include", "gz/msgs/entity.pb.h", "ros_gz/ros_gz_sim/src/remove.cpp:16", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/remove.cpp:21", "build"], ["include", "rcpputils/scope_exit.hpp", "ros_gz/ros_gz_sim/src/remove.cpp:22", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/src/remove.cpp:23", "build"], ["include", "geometry_msgs/msg/point.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:23", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:24", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:26", "build"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:27", "build"], ["include", "ros_gz_interfaces/srv/set_entity_pose.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:28", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:29", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose.cpp:30", "build"], ["include", "CLI/CLI.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose_main.cpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose_main.cpp:23", "build"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_sim/src/set_entity_pose_main.cpp:24", "build"], ["include", "CLI/CLI.hpp", "ros_gz/ros_gz_sim/src/spawn_entity.cpp:23", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "ros_gz/ros_gz_sim/src/spawn_entity.cpp:24", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "ros_gz/ros_gz_sim/src/spawn_entity.cpp:25", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/src/spawn_entity_main.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/spawn_entity_main.cpp:22", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "ros_gz/ros_gz_sim/src/spawn_entity_main.cpp:23", "build"], ["include", "gz/msgs/stringmsg_v.pb.h", "ros_gz/ros_gz_sim/src/world_name.hpp:18", "build"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/src/world_name.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/src/world_name.hpp:24", "build"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/test/test_create.cpp:16", "test"], ["include", "gz/msgs/entity_factory_with_ns.pb.h", "ros_gz/ros_gz_sim/test/test_create.cpp:17", "test"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/test/test_create.cpp:23", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_sim/test/test_delete_entity.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/test/test_delete_entity.cpp:23", "test"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_sim/test/test_delete_entity.cpp:24", "test"], ["include", "ros_gz_interfaces/srv/delete_entity.hpp", "ros_gz/ros_gz_sim/test/test_delete_entity.cpp:25", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_shutdown.cpp:15", "test"], ["include", "gz/msgs/stringmsg_v.pb.h", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_shutdown.cpp:16", "test"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_shutdown.cpp:27", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_shutdown.cpp:28", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:15", "test"], ["include", "gz/common/Filesystem.hh", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:20", "test"], ["include", "gz/sim/Server.hh", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:22", "test"], ["include", "gz/sim/ServerConfig.hh", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:23", "test"], ["include", "gz/sim/components/Namespace.hh", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:24", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:26", "test"], ["include", "simulation_interfaces/msg/result.hpp", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:27", "test"], ["include", "simulation_interfaces/srv/spawn_entity.hpp", "ros_gz/ros_gz_sim/test/test_gz_simulation_interfaces_spawn_entity.cpp:28", "test"], ["include", "gz/msgs/boolean.pb.h", "ros_gz/ros_gz_sim/test/test_remove.cpp:15", "test"], ["include", "gz/msgs/entity.pb.h", "ros_gz/ros_gz_sim/test/test_remove.cpp:16", "test"], ["include", "gz/transport/Node.hh", "ros_gz/ros_gz_sim/test/test_remove.cpp:23", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:23", "test"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:24", "test"], ["include", "geometry_msgs/msg/quaternion.hpp", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:25", "test"], ["include", "ros_gz_interfaces/msg/entity.hpp", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:26", "test"], ["include", "ros_gz_interfaces/srv/set_entity_pose.hpp", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:27", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:28", "test"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "ros_gz/ros_gz_sim/test/test_set_entity_pose.cpp:29", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_sim/test/test_spawn_entity.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/test/test_spawn_entity.cpp:23", "test"], ["include", "geometry_msgs/msg/pose.hpp", "ros_gz/ros_gz_sim/test/test_spawn_entity.cpp:24", "test"], ["include", "ros_gz_interfaces/srv/spawn_entity.hpp", "ros_gz/ros_gz_sim/test/test_spawn_entity.cpp:25", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_sim/test/test_stop_signal.cpp:15", "test"], ["include", "gz_simulation_interfaces/stop_signal.hpp", "ros_gz/ros_gz_sim/test/test_stop_signal.cpp:21", "test"], ["include", "gtest/gtest.h", "ros_gz/ros_gz_sim/test/test_stopwatch.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "ros_gz/ros_gz_sim/test/test_stopwatch.cpp:23", "test"], ["include", "rclcpp/time_source.hpp", "ros_gz/ros_gz_sim/test/test_stopwatch.cpp:24", "test"], ["include", "rosgraph_msgs/msg/clock.hpp", "ros_gz/ros_gz_sim/test/test_stopwatch.cpp:27", "test"]]
+  },
+  "ros_gz_sim_demos": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 11,
+     "description": 4,
+     "exec_depend": 13,
+     "export": 39,
+     "license": 5,
+     "maintainer": 6,
+     "name": 2,
+     "test_depend": 34,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "gz_sim_vendor",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "image_transport_plugins",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "marine_acoustic_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ros_gz_bridge",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ros_gz_sim",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ros_gz_image",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rqt_image_view",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rqt_plot",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "rqt_topic",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "rviz_imu_plugin",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "sdformat_urdf",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "launch_xml",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "ros_gz_sim_demos",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 5]],
+    "line": 1,
+    "maintainer": [["Alejandro Hernandez", true, 6], ["Carlos Ag\u00fcero", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros_gz_sim_demos", 2]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 3]]
+   },
+   "path": "ros_gz/ros_gz_sim_demos",
+   "refs": [["find_package", "ament_cmake", "ros_gz/ros_gz_sim_demos/CMakeLists.txt:5", "build"], ["find_package", "ament_lint_auto", "ros_gz/ros_gz_sim_demos/CMakeLists.txt:8", "test"], ["find_package", "ament_cmake_pytest", "ros_gz/ros_gz_sim_demos/CMakeLists.txt:11", "test"]]
+  },
+  "test_ros_gz_bridge": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 14,
+     "depend": 17,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "ros_gz_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "test_ros_gz_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Alejandro Hernandez", true, 7], ["Carlos Ag\u00fcero", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["test_ros_gz_bridge", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.0.3", null, 5]]
+   },
+   "path": "ros_gz/test_ros_gz_bridge",
+   "refs": [["find_package", "ament_cmake", "ros_gz/test_ros_gz_bridge/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros_core", "ros_gz/test_ros_gz_bridge/CMakeLists.txt:10", "build"], ["find_package", "ros_gz_bridge", "ros_gz/test_ros_gz_bridge/CMakeLists.txt:11", "build"], ["find_package", "ament_lint_auto", "ros_gz/test_ros_gz_bridge/CMakeLists.txt:15", "test"], ["find_package", "ament_cmake_gtest", "ros_gz/test_ros_gz_bridge/CMakeLists.txt:18", "test"], ["find_package", "launch_testing_ament_cmake", "ros_gz/test_ros_gz_bridge/CMakeLists.txt:19", "test"], ["include", "gtest/gtest.h", "ros_gz/test_ros_gz_bridge/src/test_ros_gz_bridge.cpp:15", "build"], ["include", "ros_gz_bridge/ros_gz_bridge.hpp", "ros_gz/test_ros_gz_bridge/src/test_ros_gz_bridge.cpp:17", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ros_gz",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/gazebosim/ros_gz.git",
+ "version": "ros2",
+ "warn": 3
+}

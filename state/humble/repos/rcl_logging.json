@@ -1,0 +1,335 @@
+{
+ "commit": "5bab8cf7a19c466de77aee35fa55778298563c57",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rcl_logging_interface": {
+   "deny": [],
+   "fingerprint": "9117ecd62cd9188ae9ff",
+   "unresolved": false,
+   "warn": []
+  },
+  "rcl_logging_noop": {
+   "deny": [],
+   "fingerprint": "79a04513ac3e75a28de8",
+   "unresolved": false,
+   "warn": []
+  },
+  "rcl_logging_spdlog": {
+   "deny": [],
+   "fingerprint": "f564c25be244b3608b98",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "rcl_logging_interface": {
+   "compiles": true,
+   "include": {
+    "rcl_logging_interface": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 23,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "rcpputils",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rcl_logging_interface",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Chris Lalancette", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rcl_logging_interface", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rcl_logging/rcl_logging_interface",
+   "refs": [["find_package", "ament_cmake_ros", "rcl_logging/rcl_logging_interface/CMakeLists.txt:18", "build"], ["find_package", "rcutils", "rcl_logging/rcl_logging_interface/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "rcl_logging/rcl_logging_interface/CMakeLists.txt:49", "test"], ["find_package", "ament_cmake_gtest", "rcl_logging/rcl_logging_interface/CMakeLists.txt:52", "test"], ["find_package", "rcpputils", "rcl_logging/rcl_logging_interface/CMakeLists.txt:53", "test"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_interface/include/rcl_logging_interface/rcl_logging_interface.h:19", "build"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_interface/src/logging_dir.c:15", "build"], ["include", "rcutils/env.h", "rcl_logging/rcl_logging_interface/src/logging_dir.c:16", "build"], ["include", "rcutils/error_handling.h", "rcl_logging/rcl_logging_interface/src/logging_dir.c:17", "build"], ["include", "rcutils/filesystem.h", "rcl_logging/rcl_logging_interface/src/logging_dir.c:18", "build"], ["include", "rcutils/format_string.h", "rcl_logging/rcl_logging_interface/src/logging_dir.c:19", "build"], ["include", "rcutils/strdup.h", "rcl_logging/rcl_logging_interface/src/logging_dir.c:20", "build"], ["include", "gtest/gtest.h", "rcl_logging/rcl_logging_interface/test/test_get_logging_directory.cpp:18", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rcl_logging/rcl_logging_interface/test/test_get_logging_directory.cpp:20", "test"], ["include", "rcpputils/env.hpp", "rcl_logging/rcl_logging_interface/test/test_get_logging_directory.cpp:21", "test"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_interface/test/test_get_logging_directory.cpp:22", "test"], ["include", "rcutils/env.h", "rcl_logging/rcl_logging_interface/test/test_get_logging_directory.cpp:23", "test"], ["include", "rcutils/error_handling.h", "rcl_logging/rcl_logging_interface/test/test_get_logging_directory.cpp:24", "test"]]
+  },
+  "rcl_logging_noop": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "depend": 18,
+     "description": 6,
+     "export": 29,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 27,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "python3-empy",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcl_logging_interface",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rcl_logging_noop",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Chris Lalancette", true, 8]],
+    "member_of_group": [["rcl_logging_packages", null, 27]],
+    "metapackage": null,
+    "name": [["rcl_logging_noop", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rcl_logging/rcl_logging_noop",
+   "refs": [["find_package", "ament_cmake_ros", "rcl_logging/rcl_logging_noop/CMakeLists.txt:14", "build"], ["find_package", "rcl_logging_interface", "rcl_logging/rcl_logging_noop/CMakeLists.txt:15", "build"], ["find_package", "rcutils", "rcl_logging/rcl_logging_noop/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "rcl_logging/rcl_logging_noop/CMakeLists.txt:36", "test"], ["include", "rcl_logging_interface/rcl_logging_interface.h", "rcl_logging/rcl_logging_noop/src/rcl_logging_noop/rcl_logging_noop.cpp:15", "build"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_noop/src/rcl_logging_noop/rcl_logging_noop.cpp:16", "build"]]
+  },
+  "rcl_logging_spdlog": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 12,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "depend": 20,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 33,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 31,
+     "name": 4,
+     "test_depend": 27,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "spdlog_vendor",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "spdlog",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rcl_logging_interface",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "spdlog_vendor",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "spdlog",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "performance_test_fixture",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rcl_logging_spdlog",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Chris Lalancette", true, 8]],
+    "member_of_group": [["rcl_logging_packages", null, 31]],
+    "metapackage": null,
+    "name": [["rcl_logging_spdlog", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rcl_logging/rcl_logging_spdlog",
+   "refs": [["find_package", "ament_cmake_ros", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:14", "build"], ["find_package", "rcl_logging_interface", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:15", "build"], ["find_package", "rcpputils", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:16", "build"], ["find_package", "rcutils", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:17", "build"], ["find_package", "spdlog_vendor", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:18", "build"], ["find_package", "spdlog", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:47", "test"], ["find_package", "performance_test_fixture", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:50", "test"], ["find_package", "ament_cmake_gtest", "rcl_logging/rcl_logging_spdlog/CMakeLists.txt:55", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:23", "build"], ["include", "rcpputils/env.hpp", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:24", "build"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:25", "build"], ["include", "rcutils/logging.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:26", "build"], ["include", "rcutils/process.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:27", "build"], ["include", "rcutils/snprintf.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:28", "build"], ["include", "rcutils/time.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:29", "build"], ["include", "spdlog/spdlog.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:31", "build"], ["include", "spdlog/sinks/basic_file_sink.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:32", "build"], ["include", "rcl_logging_interface/rcl_logging_interface.h", "rcl_logging/rcl_logging_spdlog/src/rcl_logging_spdlog.cpp:34", "build"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_spdlog/test/benchmark/benchmark_logging_interface.cpp:16", "test"], ["include", "rcutils/logging.h", "rcl_logging/rcl_logging_spdlog/test/benchmark/benchmark_logging_interface.cpp:17", "test"], ["include", "rcl_logging_interface/rcl_logging_interface.h", "rcl_logging/rcl_logging_spdlog/test/benchmark/benchmark_logging_interface.cpp:19", "test"], ["include", "performance_test_fixture/performance_test_fixture.hpp", "rcl_logging/rcl_logging_spdlog/test/benchmark/benchmark_logging_interface.cpp:23", "test"], ["include", "gtest/gtest.h", "rcl_logging/rcl_logging_spdlog/test/fixtures.hpp:24", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rcl_logging/rcl_logging_spdlog/test/fixtures.hpp:26", "test"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_spdlog/test/fixtures.hpp:27", "test"], ["include", "rcutils/env.h", "rcl_logging/rcl_logging_spdlog/test/fixtures.hpp:28", "test"], ["include", "rcutils/error_handling.h", "rcl_logging/rcl_logging_spdlog/test/fixtures.hpp:29", "test"], ["include", "rcutils/process.h", "rcl_logging/rcl_logging_spdlog/test/fixtures.hpp:30", "test"], ["include", "rcutils/types/string_array.h", "rcl_logging/rcl_logging_spdlog/test/fixtures.hpp:31", "test"], ["include", "gmock/gmock.h", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:19", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:21", "test"], ["include", "rcpputils/env.hpp", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:22", "test"], ["include", "rcutils/allocator.h", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:23", "test"], ["include", "rcutils/env.h", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:24", "test"], ["include", "rcutils/error_handling.h", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:25", "test"], ["include", "rcutils/logging.h", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:26", "test"], ["include", "rcutils/testing/fault_injection.h", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:27", "test"], ["include", "rcl_logging_interface/rcl_logging_interface.h", "rcl_logging/rcl_logging_spdlog/test/test_logging_interface.cpp:30", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "rcl_logging",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/ros2/rcl_logging.git",
+ "version": "humble",
+ "warn": 0
+}

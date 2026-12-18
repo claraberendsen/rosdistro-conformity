@@ -1,0 +1,2311 @@
+{
+ "commit": "991ecfb595025a8a695a856bce1f06492f427656",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "mcap_vendor": {
+   "deny": [],
+   "fingerprint": "8ae0ef8360cfc332b6fb",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros2bag": {
+   "deny": [],
+   "fingerprint": "9821226bb3fef2ab6cf7",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/ros2bag/package.xml:3"], []]
+   ]
+  },
+  "rosbag2": {
+   "deny": [],
+   "fingerprint": "fbdbc2a124a24e971925",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2/package.xml:2"], []]
+   ]
+  },
+  "rosbag2_compression": {
+   "deny": [],
+   "fingerprint": "4fa95da378fcc7498901",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2_compression/package.xml:3"], []],
+    ["transitive-only", "pluginlib", "build", "find_package, include", ["rosbag2/rosbag2_compression/CMakeLists.txt:24", "rosbag2/rosbag2_compression/src/rosbag2_compression/compression_factory_impl.hpp:24", "rosbag2/rosbag2_compression/test/rosbag2_compression/fake_compressor.cpp:17", "rosbag2/rosbag2_compression/test/rosbag2_compression/fake_decompressor.cpp:17"], ["rosbag2_cpp", "rosbag2_storage"]]
+   ]
+  },
+  "rosbag2_compression_zstd": {
+   "deny": [],
+   "fingerprint": "5e0e73d10f243d0dd703",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rosbag2_storage", "test", "include", ["rosbag2/rosbag2_compression_zstd/test/rosbag2_compression_zstd/test_zstd_compressor.cpp:31"], ["rosbag2_compression"]]
+   ]
+  },
+  "rosbag2_cpp": {
+   "deny": [],
+   "fingerprint": "7b084dbc9c2b06e19940",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2_cpp/package.xml:2"], []]
+   ]
+  },
+  "rosbag2_interfaces": {
+   "deny": [],
+   "fingerprint": "2e9e304cd7800e5b3a08",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbag2_performance_benchmarking": {
+   "deny": [],
+   "fingerprint": "58b9beed41e8683a985a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcutils", "build", "find_package", ["rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:15"], ["rclcpp", "rmw", "rosbag2_compression", "rosbag2_cpp", "rosbag2_storage", "std_msgs"]]
+   ]
+  },
+  "rosbag2_py": {
+   "deny": [],
+   "fingerprint": "aa63975dc4cb2a6b2683",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbag2_storage": {
+   "deny": [],
+   "fingerprint": "9a9fcda274441c6c015a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2_storage/package.xml:2"], []]
+   ]
+  },
+  "rosbag2_storage_default_plugins": {
+   "deny": [],
+   "fingerprint": "5293eb0df6ad324734e7",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2_storage_default_plugins/package.xml:2"], []]
+   ]
+  },
+  "rosbag2_storage_mcap": {
+   "deny": [],
+   "fingerprint": "7692a6eb27d0436a0faa",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp", "test", "include", ["rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:15", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:16"], ["rosbag2_test_common"]],
+    ["transitive-only", "rcpputils", "build", "include", ["rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:15", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:16"], ["pluginlib", "rosbag2_storage"]]
+   ]
+  },
+  "rosbag2_storage_mcap_testdata": {
+   "deny": [],
+   "fingerprint": "24132614e3e5db4721de",
+   "unresolved": false,
+   "warn": []
+  },
+  "rosbag2_test_common": {
+   "deny": [],
+   "fingerprint": "899cda944a55db1375cc",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2_test_common/package.xml:3"], []],
+    ["transitive-only", "rcpputils", "build", "include", ["rosbag2/rosbag2_test_common/include/rosbag2_test_common/temporary_directory_fixture.hpp:22"], ["rclcpp"]]
+   ]
+  },
+  "rosbag2_tests": {
+   "deny": [],
+   "fingerprint": "c74938247f8f10b87c13",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2_tests/package.xml:3"], []],
+    ["transitive-only", "rcutils", "test", "include", ["rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:20", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:26", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:24"], ["rclcpp", "rcpputils", "ros2bag", "rosbag2_compression", "rosbag2_compression_zstd", "rosbag2_cpp", "rosbag2_storage", "rosbag2_storage_default_plugins", "rosbag2_test_common", "std_msgs", "test_msgs"]]
+   ]
+  },
+  "rosbag2_transport": {
+   "deny": [],
+   "fingerprint": "236c9344012f71398e5a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/rosbag2_transport/package.xml:3"], []],
+    ["transitive-only", "rcl", "build", "find_package, include", ["rosbag2/rosbag2_transport/CMakeLists.txt:27", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:26"], ["rclcpp", "rosbag2_compression", "rosbag2_cpp"]],
+    ["transitive-only", "rcpputils", "build", "include", ["rosbag2/rosbag2_transport/src/rosbag2_transport/topic_filter.cpp:24", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_rewrite.cpp:21"], ["rclcpp", "rosbag2_compression", "rosbag2_cpp", "rosbag2_interfaces", "rosbag2_storage"]],
+    ["transitive-only", "rcutils", "build", "find_package, include", ["rosbag2/rosbag2_transport/CMakeLists.txt:29", "rosbag2/rosbag2_transport/src/rosbag2_transport/logging.hpp:21", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:30"], ["rclcpp", "rmw", "rosbag2_compression", "rosbag2_cpp", "rosbag2_interfaces", "rosbag2_storage"]],
+    ["transitive-only", "rmw_implementation_cmake", "build", "find_package", ["rosbag2/rosbag2_transport/CMakeLists.txt:35"], ["rclcpp", "rosbag2_compression", "rosbag2_cpp"]],
+    ["transitive-only", "rosgraph_msgs", "build", "include", ["rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:53", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_publish_clock.cpp:22", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:33"], ["rclcpp", "rosbag2_compression", "rosbag2_cpp"]]
+   ]
+  },
+  "shared_queues_vendor": {
+   "deny": [],
+   "fingerprint": "e663efa23a793c42acf7",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/shared_queues_vendor/package.xml:3"], []]
+   ]
+  },
+  "sqlite3_vendor": {
+   "deny": [],
+   "fingerprint": "140bf79576af20302c11",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/sqlite3_vendor/package.xml:3"], []]
+   ]
+  },
+  "zstd_vendor": {
+   "deny": [],
+   "fingerprint": "df8677573e836cfe8f6e",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["rosbag2/zstd_vendor/package.xml:3"], []]
+   ]
+  }
+ },
+ "packages": {
+  "mcap_vendor": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "export": 17,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "git",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "zstd_vendor",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mcap_vendor",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Foxglove", true, 7], ["Michael Orlov", true, 8], ["ROS Tooling Working Group", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mcap_vendor", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/mcap_vendor",
+   "refs": [["find_package", "ament_cmake", "rosbag2/mcap_vendor/CMakeLists.txt:5", "build"], ["find_package", "zstd_vendor", "rosbag2/mcap_vendor/CMakeLists.txt:6", "build"], ["find_package", "zstd", "rosbag2/mcap_vendor/CMakeLists.txt:7", "build"], ["include", "mcap/mcap.hpp", "rosbag2/mcap_vendor/src/main.cpp:16", "build"]]
+  },
+  "ros2bag": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 31]],
+    "children": {
+     "description": 6,
+     "exec_depend": 16,
+     "export": 30,
+     "license": 14,
+     "maintainer": 9,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "ros2cli",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rosbag2_py",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros2bag",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 14]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 9], ["Geoffrey Biggs", true, 10], ["Michel Hidalgo", true, 11], ["Emerson Knapp", true, 12], ["ROS Tooling Working Group", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros2bag", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/ros2bag",
+   "refs": []
+  },
+  "rosbag2": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 5,
+     "exec_depend": 15,
+     "export": 31,
+     "license": 11,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 28,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "ros2bag",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rosbag2_compression",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosbag2_py",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rosbag2_storage",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rosbag2_transport",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "shared_queues_vendor",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rosbag2_compression_zstd",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "sqlite3_vendor",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "rosbag2_tests",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "rosbag2",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Michael Orlov", true, 6], ["Geoffrey Biggs", true, 7], ["Michel Hidalgo", true, 8], ["Emerson Knapp", true, 9], ["ROS Tooling Working Group", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 4]]
+   },
+   "path": "rosbag2/rosbag2",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2/CMakeLists.txt:4", "build"]]
+  },
+  "rosbag2_compression": {
+   "compiles": true,
+   "include": {
+    "rosbag2_compression": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 27,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_compression",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_compression", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_compression",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_compression/CMakeLists.txt:23", "build"], ["find_package", "pluginlib", "rosbag2/rosbag2_compression/CMakeLists.txt:24", "build"], ["find_package", "rcpputils", "rosbag2/rosbag2_compression/CMakeLists.txt:25", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_compression/CMakeLists.txt:26", "build"], ["find_package", "rosbag2_cpp", "rosbag2/rosbag2_compression/CMakeLists.txt:27", "build"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_compression/CMakeLists.txt:28", "build"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_compression/CMakeLists.txt:69", "test"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_compression/CMakeLists.txt:70", "test"], ["find_package", "rclcpp", "rosbag2/rosbag2_compression/CMakeLists.txt:71", "test"], ["find_package", "rosbag2_test_common", "rosbag2/rosbag2_compression/CMakeLists.txt:72", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/base_compressor_interface.hpp:20", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/base_decompressor_interface.hpp:21", "build"], ["include", "rosbag2_cpp/converter.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:25", "build"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:26", "build"], ["include", "rosbag2_cpp/serialization_format_converter_factory.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:27", "build"], ["include", "rosbag2_cpp/serialization_format_converter_factory_interface.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:28", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:30", "build"], ["include", "rosbag2_storage/storage_factory.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:31", "build"], ["include", "rosbag2_storage/storage_factory_interface.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:32", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:33", "build"], ["include", "rosbag2_storage/storage_interfaces/read_only_interface.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_reader.hpp:34", "build"], ["include", "rcpputils/thread_safety_annotations.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:28", "build"], ["include", "rosbag2_cpp/converter.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:30", "build"], ["include", "rosbag2_cpp/converter_options.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:31", "build"], ["include", "rosbag2_cpp/serialization_format_converter_factory.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:32", "build"], ["include", "rosbag2_cpp/serialization_format_converter_factory_interface.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:33", "build"], ["include", "rosbag2_cpp/writers/sequential_writer.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:34", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:36", "build"], ["include", "rosbag2_storage/storage_factory.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:37", "build"], ["include", "rosbag2_storage/storage_factory_interface.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:38", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:39", "build"], ["include", "rosbag2_storage/storage_interfaces/base_io_interface.hpp", "rosbag2/rosbag2_compression/include/rosbag2_compression/sequential_compression_writer.hpp:40", "build"], ["include", "pluginlib/class_loader.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/compression_factory_impl.hpp:24", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_compression/src/rosbag2_compression/logging.hpp:21", "build"], ["include", "rcpputils/asserts.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_reader.cpp:23", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_reader.cpp:24", "build"], ["include", "rcpputils/asserts.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_writer.cpp:25", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_writer.cpp:26", "build"], ["include", "rcutils/filesystem.h", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_writer.cpp:28", "build"], ["include", "rosbag2_cpp/info.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_writer.cpp:30", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_writer.cpp:32", "build"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_compression/src/rosbag2_compression/sequential_compression_writer.cpp:33", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/fake_compressor.cpp:17", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/fake_compressor.hpp:21", "test"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/fake_decompressor.cpp:17", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/fake_decompressor.cpp:19", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/fake_decompressor.hpp:21", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_compression.hpp:18", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_compression_factory.hpp:18", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_converter.hpp:18", "test"], ["include", "rosbag2_cpp/converter_interfaces/serialization_format_converter.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_converter.hpp:23", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_converter.hpp:25", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_converter_factory.hpp:18", "test"], ["include", "rosbag2_cpp/serialization_format_converter_factory_interface.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_converter_factory.hpp:24", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_metadata_io.hpp:18", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_metadata_io.hpp:24", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_metadata_io.hpp:25", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage.hpp:18", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage.hpp:24", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage.hpp:25", "test"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage.hpp:26", "test"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage.hpp:27", "test"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage.hpp:28", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage_factory.hpp:18", "test"], ["include", "rosbag2_storage/storage_factory_interface.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage_factory.hpp:24", "test"], ["include", "rosbag2_storage/storage_interfaces/read_only_interface.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage_factory.hpp:25", "test"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/mock_storage_factory.hpp:26", "test"], ["include", "gtest/gtest.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_compression_factory.cpp:15", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_compression_options.cpp:15", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_reader.cpp:15", "test"], ["include", "rcpputils/asserts.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_reader.cpp:23", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_reader.cpp:24", "test"], ["include", "rosbag2_cpp/reader.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_reader.cpp:28", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_writer.cpp:15", "test"], ["include", "rcpputils/asserts.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_writer.cpp:23", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_writer.cpp:24", "test"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_writer.cpp:29", "test"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_writer.cpp:31", "test"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_compression/test/rosbag2_compression/test_sequential_compression_writer.cpp:32", "test"]]
+  },
+  "rosbag2_compression_zstd": {
+   "compiles": true,
+   "include": {
+    "rosbag2_compression_zstd": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 29,
+     "license": 11,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosbag2_compression",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "zstd_vendor",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_compression_zstd",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["ROS 2 Tooling WG", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_compression_zstd", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_compression_zstd",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:23", "build"], ["find_package", "pluginlib", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:24", "build"], ["find_package", "rcpputils", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:25", "build"], ["find_package", "rosbag2_compression", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:26", "build"], ["find_package", "zstd_vendor", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:27", "build"], ["find_package", "zstd", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:28", "build"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:68", "test"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:69", "test"], ["find_package", "rclcpp", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:70", "test"], ["find_package", "rosbag2_test_common", "rosbag2/rosbag2_compression_zstd/CMakeLists.txt:71", "test"], ["include", "rosbag2_compression/base_compressor_interface.hpp", "rosbag2/rosbag2_compression_zstd/include/rosbag2_compression_zstd/zstd_compressor.hpp:26", "build"], ["include", "rosbag2_compression/base_decompressor_interface.hpp", "rosbag2/rosbag2_compression_zstd/include/rosbag2_compression_zstd/zstd_decompressor.hpp:26", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression_zstd/src/rosbag2_compression_zstd/compression_utils.hpp:27", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_compression_zstd/src/rosbag2_compression_zstd/logging.hpp:21", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression_zstd/src/rosbag2_compression_zstd/zstd_compressor.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_compression_zstd/src/rosbag2_compression_zstd/zstd_compressor.cpp:148", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression_zstd/src/rosbag2_compression_zstd/zstd_decompressor.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_compression_zstd/src/rosbag2_compression_zstd/zstd_decompressor.cpp:141", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_compression_zstd/test/rosbag2_compression_zstd/test_zstd_compressor.cpp:24", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_compression_zstd/test/rosbag2_compression_zstd/test_zstd_compressor.cpp:26", "test"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_compression_zstd/test/rosbag2_compression_zstd/test_zstd_compressor.cpp:31", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_compression_zstd/test/rosbag2_compression_zstd/test_zstd_compressor.cpp:33", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_compression_zstd/test/rosbag2_compression_zstd/test_zstd_compressor.cpp:35", "test"]]
+  },
+  "rosbag2_cpp": {
+   "compiles": true,
+   "include": {
+    "rosbag2_cpp": {
+     "dirs": ["cache", "clocks", "converter_interfaces", "plugins", "reader_interfaces", "readers", "types", "writer_interfaces", "writers"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 42]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 5,
+     "export": 41,
+     "license": 11,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 29,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rmw_implementation",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rosidl_runtime_c",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rosidl_runtime_cpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_cpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "shared_queues_vendor",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_mcap",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "rmw_implementation_cmake",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "test_msgs",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "rosbag2_cpp",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Michael Orlov", true, 6], ["Geoffrey Biggs", true, 7], ["Michel Hidalgo", true, 8], ["Emerson Knapp", true, 9], ["ROS Tooling Working Group", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_cpp", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 4]]
+   },
+   "path": "rosbag2/rosbag2_cpp",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_cpp/CMakeLists.txt:41", "build"], ["find_package", "ament_index_cpp", "rosbag2/rosbag2_cpp/CMakeLists.txt:42", "build"], ["find_package", "pluginlib", "rosbag2/rosbag2_cpp/CMakeLists.txt:43", "build"], ["find_package", "rclcpp", "rosbag2/rosbag2_cpp/CMakeLists.txt:44", "build"], ["find_package", "rcpputils", "rosbag2/rosbag2_cpp/CMakeLists.txt:45", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_cpp/CMakeLists.txt:46", "build"], ["find_package", "rmw", "rosbag2/rosbag2_cpp/CMakeLists.txt:47", "build"], ["find_package", "rmw_implementation", "rosbag2/rosbag2_cpp/CMakeLists.txt:48", "build"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_cpp/CMakeLists.txt:49", "build"], ["find_package", "rosidl_runtime_c", "rosbag2/rosbag2_cpp/CMakeLists.txt:50", "build"], ["find_package", "rosidl_runtime_cpp", "rosbag2/rosbag2_cpp/CMakeLists.txt:51", "build"], ["find_package", "rosidl_typesupport_cpp", "rosbag2/rosbag2_cpp/CMakeLists.txt:52", "build"], ["find_package", "rosidl_typesupport_introspection_cpp", "rosbag2/rosbag2_cpp/CMakeLists.txt:53", "build"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_cpp/CMakeLists.txt:132", "test"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_cpp/CMakeLists.txt:133", "test"], ["find_package", "std_msgs", "rosbag2/rosbag2_cpp/CMakeLists.txt:134", "test"], ["find_package", "test_msgs", "rosbag2/rosbag2_cpp/CMakeLists.txt:135", "test"], ["find_package", "rmw_implementation_cmake", "rosbag2/rosbag2_cpp/CMakeLists.txt:136", "test"], ["include", "rclcpp/function_traits.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/bag_events.hpp:23", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/cache_buffer_interface.hpp:22", "build"], ["include", "rcpputils/thread_safety_annotations.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/circular_message_cache.hpp:24", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/circular_message_cache.hpp:31", "build"], ["include", "rcpputils/thread_safety_annotations.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/message_cache.hpp:26", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/message_cache.hpp:33", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/message_cache_buffer.hpp:24", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/message_cache_circular_buffer.hpp:24", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/cache/message_cache_interface.hpp:22", "build"], ["include", "rclcpp/clock.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/clocks/player_clock.hpp:23", "build"], ["include", "rclcpp/time.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/clocks/player_clock.hpp:24", "build"], ["include", "rcutils/time.h", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/clocks/player_clock.hpp:25", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/converter.hpp:29", "build"], ["include", "rcpputils/shared_library.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/converter.hpp:31", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/converter_interfaces/serialization_format_deserializer.hpp:22", "build"], ["include", "rosidl_runtime_c/message_type_support_struct.h", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/converter_interfaces/serialization_format_deserializer.hpp:23", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/converter_interfaces/serialization_format_serializer.hpp:22", "build"], ["include", "rosidl_runtime_c/message_type_support_struct.h", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/converter_interfaces/serialization_format_serializer.hpp:23", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/info.hpp:22", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/logging.hpp:21", "build"], ["include", "pluginlib/class_loader.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/plugins/plugin_utils.hpp:23", "build"], ["include", "rclcpp/serialization.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader.hpp:23", "build"], ["include", "rclcpp/serialized_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader.hpp:24", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader.hpp:31", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader.hpp:32", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader.hpp:33", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader.hpp:34", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader.hpp:35", "build"], ["include", "rcutils/types.h", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader_interfaces/base_reader_interface.hpp:21", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader_interfaces/base_reader_interface.hpp:26", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader_interfaces/base_reader_interface.hpp:27", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader_interfaces/base_reader_interface.hpp:28", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader_interfaces/base_reader_interface.hpp:29", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reader_interfaces/base_reader_interface.hpp:30", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/readers/sequential_reader.hpp:30", "build"], ["include", "rosbag2_storage/storage_factory.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/readers/sequential_reader.hpp:31", "build"], ["include", "rosbag2_storage/storage_factory_interface.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/readers/sequential_reader.hpp:32", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/readers/sequential_reader.hpp:33", "build"], ["include", "rosbag2_storage/storage_interfaces/read_only_interface.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/readers/sequential_reader.hpp:34", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reindexer.hpp:31", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reindexer.hpp:39", "build"], ["include", "rosbag2_storage/storage_factory.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reindexer.hpp:40", "build"], ["include", "rosbag2_storage/storage_factory_interface.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reindexer.hpp:41", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reindexer.hpp:42", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reindexer.hpp:43", "build"], ["include", "rosbag2_storage/storage_interfaces/read_only_interface.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/reindexer.hpp:44", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/storage_options.hpp:18", "build"], ["include", "rcutils/allocator.h", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/types/introspection_message.hpp:20", "build"], ["include", "rcutils/time.h", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/types/introspection_message.hpp:21", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/types/introspection_message.hpp:23", "build"], ["include", "rcpputils/shared_library.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/typesupport_helpers.hpp:25", "build"], ["include", "rosidl_runtime_cpp/message_type_support_decl.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/typesupport_helpers.hpp:27", "build"], ["include", "rclcpp/serialization.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer.hpp:24", "build"], ["include", "rclcpp/serialized_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer.hpp:25", "build"], ["include", "rclcpp/time.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer.hpp:26", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer.hpp:33", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer.hpp:34", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer.hpp:35", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer_interfaces/base_writer_interface.hpp:24", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer_interfaces/base_writer_interface.hpp:25", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writer_interfaces/base_writer_interface.hpp:26", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writers/sequential_writer.hpp:34", "build"], ["include", "rosbag2_storage/storage_factory.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writers/sequential_writer.hpp:35", "build"], ["include", "rosbag2_storage/storage_factory_interface.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writers/sequential_writer.hpp:36", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writers/sequential_writer.hpp:37", "build"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_cpp/include/rosbag2_cpp/writers/sequential_writer.hpp:38", "build"], ["include", "rcpputils/thread_safety_annotations.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/clocks/time_controller_clock.cpp:21", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/converter.cpp:26", "build"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/converter.cpp:27", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/converter.cpp:28", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/info.cpp:21", "build"], ["include", "rosbag2_storage/logging.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/info.cpp:22", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/info.cpp:23", "build"], ["include", "rosbag2_storage/storage_interfaces/read_only_interface.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/info.cpp:24", "build"], ["include", "rosbag2_storage/storage_factory.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/info.cpp:25", "build"], ["include", "rcpputils/asserts.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/readers/sequential_reader.cpp:21", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/readers/sequential_reader.cpp:22", "build"], ["include", "rcpputils/asserts.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/reindexer.cpp:33", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/reindexer.cpp:34", "build"], ["include", "rcutils/filesystem.h", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/reindexer.cpp:36", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/reindexer.cpp:42", "build"], ["include", "ament_index_cpp/get_resources.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/rmw_implemented_serialization_format_converter.cpp:22", "build"], ["include", "rcpputils/find_library.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/rmw_implemented_serialization_format_converter.cpp:23", "build"], ["include", "rcpputils/shared_library.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/rmw_implemented_serialization_format_converter.cpp:24", "build"], ["include", "rmw/rmw.h", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/rmw_implemented_serialization_format_converter.cpp:25", "build"], ["include", "pluginlib/class_loader.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/serialization_format_converter_factory_impl.hpp:25", "build"], ["include", "rcutils/allocator.h", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/types/introspection_message.cpp:21", "build"], ["include", "rcutils/strdup.h", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/types/introspection_message.cpp:22", "build"], ["include", "rcutils/time.h", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/types/introspection_message.cpp:23", "build"], ["include", "rosidl_typesupport_cpp/message_type_support.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/types/introspection_message.cpp:25", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/types/introspection_message.cpp:27", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/types/introspection_message.cpp:28", "build"], ["include", "ament_index_cpp/get_resources.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/typesupport_helpers.cpp:24", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/typesupport_helpers.cpp:25", "build"], ["include", "rcpputils/shared_library.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/typesupport_helpers.cpp:27", "build"], ["include", "rosidl_runtime_cpp/message_type_support_decl.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/typesupport_helpers.cpp:29", "build"], ["include", "rclcpp/logging.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:25", "build"], ["include", "rclcpp/serialized_message.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:26", "build"], ["include", "rclcpp/time.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:27", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:32", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:33", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:34", "build"], ["include", "rosbag2_storage/default_storage_id.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:35", "build"], ["include", "rmw/rmw.h", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writer.cpp:37", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writers/sequential_writer.cpp:27", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/src/rosbag2_cpp/writers/sequential_writer.cpp:32", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/converter_test_plugin.cpp:40", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_cache_consumer.hpp:18", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_converter.hpp:18", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_converter.hpp:25", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_converter_factory.hpp:18", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_message_cache.hpp:18", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_message_cache.hpp:25", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_metadata_io.hpp:18", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_metadata_io.hpp:24", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_metadata_io.hpp:25", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage.hpp:18", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage.hpp:24", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage.hpp:25", "test"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage.hpp:26", "test"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage.hpp:27", "test"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage.hpp:28", "test"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage.hpp:29", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage_factory.hpp:18", "test"], ["include", "rosbag2_storage/storage_factory_interface.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage_factory.hpp:24", "test"], ["include", "rosbag2_storage/storage_interfaces/read_only_interface.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage_factory.hpp:25", "test"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/mock_storage_factory.hpp:26", "test"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/serializer_test_plugin.cpp:29", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_circular_message_cache.cpp:15", "test"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_circular_message_cache.cpp:23", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_circular_message_cache.cpp:24", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_compression_options.cpp:15", "test"], ["include", "rosbag2_cpp/compression_options.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_compression_options.cpp:19", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_converter_factory.cpp:15", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:22", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:27", "test"], ["include", "rosbag2_storage/default_storage_id.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:28", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:29", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:31", "test"], ["include", "rosbag2_test_common/tested_storage_ids.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:32", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_info.cpp:34", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_message_cache.cpp:15", "test"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_message_cache.cpp:26", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_message_cache.cpp:27", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_multifile_reader.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_multifile_reader.cpp:22", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_multifile_reader.cpp:27", "test"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_multifile_reader.cpp:28", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:22", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:28", "test"], ["include", "rosbag2_storage/default_storage_id.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:29", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:30", "test"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:31", "test"], ["include", "rosbag2_test_common/tested_storage_ids.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:33", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:34", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_reader.cpp:36", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:24", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:29", "test"], ["include", "rosbag2_storage/default_storage_id.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:30", "test"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:31", "test"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:32", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:34", "test"], ["include", "rosbag2_test_common/tested_storage_ids.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_sequential_writer.cpp:35", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_serialization_converter.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_serialization_converter.cpp:22", "test"], ["include", "rmw/rmw.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_serialization_converter.cpp:29", "test"], ["include", "rclcpp/serialization.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_serialization_converter.cpp:30", "test"], ["include", "rclcpp/serialized_message.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_serialization_converter.cpp:31", "test"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_serialization_converter.cpp:35", "test"], ["include", "std_msgs/msg/string.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_serialization_converter.cpp:36", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_storage_without_metadata_file.cpp:15", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_storage_without_metadata_file.cpp:23", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_storage_without_metadata_file.cpp:24", "test"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_storage_without_metadata_file.cpp:25", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_time_controller_clock.cpp:15", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_typesupport_helpers.cpp:15", "test"], ["include", "ament_index_cpp/get_package_prefix.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_typesupport_helpers.cpp:21", "test"], ["include", "rcpputils/shared_library.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/test_typesupport_helpers.cpp:23", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:15", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:25", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:26", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:27", "test"], ["include", "test_msgs/msg/bounded_sequences.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:28", "test"], ["include", "test_msgs/msg/multi_nested.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:29", "test"], ["include", "test_msgs/msg/nested.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:30", "test"], ["include", "test_msgs/msg/strings.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:31", "test"], ["include", "test_msgs/msg/unbounded_sequences.hpp", "rosbag2/rosbag2_cpp/test/rosbag2_cpp/types/test_ros2_message.cpp:32", "test"]]
+  },
+  "rosbag2_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "build_depend": 17,
+     "buildtool_depend": 14,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 27,
+     "license": 12,
+     "maintainer": 7,
+     "member_of_group": 25,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [["rosidl_interface_packages", null, 25]],
+    "metapackage": null,
+    "name": [["rosbag2_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_interfaces",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_interfaces/CMakeLists.txt:11", "build"], ["find_package", "builtin_interfaces", "rosbag2/rosbag2_interfaces/CMakeLists.txt:12", "build"], ["find_package", "rosidl_default_generators", "rosbag2/rosbag2_interfaces/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_interfaces/CMakeLists.txt:34", "test"]]
+  },
+  "rosbag2_performance_benchmarking": {
+   "compiles": true,
+   "include": {
+    "rosbag2_performance_benchmarking": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 26,
+     "license": 11,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rosbag2_compression",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_performance_benchmarking",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Adam Dabrowski", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_performance_benchmarking", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:14", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:15", "build"], ["find_package", "rosbag2_compression", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:16", "build"], ["find_package", "rosbag2_cpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:17", "build"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:18", "build"], ["find_package", "rmw", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:19", "build"], ["find_package", "std_msgs", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:20", "build"], ["find_package", "yaml_cpp_vendor", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:21", "build"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/CMakeLists.txt:83", "test"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/bag_config.hpp:19", "build"], ["include", "rclcpp/utilities.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/byte_producer.hpp:23", "build"], ["include", "std_msgs/msg/byte_multi_array.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/byte_producer.hpp:24", "build"], ["include", "rclcpp/node.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/config_utils.hpp:21", "build"], ["include", "std_msgs/msg/byte_multi_array.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/message_queue.hpp:26", "build"], ["include", "rclcpp/qos.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/publisher_group_config.hpp:20", "build"], ["include", "rclcpp/node.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/result_utils.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/writer_benchmark.hpp:23", "build"], ["include", "rosbag2_compression/compression_options.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/writer_benchmark.hpp:24", "build"], ["include", "rosbag2_cpp/writers/sequential_writer.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/include/rosbag2_performance_benchmarking/writer_benchmark.hpp:25", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/benchmark_publishers.cpp:24", "build"], ["include", "rclcpp/node.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/benchmark_publishers.cpp:25", "build"], ["include", "rclcpp/qos.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/benchmark_publishers.cpp:26", "build"], ["include", "std_msgs/msg/byte_multi_array.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/benchmark_publishers.cpp:27", "build"], ["include", "rclcpp/qos.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/config_utils.cpp:20", "build"], ["include", "rosbag2_storage/default_storage_id.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/config_utils.cpp:22", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/result_utils.cpp:23", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/result_utils.cpp:24", "build"], ["include", "rosbag2_storage/yaml.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/result_utils.cpp:25", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/results_writer.cpp:17", "build"], ["include", "rclcpp/node.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/results_writer.cpp:18", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/writer_benchmark.cpp:19", "build"], ["include", "rosbag2_compression/sequential_compression_writer.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/writer_benchmark.cpp:20", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/writer_benchmark.cpp:21", "build"], ["include", "rmw/rmw.h", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/writer_benchmark.cpp:22", "build"], ["include", "std_msgs/msg/byte_multi_array.hpp", "rosbag2/rosbag2_performance/rosbag2_performance_benchmarking/src/writer_benchmark.cpp:23", "build"]]
+  },
+  "rosbag2_py": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "author": 14,
+     "build_depend": 21,
+     "buildtool_depend": 17,
+     "depend": 23,
+     "description": 6,
+     "exec_depend": 29,
+     "export": 40,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 31,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "python_cmake_module",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "python3-dev",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "pybind11_vendor",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rosbag2_compression",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rosbag2_transport",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "rpyutils",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "rosidl_runtime_py",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_py",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_py", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_py",
+   "refs": [["find_package", "python_cmake_module", "rosbag2/rosbag2_py/CMakeLists.txt:20", "build"], ["find_package", "PythonExtra", "rosbag2/rosbag2_py/CMakeLists.txt:21", "build"], ["find_package", "ament_cmake", "rosbag2/rosbag2_py/CMakeLists.txt:27", "build"], ["find_package", "ament_cmake_python", "rosbag2/rosbag2_py/CMakeLists.txt:28", "build"], ["find_package", "ament_cmake_ros", "rosbag2/rosbag2_py/CMakeLists.txt:29", "build"], ["find_package", "rosbag2_compression", "rosbag2/rosbag2_py/CMakeLists.txt:30", "build"], ["find_package", "rosbag2_cpp", "rosbag2/rosbag2_py/CMakeLists.txt:31", "build"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_py/CMakeLists.txt:32", "build"], ["find_package", "rosbag2_transport", "rosbag2/rosbag2_py/CMakeLists.txt:33", "build"], ["find_package", "Python3", "rosbag2/rosbag2_py/CMakeLists.txt:36", "build"], ["find_package", "pybind11_vendor", "rosbag2/rosbag2_py/CMakeLists.txt:38", "build"], ["find_package", "pybind11", "rosbag2/rosbag2_py/CMakeLists.txt:39", "build"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_py/CMakeLists.txt:109", "test"], ["find_package", "ament_cmake_pytest", "rosbag2/rosbag2_py/CMakeLists.txt:111", "test"], ["include", "rosbag2_cpp/info.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_info.cpp:18", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_info.cpp:19", "build"], ["include", "rosbag2_compression/sequential_compression_reader.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:21", "build"], ["include", "rosbag2_cpp/converter_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:22", "build"], ["include", "rosbag2_cpp/plugins/plugin_utils.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:23", "build"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:24", "build"], ["include", "rosbag2_cpp/reader.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:25", "build"], ["include", "rosbag2_storage/storage_interfaces/read_only_interface.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:26", "build"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:27", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:28", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:29", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reader.cpp:30", "build"], ["include", "rosbag2_cpp/reindexer.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reindexer.cpp:27", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_reindexer.cpp:28", "build"], ["include", "rosbag2_cpp/converter_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_storage.cpp:18", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_storage.cpp:19", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_storage.cpp:20", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_storage.cpp:21", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_storage.cpp:22", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:24", "build"], ["include", "rosbag2_storage/yaml.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:25", "build"], ["include", "rosbag2_transport/bag_rewrite.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:26", "build"], ["include", "rosbag2_transport/play_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:27", "build"], ["include", "rosbag2_transport/player.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:28", "build"], ["include", "rosbag2_transport/reader_writer_factory.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:29", "build"], ["include", "rosbag2_transport/record_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:30", "build"], ["include", "rosbag2_transport/recorder.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_transport.cpp:31", "build"], ["include", "rosbag2_compression/sequential_compression_writer.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:20", "build"], ["include", "rosbag2_cpp/converter_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:21", "build"], ["include", "rosbag2_cpp/plugins/plugin_utils.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:22", "build"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:23", "build"], ["include", "rosbag2_cpp/writers/sequential_writer.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:24", "build"], ["include", "rosbag2_cpp/serialization_format_converter_factory.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:25", "build"], ["include", "rosbag2_storage/default_storage_id.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:26", "build"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:27", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:28", "build"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:29", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:30", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/_writer.cpp:31", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/format_bag_metadata.cpp:29", "build"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_py/src/rosbag2_py/format_bag_metadata.hpp:20", "build"], ["include", "pybind11/pybind11.h", "rosbag2/rosbag2_py/src/rosbag2_py/pybind11.hpp:24", "build"], ["include", "pybind11/stl.h", "rosbag2/rosbag2_py/src/rosbag2_py/pybind11.hpp:28", "build"], ["include", "pybind11/chrono.h", "rosbag2/rosbag2_py/src/rosbag2_py/pybind11.hpp:29", "build"]]
+  },
+  "rosbag2_storage": {
+   "compiles": true,
+   "include": {
+    "rosbag2_storage": {
+     "dirs": ["storage_interfaces"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 5,
+     "export": 26,
+     "license": 11,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 20,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "rosbag2_storage",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Michael Orlov", true, 6], ["Geoffrey Biggs", true, 7], ["Michel Hidalgo", true, 8], ["Emerson Knapp", true, 9], ["ROS Tooling Working Group", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_storage", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 4]]
+   },
+   "path": "rosbag2/rosbag2_storage",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_storage/CMakeLists.txt:23", "build"], ["find_package", "pluginlib", "rosbag2/rosbag2_storage/CMakeLists.txt:24", "build"], ["find_package", "rcpputils", "rosbag2/rosbag2_storage/CMakeLists.txt:25", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_storage/CMakeLists.txt:26", "build"], ["find_package", "yaml_cpp_vendor", "rosbag2/rosbag2_storage/CMakeLists.txt:27", "build"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_storage/CMakeLists.txt:75", "test"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_storage/CMakeLists.txt:76", "test"], ["find_package", "rosbag2_test_common", "rosbag2/rosbag2_storage/CMakeLists.txt:77", "test"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_storage/include/rosbag2_storage/logging.hpp:21", "build"], ["include", "rcutils/types/uint8_array.h", "rosbag2/rosbag2_storage/include/rosbag2_storage/ros_helper.hpp:20", "build"], ["include", "rcutils/types/uint8_array.h", "rosbag2/rosbag2_storage/include/rosbag2_storage/serialized_bag_message.hpp:21", "build"], ["include", "rcutils/time.h", "rosbag2/rosbag2_storage/include/rosbag2_storage/serialized_bag_message.hpp:22", "build"], ["include", "rcutils/types.h", "rosbag2/rosbag2_storage/include/rosbag2_storage/storage_interfaces/read_only_interface.hpp:20", "build"], ["include", "yaml-cpp/yaml.h", "rosbag2/rosbag2_storage/include/rosbag2_storage/yaml.hpp:27", "build"], ["include", "pluginlib/class_loader.hpp", "rosbag2/rosbag2_storage/src/rosbag2_storage/impl/storage_factory_impl.hpp:23", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_storage/src/rosbag2_storage/metadata_io.cpp:21", "build"], ["include", "rcutils/filesystem.h", "rosbag2/rosbag2_storage/src/rosbag2_storage/metadata_io.cpp:23", "build"], ["include", "rcutils/types.h", "rosbag2/rosbag2_storage/src/rosbag2_storage/ros_helper.cpp:20", "build"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_metadata_serialization.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_metadata_serialization.cpp:31", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_metadata_serialization.cpp:32", "test"], ["include", "yaml-cpp/yaml.h", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_metadata_serialization.cpp:33", "test"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_plugin.cpp:21", "test"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_read_only_plugin.cpp:20", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_ros_helper.cpp:15", "test"], ["include", "gtest/gtest.h", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_storage_factory.cpp:15", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_storage/test/rosbag2_storage/test_storage_options.cpp:15", "test"]]
+  },
+  "rosbag2_storage_default_plugins": {
+   "compiles": true,
+   "include": {
+    "rosbag2_storage_default_plugins": {
+     "dirs": ["sqlite"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 5,
+     "export": 27,
+     "license": 11,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 22,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sqlite3_vendor",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "rosbag2_storage_default_plugins",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Michael Orlov", true, 6], ["Geoffrey Biggs", true, 7], ["Michel Hidalgo", true, 8], ["Emerson Knapp", true, 9], ["ROS Tooling Working Group", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_storage_default_plugins", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 4]]
+   },
+   "path": "rosbag2/rosbag2_storage_default_plugins",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:23", "build"], ["find_package", "pluginlib", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:24", "build"], ["find_package", "rcpputils", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:25", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:26", "build"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:27", "build"], ["find_package", "sqlite3_vendor", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:28", "build"], ["find_package", "SQLite3", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:29", "build"], ["find_package", "yaml_cpp_vendor", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:30", "build"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:75", "test"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:76", "test"], ["find_package", "rosbag2_test_common", "rosbag2/rosbag2_storage_default_plugins/CMakeLists.txt:77", "test"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_statement_wrapper.hpp:27", "build"], ["include", "rcpputils/thread_safety_annotations.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_storage.hpp:25", "build"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_storage.hpp:26", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_storage.hpp:27", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_storage.hpp:28", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_storage.hpp:29", "build"], ["include", "rcutils/types.h", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_wrapper.hpp:24", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_wrapper.hpp:25", "build"], ["include", "rosbag2_storage/storage_interfaces/base_io_interface.hpp", "rosbag2/rosbag2_storage_default_plugins/include/rosbag2_storage_default_plugins/sqlite/sqlite_wrapper.hpp:26", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/logging.hpp:21", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_statement_wrapper.cpp:24", "build"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_statement_wrapper.cpp:25", "build"], ["include", "sys/stat.h", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_storage.cpp:17", "build"], ["include", "rcpputils/env.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_storage.cpp:31", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_storage.cpp:32", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_storage.cpp:34", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_storage.cpp:35", "build"], ["include", "rosbag2_storage/yaml.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_storage.cpp:36", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_storage.cpp:678", "build"], ["include", "rcutils/types.h", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_wrapper.cpp:25", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_storage_default_plugins/src/rosbag2_storage_default_plugins/sqlite/sqlite_wrapper.cpp:26", "build"], ["include", "gtest/gtest.h", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/storage_test_fixture.hpp:18", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/storage_test_fixture.hpp:31", "test"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/storage_test_fixture.hpp:33", "test"], ["include", "rcutils/snprintf.h", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/storage_test_fixture.hpp:34", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/storage_test_fixture.hpp:36", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/storage_test_fixture.hpp:41", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_storage.cpp:15", "test"], ["include", "rcpputils/env.hpp", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_storage.cpp:25", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_storage.cpp:27", "test"], ["include", "rcutils/snprintf.h", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_storage.cpp:29", "test"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_storage.cpp:31", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_wrapper.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_wrapper.cpp:21", "test"], ["include", "rcutils/types.h", "rosbag2/rosbag2_storage_default_plugins/test/rosbag2_storage_default_plugins/sqlite/test_sqlite_wrapper.cpp:23", "test"]]
+  },
+  "rosbag2_storage_mcap": {
+   "compiles": true,
+   "include": {
+    "rosbag2_storage_mcap": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 29,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "mcap_vendor",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rcpputils",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_mcap_testdata",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_storage_mcap",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Foxglove", true, 7], ["Michael Orlov", true, 8], ["ROS Tooling Working Group", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_storage_mcap", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_storage_mcap",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:21", "build"], ["find_package", "ament_index_cpp", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:22", "build"], ["find_package", "mcap_vendor", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:23", "build"], ["find_package", "pluginlib", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:24", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:25", "build"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:26", "build"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:85", "test"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:86", "test"], ["find_package", "rcpputils", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:87", "test"], ["find_package", "rosbag2_test_common", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:88", "test"], ["find_package", "std_msgs", "rosbag2/rosbag2_storage_mcap/CMakeLists.txt:89", "test"], ["include", "rcpputils/env.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:15", "build"], ["include", "rcpputils/thread_safety_annotations.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:16", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:17", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:18", "build"], ["include", "rosbag2_storage/ros_helper.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:19", "build"], ["include", "rosbag2_storage/storage_interfaces/read_write_interface.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:20", "build"], ["include", "rosbag2_storage/yaml.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:24", "build"], ["include", "yaml-cpp/yaml.h", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:35", "build"], ["include", "mcap/mcap.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:46", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbag2/rosbag2_storage_mcap/src/mcap_storage.cpp:826", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "rosbag2/rosbag2_storage_mcap/src/message_definition_cache.cpp:17", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "rosbag2/rosbag2_storage_mcap/src/message_definition_cache.cpp:18", "build"], ["include", "ament_index_cpp/get_resource.hpp", "rosbag2/rosbag2_storage_mcap/src/message_definition_cache.cpp:19", "build"], ["include", "ament_index_cpp/get_resources.hpp", "rosbag2/rosbag2_storage_mcap/src/message_definition_cache.cpp:20", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_storage_mcap/src/message_definition_cache.cpp:21", "build"], ["include", "rclcpp/serialization.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:15", "test"], ["include", "rclcpp/serialized_message.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:16", "test"], ["include", "rcpputils/env.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:17", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:18", "test"], ["include", "rosbag2_storage/storage_factory.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:19", "test"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:21", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:23", "test"], ["include", "std_msgs/msg/string.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:24", "test"], ["include", "mcap/mcap.hpp", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:30", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_mcap_storage.cpp:32", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_message_definition_cache.cpp:15", "test"], ["include", "rosbag2_storage_mcap_testdata/msg/BasicIdlA.idl", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_message_definition_cache.cpp:30", "test"], ["include", "rosbag2_storage_mcap_testdata/msg/BasicIdlB.idl", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_message_definition_cache.cpp:32", "test"], ["include", "rosbag2_storage_mcap_testdata/msg/BasicIdl.idl", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_message_definition_cache.cpp:71", "test"], ["include", "rosbag2_storage_mcap_testdata/msg/BasicIdl.idl", "rosbag2/rosbag2_storage_mcap/test/rosbag2_storage_mcap/test_message_definition_cache.cpp:106", "test"]]
+  },
+  "rosbag2_storage_mcap_testdata": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "export": 20,
+     "license": 10,
+     "maintainer": 7,
+     "member_of_group": 24,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_storage_mcap_testdata",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Foxglove", true, 7], ["Michael Orlov", true, 8], ["ROS Tooling Working Group", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["rosbag2_storage_mcap_testdata", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_storage_mcap_testdata",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_storage_mcap_testdata/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "rosbag2/rosbag2_storage_mcap_testdata/CMakeLists.txt:10", "build"]]
+  },
+  "rosbag2_test_common": {
+   "compiles": false,
+   "include": {
+    "rosbag2_test_common": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "build_depend": 16,
+     "buildtool_depend": 14,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 25,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rcutils",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_test_common",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_test_common", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_test_common",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_test_common/CMakeLists.txt:23", "build"], ["find_package", "rclcpp", "rosbag2/rosbag2_test_common/CMakeLists.txt:24", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_test_common/CMakeLists.txt:25", "build"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_test_common/CMakeLists.txt:41", "test"], ["include", "rclcpp/serialization.hpp", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/memory_management.hpp:21", "build"], ["include", "rclcpp/serialized_message.hpp", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/memory_management.hpp:22", "build"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/process_execution_helpers_unix.hpp:18", "build"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/process_execution_helpers_windows.hpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/publication_manager.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/subscription_manager.hpp:24", "build"], ["include", "rclcpp/serialization.hpp", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/subscription_manager.hpp:25", "build"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/temporary_directory_fixture.hpp:18", "build"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/temporary_directory_fixture.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_test_common/include/rosbag2_test_common/wait_for.hpp:20", "build"]]
+  },
+  "rosbag2_tests": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 33,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "rcpputils",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ros2bag",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rosbag2_compression",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "rosbag2_compression_zstd",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "test_msgs",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_tests",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_tests", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_tests",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_tests/CMakeLists.txt:25", "build"], ["find_package", "ament_index_cpp", "rosbag2/rosbag2_tests/CMakeLists.txt:26", "build"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_tests/CMakeLists.txt:29", "test"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_tests/CMakeLists.txt:30", "test"], ["find_package", "rclcpp", "rosbag2/rosbag2_tests/CMakeLists.txt:33", "test"], ["find_package", "rcpputils", "rosbag2/rosbag2_tests/CMakeLists.txt:34", "test"], ["find_package", "rosbag2_compression", "rosbag2/rosbag2_tests/CMakeLists.txt:35", "test"], ["find_package", "rosbag2_cpp", "rosbag2/rosbag2_tests/CMakeLists.txt:36", "test"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_tests/CMakeLists.txt:37", "test"], ["find_package", "rosbag2_storage_default_plugins", "rosbag2/rosbag2_tests/CMakeLists.txt:38", "test"], ["find_package", "rosbag2_test_common", "rosbag2/rosbag2_tests/CMakeLists.txt:39", "test"], ["find_package", "std_msgs", "rosbag2/rosbag2_tests/CMakeLists.txt:40", "test"], ["find_package", "test_msgs", "rosbag2/rosbag2_tests/CMakeLists.txt:41", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:18", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:25", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:27", "test"], ["include", "rosbag2_storage_default_plugins/sqlite/sqlite_storage.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:29", "test"], ["include", "rosbag2_test_common/temporary_directory_fixture.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:31", "test"], ["include", "rosbag2_test_common/memory_management.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:32", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:34", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:35", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/record_fixture.hpp:36", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:15", "test"], ["include", "rcutils/strdup.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:20", "test"], ["include", "rosbag2_cpp/serialization_format_converter_factory.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:22", "test"], ["include", "rosbag2_cpp/typesupport_helpers.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:23", "test"], ["include", "rosbag2_cpp/types.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:24", "test"], ["include", "rosbag2_test_common/memory_management.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:26", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_converter.cpp:28", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:23", "test"], ["include", "rcpputils/asserts.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:31", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:32", "test"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:34", "test"], ["include", "rosbag2_cpp/reindexer.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:35", "test"], ["include", "rosbag2_storage/bag_metadata.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:37", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:38", "test"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_reindexer.cpp:39", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:15", "test"], ["include", "rclcpp/clock.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:21", "test"], ["include", "rclcpp/serialization.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:22", "test"], ["include", "rclcpp/serialized_message.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:23", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:25", "test"], ["include", "rcutils/time.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:26", "test"], ["include", "rosbag2_cpp/reader.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:28", "test"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:29", "test"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:30", "test"], ["include", "rosbag2_cpp/writers/sequential_writer.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:31", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_cpp_api.cpp:33", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_info_end_to_end.cpp:15", "test"], ["include", "rosbag2_test_common/process_execution_helpers.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_info_end_to_end.cpp:21", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:25", "test"], ["include", "rosbag2_storage_default_plugins/sqlite/sqlite_storage.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:27", "test"], ["include", "rosbag2_test_common/subscription_manager.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:29", "test"], ["include", "rosbag2_test_common/process_execution_helpers.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:30", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:32", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:33", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_play_end_to_end.cpp:34", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:21", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:22", "test"], ["include", "rcpputils/scope_exit.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:23", "test"], ["include", "rcutils/filesystem.h", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:24", "test"], ["include", "rosbag2_compression_zstd/zstd_decompressor.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:25", "test"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:26", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:27", "test"], ["include", "rosbag2_test_common/subscription_manager.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:28", "test"], ["include", "rosbag2_test_common/process_execution_helpers.hpp", "rosbag2/rosbag2_tests/test/rosbag2_tests/test_rosbag2_record_end_to_end.cpp:29", "test"]]
+  },
+  "rosbag2_transport": {
+   "compiles": true,
+   "include": {
+    "rosbag2_transport": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 38]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 37,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 26,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rosbag2_compression",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosbag2_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "shared_queues_vendor",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "keyboard_handler",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_index_cpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "rmw_implementation_cmake",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "rosbag2_compression_zstd",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "rosbag2_test_common",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_mcap",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "test_msgs",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rosbag2_transport",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosbag2_transport", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/rosbag2_transport",
+   "refs": [["find_package", "ament_cmake", "rosbag2/rosbag2_transport/CMakeLists.txt:24", "build"], ["find_package", "ament_cmake_ros", "rosbag2/rosbag2_transport/CMakeLists.txt:25", "build"], ["find_package", "keyboard_handler", "rosbag2/rosbag2_transport/CMakeLists.txt:26", "build"], ["find_package", "rcl", "rosbag2/rosbag2_transport/CMakeLists.txt:27", "build"], ["find_package", "rclcpp", "rosbag2/rosbag2_transport/CMakeLists.txt:28", "build"], ["find_package", "rcutils", "rosbag2/rosbag2_transport/CMakeLists.txt:29", "build"], ["find_package", "rmw", "rosbag2/rosbag2_transport/CMakeLists.txt:30", "build"], ["find_package", "rosbag2_compression", "rosbag2/rosbag2_transport/CMakeLists.txt:31", "build"], ["find_package", "rosbag2_cpp", "rosbag2/rosbag2_transport/CMakeLists.txt:32", "build"], ["find_package", "rosbag2_interfaces", "rosbag2/rosbag2_transport/CMakeLists.txt:33", "build"], ["find_package", "rosbag2_storage", "rosbag2/rosbag2_transport/CMakeLists.txt:34", "build"], ["find_package", "rmw_implementation_cmake", "rosbag2/rosbag2_transport/CMakeLists.txt:35", "build"], ["find_package", "shared_queues_vendor", "rosbag2/rosbag2_transport/CMakeLists.txt:36", "build"], ["find_package", "yaml_cpp_vendor", "rosbag2/rosbag2_transport/CMakeLists.txt:37", "build"], ["find_package", "ament_cmake_gmock", "rosbag2/rosbag2_transport/CMakeLists.txt:228", "test"], ["find_package", "ament_index_cpp", "rosbag2/rosbag2_transport/CMakeLists.txt:229", "test"], ["find_package", "ament_lint_auto", "rosbag2/rosbag2_transport/CMakeLists.txt:230", "test"], ["find_package", "test_msgs", "rosbag2/rosbag2_transport/CMakeLists.txt:231", "test"], ["find_package", "rosbag2_test_common", "rosbag2/rosbag2_transport/CMakeLists.txt:232", "test"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/bag_rewrite.hpp:22", "build"], ["include", "keyboard_handler/keyboard_handler.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/play_options.hpp:23", "build"], ["include", "rclcpp/duration.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/play_options.hpp:24", "build"], ["include", "rclcpp/qos.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/play_options.hpp:25", "build"], ["include", "keyboard_handler/keyboard_handler.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:28", "build"], ["include", "moodycamel/readerwriterqueue.h", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:30", "build"], ["include", "rclcpp/node.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:32", "build"], ["include", "rclcpp/publisher.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:33", "build"], ["include", "rclcpp/qos.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:34", "build"], ["include", "rosbag2_cpp/clocks/player_clock.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:36", "build"], ["include", "rosbag2_interfaces/msg/read_split_event.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:37", "build"], ["include", "rosbag2_interfaces/srv/get_rate.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:38", "build"], ["include", "rosbag2_interfaces/srv/is_paused.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:39", "build"], ["include", "rosbag2_interfaces/srv/pause.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:40", "build"], ["include", "rosbag2_interfaces/srv/play_next.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:41", "build"], ["include", "rosbag2_interfaces/srv/burst.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:42", "build"], ["include", "rosbag2_interfaces/srv/resume.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:43", "build"], ["include", "rosbag2_interfaces/srv/set_rate.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:44", "build"], ["include", "rosbag2_interfaces/srv/seek.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:45", "build"], ["include", "rosbag2_interfaces/srv/toggle_paused.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:46", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:47", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:48", "build"], ["include", "rosgraph_msgs/msg/clock.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/player.hpp:53", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/qos.hpp:21", "build"], ["include", "rclcpp/qos.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/qos.hpp:22", "build"], ["include", "rosbag2_storage/yaml.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/qos.hpp:25", "build"], ["include", "rosbag2_cpp/reader.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/reader_writer_factory.hpp:20", "build"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/reader_writer_factory.hpp:21", "build"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/reader_writer_factory.hpp:22", "build"], ["include", "keyboard_handler/keyboard_handler.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/record_options.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/record_options.hpp:24", "build"], ["include", "rosbag2_storage/yaml.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/record_options.hpp:25", "build"], ["include", "keyboard_handler/keyboard_handler.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/recorder.hpp:26", "build"], ["include", "rclcpp/node.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/recorder.hpp:28", "build"], ["include", "rclcpp/qos.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/recorder.hpp:29", "build"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/recorder.hpp:31", "build"], ["include", "rosbag2_interfaces/srv/snapshot.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/recorder.hpp:33", "build"], ["include", "rosbag2_interfaces/msg/write_split_event.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/recorder.hpp:35", "build"], ["include", "rosbag2_storage/topic_metadata.hpp", "rosbag2/rosbag2_transport/include/rosbag2_transport/recorder.hpp:37", "build"], ["include", "rosbag2_cpp/reader.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/bag_rewrite.cpp:25", "build"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/bag_rewrite.cpp:26", "build"], ["include", "rcutils/logging_macros.h", "rosbag2/rosbag2_transport/src/rosbag2_transport/logging.hpp:21", "build"], ["include", "rcl/graph.h", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:28", "build"], ["include", "rcutils/time.h", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:30", "build"], ["include", "rosbag2_cpp/clocks/time_controller_clock.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:32", "build"], ["include", "rosbag2_cpp/reader.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:33", "build"], ["include", "rosbag2_cpp/typesupport_helpers.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:34", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/player.cpp:36", "build"], ["include", "rmw/qos_string_conversions.h", "rosbag2/rosbag2_transport/src/rosbag2_transport/qos.cpp:19", "build"], ["include", "rosbag2_compression/compression_options.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/reader_writer_factory.cpp:20", "build"], ["include", "rosbag2_compression/sequential_compression_reader.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/reader_writer_factory.cpp:21", "build"], ["include", "rosbag2_compression/sequential_compression_writer.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/reader_writer_factory.cpp:22", "build"], ["include", "rosbag2_storage/metadata_io.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/reader_writer_factory.cpp:23", "build"], ["include", "rclcpp/logging.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/recorder.cpp:27", "build"], ["include", "rclcpp/clock.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/recorder.cpp:28", "build"], ["include", "rosbag2_cpp/bag_events.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/recorder.cpp:30", "build"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/recorder.cpp:31", "build"], ["include", "rosbag2_interfaces/srv/snapshot.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/recorder.cpp:33", "build"], ["include", "rosbag2_storage/yaml.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/recorder.cpp:35", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/topic_filter.cpp:23", "build"], ["include", "rcpputils/split.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/topic_filter.cpp:24", "build"], ["include", "rosbag2_cpp/typesupport_helpers.hpp", "rosbag2/rosbag2_transport/src/rosbag2_transport/topic_filter.cpp:25", "build"], ["include", "keyboard_handler/keyboard_handler.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/mock_keyboard_handler.hpp:23", "test"], ["include", "rosbag2_cpp/reader_interfaces/base_reader_interface.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/mock_sequential_reader.hpp:23", "test"], ["include", "rosbag2_cpp/writer_interfaces/base_writer_interface.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/mock_sequential_writer.hpp:24", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/record_integration_fixture.hpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/record_integration_fixture.hpp:23", "test"], ["include", "rosbag2_test_common/memory_management.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/record_integration_fixture.hpp:27", "test"], ["include", "rosbag2_test_common/subscription_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_play_test_fixture.hpp:20", "test"], ["include", "gtest/gtest.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_transport_test_fixture.hpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_transport_test_fixture.hpp:25", "test"], ["include", "rosbag2_cpp/reader.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_transport_test_fixture.hpp:27", "test"], ["include", "rosbag2_cpp/types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_transport_test_fixture.hpp:28", "test"], ["include", "rosbag2_cpp/writer.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_transport_test_fixture.hpp:29", "test"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_transport_test_fixture.hpp:36", "test"], ["include", "rosbag2_test_common/memory_management.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/rosbag2_transport_test_fixture.hpp:40", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_burst.cpp:15", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_burst.cpp:25", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_burst.cpp:26", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_burst.cpp:27", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_composable_recorder.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_composable_recorder.cpp:18", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_keyboard_controls.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_keyboard_controls.cpp:24", "test"], ["include", "rosbag2_test_common/subscription_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_keyboard_controls.cpp:26", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_keyboard_controls.cpp:31", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_keyboard_controls.cpp:32", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_keyboard_controls.cpp:33", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play.cpp:25", "test"], ["include", "rosbag2_test_common/subscription_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play.cpp:27", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play.cpp:31", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play.cpp:32", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play.cpp:33", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_loop.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_loop.cpp:26", "test"], ["include", "rosbag2_test_common/subscription_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_loop.cpp:28", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_loop.cpp:32", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_loop.cpp:33", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_next.cpp:15", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_next.cpp:25", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_next.cpp:26", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_next.cpp:27", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_publish_clock.cpp:15", "test"], ["include", "rosgraph_msgs/msg/clock.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_publish_clock.cpp:22", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_publish_clock.cpp:23", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_seek.cpp:15", "test"], ["include", "rosbag2_cpp/writers/sequential_writer.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_seek.cpp:25", "test"], ["include", "rosbag2_storage/storage_options.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_seek.cpp:27", "test"], ["include", "rosbag2_test_common/tested_storage_ids.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_seek.cpp:28", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_seek.cpp:29", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_seek.cpp:30", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:22", "test"], ["include", "rosbag2_interfaces/srv/is_paused.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:24", "test"], ["include", "rosbag2_interfaces/srv/pause.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:25", "test"], ["include", "rosbag2_interfaces/srv/resume.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:26", "test"], ["include", "rosbag2_interfaces/srv/toggle_paused.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:27", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:29", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_services.cpp:30", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_timing.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_timing.cpp:23", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_timing.cpp:27", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_timing.cpp:28", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_topic_remap.cpp:16", "test"], ["include", "rosbag2_test_common/subscription_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_topic_remap.cpp:25", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_topic_remap.cpp:29", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_play_topic_remap.cpp:30", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_qos.cpp:15", "test"], ["include", "rmw/types.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_qos.cpp:20", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record.cpp:23", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record.cpp:25", "test"], ["include", "rosbag2_test_common/wait_for.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record.cpp:26", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record.cpp:30", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record.cpp:31", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all.cpp:15", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all.cpp:22", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all.cpp:23", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all.cpp:24", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all.cpp:26", "test"], ["include", "rosbag2_test_common/wait_for.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all.cpp:27", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_ignore_leaf_topics.cpp:15", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_ignore_leaf_topics.cpp:22", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_ignore_leaf_topics.cpp:23", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_ignore_leaf_topics.cpp:24", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_ignore_leaf_topics.cpp:26", "test"], ["include", "rosbag2_test_common/wait_for.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_ignore_leaf_topics.cpp:27", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_include_unpublished_topics.cpp:15", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_include_unpublished_topics.cpp:23", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_include_unpublished_topics.cpp:24", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_include_unpublished_topics.cpp:25", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_no_discovery.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_no_discovery.cpp:22", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_no_discovery.cpp:24", "test"], ["include", "rosbag2_test_common/wait_for.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_no_discovery.cpp:25", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_no_discovery.cpp:29", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_no_discovery.cpp:30", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:22", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:24", "test"], ["include", "rosbag2_test_common/wait_for.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:25", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:29", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:30", "test"], ["include", "rosgraph_msgs/msg/clock.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_all_use_sim_time.cpp:33", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_options.cpp:15", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_regex.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_regex.cpp:23", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_regex.cpp:25", "test"], ["include", "rosbag2_test_common/wait_for.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_regex.cpp:26", "test"], ["include", "test_msgs/msg/arrays.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_regex.cpp:30", "test"], ["include", "test_msgs/msg/basic_types.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_regex.cpp:31", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_regex.cpp:32", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_services.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_services.cpp:22", "test"], ["include", "rosbag2_interfaces/srv/snapshot.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_services.cpp:24", "test"], ["include", "rosbag2_test_common/publication_manager.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_services.cpp:27", "test"], ["include", "test_msgs/message_fixtures.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_record_services.cpp:29", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_rewrite.cpp:15", "test"], ["include", "rcpputils/filesystem_helper.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_rewrite.cpp:21", "test"], ["include", "rosbag2_test_common/tested_storage_ids.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_rewrite.cpp:22", "test"], ["include", "gmock/gmock.h", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_topic_filter.cpp:15", "test"], ["include", "./topic_filter.hpp", "rosbag2/rosbag2_transport/test/rosbag2_transport/test_topic_filter.cpp:25", "test"]]
+  },
+  "shared_queues_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 17]],
+    "children": {
+     "buildtool_depend": 14,
+     "description": 6,
+     "export": 16,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "shared_queues_vendor",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["shared_queues_vendor", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/shared_queues_vendor",
+   "refs": [["find_package", "ament_cmake", "rosbag2/shared_queues_vendor/CMakeLists.txt:4", "build"]]
+  },
+  "sqlite3_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 18,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "libsqlite3-dev",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "sqlite3_vendor",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["sqlite3_vendor", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/sqlite3_vendor",
+   "refs": [["find_package", "ament_cmake", "rosbag2/sqlite3_vendor/CMakeLists.txt:4", "build"], ["find_package", "SQLite3", "rosbag2/sqlite3_vendor/CMakeLists.txt:17", "build"]]
+  },
+  "zstd_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 17,
+     "depend": 20,
+     "description": 6,
+     "export": 22,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "url": 15,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "git",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "libzstd-dev",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "zstd_vendor",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12], ["BSD", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Michael Orlov", true, 7], ["Geoffrey Biggs", true, 8], ["Michel Hidalgo", true, 9], ["Emerson Knapp", true, 10], ["ROS Tooling Working Group", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["zstd_vendor", 4]],
+    "root": "package",
+    "url": [["website", 15]],
+    "version": [["0.15.17", null, 5]]
+   },
+   "path": "rosbag2/zstd_vendor",
+   "refs": [["find_package", "ament_cmake", "rosbag2/zstd_vendor/CMakeLists.txt:5", "build"], ["find_package", "zstd", "rosbag2/zstd_vendor/CMakeLists.txt:15", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "rosbag2",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/ros2/rosbag2.git",
+ "version": "humble",
+ "warn": 24
+}

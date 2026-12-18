@@ -1,0 +1,2009 @@
+{
+ "commit": "943d7e45a1d6647332bd33f45a3b122f2b78c2fb",
+ "core": false,
+ "deny": 6,
+ "extractor": 3,
+ "findings": {
+  "rtabmap_conversions": {
+   "deny": [],
+   "fingerprint": "0b3c50a5a02f748d60a6",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_costmap_plugins": {
+   "deny": [],
+   "fingerprint": "cd5ee03a5c844b943a7e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "laser_geometry", "build", "include", ["rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:51"], ["nav2_costmap_2d"]],
+    ["transitive-only", "nav2_msgs", "build", "include", ["rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:49", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_marker.cpp:47"], ["nav2_costmap_2d"]],
+    ["transitive-only", "nav2_voxel_grid", "build", "include", ["rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:55", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_marker.cpp:46"], ["nav2_costmap_2d"]],
+    ["transitive-only", "nav_msgs", "build", "include", ["rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:48"], ["nav2_costmap_2d"]],
+    ["transitive-only", "sensor_msgs", "build", "include", ["rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:50", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:52", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:53", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_layer.cpp:48"], ["nav2_costmap_2d", "visualization_msgs"]]
+   ]
+  },
+  "rtabmap_demos": {
+   "deny": [],
+   "fingerprint": "3d0e09d9d34312d91f1b",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_examples": {
+   "deny": [],
+   "fingerprint": "954a7cdb4dd0f874caa3",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_launch": {
+   "deny": [],
+   "fingerprint": "e8c8234e9b2bb104de5f",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_msgs": {
+   "deny": [],
+   "fingerprint": "d0116c6bc1591c03d72f",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_odom": {
+   "deny": [],
+   "fingerprint": "31a78ab7348fdca8a61b",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "diagnostic_updater", "build", "include", ["rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:37"], ["rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "geometry_msgs", "test", "include", ["rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:9", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:9"], ["cv_bridge", "image_geometry", "laser_geometry", "nav_msgs", "pcl_conversions", "pcl_ros", "rtabmap_conversions", "rtabmap_msgs", "rtabmap_sync", "rtabmap_util", "sensor_msgs"]],
+    ["transitive-only", "image_transport", "build", "include", ["rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:37", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:38", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:37", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:38"], ["rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "std_msgs", "build", "include", ["rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:40"], ["cv_bridge", "image_geometry", "laser_geometry", "message_filters", "nav_msgs", "pcl_conversions", "pcl_ros", "rtabmap_conversions", "rtabmap_msgs", "rtabmap_sync", "rtabmap_util", "sensor_msgs"]],
+    ["transitive-only", "std_srvs", "build", "include", ["rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:39", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:22", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:13", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:10", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:10"], ["rtabmap_conversions", "rtabmap_msgs", "rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "tf2", "test", "include", ["rtabmap_ros/rtabmap_odom/test/test_data.hpp:12", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:13"], ["laser_geometry", "pcl_ros", "rtabmap_conversions", "rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "tf2_msgs", "test", "include", ["rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:20", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:10"], ["pcl_ros", "rtabmap_conversions", "rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "tf2_ros", "build", "include", ["rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:33", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:34", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:35", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:8", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:11", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:8", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:8"], ["pcl_ros", "rtabmap_conversions", "rtabmap_sync", "rtabmap_util"]]
+   ]
+  },
+  "rtabmap_python": {
+   "deny": [],
+   "fingerprint": "02d14d8c1b71b38ccaf6",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_ros": {
+   "deny": [],
+   "fingerprint": "2333149e88f675ab5faa",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_rviz_plugins": {
+   "deny": [],
+   "fingerprint": "bd93cbadbf78532564b4",
+   "unresolved": false,
+   "warn": []
+  },
+  "rtabmap_slam": {
+   "deny": [["undeclared-dependency", "aruco_markers_msgs", "build", "find_package", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:42"], ["undeclared-dependency", "aruco_markers_msgs", "build", "include", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:101"]],
+   "fingerprint": "c05dbd362dd50d99875f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "diagnostic_msgs", "test", "include", ["rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:10"], ["rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "octomap_msgs", "build", "include", ["rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:85", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:76"], ["rtabmap_util"]],
+    ["transitive-only", "pcl_conversions", "build", "include", ["rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:44", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:23"], ["rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "rclcpp_action", "build", "include", ["rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:110"], ["rtabmap_sync", "rtabmap_util", "tf2_ros"]],
+    ["transitive-only", "rosgraph_msgs", "test", "include", ["rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:11"], ["cv_bridge", "nav2_msgs", "rclcpp", "rclcpp_components", "rtabmap_conversions", "rtabmap_sync", "rtabmap_util", "tf2_ros"]],
+    ["transitive-only", "rtabmap_conversions", "build", "include", ["rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:91"], ["rtabmap_sync", "rtabmap_util"]],
+    ["transitive-only", "tf2_msgs", "test", "include", ["rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:11"], ["rtabmap_conversions", "rtabmap_sync", "rtabmap_util", "tf2_ros"]]
+   ]
+  },
+  "rtabmap_sync": {
+   "deny": [],
+   "fingerprint": "0e4833599bb37f9e07fd",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "diagnostic_msgs", "test", "include", ["rtabmap_ros/rtabmap_sync/test/common_data_subscriber_fixture.hpp:14", "rtabmap_ros/rtabmap_sync/test/test_rgbd_sync.cpp:15", "rtabmap_ros/rtabmap_sync/test/test_sync_diagnostic.cpp:13"], ["diagnostic_updater"]]
+   ]
+  },
+  "rtabmap_util": {
+   "deny": [["undeclared-dependency", "grid_map_msgs", "build", "include", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:46"], ["undeclared-dependency", "grid_map_msgs", "test", "include", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:25"], ["undeclared-dependency", "grid_map_ros", "build", "find_package", "rtabmap_ros/rtabmap_util/CMakeLists.txt:35"], ["undeclared-dependency", "grid_map_ros", "build", "include", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:56"]],
+   "fingerprint": "69a714a47e60f20d1bce",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "include", ["rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:39", "rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:34"], ["cv_bridge", "image_geometry", "image_transport", "laser_geometry", "nav_msgs", "octomap_msgs", "pcl_conversions", "pcl_ros", "rtabmap_conversions", "rtabmap_msgs", "rtabmap_sync", "sensor_msgs", "stereo_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "rosgraph_msgs", "build", "include", ["rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:43", "rtabmap_ros/rtabmap_util/test/test_db_player.cpp:13"], ["cv_bridge", "image_transport", "laser_geometry", "message_filters", "pcl_conversions", "pcl_ros", "rclcpp", "rclcpp_components", "rtabmap_conversions", "rtabmap_sync", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "std_srvs", "build", "include", ["rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:45", "rtabmap_ros/rtabmap_util/include/rtabmap_util/map_assembler.hpp:35", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:18"], ["rtabmap_conversions", "rtabmap_msgs", "rtabmap_sync"]],
+    ["transitive-only", "tf2_msgs", "test", "include", ["rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:37", "rtabmap_ros/rtabmap_util/test/test_db_player.cpp:14", "rtabmap_ros/rtabmap_util/test/test_imu_to_tf.cpp:11", "rtabmap_ros/rtabmap_util/test/test_lidar_deskewing.cpp:14", "rtabmap_ros/rtabmap_util/test/test_point_cloud_aggregator.cpp:11", "rtabmap_ros/rtabmap_util/test/test_pointcloud_to_depthimage.cpp:11"], ["pcl_ros", "rtabmap_conversions", "rtabmap_sync", "tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  },
+  "rtabmap_viz": {
+   "deny": [],
+   "fingerprint": "716a9ae8ee5808812678",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rtabmap_conversions", "build", "include", ["rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:50", "rtabmap_ros/rtabmap_viz/src/rgbd_image_viewer.cpp:30"], ["rtabmap_sync"]],
+    ["transitive-only", "tf2_ros", "build", "include", ["rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:41", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:42", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:35", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:36"], ["rtabmap_sync"]]
+   ]
+  }
+ },
+ "packages": {
+  "rtabmap_conversions": {
+   "compiles": true,
+   "include": {
+    "rtabmap_conversions": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 6,
+     "export": 35,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 33,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "laser_geometry",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rtabmap",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "tf2_eigen",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_conversions",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_conversions", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_conversions",
+   "refs": [["find_package", "ament_cmake", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:18", "build"], ["find_package", "cv_bridge", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:19", "build"], ["find_package", "geometry_msgs", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:20", "build"], ["find_package", "image_geometry", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:21", "build"], ["find_package", "laser_geometry", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:22", "build"], ["find_package", "pcl_conversions", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:23", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:24", "build"], ["find_package", "rtabmap_msgs", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:25", "build"], ["find_package", "sensor_msgs", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:26", "build"], ["find_package", "std_msgs", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:27", "build"], ["find_package", "tf2", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:28", "build"], ["find_package", "tf2_eigen", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:29", "build"], ["find_package", "tf2_geometry_msgs", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:30", "build"], ["find_package", "tf2_ros", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:31", "build"], ["find_package", "RTABMap", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:33", "build"], ["find_package", "ament_cmake_gtest", "rtabmap_ros/rtabmap_conversions/CMakeLists.txt:129", "test"], ["include", "rclcpp/time.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:31", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:32", "build"], ["include", "geometry_msgs/msg/transform.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:33", "build"], ["include", "geometry_msgs/msg/pose.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:34", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:35", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:36", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:37", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:38", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:39", "build"], ["include", "opencv2/opencv.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:41", "build"], ["include", "opencv2/features2d/features2d.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:42", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:44", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:46", "build"], ["include", "rtabmap/core/Transform.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:49", "build"], ["include", "rtabmap/core/Link.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:50", "build"], ["include", "rtabmap/core/Signature.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:51", "build"], ["include", "rtabmap/core/OdometryInfo.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:52", "build"], ["include", "rtabmap/core/Statistics.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:53", "build"], ["include", "rtabmap/core/StereoCameraModel.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:54", "build"], ["include", "rtabmap_msgs/msg/link.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:56", "build"], ["include", "rtabmap_msgs/msg/key_point.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:57", "build"], ["include", "rtabmap_msgs/msg/point2f.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:58", "build"], ["include", "rtabmap_msgs/msg/point3f.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:59", "build"], ["include", "rtabmap_msgs/msg/map_data.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:60", "build"], ["include", "rtabmap_msgs/msg/map_graph.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:61", "build"], ["include", "rtabmap_msgs/msg/node.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:62", "build"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:63", "build"], ["include", "rtabmap_msgs/msg/info.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:64", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:65", "build"], ["include", "rtabmap_msgs/msg/user_data.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/MsgConversion.h:66", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/PointCloudConversion.h:9", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/PointCloudConversion.h:11", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_conversions/include/rtabmap_conversions/PointCloudConversion.h:12", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:36", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:37", "build"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:38", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:39", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:40", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:41", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:42", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:43", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:44", "build"], ["include", "image_geometry/pinhole_camera_model.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:46", "build"], ["include", "image_geometry/stereo_camera_model.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:47", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:49", "build"], ["include", "image_geometry/stereo_camera_model.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:50", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:52", "build"], ["include", "sensor_msgs/msg/point_field.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:53", "build"], ["include", "geometry_msgs/msg/transform.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:54", "build"], ["include", "laser_geometry/laser_geometry.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:55", "build"], ["include", "rtabmap/core/util3d_surface.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:56", "build"], ["include", "tf2_eigen/tf2_eigen.h", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:58", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:59", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:61", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "rtabmap_ros/rtabmap_conversions/src/MsgConversion.cpp:62", "build"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_conversions/test/test_msg_conversion.cpp:28", "test"], ["include", "rtabmap/core/Transform.h", "rtabmap_ros/rtabmap_conversions/test/test_msg_conversion.cpp:36", "test"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_conversions/test/test_msg_conversion.cpp:37", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_conversions/test/test_msg_conversion.cpp:38", "test"]]
+  },
+  "rtabmap_costmap_plugins": {
+   "compiles": true,
+   "include": {
+    "rtabmap_costmap_plugins": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 6,
+     "export": 22,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "nav2_costmap_2d",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_costmap_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_costmap_plugins", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_costmap_plugins",
+   "refs": [["find_package", "ament_cmake_ros", "rtabmap_ros/rtabmap_costmap_plugins/CMakeLists.txt:8", "build"], ["find_package", "pluginlib", "rtabmap_ros/rtabmap_costmap_plugins/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_costmap_plugins/CMakeLists.txt:10", "build"], ["find_package", "nav2_costmap_2d", "rtabmap_ros/rtabmap_costmap_plugins/CMakeLists.txt:11", "build"], ["find_package", "visualization_msgs", "rtabmap_ros/rtabmap_costmap_plugins/CMakeLists.txt:12", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:44", "build"], ["include", "nav2_costmap_2d/layer.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:45", "build"], ["include", "nav2_costmap_2d/layered_costmap.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:46", "build"], ["include", "nav2_costmap_2d/observation_buffer.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:47", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:48", "build"], ["include", "nav2_msgs/msg/voxel_grid.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:49", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:50", "build"], ["include", "laser_geometry/laser_geometry.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:51", "build"], ["include", "sensor_msgs/msg/point_cloud.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:52", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:53", "build"], ["include", "nav2_costmap_2d/obstacle_layer.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:54", "build"], ["include", "nav2_voxel_grid/voxel_grid.hpp", "rtabmap_ros/rtabmap_costmap_plugins/include/rtabmap_costmap_plugins/voxel_layer.hpp:55", "build"], ["include", "pluginlib/class_list_macros.hpp", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_layer.cpp:47", "build"], ["include", "sensor_msgs/point_cloud2_iterator.hpp", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_layer.cpp:48", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_marker.cpp:44", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_marker.cpp:45", "build"], ["include", "nav2_voxel_grid/voxel_grid.hpp", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_marker.cpp:46", "build"], ["include", "nav2_msgs/msg/voxel_grid.hpp", "rtabmap_ros/rtabmap_costmap_plugins/src/voxel_marker.cpp:47", "build"]]
+  },
+  "rtabmap_demos": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 22,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rtabmap_odom",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rtabmap_slam",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rtabmap_util",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rtabmap_rviz_plugins",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rtabmap_viz",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "nav2_bringup",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_demos",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_demos", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_demos",
+   "refs": [["find_package", "ament_cmake", "rtabmap_ros/rtabmap_demos/CMakeLists.txt:4", "build"]]
+  },
+  "rtabmap_examples": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 27,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rtabmap_odom",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rtabmap_slam",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rtabmap_util",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rtabmap_rviz_plugins",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rtabmap_slam",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rtabmap_util",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rtabmap_viz",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "imu_filter_madgwick",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "realsense2_camera",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_examples", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_examples",
+   "refs": [["find_package", "ament_cmake", "rtabmap_ros/rtabmap_examples/CMakeLists.txt:4", "build"]]
+  },
+  "rtabmap_launch": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 24,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rtabmap_odom",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rtabmap_slam",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rtabmap_util",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rtabmap_rviz_plugins",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rtabmap_slam",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rtabmap_util",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rtabmap_viz",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_launch",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_launch", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_launch",
+   "refs": [["find_package", "ament_cmake", "rtabmap_ros/rtabmap_launch/CMakeLists.txt:4", "build"]]
+  },
+  "rtabmap_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 8,
+     "build_depend": 17,
+     "buildtool_depend": 13,
+     "depend": 19,
+     "description": 6,
+     "exec_depend": 25,
+     "export": 29,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 27,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 27]],
+    "metapackage": null,
+    "name": [["rtabmap_msgs", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_msgs",
+   "refs": [["find_package", "rosidl_default_generators", "rtabmap_ros/rtabmap_msgs/CMakeLists.txt:26", "build"], ["find_package", "builtin_interfaces", "rtabmap_ros/rtabmap_msgs/CMakeLists.txt:28", "build"], ["find_package", "geometry_msgs", "rtabmap_ros/rtabmap_msgs/CMakeLists.txt:29", "build"], ["find_package", "std_msgs", "rtabmap_ros/rtabmap_msgs/CMakeLists.txt:30", "build"], ["find_package", "sensor_msgs", "rtabmap_ros/rtabmap_msgs/CMakeLists.txt:31", "build"], ["find_package", "std_srvs", "rtabmap_ros/rtabmap_msgs/CMakeLists.txt:32", "build"]]
+  },
+  "rtabmap_odom": {
+   "compiles": true,
+   "include": {
+    "rtabmap_odom": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 6,
+     "export": 38,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 33,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "laser_geometry",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "pcl_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rtabmap_conversions",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rtabmap_util",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "rtabmap_sync",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_mcap",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_odom",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_odom", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_odom",
+   "refs": [["find_package", "ament_cmake_ros", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:22", "build"], ["find_package", "cv_bridge", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:23", "build"], ["find_package", "image_geometry", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:24", "build"], ["find_package", "laser_geometry", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:25", "build"], ["find_package", "message_filters", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:26", "build"], ["find_package", "nav_msgs", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:27", "build"], ["find_package", "pcl_conversions", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:28", "build"], ["find_package", "pcl_ros", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:29", "build"], ["find_package", "pluginlib", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:30", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:31", "build"], ["find_package", "rclcpp_components", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:32", "build"], ["find_package", "sensor_msgs", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:33", "build"], ["find_package", "rtabmap_conversions", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:34", "build"], ["find_package", "rtabmap_msgs", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:35", "build"], ["find_package", "rtabmap_util", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:36", "build"], ["find_package", "rtabmap_sync", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:37", "build"], ["find_package", "ament_cmake_gtest", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:164", "test"], ["find_package", "OpenCV", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:165", "test"], ["find_package", "rosbag2_cpp", "rtabmap_ros/rtabmap_odom/CMakeLists.txt:167", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:31", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:33", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:34", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:35", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:37", "build"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:39", "build"], ["include", "std_msgs/msg/header.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:40", "build"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:41", "build"], ["include", "sensor_msgs/msg/imu.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:42", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:43", "build"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:45", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:46", "build"], ["include", "rtabmap_msgs/srv/reset_pose.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:47", "build"], ["include", "rtabmap/core/SensorData.h", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:48", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:49", "build"], ["include", "rtabmap/utilite/UThread.h", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:50", "build"], ["include", "boost/thread.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:52", "build"], ["include", "rtabmap_util/ULogToRosout.h", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:54", "build"], ["include", "rtabmap_sync/SyncDiagnostic.h", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:55", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/icp_odometry.hpp:28", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/icp_odometry.hpp:36", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/icp_odometry.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:28", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:33", "build"], ["include", "message_filters/time_synchronizer.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:34", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:35", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:37", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:38", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:40", "build"], ["include", "rtabmap_msgs/msg/key_point.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:41", "build"], ["include", "rtabmap_msgs/msg/point3f.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:42", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:43", "build"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:44", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:47", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/rgbd_odometry.hpp:49", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:28", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:33", "build"], ["include", "message_filters/time_synchronizer.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:34", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:35", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:37", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:38", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:41", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:43", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:45", "build"], ["include", "rtabmap_msgs/msg/key_point.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:46", "build"], ["include", "rtabmap_msgs/msg/point3f.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:47", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:48", "build"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_odom/include/rtabmap_odom/stereo_odometry.hpp:49", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/src/ICPOdometryNode.cpp:29", "build"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:28", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:31", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:32", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:33", "build"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:34", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:36", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:39", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:41", "build"], ["include", "rtabmap/core/odometry/OdometryF2M.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:44", "build"], ["include", "rtabmap/core/odometry/OdometryF2F.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:45", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:46", "build"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:47", "build"], ["include", "rtabmap/core/Memory.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:48", "build"], ["include", "rtabmap/core/Signature.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:49", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:50", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:51", "build"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:52", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:53", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:54", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:55", "build"], ["include", "rtabmap/utilite/UFile.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:56", "build"], ["include", "rtabmap/utilite/UMath.h", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:57", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_odom/src/OdometryROS.cpp:1597", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/src/RGBDOdometryNode.cpp:29", "build"], ["include", "rtabmap/core/PythonInterface.h", "rtabmap_ros/rtabmap_odom/src/RGBDOdometryNode.cpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/src/StereoOdometryNode.cpp:29", "build"], ["include", "rtabmap/core/PythonInterface.h", "rtabmap_ros/rtabmap_odom/src/StereoOdometryNode.cpp:31", "build"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:28", "build"], ["include", "laser_geometry/laser_geometry.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:31", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:33", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:35", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:37", "build"], ["include", "rtabmap/core/util3d_surface.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:38", "build"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:39", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:40", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:41", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:42", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:43", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:44", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:842", "build"], ["include", "image_geometry/stereo_camera_model.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:31", "build"], ["include", "image_geometry/stereo_camera_model.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:33", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:36", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:38", "build"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:39", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:41", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:42", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:43", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:44", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:45", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:46", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/rgbd_odometry.cpp:1078", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:30", "build"], ["include", "image_geometry/stereo_camera_model.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:33", "build"], ["include", "image_geometry/stereo_camera_model.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:35", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:38", "build"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:39", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:41", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:42", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:43", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:44", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:45", "build"], ["include", "rtabmap/core/Odometry.h", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:46", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_odom/src/nodelets/stereo_odometry.cpp:1186", "build"], ["include", "rclcpp/serialization.hpp", "rtabmap_ros/rtabmap_odom/test/bag_playback.hpp:9", "test"], ["include", "rosbag2_cpp/reader.hpp", "rtabmap_ros/rtabmap_odom/test/bag_playback.hpp:10", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:9", "test"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:11", "test"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:13", "test"], ["include", "rtabmap/core/CameraModel.h", "rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:15", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:16", "test"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:17", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_odom/test/camera_rig.hpp:19", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:9", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:10", "test"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:11", "test"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:12", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:13", "test"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:14", "test"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:15", "test"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:16", "test"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:17", "test"], ["include", "rtabmap_msgs/msg/scan_descriptor.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:18", "test"], ["include", "rtabmap_msgs/msg/sensor_data.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:19", "test"], ["include", "rtabmap_msgs/msg/user_data.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:20", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:22", "test"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:24", "test"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_odom/test/msg_builders.hpp:26", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_odom/test/node_test_utils.hpp:31", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/test/node_test_utils.hpp:33", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_odom/test/scan_scenes.hpp:9", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_odom/test/scan_scenes.hpp:13", "test"], ["include", "geometry_msgs/msg/transform.hpp", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:9", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:10", "test"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:12", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:13", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:15", "test"], ["include", "opencv2/imgcodecs.hpp", "rtabmap_ros/rtabmap_odom/test/test_data.hpp:16", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:6", "test"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:8", "test"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:11", "test"], ["include", "rtabmap_msgs/msg/sensor_data.hpp", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:12", "test"], ["include", "rtabmap/core/util3d_registration.h", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:16", "test"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:18", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:20", "test"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_odom/test/test_icp_odometry.cpp:22", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:6", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:10", "test"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:11", "test"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:13", "test"], ["include", "rtabmap_msgs/srv/reset_pose.hpp", "rtabmap_ros/rtabmap_odom/test/test_odometry_ros.cpp:15", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:6", "test"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:8", "test"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:10", "test"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:12", "test"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:13", "test"], ["include", "rtabmap/core/Version.h", "rtabmap_ros/rtabmap_odom/test/test_rgbd_odometry.cpp:19", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:6", "test"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:8", "test"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:10", "test"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:12", "test"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:13", "test"], ["include", "rtabmap/core/Version.h", "rtabmap_ros/rtabmap_odom/test/test_stereo_odometry.cpp:19", "test"]]
+  },
+  "rtabmap_python": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 21]],
+    "children": {
+     "author": 8,
+     "depend": 13,
+     "description": 6,
+     "export": 20,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 15,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "python3-numpy",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_python",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_python", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_python",
+   "refs": []
+  },
+  "rtabmap_ros": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 15,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 31,
+     "license": 11,
+     "maintainer": 9,
+     "name": 4,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rtabmap_conversions",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rtabmap_demos",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rtabmap_examples",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rtabmap_launch",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rtabmap_odom",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rtabmap_python",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rtabmap_rviz_plugins",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rtabmap_slam",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rtabmap_sync",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "rtabmap_util",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "rtabmap_viz",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rtabmap_costmap_plugins",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_ros", 4]],
+    "root": "package",
+    "url": [["bugtracker", 12], ["repository", 13]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_ros",
+   "refs": [["find_package", "ament_cmake", "rtabmap_ros/rtabmap_ros/CMakeLists.txt:4", "build"]]
+  },
+  "rtabmap_rviz_plugins": {
+   "compiles": true,
+   "include": {
+    "rtabmap_rviz_plugins": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 18,
+     "description": 6,
+     "export": 30,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "qtbase5-private-dev",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rviz_rendering",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rviz_default_plugins",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rtabmap_conversions",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_rviz_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_rviz_plugins", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_rviz_plugins",
+   "refs": [["find_package", "Qt5", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake_ros", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:20", "build"], ["find_package", "pcl_conversions", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:21", "build"], ["find_package", "pluginlib", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:22", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:23", "build"], ["find_package", "rviz_common", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:24", "build"], ["find_package", "rviz_rendering", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:25", "build"], ["find_package", "rviz_default_plugins", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:26", "build"], ["find_package", "sensor_msgs", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:27", "build"], ["find_package", "std_msgs", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:28", "build"], ["find_package", "tf2", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:29", "build"], ["find_package", "rtabmap_conversions", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:30", "build"], ["find_package", "rtabmap_msgs", "rtabmap_ros/rtabmap_rviz_plugins/CMakeLists.txt:31", "build"], ["include", "rtabmap_msgs/msg/info.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/InfoDisplay.h:38", "build"], ["include", "rviz_common/display.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/InfoDisplay.h:40", "build"], ["include", "rviz_common/message_filter_display.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/InfoDisplay.h:41", "build"], ["include", "rtabmap/core/Transform.h", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/InfoDisplay.h:42", "build"], ["include", "rtabmap_msgs/msg/map_data.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:40", "build"], ["include", "rtabmap/core/Transform.h", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:41", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:43", "build"], ["include", "rviz_common/message_filter_display.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:45", "build"], ["include", "rviz_default_plugins/displays/pointcloud/point_cloud_selection_handler.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:46", "build"], ["include", "rviz_default_plugins/displays/pointcloud/point_cloud_transformer.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:47", "build"], ["include", "rviz_default_plugins/displays/pointcloud/point_cloud_transformer_factory.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:48", "build"], ["include", "std_msgs/msg/int32_multi_array.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapCloudDisplay.h:49", "build"], ["include", "rtabmap_msgs/msg/map_graph.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapGraphDisplay.h:33", "build"], ["include", "rviz_common/message_filter_display.hpp", "rtabmap_ros/rtabmap_rviz_plugins/include/rtabmap_rviz_plugins/MapGraphDisplay.h:35", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_rviz_plugins/src/InfoDisplay.cpp:30", "build"], ["include", "pluginlib/class_list_macros.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/InfoDisplay.cpp:126", "build"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:28", "build"], ["include", "rclcpp/clock.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:38", "build"], ["include", "rviz_common/display.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:40", "build"], ["include", "rviz_default_plugins/displays/pointcloud/point_cloud_to_point_cloud2.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:41", "build"], ["include", "rviz_default_plugins/displays/pointcloud/point_cloud_helpers.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:42", "build"], ["include", "rviz_common/validate_floats.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:43", "build"], ["include", "rviz_common/properties/int_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:44", "build"], ["include", "rviz_common/properties/bool_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:45", "build"], ["include", "rviz_common/properties/enum_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:46", "build"], ["include", "rviz_common/properties/float_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:47", "build"], ["include", "rviz_common/properties/vector_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:48", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:50", "build"], ["include", "rtabmap/core/Transform.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:52", "build"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:53", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:54", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:55", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:56", "build"], ["include", "rtabmap/core/Graph.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:57", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:58", "build"], ["include", "rtabmap_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:59", "build"], ["include", "pluginlib/class_list_macros.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapCloudDisplay.cpp:978", "build"], ["include", "rviz_common/display_context.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:41", "build"], ["include", "rviz_common/properties/color_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:42", "build"], ["include", "rviz_common/properties/float_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:43", "build"], ["include", "rviz_common/properties/int_property.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:44", "build"], ["include", "rviz_common/logging.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:45", "build"], ["include", "rtabmap/core/Link.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:47", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:48", "build"], ["include", "pluginlib/class_list_macros.hpp", "rtabmap_ros/rtabmap_rviz_plugins/src/MapGraphDisplay.cpp:189", "build"]]
+  },
+  "rtabmap_slam": {
+   "compiles": true,
+   "include": {
+    "rtabmap_slam": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 42]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 6,
+     "export": 41,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 38,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav2_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "apriltag_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "aruco_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "aruco_opencv_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "rtabmap_util",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "rtabmap_sync",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "rtabmap_conversions",
+      null,
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_slam",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_slam", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_slam",
+   "refs": [["find_package", "ament_cmake", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:22", "build"], ["find_package", "cv_bridge", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:23", "build"], ["find_package", "geometry_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:24", "build"], ["find_package", "nav_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:25", "build"], ["find_package", "pluginlib", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:26", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:27", "build"], ["find_package", "rclcpp_components", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:28", "build"], ["find_package", "sensor_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:29", "build"], ["find_package", "std_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:30", "build"], ["find_package", "std_srvs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:31", "build"], ["find_package", "tf2", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:32", "build"], ["find_package", "tf2_ros", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:33", "build"], ["find_package", "visualization_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:34", "build"], ["find_package", "rtabmap_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:35", "build"], ["find_package", "rtabmap_util", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:36", "build"], ["find_package", "rtabmap_sync", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:37", "build"], ["find_package", "apriltag_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:40", "build"], ["find_package", "aruco_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:41", "build"], ["find_package", "aruco_markers_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:42", "build"], ["find_package", "aruco_opencv_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:43", "build"], ["find_package", "ros2_aruco_interfaces", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:44", "build"], ["find_package", "nav2_msgs", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:45", "build"], ["find_package", "ament_cmake_gtest", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:247", "test"], ["find_package", "rtabmap_conversions", "rtabmap_ros/rtabmap_slam/CMakeLists.txt:248", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:32", "build"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:34", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:36", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:37", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:38", "build"], ["include", "std_msgs/msg/empty.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:40", "build"], ["include", "std_msgs/msg/int32.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:41", "build"], ["include", "std_msgs/msg/int32_multi_array.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:42", "build"], ["include", "std_msgs/msg/bool.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:43", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:44", "build"], ["include", "sensor_msgs/msg/imu.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:45", "build"], ["include", "nav_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:46", "build"], ["include", "nav_msgs/srv/get_plan.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:47", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:48", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:49", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:50", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:52", "build"], ["include", "rtabmap/core/Rtabmap.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:53", "build"], ["include", "rtabmap/core/OdometryInfo.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:54", "build"], ["include", "rtabmap_msgs/srv/get_node_data.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:56", "build"], ["include", "rtabmap_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:57", "build"], ["include", "rtabmap_msgs/srv/get_map2.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:58", "build"], ["include", "rtabmap_msgs/srv/list_labels.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:59", "build"], ["include", "rtabmap_msgs/srv/publish_map.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:60", "build"], ["include", "rtabmap_msgs/srv/set_goal.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:61", "build"], ["include", "rtabmap_msgs/srv/set_label.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:62", "build"], ["include", "rtabmap_msgs/srv/remove_label.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:63", "build"], ["include", "rtabmap_msgs/msg/goal.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:64", "build"], ["include", "rtabmap_msgs/srv/get_plan.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:65", "build"], ["include", "rtabmap_sync/CommonDataSubscriber.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:66", "build"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:68", "build"], ["include", "rtabmap_msgs/msg/info.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:69", "build"], ["include", "rtabmap_msgs/msg/landmark_detection.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:70", "build"], ["include", "rtabmap_msgs/msg/landmark_detections.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:71", "build"], ["include", "rtabmap_msgs/msg/env_sensor.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:72", "build"], ["include", "rtabmap_msgs/srv/get_nodes_in_radius.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:73", "build"], ["include", "rtabmap_msgs/srv/load_database.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:74", "build"], ["include", "rtabmap_msgs/srv/detect_more_loop_closures.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:75", "build"], ["include", "rtabmap_msgs/srv/global_bundle_adjustment.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:76", "build"], ["include", "rtabmap_msgs/srv/cleanup_local_grids.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:77", "build"], ["include", "rtabmap_msgs/srv/add_link.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:78", "build"], ["include", "rtabmap_util/MapsManager.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:80", "build"], ["include", "rtabmap_util/ULogToRosout.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:82", "build"], ["include", "octomap_msgs/srv/get_octomap.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:85", "build"], ["include", "apriltag_msgs/msg/april_tag_detection_array.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:89", "build"], ["include", "aruco_msgs/msg/marker_array.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:93", "build"], ["include", "aruco_opencv_msgs/msg/aruco_detection.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:97", "build"], ["include", "aruco_markers_msgs/msg/marker_array.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:101", "build"], ["include", "ros2_aruco_interfaces/msg/aruco_markers.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:105", "build"], ["include", "nav2_msgs/action/navigate_to_pose.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:109", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:110", "build"], ["include", "fiducial_msgs/FiducialTransformArray.h", "rtabmap_ros/rtabmap_slam/include/rtabmap_slam/CoreWrapper.h:115", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_slam/src/CoreNode.cpp:29", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_slam/src/CoreNode.cpp:30", "build"], ["include", "rtabmap/utilite/UDirectory.h", "rtabmap_ros/rtabmap_slam/src/CoreNode.cpp:31", "build"], ["include", "rtabmap/core/Version.h", "rtabmap_ros/rtabmap_slam/src/CoreNode.cpp:32", "build"], ["include", "rtabmap/core/PythonInterface.h", "rtabmap_ros/rtabmap_slam/src/CoreNode.cpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:32", "build"], ["include", "nav_msgs/msg/path.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:34", "build"], ["include", "std_msgs/msg/int32_multi_array.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:35", "build"], ["include", "std_msgs/msg/bool.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:36", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:37", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:38", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:40", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:42", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:44", "build"], ["include", "pcl/common/io.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:46", "build"], ["include", "pcl/io/io.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:48", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:51", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:53", "build"], ["include", "rtabmap/utilite/UDirectory.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:54", "build"], ["include", "rtabmap/utilite/UFile.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:55", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:56", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:57", "build"], ["include", "rtabmap/utilite/UMath.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:58", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:60", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:61", "build"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:62", "build"], ["include", "rtabmap/core/util3d_surface.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:63", "build"], ["include", "rtabmap/core/Memory.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:64", "build"], ["include", "rtabmap/core/OdometryEvent.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:65", "build"], ["include", "rtabmap/core/Version.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:66", "build"], ["include", "rtabmap/core/OccupancyGrid.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:67", "build"], ["include", "rtabmap/core/DBDriver.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:68", "build"], ["include", "rtabmap/core/Registration.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:69", "build"], ["include", "rtabmap/core/Graph.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:70", "build"], ["include", "rtabmap/core/LocalGridMaker.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:71", "build"], ["include", "rtabmap/core/Optimizer.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:72", "build"], ["include", "octomap_msgs/conversions.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:76", "build"], ["include", "rtabmap/core/OctoMap.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:77", "build"], ["include", "rtabmap_msgs/msg/info.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:84", "build"], ["include", "rtabmap_msgs/msg/map_data.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:85", "build"], ["include", "rtabmap_msgs/msg/map_graph.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:86", "build"], ["include", "rtabmap_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:87", "build"], ["include", "rtabmap_msgs/srv/publish_map.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:88", "build"], ["include", "rtabmap_msgs/msg/path.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:89", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:91", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_slam/src/CoreWrapper.cpp:5249", "build"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:9", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:11", "test"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:12", "test"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:13", "test"], ["include", "rtabmap_msgs/msg/info.hpp", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:15", "test"], ["include", "rtabmap_msgs/msg/map_graph.hpp", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:16", "test"], ["include", "rtabmap_msgs/srv/get_node_data.hpp", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:17", "test"], ["include", "rtabmap_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:18", "test"], ["include", "rtabmap/utilite/UDirectory.h", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:20", "test"], ["include", "rtabmap/utilite/UFile.h", "rtabmap_ros/rtabmap_slam/test/core_wrapper_fixture.hpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:9", "test"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:10", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:11", "test"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:12", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:13", "test"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:14", "test"], ["include", "sensor_msgs/msg/imu.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:15", "test"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:16", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:17", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:18", "test"], ["include", "rtabmap_msgs/msg/landmark_detection.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:19", "test"], ["include", "rtabmap_msgs/msg/user_data.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:20", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:22", "test"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:23", "test"], ["include", "rtabmap/core/LaserScan.h", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:24", "test"], ["include", "rtabmap/core/Transform.h", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:25", "test"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:26", "test"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:27", "test"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:29", "test"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_slam/test/msg_builders.hpp:31", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_slam/test/node_test_utils.hpp:31", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_slam/test/node_test_utils.hpp:33", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:6", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:10", "test"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:11", "test"], ["include", "nav_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:12", "test"], ["include", "rtabmap_msgs/msg/env_sensor.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:14", "test"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:15", "test"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:16", "test"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:17", "test"], ["include", "rtabmap_msgs/msg/sensor_data.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:18", "test"], ["include", "rtabmap/core/Link.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:20", "test"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:21", "test"], ["include", "rtabmap/core/util3d_registration.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:22", "test"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:23", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:25", "test"], ["include", "rtabmap/core/SensorData.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:26", "test"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_inputs.cpp:27", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_mapping.cpp:6", "test"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_mapping.cpp:8", "test"], ["include", "nav_msgs/msg/path.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_mapping.cpp:9", "test"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_mapping.cpp:11", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_parameters.cpp:6", "test"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_parameters.cpp:11", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:6", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:8", "test"], ["include", "nav_msgs/msg/path.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:9", "test"], ["include", "nav_msgs/srv/get_plan.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:10", "test"], ["include", "rosgraph_msgs/msg/clock.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:11", "test"], ["include", "std_msgs/msg/bool.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:12", "test"], ["include", "rtabmap_msgs/msg/goal.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:14", "test"], ["include", "rtabmap_msgs/msg/path.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:15", "test"], ["include", "rtabmap_msgs/srv/get_plan.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:16", "test"], ["include", "rtabmap_msgs/srv/set_goal.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:17", "test"], ["include", "rtabmap_msgs/srv/set_label.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:18", "test"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_planning.cpp:20", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:6", "test"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:12", "test"], ["include", "rtabmap_msgs/msg/sensor_data.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:13", "test"], ["include", "rtabmap_msgs/srv/add_link.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:14", "test"], ["include", "rtabmap_msgs/srv/get_map2.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:15", "test"], ["include", "rtabmap_msgs/srv/get_nodes_in_radius.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:16", "test"], ["include", "rtabmap_msgs/srv/list_labels.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:17", "test"], ["include", "rtabmap_msgs/srv/load_database.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:18", "test"], ["include", "rtabmap_msgs/srv/publish_map.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:19", "test"], ["include", "rtabmap_msgs/srv/remove_label.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:20", "test"], ["include", "rtabmap_msgs/srv/set_label.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:21", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:23", "test"], ["include", "rtabmap/core/GlobalDescriptor.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:24", "test"], ["include", "rtabmap/core/SensorData.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:25", "test"], ["include", "rtabmap/core/Link.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:26", "test"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:27", "test"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:28", "test"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:30", "test"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_slam/test/test_core_wrapper_services.cpp:31", "test"]]
+  },
+  "rtabmap_sync": {
+   "compiles": true,
+   "include": {
+    "rtabmap_sync": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 6,
+     "export": 30,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 28,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rtabmap_conversions",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_sync",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_sync", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_sync",
+   "refs": [["find_package", "cv_bridge", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:19", "build"], ["find_package", "image_transport", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:20", "build"], ["find_package", "message_filters", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:21", "build"], ["find_package", "nav_msgs", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:22", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:23", "build"], ["find_package", "rclcpp_components", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:24", "build"], ["find_package", "rtabmap_conversions", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:25", "build"], ["find_package", "rtabmap_msgs", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:26", "build"], ["find_package", "sensor_msgs", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:27", "build"], ["find_package", "diagnostic_updater", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:28", "build"], ["find_package", "ament_cmake_gtest", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:204", "test"], ["find_package", "RTABMap", "rtabmap_ros/rtabmap_sync/CMakeLists.txt:205", "test"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:32", "build"], ["include", "message_filters/synchronizer.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:33", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:34", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:35", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:37", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:38", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:41", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:43", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:46", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:47", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:48", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:49", "build"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:51", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:53", "build"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:54", "build"], ["include", "rtabmap_msgs/msg/user_data.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:55", "build"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:56", "build"], ["include", "rtabmap_msgs/msg/scan_descriptor.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:57", "build"], ["include", "rtabmap_msgs/msg/sensor_data.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h:58", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriberDefines.h:31", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/SyncDiagnostic.h:4", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/SyncDiagnostic.h:6", "build"], ["include", "diagnostic_updater/publisher.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/SyncDiagnostic.h:7", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/SyncDiagnostic.h:9", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/SyncDiagnostic.h:10", "build"], ["include", "rtabmap/utilite/UMutex.h", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/SyncDiagnostic.h:11", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:29", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:32", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:34", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:35", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:37", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:38", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:39", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgb_sync.hpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:29", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:32", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:34", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:35", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:37", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:38", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:39", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbd_sync.hpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:29", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:32", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:34", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:35", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:37", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:38", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:39", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:41", "build"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/rgbdx_sync.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:29", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:32", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:34", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:35", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:37", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:38", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:39", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_sync/include/rtabmap_sync/stereo_sync.hpp:41", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_sync/src/CommonDataSubscriber.cpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/src/RGBDSyncNode.cpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/src/RGBDXSyncNode.cpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/src/RGBSyncNode.cpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/src/StereoSyncNode.cpp:30", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD2.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD2.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD2.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD3.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD3.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD3.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD4.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD4.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD4.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD5.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD5.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD5.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD6.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD6.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBD6.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBDX.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBDX.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberRGBDX.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberSensorData.cpp:29", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberSensorData.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/impl/CommonDataSubscriberSensorData.cpp:31", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:30", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:31", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:34", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:36", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:38", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:40", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:41", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:42", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:43", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgb_sync.cpp:229", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:30", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:31", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:34", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:36", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:38", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:40", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:41", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:42", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:43", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbd_sync.cpp:317", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbdx_sync.cpp:29", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbdx_sync.cpp:30", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/rgbdx_sync.cpp:317", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:30", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:31", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:34", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:36", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:38", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:40", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:41", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:42", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_sync/src/nodelets/stereo_sync.cpp:240", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "rtabmap_ros/rtabmap_sync/test/common_data_subscriber_fixture.hpp:14", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:9", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:10", "test"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:11", "test"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:12", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:13", "test"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:14", "test"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:15", "test"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:16", "test"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:17", "test"], ["include", "rtabmap_msgs/msg/scan_descriptor.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:18", "test"], ["include", "rtabmap_msgs/msg/sensor_data.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:19", "test"], ["include", "rtabmap_msgs/msg/user_data.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:20", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:22", "test"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:24", "test"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_sync/test/msg_builders.hpp:26", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_sync/test/node_test_utils.hpp:31", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_sync/test/node_test_utils.hpp:33", "test"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_sync/test/test_common_data_subscriber_sync.cpp:8", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/test/test_rgb_sync.cpp:11", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_sync/test/test_rgbd_sync.cpp:11", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "rtabmap_ros/rtabmap_sync/test/test_rgbd_sync.cpp:15", "test"], ["include", "rtabmap/utilite/UException.h", "rtabmap_ros/rtabmap_sync/test/test_rgbdx_sync.cpp:11", "test"], ["include", "rtabmap_msgs/msg/rgbd_images.hpp", "rtabmap_ros/rtabmap_sync/test/test_rgbdx_sync.cpp:13", "test"], ["include", "rtabmap/utilite/UException.h", "rtabmap_ros/rtabmap_sync/test/test_sync_diagnostic.cpp:11", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "rtabmap_ros/rtabmap_sync/test/test_sync_diagnostic.cpp:13", "test"]]
+  },
+  "rtabmap_util": {
+   "compiles": true,
+   "include": {
+    "rtabmap_util": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 42]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 6,
+     "export": 41,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 39,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "octomap_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "stereo_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "laser_geometry",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "image_geometry",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "pcl_ros",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "rtabmap_conversions",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "rtabmap_sync",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_util",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_util", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_util",
+   "refs": [["find_package", "RTABMap", "rtabmap_ros/rtabmap_util/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake", "rtabmap_ros/rtabmap_util/CMakeLists.txt:11", "build"], ["find_package", "cv_bridge", "rtabmap_ros/rtabmap_util/CMakeLists.txt:12", "build"], ["find_package", "image_transport", "rtabmap_ros/rtabmap_util/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_util/CMakeLists.txt:14", "build"], ["find_package", "rclcpp_components", "rtabmap_ros/rtabmap_util/CMakeLists.txt:15", "build"], ["find_package", "sensor_msgs", "rtabmap_ros/rtabmap_util/CMakeLists.txt:16", "build"], ["find_package", "stereo_msgs", "rtabmap_ros/rtabmap_util/CMakeLists.txt:17", "build"], ["find_package", "nav_msgs", "rtabmap_ros/rtabmap_util/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "rtabmap_ros/rtabmap_util/CMakeLists.txt:19", "build"], ["find_package", "tf2", "rtabmap_ros/rtabmap_util/CMakeLists.txt:20", "build"], ["find_package", "tf2_geometry_msgs", "rtabmap_ros/rtabmap_util/CMakeLists.txt:21", "build"], ["find_package", "tf2_ros", "rtabmap_ros/rtabmap_util/CMakeLists.txt:22", "build"], ["find_package", "laser_geometry", "rtabmap_ros/rtabmap_util/CMakeLists.txt:23", "build"], ["find_package", "pcl_conversions", "rtabmap_ros/rtabmap_util/CMakeLists.txt:24", "build"], ["find_package", "pcl_ros", "rtabmap_ros/rtabmap_util/CMakeLists.txt:25", "build"], ["find_package", "message_filters", "rtabmap_ros/rtabmap_util/CMakeLists.txt:26", "build"], ["find_package", "rtabmap_msgs", "rtabmap_ros/rtabmap_util/CMakeLists.txt:27", "build"], ["find_package", "rtabmap_conversions", "rtabmap_ros/rtabmap_util/CMakeLists.txt:28", "build"], ["find_package", "rtabmap_sync", "rtabmap_ros/rtabmap_util/CMakeLists.txt:29", "build"], ["find_package", "RTABMap", "rtabmap_ros/rtabmap_util/CMakeLists.txt:31", "build"], ["find_package", "octomap_msgs", "rtabmap_ros/rtabmap_util/CMakeLists.txt:34", "build"], ["find_package", "grid_map_ros", "rtabmap_ros/rtabmap_util/CMakeLists.txt:35", "build"], ["find_package", "ament_cmake_gtest", "rtabmap_ros/rtabmap_util/CMakeLists.txt:307", "test"], ["include", "rtabmap/core/Signature.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:31", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:32", "build"], ["include", "rtabmap/core/FlannIndex.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:33", "build"], ["include", "rtabmap/core/LocalGrid.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:34", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:35", "build"], ["include", "pcl/point_types.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:36", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:37", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:38", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:39", "build"], ["include", "octomap_msgs/msg/octomap.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:42", "build"], ["include", "grid_map_msgs/msg/grid_map.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/MapsManager.h:46", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/ULogToRosout.h:27", "build"], ["include", "rtabmap/utilite/UEventsHandler.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/ULogToRosout.h:28", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:29", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:32", "build"], ["include", "sensor_msgs/msg/imu.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:33", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:34", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:35", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:36", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:37", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:39", "build"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:41", "build"], ["include", "rosgraph_msgs/msg/clock.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:43", "build"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:45", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:47", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:48", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:50", "build"], ["include", "rtabmap_msgs/msg/env_sensor.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:51", "build"], ["include", "rtabmap/core/DBReader.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:52", "build"], ["include", "rtabmap/core/OdometryEvent.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/db_player.hpp:53", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/disparity_to_depth.hpp:29", "build"], ["include", "sensor_msgs/msg/image.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/disparity_to_depth.hpp:31", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/disparity_to_depth.hpp:32", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/disparity_to_depth.hpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/imu_to_tf.hpp:29", "build"], ["include", "sensor_msgs/msg/imu.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/imu_to_tf.hpp:31", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/imu_to_tf.hpp:33", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/imu_to_tf.hpp:34", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/imu_to_tf.hpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/lidar_deskewing.hpp:29", "build"], ["include", "rtabmap_sync/SyncDiagnostic.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/lidar_deskewing.hpp:31", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/lidar_deskewing.hpp:33", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/lidar_deskewing.hpp:34", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/lidar_deskewing.hpp:36", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/lidar_deskewing.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/map_assembler.hpp:29", "build"], ["include", "rtabmap_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/map_assembler.hpp:31", "build"], ["include", "rtabmap_msgs/msg/map_data.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/map_assembler.hpp:32", "build"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/map_assembler.hpp:35", "build"], ["include", "octomap_msgs/srv/get_octomap.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/map_assembler.hpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/obstacles_detection.hpp:28", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/obstacles_detection.hpp:31", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/obstacles_detection.hpp:32", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/obstacles_detection.hpp:34", "build"], ["include", "rtabmap/core/LocalGridMaker.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/obstacles_detection.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:29", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:31", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:33", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:34", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:36", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:37", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:38", "build"], ["include", "rtabmap_sync/SyncDiagnostic.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_aggregator.hpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:29", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:31", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:32", "build"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:34", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:35", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:37", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:38", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:40", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:41", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:42", "build"], ["include", "rtabmap_sync/SyncDiagnostic.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_assembler.hpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:29", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:31", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:32", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:33", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:34", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:36", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:37", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:39", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:40", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:41", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:43", "build"], ["include", "pcl/point_types.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:44", "build"], ["include", "pcl/pcl_base.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyz.hpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:29", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:31", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:32", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:33", "build"], ["include", "stereo_msgs/msg/disparity_image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:34", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:36", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:38", "build"], ["include", "image_transport/subscriber_filter.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:39", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:41", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:42", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:43", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:45", "build"], ["include", "pcl/point_types.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:46", "build"], ["include", "pcl/pcl_base.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:47", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_util/include/rtabmap_util/point_cloud_xyzrgb.hpp:49", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:29", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:31", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:32", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:33", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:35", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:37", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:38", "build"], ["include", "message_filters/sync_policies/approximate_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:40", "build"], ["include", "message_filters/sync_policies/exact_time.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:41", "build"], ["include", "message_filters/subscriber.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/pointcloud_to_depthimage.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/rgbd_relay.hpp:29", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/rgbd_relay.hpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/rgbd_split.hpp:29", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/rgbd_split.hpp:31", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/rgbd_split.hpp:33", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_util/include/rtabmap_util/rgbd_split.hpp:35", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/DbPlayerNode.cpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/src/DbPlayerNode.cpp:30", "build"], ["include", "sys/ioctl.h", "rtabmap_ros/rtabmap_util/src/DbPlayerNode.cpp:35", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/DisparityToDepthNode.cpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/src/DisparityToDepthNode.cpp:30", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/ImuToTFNode.cpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/src/ImuToTFNode.cpp:30", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/LidarDeskewingNode.cpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/src/LidarDeskewingNode.cpp:30", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/src/MapAssemblerNode.cpp:30", "build"], ["include", "ros/ros.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:28", "build"], ["include", "rtabmap_msgs/MapData.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:29", "build"], ["include", "rtabmap_msgs/MapGraph.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:31", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:32", "build"], ["include", "rtabmap/core/Graph.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:33", "build"], ["include", "rtabmap/core/Optimizer.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:34", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:35", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:36", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:37", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:38", "build"], ["include", "ros/subscriber.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:39", "build"], ["include", "ros/publisher.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:40", "build"], ["include", "tf2_ros/transform_broadcaster.h", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:41", "build"], ["include", "boost/thread.hpp", "rtabmap_ros/rtabmap_util/src/MapOptimizerNode.cpp:42", "build"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:27", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:30", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:31", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:32", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:33", "build"], ["include", "rtabmap/core/util3d_mapping.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:34", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:35", "build"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:36", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:37", "build"], ["include", "rtabmap/core/Memory.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:38", "build"], ["include", "rtabmap/core/Graph.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:39", "build"], ["include", "rtabmap/core/Version.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:40", "build"], ["include", "rtabmap/core/OccupancyGrid.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:41", "build"], ["include", "pcl/search/kdtree.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:42", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:44", "build"], ["include", "rtabmap/core/LocalGridMaker.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:45", "build"], ["include", "octomap_msgs/conversions.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:49", "build"], ["include", "octomap/ColorOcTree.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:51", "build"], ["include", "rtabmap/core/OctoMap.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:52", "build"], ["include", "grid_map_ros/GridMapRosConverter.hpp", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:56", "build"], ["include", "rtabmap/core/global_map/GridMap.h", "rtabmap_ros/rtabmap_util/src/MapsManager.cpp:57", "build"], ["include", "ros/ros.h", "rtabmap_ros/rtabmap_util/src/OdomMsgToTFNode.cpp:28", "build"], ["include", "nav_msgs/Odometry.h", "rtabmap_ros/rtabmap_util/src/OdomMsgToTFNode.cpp:29", "build"], ["include", "tf2_ros/transform_broadcaster.h", "rtabmap_ros/rtabmap_util/src/OdomMsgToTFNode.cpp:30", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/OdomMsgToTFNode.cpp:31", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/PointCloudToDepthImageNode.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/src/RGBDRelayNode.cpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/src/RGBDSplitNode.cpp:30", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:29", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:33", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:35", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:37", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:38", "build"], ["include", "rtabmap/utilite/UThread.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:39", "build"], ["include", "rtabmap/utilite/UDirectory.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:40", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:41", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:42", "build"], ["include", "rtabmap/core/OdometryEvent.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:43", "build"], ["include", "rtabmap/core/SensorData.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:44", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:46", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:49", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:51", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/db_player.cpp:815", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/disparity_to_depth.cpp:29", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/nodelets/disparity_to_depth.cpp:31", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/disparity_to_depth.cpp:32", "build"], ["include", "image_transport/image_transport.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/disparity_to_depth.cpp:34", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_util/src/nodelets/disparity_to_depth.cpp:37", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/disparity_to_depth.cpp:39", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/disparity_to_depth.cpp:159", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/imu_to_tf.cpp:29", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/imu_to_tf.cpp:30", "build"], ["include", "tf2/LinearMath/Transform.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/imu_to_tf.cpp:31", "build"], ["include", "tf2/utils.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/imu_to_tf.cpp:32", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/imu_to_tf.cpp:110", "build"], ["include", "laser_geometry/laser_geometry.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/lidar_deskewing.cpp:4", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/lidar_deskewing.cpp:6", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/lidar_deskewing.cpp:122", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/map_assembler.cpp:30", "build"], ["include", "rtabmap/utilite/UFile.h", "rtabmap_ros/rtabmap_util/src/nodelets/map_assembler.cpp:32", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/src/nodelets/map_assembler.cpp:33", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_util/src/nodelets/map_assembler.cpp:34", "build"], ["include", "octomap_msgs/conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/map_assembler.cpp:38", "build"], ["include", "rtabmap/core/OctoMap.h", "rtabmap_ros/rtabmap_util/src/nodelets/map_assembler.cpp:39", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/map_assembler.cpp:404", "build"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:28", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:31", "build"], ["include", "pcl/point_types.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:32", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:33", "build"], ["include", "pcl/filters/filter.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:34", "build"], ["include", "rtabmap/core/LocalGridMaker.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:35", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:37", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:39", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/obstacles_detection.cpp:310", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:30", "build"], ["include", "pcl/point_types.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:31", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:32", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:34", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:35", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:36", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:37", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_aggregator.cpp:411", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:30", "build"], ["include", "pcl/point_types.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:31", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:32", "build"], ["include", "pcl/io/pcd_io.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:33", "build"], ["include", "pcl/filters/voxel_grid.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:34", "build"], ["include", "pcl/filters/radius_outlier_removal.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:35", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:37", "build"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:38", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:39", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:40", "build"], ["include", "rtabmap/core/Version.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:41", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_assembler.cpp:511", "build"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:28", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:31", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:33", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:35", "build"], ["include", "image_geometry/pinhole_camera_model.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:36", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:38", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:39", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:42", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:44", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:45", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:46", "build"], ["include", "rtabmap/core/util3d_surface.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:47", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:48", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:49", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyz.cpp:368", "build"], ["include", "rtabmap_conversions/PointCloudConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:28", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:31", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:33", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:36", "build"], ["include", "image_geometry/pinhole_camera_model.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:37", "build"], ["include", "image_geometry/stereo_camera_model.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:38", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:40", "build"], ["include", "image_geometry/pinhole_camera_model.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:41", "build"], ["include", "image_geometry/stereo_camera_model.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:42", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:45", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:47", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:48", "build"], ["include", "rtabmap/core/util3d_filtering.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:49", "build"], ["include", "rtabmap/core/util3d_surface.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:50", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:51", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:52", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/point_cloud_xyzrgb.cpp:561", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:30", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:31", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:32", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:33", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:35", "build"], ["include", "pcl/point_cloud.h", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:37", "build"], ["include", "pcl/point_types.h", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:38", "build"], ["include", "pcl_conversions/pcl_conversions.h", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:39", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/pointcloud_to_depthimage.cpp:287", "build"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:30", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:32", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:33", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:36", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:38", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:40", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:42", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:44", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:45", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:46", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_relay.cpp:188", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_split.cpp:29", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_split.cpp:30", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_split.cpp:31", "build"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_split.cpp:32", "build"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_split.cpp:35", "build"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_split.cpp:37", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rtabmap_ros/rtabmap_util/src/nodelets/rgbd_split.cpp:224", "build"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:23", "test"], ["include", "rtabmap/core/DBDriver.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:24", "test"], ["include", "rtabmap/core/EnvSensor.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:25", "test"], ["include", "rtabmap/core/GPS.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:26", "test"], ["include", "rtabmap/core/Link.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:27", "test"], ["include", "rtabmap/core/Signature.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:28", "test"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:29", "test"], ["include", "rtabmap/utilite/UFile.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:30", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:32", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_util/test/db_builders.hpp:34", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:9", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:10", "test"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:11", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:12", "test"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:13", "test"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:14", "test"], ["include", "opencv2/core/core.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:16", "test"], ["include", "cv_bridge/cv_bridge.h", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:18", "test"], ["include", "cv_bridge/cv_bridge.hpp", "rtabmap_ros/rtabmap_util/test/msg_builders.hpp:20", "test"], ["include", "gtest/gtest.h", "rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:31", "test"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:33", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:34", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:35", "test"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:36", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_util/test/node_test_utils.hpp:37", "test"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/test/test_db_player.cpp:11", "test"], ["include", "rosgraph_msgs/msg/clock.hpp", "rtabmap_ros/rtabmap_util/test/test_db_player.cpp:13", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_util/test/test_db_player.cpp:14", "test"], ["include", "sensor_msgs/msg/image.hpp", "rtabmap_ros/rtabmap_util/test/test_disparity_to_depth.cpp:10", "test"], ["include", "sensor_msgs/image_encodings.hpp", "rtabmap_ros/rtabmap_util/test/test_disparity_to_depth.cpp:11", "test"], ["include", "stereo_msgs/msg/disparity_image.hpp", "rtabmap_ros/rtabmap_util/test/test_disparity_to_depth.cpp:12", "test"], ["include", "rtabmap/utilite/UException.h", "rtabmap_ros/rtabmap_util/test/test_disparity_to_depth.cpp:13", "test"], ["include", "sensor_msgs/msg/imu.hpp", "rtabmap_ros/rtabmap_util/test/test_imu_to_tf.cpp:10", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_util/test/test_imu_to_tf.cpp:11", "test"], ["include", "tf2/LinearMath/Quaternion.hpp", "rtabmap_ros/rtabmap_util/test/test_imu_to_tf.cpp:12", "test"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "rtabmap_ros/rtabmap_util/test/test_imu_to_tf.cpp:13", "test"], ["include", "tf2/utils.hpp", "rtabmap_ros/rtabmap_util/test/test_imu_to_tf.cpp:14", "test"], ["include", "sensor_msgs/msg/laser_scan.hpp", "rtabmap_ros/rtabmap_util/test/test_lidar_deskewing.cpp:13", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_util/test/test_lidar_deskewing.cpp:14", "test"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:11", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:13", "test"], ["include", "rtabmap/core/Signature.h", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:14", "test"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:16", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:17", "test"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:18", "test"], ["include", "octomap_msgs/srv/get_octomap.hpp", "rtabmap_ros/rtabmap_util/test/test_map_assembler.cpp:23", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:10", "test"], ["include", "rtabmap/core/Signature.h", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:11", "test"], ["include", "rtabmap/core/global_map/OccupancyGrid.h", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:12", "test"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:13", "test"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:14", "test"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:16", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:17", "test"], ["include", "octomap_msgs/msg/octomap.hpp", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:22", "test"], ["include", "grid_map_msgs/msg/grid_map.hpp", "rtabmap_ros/rtabmap_util/test/test_maps_manager.cpp:25", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_util/test/test_point_cloud_aggregator.cpp:11", "test"], ["include", "nav_msgs/msg/odometry.hpp", "rtabmap_ros/rtabmap_util/test/test_point_cloud_assembler.cpp:11", "test"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_util/test/test_point_cloud_assembler.cpp:12", "test"], ["include", "stereo_msgs/msg/disparity_image.hpp", "rtabmap_ros/rtabmap_util/test/test_point_cloud_xyz.cpp:11", "test"], ["include", "stereo_msgs/msg/disparity_image.hpp", "rtabmap_ros/rtabmap_util/test/test_point_cloud_xyzrgb.cpp:11", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "rtabmap_ros/rtabmap_util/test/test_pointcloud_to_depthimage.cpp:11", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_util/test/test_rgbd_relay.cpp:11", "test"], ["include", "rtabmap/utilite/UException.h", "rtabmap_ros/rtabmap_util/test/test_rgbd_relay.cpp:12", "test"], ["include", "rtabmap/core/Compression.h", "rtabmap_ros/rtabmap_util/test/test_rgbd_split.cpp:11", "test"], ["include", "rtabmap/utilite/UException.h", "rtabmap_ros/rtabmap_util/test/test_rgbd_split.cpp:12", "test"]]
+  },
+  "rtabmap_viz": {
+   "compiles": true,
+   "include": {
+    "rtabmap_viz": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 8,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 6,
+     "export": 27,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rtabmap_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rtabmap_sync",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rtabmap_viz",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Mathieu Labbe", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rtabmap_viz", 4]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11]],
+    "version": [["0.23.13", null, 5]]
+   },
+   "path": "rtabmap_ros/rtabmap_viz",
+   "refs": [["find_package", "ament_cmake", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:28", "build"], ["find_package", "cv_bridge", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:29", "build"], ["find_package", "geometry_msgs", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:30", "build"], ["find_package", "rclcpp", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:31", "build"], ["find_package", "std_msgs", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:32", "build"], ["find_package", "std_srvs", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:33", "build"], ["find_package", "nav_msgs", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:34", "build"], ["find_package", "rtabmap_msgs", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:35", "build"], ["find_package", "rtabmap_sync", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:36", "build"], ["find_package", "tf2", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:37", "build"], ["find_package", "RTABMap", "rtabmap_ros/rtabmap_viz/CMakeLists.txt:39", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:32", "build"], ["include", "rclcpp/executor.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:33", "build"], ["include", "rtabmap_msgs/msg/info.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:34", "build"], ["include", "rtabmap_msgs/msg/map_data.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:35", "build"], ["include", "rtabmap_msgs/msg/odom_info.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:36", "build"], ["include", "rtabmap_msgs/msg/goal.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:37", "build"], ["include", "rtabmap/utilite/UEventsHandler.h", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:38", "build"], ["include", "rtabmap/core/Transform.h", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:39", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:41", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:42", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:44", "build"], ["include", "nav_msgs/msg/path.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:45", "build"], ["include", "std_msgs/msg/bool.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:46", "build"], ["include", "std_msgs/msg/int32_multi_array.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:47", "build"], ["include", "rtabmap_msgs/srv/get_map.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:48", "build"], ["include", "rtabmap_sync/CommonDataSubscriber.h", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/GuiWrapper.h:50", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/PreferencesDialogROS.h:31", "build"], ["include", "rclcpp/executor.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/PreferencesDialogROS.h:32", "build"], ["include", "rtabmap/gui/PreferencesDialog.h", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/PreferencesDialogROS.h:33", "build"], ["include", "rclcpp/rclcpp.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:32", "build"], ["include", "rtabmap_msgs/msg/rgbd_image.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:34", "build"], ["include", "tf2_ros/buffer.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:35", "build"], ["include", "tf2_ros/transform_listener.hpp", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:36", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:37", "build"], ["include", "rtabmap/utilite/UEventsSender.h", "rtabmap_ros/rtabmap_viz/include/rtabmap_viz/rgbd_image_viewer.hpp:38", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_viz/src/GuiNode.cpp:29", "build"], ["include", "rtabmap/gui/MainWindow.h", "rtabmap_ros/rtabmap_viz/src/GuiNode.cpp:32", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_viz/src/GuiNode.cpp:33", "build"], ["include", "std_srvs/srv/empty.hpp", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:32", "build"], ["include", "rtabmap/utilite/UEventsManager.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:34", "build"], ["include", "rtabmap/utilite/UConversion.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:35", "build"], ["include", "rtabmap/utilite/UDirectory.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:36", "build"], ["include", "opencv2/highgui/highgui.hpp", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:38", "build"], ["include", "rtabmap/gui/MainWindow.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:40", "build"], ["include", "rtabmap/core/RtabmapEvent.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:41", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:42", "build"], ["include", "rtabmap/core/ParamEvent.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:43", "build"], ["include", "rtabmap/core/OdometryEvent.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:44", "build"], ["include", "rtabmap/core/util2d.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:45", "build"], ["include", "rtabmap/core/util3d.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:46", "build"], ["include", "rtabmap/core/util3d_transforms.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:47", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:48", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:50", "build"], ["include", "rtabmap_msgs/srv/set_goal.hpp", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:51", "build"], ["include", "rtabmap_msgs/srv/set_label.hpp", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:52", "build"], ["include", "rtabmap_msgs/srv/remove_label.hpp", "rtabmap_ros/rtabmap_viz/src/GuiWrapper.cpp:53", "build"], ["include", "rtabmap/core/Parameters.h", "rtabmap_ros/rtabmap_viz/src/PreferencesDialogROS.cpp:29", "build"], ["include", "rtabmap/core/RtabmapEvent.h", "rtabmap_ros/rtabmap_viz/src/PreferencesDialogROS.cpp:36", "build"], ["include", "rtabmap/utilite/UStl.h", "rtabmap_ros/rtabmap_viz/src/PreferencesDialogROS.cpp:38", "build"], ["include", "rtabmap/utilite/UTimer.h", "rtabmap_ros/rtabmap_viz/src/PreferencesDialogROS.cpp:39", "build"], ["include", "rtabmap/utilite/UThread.h", "rtabmap_ros/rtabmap_viz/src/PreferencesDialogROS.cpp:40", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_viz/src/RGBDImageViewerNode.cpp:29", "build"], ["include", "rtabmap/gui/CameraViewer.h", "rtabmap_ros/rtabmap_viz/src/RGBDImageViewerNode.cpp:32", "build"], ["include", "rtabmap/utilite/ULogger.h", "rtabmap_ros/rtabmap_viz/src/RGBDImageViewerNode.cpp:33", "build"], ["include", "rtabmap_conversions/MsgConversion.h", "rtabmap_ros/rtabmap_viz/src/rgbd_image_viewer.cpp:30", "build"], ["include", "rtabmap/gui/CameraViewer.h", "rtabmap_ros/rtabmap_viz/src/rgbd_image_viewer.cpp:31", "build"], ["include", "rtabmap/core/SensorEvent.h", "rtabmap_ros/rtabmap_viz/src/rgbd_image_viewer.cpp:32", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "rtabmap_ros",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/introlab/rtabmap_ros.git",
+ "version": "lyrical-devel",
+ "warn": 27
+}

@@ -1,0 +1,876 @@
+{
+ "commit": "b07acd1011e6d8ef4e8672e4db47f3358106cec1",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "cmake_generate_parameter_module_example": {
+   "deny": [],
+   "fingerprint": "d7f8024cb3f383c7a0d2",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "example_cmake_python", "manifest", "folder name", ["generate_parameter_library/example_cmake_python/package.xml:4"], []],
+    ["transitive-only", "ament_cmake", "build", "find_package", ["generate_parameter_library/example_cmake_python/CMakeLists.txt:4"], ["generate_parameter_library", "generate_parameter_library_runtime_py", "rclpy"]]
+   ]
+  },
+  "generate_parameter_library": {
+   "deny": [],
+   "fingerprint": "8aafc9c2338041946511",
+   "unresolved": false,
+   "warn": []
+  },
+  "generate_parameter_library_example": {
+   "deny": [],
+   "fingerprint": "d344ef2b33e366fea2b1",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "example", "manifest", "folder name", ["generate_parameter_library/example/package.xml:4"], []]
+   ]
+  },
+  "generate_parameter_library_example_external": {
+   "deny": [],
+   "fingerprint": "a49c33d58e35181b40ec",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "example_external", "manifest", "folder name", ["generate_parameter_library/example_external/package.xml:4"], []]
+   ]
+  },
+  "generate_parameter_library_py": {
+   "deny": [],
+   "fingerprint": "a6acb9c6dcb7c4edab7d",
+   "unresolved": false,
+   "warn": []
+  },
+  "generate_parameter_library_runtime_cpp": {
+   "deny": [],
+   "fingerprint": "9886dc1d4c2f77d61279",
+   "unresolved": false,
+   "warn": []
+  },
+  "generate_parameter_library_runtime_py": {
+   "deny": [],
+   "fingerprint": "748c7ff791c0a9c941ea",
+   "unresolved": false,
+   "warn": []
+  },
+  "generate_parameter_module_example": {
+   "deny": [],
+   "fingerprint": "6d88a1f49470c79f4ee1",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "example_python", "manifest", "folder name", ["generate_parameter_library/example_python/package.xml:4"], []]
+   ]
+  }
+ },
+ "packages": {
+  "cmake_generate_parameter_module_example": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 13,
+     "build_depend": 15,
+     "buildtool_depend": 19,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 25,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "build_depend",
+      "generate_parameter_library",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "generate_parameter_library_runtime_py",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "generate_parameter_library_py",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "example_cmake_python",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["Paul Gesel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cmake_generate_parameter_module_example", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/example_cmake_python",
+   "refs": [["find_package", "ament_cmake", "generate_parameter_library/example_cmake_python/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "generate_parameter_library/example_cmake_python/CMakeLists.txt:5", "build"], ["find_package", "generate_parameter_library", "generate_parameter_library/example_cmake_python/CMakeLists.txt:6", "build"], ["find_package", "ament_cmake_pytest", "generate_parameter_library/example_cmake_python/CMakeLists.txt:16", "test"]]
+  },
+  "generate_parameter_library": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 13,
+     "build_export_depend": 22,
+     "buildtool_depend": 15,
+     "buildtool_export_depend": 18,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 26,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_export_depend",
+      "generate_parameter_library_py",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_export_depend",
+      "generate_parameter_library_runtime_cpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "generate_parameter_library_runtime_cpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "generate_parameter_library_runtime_py",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "generate_parameter_library",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["Paul Gesel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["generate_parameter_library", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/generate_parameter_library",
+   "refs": [["find_package", "ament_cmake", "generate_parameter_library/generate_parameter_library/CMakeLists.txt:5", "build"]]
+  },
+  "generate_parameter_library_example": {
+   "compiles": true,
+   "include": {
+    "generate_parameter_library_example": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "author": 13,
+     "build_depend": 15,
+     "buildtool_depend": 31,
+     "buildtool_export_depend": 33,
+     "depend": 16,
+     "description": 6,
+     "export": 35,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "build_depend",
+      "generate_parameter_library",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "generate_parameter_library_runtime_cpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "ros2_control_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "generate_parameter_library_py",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      29
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      31
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_core",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "example",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["Paul Gesel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["generate_parameter_library_example", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/example",
+   "refs": [["find_package", "ros2_control_cmake", "generate_parameter_library/example/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake", "generate_parameter_library/example/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_python", "generate_parameter_library/example/CMakeLists.txt:12", "build"], ["find_package", "generate_parameter_library", "generate_parameter_library/example/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "generate_parameter_library/example/CMakeLists.txt:14", "build"], ["find_package", "rclcpp_components", "generate_parameter_library/example/CMakeLists.txt:15", "build"], ["find_package", "ament_cmake_gtest", "generate_parameter_library/example/CMakeLists.txt:41", "test"], ["find_package", "ament_cmake_gmock", "generate_parameter_library/example/CMakeLists.txt:53", "test"], ["find_package", "launch_testing_ament_cmake", "generate_parameter_library/example/CMakeLists.txt:64", "test"], ["find_package", "ament_cmake_pytest", "generate_parameter_library/example/CMakeLists.txt:69", "test"], ["include", "fmt/format.h", "generate_parameter_library/example/include/generate_parameter_library_example/example_validators.hpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example/include/generate_parameter_library_example/example_validators.hpp:35", "build"], ["include", "tl/expected.hpp", "generate_parameter_library/example/include/generate_parameter_library_example/example_validators.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example/include/generate_parameter_library_example/minimal_publisher.hpp:33", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "generate_parameter_library/example/include/generate_parameter_library_example/minimal_publisher.hpp:34", "build"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example/include/generate_parameter_library_example/minimal_publisher.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example/src/minimal_publisher.cpp:31", "build"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example/src/minimal_publisher.cpp:33", "build"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example/test/descriptor_test_gtest.cpp:35", "test"], ["include", "gtest/gtest.h", "generate_parameter_library/example/test/descriptor_test_gtest.cpp:36", "test"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example/test/descriptor_test_gtest.cpp:37", "test"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example/test/example_test_gmock.cpp:34", "test"], ["include", "gmock/gmock.h", "generate_parameter_library/example/test/example_test_gmock.cpp:35", "test"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example/test/example_test_gmock.cpp:36", "test"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example/test/example_test_gtest.cpp:34", "test"], ["include", "gtest/gtest.h", "generate_parameter_library/example/test/example_test_gtest.cpp:35", "test"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example/test/example_test_gtest.cpp:36", "test"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example/test/test_params_consistency.cpp:46", "test"], ["include", "gmock/gmock.h", "generate_parameter_library/example/test/test_params_consistency.cpp:47", "test"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example/test/test_params_consistency.cpp:48", "test"]]
+  },
+  "generate_parameter_library_example_external": {
+   "compiles": true,
+   "include": {
+    "generate_parameter_library_example_external": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 20,
+     "buildtool_export_depend": 22,
+     "depend": 15,
+     "description": 6,
+     "export": 29,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "generate_parameter_library_example",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "ros2_control_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_core",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "example_external",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["Paul Gesel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["generate_parameter_library_example_external", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/example_external",
+   "refs": [["find_package", "ros2_control_cmake", "generate_parameter_library/example_external/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake", "generate_parameter_library/example_external/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_python", "generate_parameter_library/example_external/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "generate_parameter_library/example_external/CMakeLists.txt:13", "build"], ["find_package", "rclcpp_components", "generate_parameter_library/example_external/CMakeLists.txt:14", "build"], ["find_package", "generate_parameter_library_example", "generate_parameter_library/example_external/CMakeLists.txt:15", "build"], ["find_package", "launch_testing_ament_cmake", "generate_parameter_library/example_external/CMakeLists.txt:58", "test"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example_external/include/generate_parameter_library_example_external/minimal_publisher_external.hpp:34", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "generate_parameter_library/example_external/include/generate_parameter_library_example_external/minimal_publisher_external.hpp:35", "build"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example_external/include/generate_parameter_library_example_external/minimal_publisher_external.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "generate_parameter_library/example_external/src/minimal_publisher_external.cpp:32", "build"], ["include", "generate_parameter_library_example/admittance_controller_parameters.hpp", "generate_parameter_library/example_external/src/minimal_publisher_external.cpp:34", "build"]]
+  },
+  "generate_parameter_library_py": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 28]],
+    "children": {
+     "author": 13,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 27,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "python3",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "python3-jinja2",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "python3-typeguard",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "python3-yaml",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "generate_parameter_library_runtime_py",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "generate_parameter_library_runtime_py",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "python3-packaging",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "generate_parameter_library_py",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["Paul Gesel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["generate_parameter_library_py", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/generate_parameter_library_py",
+   "refs": []
+  },
+  "generate_parameter_library_runtime_cpp": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 13,
+     "build_export_depend": 18,
+     "buildtool_depend": 15,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 31,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_export_depend",
+      "fmt",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_export_depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_export_depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_export_depend",
+      "rsl",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "fmt",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "rsl",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_export_depend",
+      "libexpected-dev",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_export_depend",
+      "tcb_span",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "generate_parameter_library_runtime_cpp",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["Paul Gesel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["generate_parameter_library_runtime_cpp", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/generate_parameter_library_runtime_cpp",
+   "refs": [["find_package", "ament_cmake", "generate_parameter_library/generate_parameter_library_runtime_cpp/CMakeLists.txt:4", "build"]]
+  },
+  "generate_parameter_library_runtime_py": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 21]],
+    "children": {
+     "author": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 20,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "generate_parameter_library_runtime_py",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["Paul Gesel", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["generate_parameter_library_runtime_py", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/generate_parameter_library_runtime_py",
+   "refs": []
+  },
+  "generate_parameter_module_example": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 23]],
+    "children": {
+     "build_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 22,
+     "license": 12,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "build_depend",
+      "generate_parameter_library_py",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "generate_parameter_library_runtime_py",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "generate_parameter_library_py",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "example_python",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 12]],
+    "line": 3,
+    "maintainer": [["bmagyar", true, 7], ["christophfroehlich", true, 8], ["Nathan Brooks", true, 9], ["Shaurya Kumar", true, 10], ["paul", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["generate_parameter_module_example", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.5.0", null, 5]]
+   },
+   "path": "generate_parameter_library/example_python",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "generate_parameter_library",
+ "updated": "2026-12-16T02:52:17Z",
+ "url": "https://github.com/ros-tooling/generate_parameter_library.git",
+ "version": "main",
+ "warn": 5
+}

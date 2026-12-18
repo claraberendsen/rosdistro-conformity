@@ -1,0 +1,164 @@
+{
+ "commit": "5f9e35bf176cc25153c591356a6679a1cf177f03",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "mola_input_ouster": {
+   "deny": [],
+   "fingerprint": "c4dd7dc9047b164f06b0",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_input_ouster/src/OusterDirectInput.cpp:26", "mola_input_ouster/tests/test-ouster-direct-input.cpp:23"], ["mola_kernel", "mola_yaml", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_input_ouster/src/OusterDirectInput.cpp:27", "mola_input_ouster/src/OusterDirectInput.cpp:28", "mola_input_ouster/tests/test-ouster-direct-input.cpp:24"], ["mola_kernel", "mola_yaml", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_input_ouster/src/OusterDirectInput.cpp:30"], ["mola_kernel", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola_input_ouster/include/mola_input_ouster/OusterDirectInput.h:25", "mola_input_ouster/tests/test-ouster-direct-input.cpp:25"], ["mola_kernel", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola_input_ouster/src/OusterDirectInput.cpp:33"], ["mola_kernel", "mola_yaml", "mrpt_maps", "mrpt_obs"]]
+   ]
+  }
+ },
+ "packages": {
+  "mola_input_ouster": {
+   "compiles": true,
+   "include": {
+    "mola_input_ouster": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 37]],
+    "children": {
+     "author": 17,
+     "build_depend": 23,
+     "buildtool_depend": 19,
+     "depend": 21,
+     "description": 7,
+     "export": 36,
+     "license": 13,
+     "maintainer": 12,
+     "name": 5,
+     "url": 14,
+     "version": 6
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "curl",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "libflatbuffers-dev",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "libpng-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "libssl-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "libtins-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "libzip-dev",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "libzstd-dev",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "mola_yaml",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      34
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "mola_input_ouster",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL-3.0", null, false, 13]],
+    "line": 4,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_input_ouster", 5]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15]],
+    "version": [["0.2.1", null, 6]]
+   },
+   "path": "mola_input_ouster",
+   "refs": [["find_package", "mola_kernel", "mola_input_ouster/CMakeLists.txt:29", "build"], ["find_package", "mola_yaml", "mola_input_ouster/CMakeLists.txt:30", "build"], ["find_package", "mrpt_obs", "mola_input_ouster/CMakeLists.txt:31", "build"], ["find_package", "mrpt_maps", "mola_input_ouster/CMakeLists.txt:32", "build"], ["find_package", "OusterSDK", "mola_input_ouster/CMakeLists.txt:67", "build"], ["find_package", "OusterSDK", "mola_input_ouster/CMakeLists.txt:92", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola_input_ouster/include/mola_input_ouster/OusterDirectInput.h:21", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola_input_ouster/include/mola_input_ouster/OusterDirectInput.h:22", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_input_ouster/include/mola_input_ouster/OusterDirectInput.h:23", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola_input_ouster/include/mola_input_ouster/OusterDirectInput.h:24", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_input_ouster/include/mola_input_ouster/OusterDirectInput.h:25", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola_input_ouster/src/OusterDirectInput.cpp:25", "build"], ["include", "mrpt/containers/yaml.h", "mola_input_ouster/src/OusterDirectInput.cpp:26", "build"], ["include", "mrpt/core/initializer.h", "mola_input_ouster/src/OusterDirectInput.cpp:27", "build"], ["include", "mrpt/core/lock_helper.h", "mola_input_ouster/src/OusterDirectInput.cpp:28", "build"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola_input_ouster/src/OusterDirectInput.cpp:29", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_input_ouster/src/OusterDirectInput.cpp:30", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_input_ouster/src/OusterDirectInput.cpp:31", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola_input_ouster/src/OusterDirectInput.cpp:32", "build"], ["include", "mrpt/system/filesystem.h", "mola_input_ouster/src/OusterDirectInput.cpp:33", "build"], ["include", "ouster/cartesian.h", "mola_input_ouster/src/OusterDirectInput.cpp:36", "build"], ["include", "ouster/client.h", "mola_input_ouster/src/OusterDirectInput.cpp:37", "build"], ["include", "ouster/image_processing.h", "mola_input_ouster/src/OusterDirectInput.cpp:38", "build"], ["include", "ouster/indexed_pcap_reader.h", "mola_input_ouster/src/OusterDirectInput.cpp:39", "build"], ["include", "ouster/lidar_scan.h", "mola_input_ouster/src/OusterDirectInput.cpp:40", "build"], ["include", "ouster/osf/meta_lidar_sensor.h", "mola_input_ouster/src/OusterDirectInput.cpp:41", "build"], ["include", "ouster/osf/meta_streaming_info.h", "mola_input_ouster/src/OusterDirectInput.cpp:42", "build"], ["include", "ouster/osf/reader.h", "mola_input_ouster/src/OusterDirectInput.cpp:43", "build"], ["include", "ouster/osf/stream_lidar_scan.h", "mola_input_ouster/src/OusterDirectInput.cpp:44", "build"], ["include", "ouster/pcap.h", "mola_input_ouster/src/OusterDirectInput.cpp:45", "build"], ["include", "ouster/sensor_packet_source.h", "mola_input_ouster/src/OusterDirectInput.cpp:46", "build"], ["include", "ouster/types.h", "mola_input_ouster/src/OusterDirectInput.cpp:47", "build"], ["include", "ouster/xyzlut.h", "mola_input_ouster/src/OusterDirectInput.cpp:48", "build"], ["include", "Eigen/Core", "mola_input_ouster/src/OusterDirectInput.cpp:56", "build"], ["include", "mola_kernel/interfaces/ExecutableBase.h", "mola_input_ouster/tests/test-ouster-direct-input.cpp:22", "test"], ["include", "mrpt/containers/yaml.h", "mola_input_ouster/tests/test-ouster-direct-input.cpp:23", "test"], ["include", "mrpt/core/Clock.h", "mola_input_ouster/tests/test-ouster-direct-input.cpp:24", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_input_ouster/tests/test-ouster-direct-input.cpp:25", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "mola_input_ouster",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/MOLAorg/mola_input_ouster.git",
+ "version": "develop",
+ "warn": 5
+}

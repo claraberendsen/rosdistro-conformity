@@ -1,0 +1,308 @@
+{
+ "commit": "16b3733990748327c603587af85f240cc27548f7",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "cascade_lifecycle_msgs": {
+   "deny": [],
+   "fingerprint": "71c478f2bbc398fdfe08",
+   "unresolved": false,
+   "warn": [
+    ["license-separate", "Apache License, Version 2.0", "manifest", "several licenses in one tag", ["cascade_lifecycle/cascade_lifecycle_msgs/package.xml:11"], []]
+   ]
+  },
+  "rclcpp_cascade_lifecycle": {
+   "deny": [],
+   "fingerprint": "66df221de481ccc8f246",
+   "unresolved": false,
+   "warn": [
+    ["license-separate", "Apache License, Version 2.0", "manifest", "several licenses in one tag", ["cascade_lifecycle/rclcpp_cascade_lifecycle/package.xml:8"], []],
+    ["transitive-only", "rcutils", "test", "include", ["cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_shutdown_test.cpp:24"], ["cascade_lifecycle_msgs", "lifecycle_msgs", "rclcpp", "rclcpp_lifecycle"]]
+   ]
+  },
+  "rclpy_cascade_lifecycle": {
+   "deny": [],
+   "fingerprint": "5e8f63d76bdfc92d4a55",
+   "unresolved": false,
+   "warn": [
+    ["license-separate", "Apache License, Version 2.0", "manifest", "several licenses in one tag", ["cascade_lifecycle/rclpy_cascade_lifecycle/package.xml:8"], []]
+   ]
+  }
+ },
+ "packages": {
+  "cascade_lifecycle_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 17,
+     "description": 7,
+     "exec_depend": 19,
+     "export": 25,
+     "license": 11,
+     "maintainer": 9,
+     "member_of_group": 23,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 7]],
+    "folder": "cascade_lifecycle_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License, Version 2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Francisco Martin Rico", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 23]],
+    "metapackage": null,
+    "name": [["cascade_lifecycle_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.7", null, 5]]
+   },
+   "path": "cascade_lifecycle/cascade_lifecycle_msgs",
+   "refs": [["find_package", "ament_cmake", "cascade_lifecycle/cascade_lifecycle_msgs/CMakeLists.txt:14", "build"], ["find_package", "builtin_interfaces", "cascade_lifecycle/cascade_lifecycle_msgs/CMakeLists.txt:15", "build"], ["find_package", "lifecycle_msgs", "cascade_lifecycle/cascade_lifecycle_msgs/CMakeLists.txt:16", "build"], ["find_package", "rosidl_default_generators", "cascade_lifecycle/cascade_lifecycle_msgs/CMakeLists.txt:17", "build"]]
+  },
+  "rclcpp_cascade_lifecycle": {
+   "compiles": true,
+   "include": {
+    "rclcpp_cascade_lifecycle": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "cascade_lifecycle_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rclcpp_cascade_lifecycle",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License, Version 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["fmrico", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rclcpp_cascade_lifecycle", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.7", null, 5]]
+   },
+   "path": "cascade_lifecycle/rclcpp_cascade_lifecycle",
+   "refs": [["find_package", "ament_cmake", "cascade_lifecycle/rclcpp_cascade_lifecycle/CMakeLists.txt:19", "build"], ["find_package", "rclcpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/CMakeLists.txt:20", "build"], ["find_package", "rclcpp_lifecycle", "cascade_lifecycle/rclcpp_cascade_lifecycle/CMakeLists.txt:21", "build"], ["find_package", "lifecycle_msgs", "cascade_lifecycle/rclcpp_cascade_lifecycle/CMakeLists.txt:22", "build"], ["find_package", "cascade_lifecycle_msgs", "cascade_lifecycle/rclcpp_cascade_lifecycle/CMakeLists.txt:23", "build"], ["find_package", "ament_lint_auto", "cascade_lifecycle/rclcpp_cascade_lifecycle/CMakeLists.txt:51", "test"], ["find_package", "ament_cmake_gtest", "cascade_lifecycle/rclcpp_cascade_lifecycle/CMakeLists.txt:54", "test"], ["include", "rclcpp/node_options.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:23", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:24", "build"], ["include", "rclcpp_lifecycle/visibility_control.h", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:25", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:26", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:29", "build"], ["include", "cascade_lifecycle_msgs/msg/activation.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:30", "build"], ["include", "cascade_lifecycle_msgs/msg/state.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:31", "build"], ["include", "rclcpp/macros.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/include/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.hpp:35", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/src/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/src/rclcpp_cascade_lifecycle/rclcpp_cascade_lifecycle.cpp:23", "build"], ["include", "gtest/gtest.h", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_shutdown_test.cpp:22", "test"], ["include", "lifecycle_msgs/msg/transition.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_shutdown_test.cpp:23", "test"], ["include", "rcutils/logging.h", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_shutdown_test.cpp:24", "test"], ["include", "rclcpp/rclcpp.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_shutdown_test.cpp:25", "test"], ["include", "rclcpp/rclcpp.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_test.cpp:25", "test"], ["include", "gtest/gtest.h", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_test.cpp:27", "test"], ["include", "rclcpp/rclcpp.hpp", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_test_no_duplicates.cpp:25", "test"], ["include", "gtest/gtest.h", "cascade_lifecycle/rclcpp_cascade_lifecycle/test/rclcpp_cascade_lifecycle_test_no_duplicates.cpp:27", "test"]]
+  },
+  "rclpy_cascade_lifecycle": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 20]],
+    "children": {
+     "depend": 10,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "cascade_lifecycle_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rclpy_cascade_lifecycle",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License, Version 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Juan Carlos Manzanares Serrano", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rclpy_cascade_lifecycle", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.7", null, 5]]
+   },
+   "path": "cascade_lifecycle/rclpy_cascade_lifecycle",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "cascade_lifecycle",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/fmrico/cascade_lifecycle.git",
+ "version": "rolling-devel",
+ "warn": 4
+}

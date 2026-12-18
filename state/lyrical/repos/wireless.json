@@ -1,0 +1,208 @@
+{
+ "commit": "2efa9d71368f18254143a18376e22a6845d68781",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "wireless_msgs": {
+   "deny": [],
+   "fingerprint": "5e575544a1daa6b71936",
+   "unresolved": false,
+   "warn": []
+  },
+  "wireless_watcher": {
+   "deny": [],
+   "fingerprint": "d54edcb0c1acf2bc5436",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake", "build", "find_package", ["wireless/wireless_watcher/CMakeLists.txt:5"], ["diagnostic_updater", "rclcpp", "wireless_msgs"]],
+    ["transitive-only", "std_msgs", "build", "find_package, include", ["wireless/wireless_watcher/CMakeLists.txt:8", "wireless/wireless_watcher/include/wireless_watcher/wireless_watcher.hpp:44"], ["diagnostic_updater", "wireless_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "wireless_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 13,
+     "build_depend": 20,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 29,
+     "license": 11,
+     "maintainer": 8,
+     "member_of_group": 27,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wireless_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Roni Kreinin", true, 8], ["Tony Baltovski", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 27]],
+    "metapackage": null,
+    "name": [["wireless_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.0.1", null, 5]]
+   },
+   "path": "wireless/wireless_msgs",
+   "refs": [["find_package", "ament_cmake", "wireless/wireless_msgs/CMakeLists.txt:13", "build"], ["find_package", "std_msgs", "wireless/wireless_msgs/CMakeLists.txt:14", "build"], ["find_package", "builtin_interfaces", "wireless/wireless_msgs/CMakeLists.txt:15", "build"], ["find_package", "rosidl_default_generators", "wireless/wireless_msgs/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "wireless/wireless_msgs/CMakeLists.txt:29", "test"]]
+  },
+  "wireless_watcher": {
+   "compiles": true,
+   "include": {
+    "wireless_watcher": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 13,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 23,
+     "license": 11,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "wireless_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "iw",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wireless_watcher",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Roni Kreinin", true, 8], ["Tony Baltovski", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["wireless_watcher", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.0.1", null, 5]]
+   },
+   "path": "wireless/wireless_watcher",
+   "refs": [["find_package", "ament_cmake", "wireless/wireless_watcher/CMakeLists.txt:5", "build"], ["find_package", "diagnostic_updater", "wireless/wireless_watcher/CMakeLists.txt:6", "build"], ["find_package", "rclcpp", "wireless/wireless_watcher/CMakeLists.txt:7", "build"], ["find_package", "std_msgs", "wireless/wireless_watcher/CMakeLists.txt:8", "build"], ["find_package", "wireless_msgs", "wireless/wireless_watcher/CMakeLists.txt:9", "build"], ["find_package", "ament_lint_auto", "wireless/wireless_watcher/CMakeLists.txt:49", "test"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "wireless/wireless_watcher/include/wireless_watcher/wireless_watcher.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "wireless/wireless_watcher/include/wireless_watcher/wireless_watcher.hpp:43", "build"], ["include", "std_msgs/msg/bool.hpp", "wireless/wireless_watcher/include/wireless_watcher/wireless_watcher.hpp:44", "build"], ["include", "wireless_msgs/msg/connection.hpp", "wireless/wireless_watcher/include/wireless_watcher/wireless_watcher.hpp:45", "build"], ["include", "wireless_msgs/msg/network.hpp", "wireless/wireless_watcher/include/wireless_watcher/wireless_watcher.hpp:46", "build"], ["include", "arpa/inet.h", "wireless/wireless_watcher/src/wireless_watcher.cpp:38", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "wireless/wireless_watcher/src/wireless_watcher.cpp:53", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "wireless",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/clearpathrobotics/wireless.git",
+ "version": "lyrical",
+ "warn": 2
+}

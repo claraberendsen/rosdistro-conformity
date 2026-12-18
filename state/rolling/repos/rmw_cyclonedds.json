@@ -1,0 +1,160 @@
+{
+ "commit": "30df3f0a6d3f343c770c598b4c8caf603db4a6ae",
+ "core": true,
+ "deny": 1,
+ "extractor": 3,
+ "findings": {
+  "rmw_cyclonedds_cpp": {
+   "deny": [["dependency-cycle", "rmw_dds_common", "group", "cycle: rmw_cyclonedds_cpp \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_cyclonedds_cpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/package.xml:1"]],
+   "fingerprint": "a5e33db744add993333c",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "rmw_cyclonedds_cpp": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 35,
+     "license": 11,
+     "maintainer": 8,
+     "member_of_group": 33,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cyclonedds",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "iceoryx_binding_c",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rmw_dds_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rmw_security_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rosidl_runtime_c",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_c",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tracetools",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmw_cyclonedds_cpp",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Erik Boasson", true, 8], ["Ivan Paunovic", true, 9]],
+    "member_of_group": [["rmw_implementation_packages", null, 33]],
+    "metapackage": null,
+    "name": [["rmw_cyclonedds_cpp", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["4.2.3", null, 5]]
+   },
+   "path": "rmw_cyclonedds/rmw_cyclonedds_cpp",
+   "refs": [["find_package", "ament_cmake_ros_core", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:23", "build"], ["find_package", "rcutils", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:25", "build"], ["find_package", "rcpputils", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:26", "build"], ["find_package", "tracetools", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:27", "build"], ["find_package", "CycloneDDS", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:29", "build"], ["find_package", "iceoryx_binding_c", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:37", "build"], ["find_package", "rmw", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:48", "build"], ["find_package", "rmw_dds_common", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:49", "build"], ["find_package", "rmw_security_common", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:50", "build"], ["find_package", "rosidl_runtime_c", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:51", "build"], ["find_package", "rosidl_typesupport_introspection_c", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:52", "build"], ["find_package", "rosidl_typesupport_introspection_cpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:53", "build"], ["find_package", "ament_lint_auto", "rmw_cyclonedds/rmw_cyclonedds_cpp/CMakeLists.txt:131", "test"], ["include", "dds/ddsi/ddsi_xqos.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/Serialization.cpp:20", "build"], ["include", "rosidl_runtime_c/service_type_support_struct.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/Serialization.hpp:21", "build"], ["include", "rcutils/error_handling.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.cpp:21", "build"], ["include", "rosidl_runtime_c/message_type_support_struct.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.cpp:22", "build"], ["include", "rosidl_runtime_c/service_type_support_struct.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.cpp:23", "build"], ["include", "rosidl_runtime_c/string_functions.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:25", "build"], ["include", "rosidl_runtime_c/u16string_functions.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:26", "build"], ["include", "rosidl_typesupport_introspection_c/identifier.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:27", "build"], ["include", "rosidl_typesupport_introspection_c/message_introspection.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:28", "build"], ["include", "rosidl_typesupport_introspection_c/service_introspection.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:29", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:30", "build"], ["include", "rosidl_typesupport_introspection_cpp/identifier.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:31", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:32", "build"], ["include", "rosidl_typesupport_introspection_cpp/service_introspection.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/TypeSupport2.hpp:33", "build"], ["include", "dds/ddsrt/endian.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/bytewise.hpp:19", "build"], ["include", "rcpputils/find_and_replace.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/demangle.cpp:20", "build"], ["include", "rcutils/logging_macros.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/demangle.cpp:21", "build"], ["include", "rcutils/types.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/demangle.cpp:22", "build"], ["include", "dds/dds.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype.cpp:21", "build"], ["include", "rcutils/macros.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype.cpp:26", "build"], ["include", "rmw/error_handling.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype.cpp:27", "build"], ["include", "dds/ddsrt/string.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype.cpp:30", "build"], ["include", "dds/ddsrt/md5.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype.cpp:31", "build"], ["include", "dds/dds.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype.hpp:19", "build"], ["include", "dds/dds.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype_helper.c:16", "build"], ["include", "dds/dds.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/dyntype_helper.hpp:18", "build"], ["include", "rmw/error_handling.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_get_network_flow_endpoints.cpp:15", "build"], ["include", "rmw/get_network_flow_endpoints.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_get_network_flow_endpoints.cpp:16", "build"], ["include", "rmw/rmw.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_get_network_flow_endpoints.cpp:17", "build"], ["include", "rmw/types.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_get_network_flow_endpoints.cpp:18", "build"], ["include", "rcutils/allocator.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:38", "build"], ["include", "rcutils/env.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:39", "build"], ["include", "rcutils/filesystem.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:40", "build"], ["include", "rcutils/format_string.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:41", "build"], ["include", "rcutils/logging_macros.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:42", "build"], ["include", "rcutils/process.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:43", "build"], ["include", "rcutils/strdup.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:44", "build"], ["include", "rmw/allocators.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:46", "build"], ["include", "rmw/convert_rcutils_ret_to_rmw_ret.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:47", "build"], ["include", "rmw/discovery_options.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:48", "build"], ["include", "rmw/error_handling.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:49", "build"], ["include", "rmw/event.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:50", "build"], ["include", "rmw/features.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:51", "build"], ["include", "rmw/get_node_info_and_types.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:52", "build"], ["include", "rmw/get_service_names_and_types.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:53", "build"], ["include", "rmw/get_topic_names_and_types.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:54", "build"], ["include", "rmw/event_callback_type.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:55", "build"], ["include", "rmw/names_and_types.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:56", "build"], ["include", "rmw/rmw.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:57", "build"], ["include", "rmw/sanity_checks.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:58", "build"], ["include", "rmw/validate_namespace.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:59", "build"], ["include", "rmw/validate_node_name.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:60", "build"], ["include", "rcpputils/scope_exit.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:64", "build"], ["include", "rmw/impl/cpp/macros.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:65", "build"], ["include", "rmw/impl/cpp/key_value.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:66", "build"], ["include", "rmw/get_topic_endpoint_info.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:72", "build"], ["include", "rmw/get_service_endpoint_info.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:73", "build"], ["include", "rmw/incompatible_qos_events_statuses.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:74", "build"], ["include", "rmw/topic_endpoint_info_array.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:75", "build"], ["include", "rmw/service_endpoint_info_array.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:76", "build"], ["include", "rmw_dds_common/context.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:78", "build"], ["include", "rmw_dds_common/graph_cache.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:79", "build"], ["include", "rmw_dds_common/msg/participant_entities_info.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:80", "build"], ["include", "rmw_dds_common/qos.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:81", "build"], ["include", "rmw_security_common/security.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:83", "build"], ["include", "rosidl_runtime_c/type_hash.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:85", "build"], ["include", "rosidl_typesupport_cpp/message_type_support.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:87", "build"], ["include", "tracetools/tracetools.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:89", "build"], ["include", "dds/dds.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:93", "build"], ["include", "dds/ddsc/dds_psmx.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:96", "build"], ["include", "dds/ddsc/dds_data_allocator.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:98", "build"], ["include", "dds/ddsc/dds_loan_api.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/rmw_node.cpp:99", "build"], ["include", "dds/dds.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:24", "build"], ["include", "rmw/allocators.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:27", "build"], ["include", "dds/ddsi/q_radmin.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:32", "build"], ["include", "dds/ddsi/ddsi_radmin.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:37", "build"], ["include", "dds/ddsc/dds_psmx.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:38", "build"], ["include", "rmw/error_handling.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:40", "build"], ["include", "dds/ddsrt/mh3.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:41", "build"], ["include", "dds/ddsrt/md5.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:42", "build"], ["include", "dds/ddsrt/heap.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:45", "build"], ["include", "dds/ddsi/ddsi_typelib.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.cpp:46", "build"], ["include", "dds/dds.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.hpp:23", "build"], ["include", "dds/ddsi/ddsi_serdata.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.hpp:24", "build"], ["include", "dds/ddsi/ddsi_shm_transport.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/serdata.hpp:29", "build"], ["include", "dds/ddsi/ddsi_xqos.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/trivsercache.hpp:33", "build"], ["include", "rmw/error_handling.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.cpp:21", "build"], ["include", "rosidl_typesupport_introspection_c/identifier.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.cpp:23", "build"], ["include", "rosidl_typesupport_introspection_c/message_introspection.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.cpp:24", "build"], ["include", "rosidl_typesupport_introspection_c/service_introspection.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.cpp:25", "build"], ["include", "rosidl_typesupport_introspection_cpp/identifier.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.cpp:26", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.cpp:27", "build"], ["include", "rosidl_typesupport_introspection_cpp/service_introspection.hpp", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.cpp:28", "build"], ["include", "rosidl_runtime_c/message_type_support_struct.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.hpp:19", "build"], ["include", "rosidl_runtime_c/service_type_support_struct.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/type_name.hpp:20", "build"], ["include", "rosidl_runtime_c/u16string_functions.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/u16string.cpp:16", "build"], ["include", "rosidl_runtime_c/u16string_functions.h", "rmw_cyclonedds/rmw_cyclonedds_cpp/src/u16string.hpp:19", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "rmw_cyclonedds",
+ "updated": "2026-12-18T12:29:40Z",
+ "url": "https://github.com/ros2/rmw_cyclonedds.git",
+ "version": "rolling",
+ "warn": 0
+}

@@ -1,0 +1,1089 @@
+{
+ "commit": "a997d3537051c29f99cdd4a9083d14fc3e27c1e0",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rmf_visualization": {
+   "deny": [],
+   "fingerprint": "22f12834512c386aef6b",
+   "unresolved": false,
+   "warn": []
+  },
+  "rmf_visualization_building_systems": {
+   "deny": [],
+   "fingerprint": "93c177814c73bfa65c33",
+   "unresolved": false,
+   "warn": []
+  },
+  "rmf_visualization_fleet_states": {
+   "deny": [],
+   "fingerprint": "d6f9d6f0add3aba9e6ae",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "include", ["rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.hpp:26"], ["visualization_msgs"]]
+   ]
+  },
+  "rmf_visualization_floorplans": {
+   "deny": [],
+   "fingerprint": "5bd33e09e4785cbddcdc",
+   "unresolved": true,
+   "warn": []
+  },
+  "rmf_visualization_navgraphs": {
+   "deny": [],
+   "fingerprint": "cb445504c8b54897aecb",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "include", ["rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:26"], ["geometry_msgs", "rmf_building_map_msgs", "rmf_traffic_ros2", "visualization_msgs"]]
+   ]
+  },
+  "rmf_visualization_obstacles": {
+   "deny": [],
+   "fingerprint": "3ef855158a9472aba424",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "include", ["rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:23"], ["geometry_msgs", "rmf_obstacle_msgs", "vision_msgs", "visualization_msgs"]]
+   ]
+  },
+  "rmf_visualization_rviz2_plugins": {
+   "deny": [],
+   "fingerprint": "55a0f8555457ef1d20b7",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rmf_traffic_msgs", "build", "include", ["rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:27", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:28", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:29"], ["rmf_traffic_ros2"]]
+   ]
+  },
+  "rmf_visualization_schedule": {
+   "deny": [],
+   "fingerprint": "bc316745ccd30d12b21d",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rmf_utils", "build", "include", ["rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/ScheduleDataNode.hpp:31"], ["rmf_traffic", "rmf_traffic_ros2"]],
+    ["transitive-only", "std_msgs", "build", "include", ["rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:32"], ["geometry_msgs", "rmf_traffic_msgs", "rmf_traffic_ros2", "visualization_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "rmf_visualization": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 11,
+     "description": 6,
+     "exec_depend": 13,
+     "export": 22,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "exec_depend",
+      "rmf_visualization_schedule",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rmf_visualization_fleet_states",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rmf_visualization_building_systems",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rmf_visualization_navgraphs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rmf_visualization_floorplans",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rmf_visualization_obstacles",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rmf_visualization_rviz2_plugins",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "launch_xml",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Yadunund", true, 7], ["Marco A. Guti\u00e9rrez", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmf_visualization", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization",
+   "refs": [["find_package", "ament_cmake", "rmf_visualization/rmf_visualization/CMakeLists.txt:5", "build"]]
+  },
+  "rmf_visualization_building_systems": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 23]],
+    "children": {
+     "depend": 11,
+     "description": 6,
+     "export": 22,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rmf_lift_msgs",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rmf_door_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rmf_building_map_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rmf_visualization_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization_building_systems",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Yadunund", true, 7], ["Marco A. Guti\u00e9rrez", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmf_visualization_building_systems", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization_building_systems",
+   "refs": []
+  },
+  "rmf_visualization_fleet_states": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rmf_fleet_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rmf_visualization_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "rmf_utils",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization_fleet_states",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Morgan Quigley", true, 7], ["Yadunund", true, 8], ["Marco A. Guti\u00e9rrez", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmf_visualization_fleet_states", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization_fleet_states",
+   "refs": [["find_package", "${pkg}", "rmf_visualization/rmf_visualization_fleet_states/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake_uncrustify", "rmf_visualization/rmf_visualization_fleet_states/CMakeLists.txt:49", "test"], ["find_package", "rmf_utils", "rmf_visualization/rmf_visualization_fleet_states/CMakeLists.txt:50", "test"], ["include", "rmf_fleet_msgs/msg/robot_state.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.cpp:21", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.hpp:21", "build"], ["include", "rmf_visualization_msgs/msg/rviz_param.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.hpp:23", "build"], ["include", "rmf_fleet_msgs/msg/fleet_state.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.hpp:24", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.hpp:26", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.hpp:27", "build"], ["include", "visualization_msgs/msg/marker.hpp", "rmf_visualization/rmf_visualization_fleet_states/src/FleetStatesVisualizer.hpp:28", "build"]]
+  },
+  "rmf_visualization_floorplans": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "export": 26,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rmf_building_map_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rmf_visualization_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rmf_utils",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization_floorplans",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Yadunund", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmf_visualization_floorplans", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization_floorplans",
+   "refs": [["find_package", "eigen3_cmake_module", "rmf_visualization/rmf_visualization_floorplans/CMakeLists.txt:10", "build"], ["find_package", "${pkg}", "rmf_visualization/rmf_visualization_floorplans/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_uncrustify", "rmf_visualization/rmf_visualization_floorplans/CMakeLists.txt:55", "test"], ["find_package", "rmf_utils", "rmf_visualization/rmf_visualization_floorplans/CMakeLists.txt:56", "test"], ["include", "opencv2/core/core.hpp", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.cpp:21", "build"], ["include", "opencv2/imgcodecs.hpp", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.cpp:22", "build"], ["include", "Eigen/Geometry", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.cpp:24", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.cpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.hpp:21", "build"], ["include", "rmf_visualization_msgs/msg/rviz_param.hpp", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.hpp:23", "build"], ["include", "rmf_building_map_msgs/msg/building_map.hpp", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.hpp:24", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "rmf_visualization/rmf_visualization_floorplans/src/FloorplanVisualizer.hpp:26", "build"]]
+  },
+  "rmf_visualization_navgraphs": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 26,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rmf_fleet_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rmf_building_map_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rmf_visualization_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rmf_traffic",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rmf_traffic_ros2",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rmf_utils",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization_navgraphs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache license 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Yadunund", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmf_visualization_navgraphs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization_navgraphs",
+   "refs": [["find_package", "${pkg}", "rmf_visualization/rmf_visualization_navgraphs/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_uncrustify", "rmf_visualization/rmf_visualization_navgraphs/CMakeLists.txt:55", "test"], ["find_package", "rmf_utils", "rmf_visualization/rmf_visualization_navgraphs/CMakeLists.txt:56", "test"], ["include", "rmf_traffic/agv/Graph.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.cpp:18", "build"], ["include", "rmf_building_map_msgs/msg/graph_edge.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.cpp:22", "build"], ["include", "rmf_traffic_ros2/agv/Graph.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.cpp:24", "build"], ["include", "rclcpp/publisher_options.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.cpp:26", "build"], ["include", "rclcpp/subscription_options.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.cpp:27", "build"], ["include", "geometry_msgs/msg/point.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.cpp:29", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.cpp:31", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:21", "build"], ["include", "rmf_building_map_msgs/msg/graph.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:23", "build"], ["include", "rmf_fleet_msgs/msg/lane_states.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:24", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:26", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:27", "build"], ["include", "visualization_msgs/msg/marker.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:28", "build"], ["include", "rmf_visualization_msgs/msg/rviz_param.hpp", "rmf_visualization/rmf_visualization_navgraphs/src/NavGraphVisualizer.hpp:30", "build"]]
+  },
+  "rmf_visualization_obstacles": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "vision_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rmf_obstacle_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rmf_visualization_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_uncrustify",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "rmf_utils",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization_obstacles",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Yadunund", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmf_visualization_obstacles", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization_obstacles",
+   "refs": [["find_package", "ament_cmake", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:9", "build"], ["find_package", "rclcpp", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:10", "build"], ["find_package", "rclcpp_components", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:12", "build"], ["find_package", "vision_msgs", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:13", "build"], ["find_package", "visualization_msgs", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:14", "build"], ["find_package", "rmf_obstacle_msgs", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:15", "build"], ["find_package", "rmf_visualization_msgs", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:16", "build"], ["find_package", "ament_cmake_uncrustify", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:40", "test"], ["find_package", "rmf_utils", "rmf_visualization/rmf_visualization_obstacles/CMakeLists.txt:41", "test"], ["include", "rclcpp_components/register_node_macro.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.cpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:21", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:23", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:24", "build"], ["include", "visualization_msgs/msg/marker.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:25", "build"], ["include", "rmf_obstacle_msgs/msg/obstacles.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:27", "build"], ["include", "rmf_obstacle_msgs/msg/obstacle.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:28", "build"], ["include", "rmf_visualization_msgs/msg/rviz_param.hpp", "rmf_visualization/rmf_visualization_obstacles/src/ObstacleVisualizer.hpp:30", "build"]]
+  },
+  "rmf_visualization_rviz2_plugins": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "build_depend": 24,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 26,
+     "export": 33,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rmf_door_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rmf_lift_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rmf_visualization_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rmf_traffic_ros2",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rviz_common",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rviz_rendering",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rviz_default_plugins",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "resource_retriever",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "qtbase5-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "libqt5-core",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "libqt5-gui",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "libqt5-widgets",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_uncrustify",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "rmf_utils",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization_rviz2_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Yadunund", true, 7], ["Marco A. Guti\u00e9rrez", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmf_visualization_rviz2_plugins", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization_rviz2_plugins",
+   "refs": [["find_package", "ament_cmake", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:24", "build"], ["find_package", "Eigen3", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:25", "build"], ["find_package", "rclcpp", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:26", "build"], ["find_package", "rmf_door_msgs", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:27", "build"], ["find_package", "rmf_lift_msgs", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:28", "build"], ["find_package", "rmf_visualization_msgs", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:29", "build"], ["find_package", "rviz_common", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:30", "build"], ["find_package", "rviz_rendering", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:31", "build"], ["find_package", "rviz_default_plugins", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:32", "build"], ["find_package", "rmf_traffic_ros2", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:33", "build"], ["find_package", "Qt5", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:34", "build"], ["find_package", "ament_cmake_uncrustify", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:37", "test"], ["find_package", "rmf_utils", "rmf_visualization/rmf_visualization_rviz2_plugins/CMakeLists.txt:38", "test"], ["include", "pluginlib/class_list_macros.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/DoorPanel.cpp:380", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/DoorPanel.hpp:31", "build"], ["include", "rmf_door_msgs/msg/door_mode.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/DoorPanel.hpp:32", "build"], ["include", "rmf_door_msgs/msg/door_state.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/DoorPanel.hpp:33", "build"], ["include", "rmf_door_msgs/msg/door_request.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/DoorPanel.hpp:34", "build"], ["include", "rviz_common/panel.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/DoorPanel.hpp:36", "build"], ["include", "pluginlib/class_list_macros.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/LiftPanel.cpp:522", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/LiftPanel.hpp:32", "build"], ["include", "rmf_lift_msgs/msg/lift_state.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/LiftPanel.hpp:33", "build"], ["include", "rmf_lift_msgs/msg/lift_request.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/LiftPanel.hpp:34", "build"], ["include", "rviz_common/panel.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/LiftPanel.hpp:36", "build"], ["include", "rmf_traffic_ros2/StandardNames.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.cpp:28", "build"], ["include", "pluginlib/class_list_macros.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.cpp:343", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:21", "build"], ["include", "rviz_common/panel.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:23", "build"], ["include", "rmf_visualization_msgs/msg/rviz_param.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:25", "build"], ["include", "rmf_traffic_msgs/msg/negotiation_refusal.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:27", "build"], ["include", "rmf_traffic_msgs/msg/negotiation_conclusion.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:28", "build"], ["include", "rmf_traffic_msgs/msg/negotiation_notice.hpp", "rmf_visualization/rmf_visualization_rviz2_plugins/src/SchedulePanel.hpp:29", "build"]]
+  },
+  "rmf_visualization_schedule": {
+   "compiles": true,
+   "include": {
+    "jwt": {
+     "dirs": ["detail", "impl", "json"],
+     "files": true
+    },
+    "rmf_visualization_schedule": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 35,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 33,
+     "name": 4,
+     "test_depend": 28,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rmf_traffic",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rmf_traffic_ros2",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rmf_traffic_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "libwebsocketpp-dev",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rmf_visualization_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "libssl-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "libboost-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_uncrustify",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "rmf_utils",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmf_visualization_schedule",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Yadunund", true, 7], ["Marco A. Guti\u00e9rrez", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 33]],
+    "metapackage": null,
+    "name": [["rmf_visualization_schedule", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.3.2", null, 5]]
+   },
+   "path": "rmf_visualization/rmf_visualization_schedule",
+   "refs": [["find_package", "ament_cmake", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:17", "build"], ["find_package", "rmf_traffic", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:18", "build"], ["find_package", "rmf_traffic_ros2", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:19", "build"], ["find_package", "rclcpp", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:20", "build"], ["find_package", "rclcpp_components", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:21", "build"], ["find_package", "websocketpp", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:22", "build"], ["find_package", "OpenSSL", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:23", "build"], ["find_package", "geometry_msgs", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:24", "build"], ["find_package", "visualization_msgs", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:25", "build"], ["find_package", "rmf_traffic_msgs", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:26", "build"], ["find_package", "rosidl_default_generators", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:27", "build"], ["find_package", "builtin_interfaces", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:28", "build"], ["find_package", "rmf_visualization_msgs", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:29", "build"], ["find_package", "Eigen3", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:30", "build"], ["find_package", "Threads", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:31", "build"], ["find_package", "ament_cmake_uncrustify", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:34", "test"], ["find_package", "rmf_utils", "rmf_visualization/rmf_visualization_schedule/CMakeLists.txt:35", "test"], ["include", "openssl/bn.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:37", "build"], ["include", "openssl/bio.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:38", "build"], ["include", "openssl/pem.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:39", "build"], ["include", "openssl/evp.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:40", "build"], ["include", "openssl/hmac.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:41", "build"], ["include", "openssl/ecdsa.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:42", "build"], ["include", "openssl/buffer.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:43", "build"], ["include", "openssl/opensslv.h", "rmf_visualization/rmf_visualization_schedule/include/jwt/algorithm.hpp:44", "build"], ["include", "rmf_traffic/Time.hpp", "rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/CommonData.hpp:21", "build"], ["include", "rclcpp/node.hpp", "rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/ScheduleDataNode.hpp:21", "build"], ["include", "rmf_traffic/schedule/Viewer.hpp", "rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/ScheduleDataNode.hpp:25", "build"], ["include", "rmf_traffic/Trajectory.hpp", "rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/ScheduleDataNode.hpp:26", "build"], ["include", "rmf_traffic_ros2/schedule/Negotiation.hpp", "rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/ScheduleDataNode.hpp:28", "build"], ["include", "rmf_traffic_ros2/StandardNames.hpp", "rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/ScheduleDataNode.hpp:29", "build"], ["include", "rmf_utils/impl_ptr.hpp", "rmf_visualization/rmf_visualization_schedule/include/rmf_visualization_schedule/ScheduleDataNode.hpp:31", "build"], ["include", "rmf_traffic/geometry/Circle.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.cpp:20", "build"], ["include", "rmf_traffic/Motion.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.cpp:21", "build"], ["include", "rmf_traffic_ros2/Time.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.cpp:23", "build"], ["include", "rmf_traffic_ros2/StandardNames.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.cpp:24", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.cpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:21", "build"], ["include", "rmf_traffic/schedule/Viewer.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:27", "build"], ["include", "rmf_traffic/Time.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:28", "build"], ["include", "geometry_msgs/msg/point.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:30", "build"], ["include", "rmf_visualization_msgs/msg/rviz_param.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:31", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:32", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:33", "build"], ["include", "visualization_msgs/msg/marker.hpp", "rmf_visualization/rmf_visualization_schedule/src/ScheduleVisualizer.hpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/ScheduleDataNode.cpp:18", "build"], ["include", "rmf_traffic_msgs/msg/negotiation_conclusion.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/ScheduleDataNode.cpp:22", "build"], ["include", "rmf_traffic_msgs/msg/negotiation_notice.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/ScheduleDataNode.cpp:23", "build"], ["include", "rmf_traffic_ros2/schedule/MirrorManager.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/ScheduleDataNode.cpp:25", "build"], ["include", "rmf_traffic_ros2/StandardNames.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/ScheduleDataNode.cpp:26", "build"], ["include", "rmf_traffic_ros2/Time.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/ScheduleDataNode.cpp:27", "build"], ["include", "rmf_traffic_ros2/Trajectory.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/ScheduleDataNode.cpp:28", "build"], ["include", "rmf_traffic/Motion.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/TrajectoryServer.cpp:23", "build"], ["include", "rmf_traffic/Trajectory.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/TrajectoryServer.cpp:24", "build"], ["include", "websocketpp/config/asio_no_tls.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/TrajectoryServer.cpp:26", "build"], ["include", "websocketpp/server.hpp", "rmf_visualization/rmf_visualization_schedule/src/rmf_visualization_schedule/TrajectoryServer.cpp:27", "build"], ["include", "rmf_traffic/Trajectory.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:18", "test"], ["include", "rmf_traffic_ros2/Trajectory.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:19", "test"], ["include", "rmf_traffic_ros2/Time.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:20", "test"], ["include", "rmf_traffic_ros2/schedule/Writer.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:21", "test"], ["include", "rmf_traffic/Time.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:23", "test"], ["include", "rmf_traffic/geometry/Circle.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:24", "test"], ["include", "rmf_traffic_ros2/StandardNames.hpp", "rmf_visualization/rmf_visualization_schedule/test/SubmitTrajectory.cpp:25", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "rmf_visualization",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/open-rmf/rmf_visualization.git",
+ "version": "jazzy",
+ "warn": 6
+}

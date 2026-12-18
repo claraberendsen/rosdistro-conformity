@@ -1,0 +1,147 @@
+{
+ "commit": "87ce5565c3fbed4c732ce37499d9007688a6a3f9",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rosx_introspection": {
+   "deny": [],
+   "fingerprint": "c0ce793df4992ba10065",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcutils", "build", "include", ["rosx_introspection/src/ros_utils/ros2_helpers.cpp:3"], ["rclcpp", "rosbag2_cpp"]],
+    ["transitive-only", "rosidl_typesupport_introspection_cpp", "build", "include", ["rosx_introspection/include/rosx_introspection/ros_utils/ros2_helpers.hpp:8"], ["rclcpp", "rosbag2_cpp"]],
+    ["transitive-only", "std_msgs", "test", "include", ["rosx_introspection/test/test_ros2.cpp:5", "rosx_introspection/test/test_ros2.cpp:6"], ["geometry_msgs", "sensor_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "rosx_introspection": {
+   "compiles": true,
+   "include": {
+    "rosx_introspection": {
+     "dirs": ["contrib", "details", "ros_utils"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["catkin", "$ROS_VERSION == 1", 29], ["ament_cmake", "$ROS_VERSION == 2", 30]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 5,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 24,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      13
+     ],
+     [
+      "depend",
+      "roscpp",
+      "$ROS_VERSION == 1",
+      {},
+      15
+     ],
+     [
+      "depend",
+      "roscpp_serialization",
+      "$ROS_VERSION == 1",
+      {},
+      16
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      "$ROS_VERSION == 2",
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      "$ROS_VERSION == 2",
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      "$ROS_VERSION == 2",
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rapidjson-dev",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      "$ROS_VERSION == 2",
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "geometry_msgs",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "rosx_introspection",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Davide Faconti", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rosx_introspection", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["3.1.3", null, 4]]
+   },
+   "path": "rosx_introspection",
+   "refs": [["find_package", "ament_cmake", "rosx_introspection/CMakeLists.txt:18", "build"], ["find_package", "rosbag2_cpp", "rosx_introspection/CMakeLists.txt:22", "build"], ["find_package", "ament_index_cpp", "rosx_introspection/CMakeLists.txt:23", "build"], ["find_package", "rclcpp", "rosx_introspection/CMakeLists.txt:24", "build"], ["find_package", "RapidJSON", "rosx_introspection/CMakeLists.txt:67", "build"], ["find_package", "ament_cmake_gtest", "rosx_introspection/CMakeLists.txt:96", "test"], ["find_package", "sensor_msgs", "rosx_introspection/CMakeLists.txt:97", "test"], ["find_package", "geometry_msgs", "rosx_introspection/CMakeLists.txt:98", "test"], ["find_package", "GTest", "rosx_introspection/CMakeLists.txt:129", "test"], ["find_package", "PkgConfig", "rosx_introspection/CMakeLists.txt:162", "build"], ["include", "ros/message_traits.h", "rosx_introspection/include/rosx_introspection/ros_utils/ros1_helpers.hpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "rosx_introspection/include/rosx_introspection/ros_utils/ros2_helpers.hpp:3", "build"], ["include", "rclcpp/version.h", "rosx_introspection/include/rosx_introspection/ros_utils/ros2_helpers.hpp:4", "build"], ["include", "rosbag2_cpp/types/introspection_message.hpp", "rosx_introspection/include/rosx_introspection/ros_utils/ros2_helpers.hpp:5", "build"], ["include", "rclcpp/typesupport_helpers.hpp", "rosx_introspection/include/rosx_introspection/ros_utils/ros2_helpers.hpp:6", "build"], ["include", "rosidl_typesupport_cpp/identifier.hpp", "rosx_introspection/include/rosx_introspection/ros_utils/ros2_helpers.hpp:7", "build"], ["include", "rosidl_typesupport_introspection_cpp/identifier.hpp", "rosx_introspection/include/rosx_introspection/ros_utils/ros2_helpers.hpp:8", "build"], ["include", "nanobind/nanobind.h", "rosx_introspection/python/rosx_introspection_py.cpp:1", "build"], ["include", "nanobind/stl/string.h", "rosx_introspection/python/rosx_introspection_py.cpp:2", "build"], ["include", "nanobind/stl/vector.h", "rosx_introspection/python/rosx_introspection_py.cpp:3", "build"], ["include", "rapidjson/document.h", "rosx_introspection/src/json_message_writer.cpp:5", "build"], ["include", "rapidjson/document.h", "rosx_introspection/src/ros_parser.cpp:33", "build"], ["include", "rapidjson/prettywriter.h", "rosx_introspection/src/ros_parser.cpp:34", "build"], ["include", "rapidjson/stringbuffer.h", "rosx_introspection/src/ros_parser.cpp:35", "build"], ["include", "rapidjson/writer.h", "rosx_introspection/src/ros_parser.cpp:36", "build"], ["include", "ament_index_cpp/version.h", "rosx_introspection/src/ros_utils/message_definition_cache.cpp:17", "build"], ["include", "ament_index_cpp/get_package_share_path.hpp", "rosx_introspection/src/ros_utils/message_definition_cache.cpp:19", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "rosx_introspection/src/ros_utils/message_definition_cache.cpp:21", "build"], ["include", "ament_index_cpp/get_resource.hpp", "rosx_introspection/src/ros_utils/message_definition_cache.cpp:23", "build"], ["include", "ament_index_cpp/get_resources.hpp", "rosx_introspection/src/ros_utils/message_definition_cache.cpp:24", "build"], ["include", "rcutils/error_handling.h", "rosx_introspection/src/ros_utils/ros2_helpers.cpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "rosx_introspection/src/ros_utils/ros2_helpers.cpp:5", "build"], ["include", "mcap/reader.hpp", "rosx_introspection/test/benchmark_mcap.cpp:30", "test"], ["include", "gtest/gtest.h", "rosx_introspection/test/test_encoding.cpp:1", "test"], ["include", "gtest/gtest.h", "rosx_introspection/test/test_idl.cpp:1", "test"], ["include", "some/other/file.idl", "rosx_introspection/test/test_idl.cpp:364", "test"], ["include", "gtest/gtest.h", "rosx_introspection/test/test_msgpack.cpp:1", "test"], ["include", "gtest/gtest.h", "rosx_introspection/test/test_parser.cpp:1", "test"], ["include", "sensor_msgs/Image.h", "rosx_introspection/test/test_ros1.cpp:1", "test"], ["include", "sensor_msgs/JointState.h", "rosx_introspection/test/test_ros1.cpp:2", "test"], ["include", "gtest/gtest.h", "rosx_introspection/test/test_ros2.cpp:1", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "rosx_introspection/test/test_ros2.cpp:3", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "rosx_introspection/test/test_ros2.cpp:4", "test"], ["include", "std_msgs/msg/header.hpp", "rosx_introspection/test/test_ros2.cpp:5", "test"], ["include", "std_msgs/msg/string.hpp", "rosx_introspection/test/test_ros2.cpp:6", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "rosx_introspection",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/facontidavide/rosx_introspection.git",
+ "version": "master",
+ "warn": 3
+}

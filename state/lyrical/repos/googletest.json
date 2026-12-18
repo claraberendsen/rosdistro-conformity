@@ -1,0 +1,140 @@
+{
+ "commit": "359b3f059a7545e66360f4fac7a60309f91662ab",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "gmock_vendor": {
+   "deny": [],
+   "fingerprint": "8241af45f3919f9eba90",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["googletest/googlemock/package.xml:3"], []],
+    ["name-folder", "googlemock", "manifest", "folder name", ["googletest/googlemock/package.xml:4"], []]
+   ]
+  },
+  "gtest_vendor": {
+   "deny": [],
+   "fingerprint": "0485450c8e778476d6c5",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["googletest/googletest/package.xml:3"], []],
+    ["name-folder", "googletest", "manifest", "folder name", ["googletest/googletest/package.xml:4"], []]
+   ]
+  }
+ },
+ "packages": {
+  "gmock_vendor": {
+   "compiles": true,
+   "include": {
+    "gmock": {
+     "dirs": ["internal"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 30]],
+    "children": {
+     "author": 21,
+     "build_export_depend": 27,
+     "buildtool_depend": 25,
+     "description": 15,
+     "export": 29,
+     "license": 19,
+     "maintainer": 17,
+     "name": 4,
+     "version": 14
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_export_depend",
+      "gtest_vendor",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 15]],
+    "folder": "googlemock",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 19]],
+    "line": 3,
+    "maintainer": [["Scott K Logan", true, 17]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["gmock_vendor", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.16.1", null, 14]]
+   },
+   "path": "googletest/googlemock",
+   "refs": [["include", "gtest/gtest.h", "googletest/googlemock/include/gmock/gmock-cardinalities.h:48", "build"], ["include", "gtest/gtest.h", "googletest/googlemock/include/gmock/gmock-matchers.h:277", "build"], ["include", "gtest/gtest.h", "googletest/googlemock/include/gmock/gmock-spec-builders.h:81", "build"], ["include", "gtest/gtest.h", "googletest/googlemock/include/gmock/internal/gmock-internal-utils.h:50", "build"], ["include", "gtest/internal/gtest-port.h", "googletest/googlemock/include/gmock/internal/gmock-port.h:57", "build"], ["include", "absl/flags/declare.h", "googletest/googlemock/include/gmock/internal/gmock-port.h:60", "build"], ["include", "absl/flags/flag.h", "googletest/googlemock/include/gmock/internal/gmock-port.h:61", "build"], ["include", "gtest/gtest.h", "googletest/googlemock/src/gmock-cardinalities.cc:43", "build"], ["include", "gtest/gtest.h", "googletest/googlemock/src/gmock-internal-utils.cc:51", "build"], ["include", "gtest/gtest.h", "googletest/googlemock/src/gmock-spec-builders.cc:49", "build"], ["include", "gtest/internal/gtest-port.h", "googletest/googlemock/src/gmock-spec-builders.cc:50", "build"], ["include", "gtest/gtest.h", "googletest/googlemock/src/gmock_main.cc:33", "build"], ["include", "gtest/gtest-spi.h", "googletest/googlemock/test/gmock-actions_test.cc:49", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-actions_test.cc:50", "test"], ["include", "gtest/internal/gtest-port.h", "googletest/googlemock/test/gmock-actions_test.cc:51", "test"], ["include", "gtest/gtest-spi.h", "googletest/googlemock/test/gmock-cardinalities_test.cc:37", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-cardinalities_test.cc:38", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-function-mocker_test.cc:51", "test"], ["include", "gtest/gtest-spi.h", "googletest/googlemock/test/gmock-internal-utils_test.cc:48", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-internal-utils_test.cc:49", "test"], ["include", "src/gtest-internal-inl.h", "googletest/googlemock/test/gmock-internal-utils_test.cc:57", "test"], ["include", "sys/types.h", "googletest/googlemock/test/gmock-internal-utils_test.cc:61", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-matchers-containers_test.cc:46", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-matchers-misc_test.cc:42", "test"], ["include", "gtest/gtest-spi.h", "googletest/googlemock/test/gmock-matchers_test.h:63", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-matchers_test.h:64", "test"], ["include", "gtest/gtest-spi.h", "googletest/googlemock/test/gmock-more-actions_test.cc:46", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-more-actions_test.cc:47", "test"], ["include", "gtest/gtest-spi.h", "googletest/googlemock/test/gmock-nice-strict_test.cc:36", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-nice-strict_test.cc:37", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-port_test.cc:36", "test"], ["include", "gtest/gtest-spi.h", "googletest/googlemock/test/gmock-spec-builders_test.cc:44", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock-spec-builders_test.cc:45", "test"], ["include", "gtest/internal/gtest-port.h", "googletest/googlemock/test/gmock-spec-builders_test.cc:46", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock_ex_test.cc:35", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock_link_test.h:126", "test"], ["include", "gtest/internal/gtest-port.h", "googletest/googlemock/test/gmock_link_test.h:127", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock_output_test_.cc:38", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock_stress_test.cc:34", "test"], ["include", "gtest/gtest.h", "googletest/googlemock/test/gmock_test.cc:38", "test"], ["include", "gtest/internal/custom/gtest.h", "googletest/googlemock/test/gmock_test.cc:39", "test"]]
+  },
+  "gtest_vendor": {
+   "compiles": true,
+   "include": {
+    "gtest": {
+     "dirs": ["internal"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 51]],
+    "children": {
+     "author": 44,
+     "buildtool_depend": 48,
+     "description": 38,
+     "export": 50,
+     "license": 42,
+     "maintainer": 40,
+     "name": 4,
+     "version": 37
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      48
+     ]
+    ],
+    "description": [[true, 38]],
+    "folder": "googletest",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 42]],
+    "line": 3,
+    "maintainer": [["Scott K Logan", true, 40]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["gtest_vendor", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.16.1", null, 37]]
+   },
+   "path": "googletest/googletest",
+   "refs": [["include", "absl/strings/internal/has_absl_stringify.h", "googletest/googletest/include/gtest/gtest-message.h:62", "build"], ["include", "absl/strings/str_cat.h", "googletest/googletest/include/gtest/gtest-message.h:63", "build"], ["include", "absl/strings/internal/has_absl_stringify.h", "googletest/googletest/include/gtest/gtest-printers.h:119", "build"], ["include", "absl/strings/str_cat.h", "googletest/googletest/include/gtest/gtest-printers.h:120", "build"], ["include", "sys/types.h", "googletest/googletest/include/gtest/internal/gtest-internal.h:46", "build"], ["include", "sys/wait.h", "googletest/googletest/include/gtest/internal/gtest-internal.h:47", "build"], ["include", "sys/stat.h", "googletest/googletest/include/gtest/internal/gtest-port.h:303", "build"], ["include", "sys/types.h", "googletest/googletest/include/gtest/internal/gtest-port.h:304", "build"], ["include", "absl/flags/declare.h", "googletest/googletest/include/gtest/internal/gtest-port.h:324", "build"], ["include", "absl/flags/flag.h", "googletest/googletest/include/gtest/internal/gtest-port.h:325", "build"], ["include", "absl/flags/reflection.h", "googletest/googletest/include/gtest/internal/gtest-port.h:326", "build"], ["include", "android/api-level.h", "googletest/googletest/include/gtest/internal/gtest-port.h:411", "build"], ["include", "absl/strings/string_view.h", "googletest/googletest/include/gtest/internal/gtest-port.h:433", "build"], ["include", "re2/re2.h", "googletest/googletest/include/gtest/internal/gtest-port.h:434", "build"], ["include", "absl/types/any.h", "googletest/googletest/include/gtest/internal/gtest-port.h:2345", "build"], ["include", "absl/types/optional.h", "googletest/googletest/include/gtest/internal/gtest-port.h:2378", "build"], ["include", "absl/strings/string_view.h", "googletest/googletest/include/gtest/internal/gtest-port.h:2414", "build"], ["include", "absl/types/variant.h", "googletest/googletest/include/gtest/internal/gtest-port.h:2447", "build"], ["include", "sys/mman.h", "googletest/googletest/src/gtest-death-test.cc:64", "build"], ["include", "sys/wait.h", "googletest/googletest/src/gtest-death-test.cc:65", "build"], ["include", "lib/fdio/fd.h", "googletest/googletest/src/gtest-death-test.cc:73", "build"], ["include", "lib/fdio/io.h", "googletest/googletest/src/gtest-death-test.cc:74", "build"], ["include", "lib/fdio/spawn.h", "googletest/googletest/src/gtest-death-test.cc:75", "build"], ["include", "lib/zx/channel.h", "googletest/googletest/src/gtest-death-test.cc:76", "build"], ["include", "lib/zx/port.h", "googletest/googletest/src/gtest-death-test.cc:77", "build"], ["include", "lib/zx/process.h", "googletest/googletest/src/gtest-death-test.cc:78", "build"], ["include", "lib/zx/socket.h", "googletest/googletest/src/gtest-death-test.cc:79", "build"], ["include", "zircon/processargs.h", "googletest/googletest/src/gtest-death-test.cc:80", "build"], ["include", "zircon/syscalls.h", "googletest/googletest/src/gtest-death-test.cc:81", "build"], ["include", "zircon/syscalls/policy.h", "googletest/googletest/src/gtest-death-test.cc:82", "build"], ["include", "zircon/syscalls/port.h", "googletest/googletest/src/gtest-death-test.cc:83", "build"], ["include", "arpa/inet.h", "googletest/googletest/src/gtest-internal-inl.h:54", "build"], ["include", "sys/stat.h", "googletest/googletest/src/gtest-port.cc:47", "build"], ["include", "mach/mach_init.h", "googletest/googletest/src/gtest-port.cc:59", "build"], ["include", "mach/task.h", "googletest/googletest/src/gtest-port.cc:60", "build"], ["include", "mach/vm_map.h", "googletest/googletest/src/gtest-port.cc:61", "build"], ["include", "sys/sysctl.h", "googletest/googletest/src/gtest-port.cc:67", "build"], ["include", "sys/user.h", "googletest/googletest/src/gtest-port.cc:70", "build"], ["include", "sys/procfs.h", "googletest/googletest/src/gtest-port.cc:77", "build"], ["include", "sys/types.h", "googletest/googletest/src/gtest-port.cc:82", "build"], ["include", "zircon/process.h", "googletest/googletest/src/gtest-port.cc:86", "build"], ["include", "zircon/syscalls.h", "googletest/googletest/src/gtest-port.cc:87", "build"], ["include", "sys/mman.h", "googletest/googletest/src/gtest.cc:76", "build"], ["include", "sys/time.h", "googletest/googletest/src/gtest.cc:77", "build"], ["include", "sys/time.h", "googletest/googletest/src/gtest.cc:83", "build"], ["include", "sys/stat.h", "googletest/googletest/src/gtest.cc:103", "build"], ["include", "sys/timeb.h", "googletest/googletest/src/gtest.cc:104", "build"], ["include", "sys/types.h", "googletest/googletest/src/gtest.cc:105", "build"], ["include", "sys/time.h", "googletest/googletest/src/gtest.cc:108", "build"], ["include", "sys/time.h", "googletest/googletest/src/gtest.cc:115", "build"], ["include", "arpa/inet.h", "googletest/googletest/src/gtest.cc:125", "build"], ["include", "sys/socket.h", "googletest/googletest/src/gtest.cc:127", "build"], ["include", "sys/types.h", "googletest/googletest/src/gtest.cc:128", "build"], ["include", "absl/container/flat_hash_set.h", "googletest/googletest/src/gtest.cc:144", "build"], ["include", "absl/debugging/failure_signal_handler.h", "googletest/googletest/src/gtest.cc:145", "build"], ["include", "absl/debugging/stacktrace.h", "googletest/googletest/src/gtest.cc:146", "build"], ["include", "absl/debugging/symbolize.h", "googletest/googletest/src/gtest.cc:147", "build"], ["include", "absl/flags/parse.h", "googletest/googletest/src/gtest.cc:148", "build"], ["include", "absl/flags/usage.h", "googletest/googletest/src/gtest.cc:149", "build"], ["include", "absl/strings/str_cat.h", "googletest/googletest/src/gtest.cc:150", "build"], ["include", "absl/strings/str_replace.h", "googletest/googletest/src/gtest.cc:151", "build"], ["include", "absl/strings/string_view.h", "googletest/googletest/src/gtest.cc:152", "build"], ["include", "absl/strings/strip.h", "googletest/googletest/src/gtest.cc:153", "build"], ["include", "sys/wait.h", "googletest/googletest/test/googletest-death-test-test.cc:47", "test"], ["include", "sys/time.h", "googletest/googletest/test/googletest-death-test-test.cc:59", "test"], ["include", "absl/strings/str_format.h", "googletest/googletest/test/googletest-message-test.cc:40", "test"], ["include", "absl/strings/str_format.h", "googletest/googletest/test/googletest-printers-test.cc:59", "test"], ["include", "sys/stat.h", "googletest/googletest/test/gtest_dirs_test.cc:1", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "googletest",
+ "updated": "2026-12-16T02:51:34Z",
+ "url": "https://github.com/ament/googletest.git",
+ "version": "lyrical",
+ "warn": 4
+}

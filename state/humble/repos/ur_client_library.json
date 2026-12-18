@@ -1,0 +1,91 @@
+{
+ "commit": "626ae9157d5dd08f2142e8eef33621aefadf23ed",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ur_client_library": {
+   "deny": [],
+   "fingerprint": "7dcd621e56fb38b9bfa9",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "ur_client_library": {
+   "compiles": true,
+   "include": {
+    "ur_client_library": {
+     "dirs": ["comm", "control", "primary", "queue", "rtde", "ur"],
+     "files": true
+    },
+    "urcl_3rdparty": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 33]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 27,
+     "description": 6,
+     "exec_depend": 29,
+     "export": 32,
+     "license": 17,
+     "maintainer": 13,
+     "name": 4,
+     "url": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "catkin",
+      "$ROS_VERSION == 1",
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ur_client_library",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", "LICENSE_apache_2_0", true, 17], ["BSD-2-Clause", "include/ur_client_library/queue/LICENSE.md", true, 18], ["Zlib", "include/ur_client_library/queue/atomicops.h", true, 19], ["MIT", "3rdparty/urcl_3rdparty/httplib/LICENSE.txt", true, 20], ["MIT", "3rdparty/urcl_3rdparty/nlohmann_json/LICENSE.MIT.txt", true, 21]],
+    "line": 3,
+    "maintainer": [["Felix Exner", true, 13], ["Rune S\u00f8e-Knudsen", true, 14], ["Universal Robots A/S", true, 15]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ur_client_library", 4]],
+    "root": "package",
+    "url": [["website", 23], ["bugtracker", 24], ["repository", 25]],
+    "version": [["2.19.1", null, 5]]
+   },
+   "path": "ur_client_library",
+   "refs": [["find_package", "Threads", "ur_client_library/CMakeLists.txt:119", "build"], ["find_package", "Python3", "ur_client_library/CMakeLists.txt:142", "build"], ["include", "sys/select.h", "ur_client_library/examples/external_fts_through_rtde.cpp:58", "build"], ["include", "arpa/inet.h", "ur_client_library/include/ur_client_library/comm/socket_t.h:51", "build"], ["include", "sys/select.h", "ur_client_library/include/ur_client_library/comm/socket_t.h:53", "build"], ["include", "sys/socket.h", "ur_client_library/include/ur_client_library/comm/socket_t.h:54", "build"], ["include", "sys/time.h", "ur_client_library/include/ur_client_library/comm/socket_t.h:55", "build"], ["include", "sys/types.h", "ur_client_library/include/ur_client_library/comm/socket_t.h:56", "build"], ["include", "sys/time.h", "ur_client_library/include/ur_client_library/exceptions.h:48", "build"], ["include", "mach/mach.h", "ur_client_library/include/ur_client_library/queue/atomicops.h:374", "build"], ["include", "libkern/OSByteOrder.h", "ur_client_library/include/urcl_3rdparty/portable_endian.h:21", "build"], ["include", "sys/endian.h", "ur_client_library/include/urcl_3rdparty/portable_endian.h:75", "build"], ["include", "sys/endian.h", "ur_client_library/include/urcl_3rdparty/portable_endian.h:77", "build"], ["include", "netinet/tcp.h", "ur_client_library/src/comm/tcp_server.cpp:30", "build"], ["include", "arpa/inet.h", "ur_client_library/src/comm/tcp_socket.cpp:32", "build"], ["include", "netinet/tcp.h", "ur_client_library/src/comm/tcp_socket.cpp:34", "build"], ["include", "sys/stat.h", "ur_client_library/src/helpers.cpp:48", "build"], ["include", "ur_client_library/compile_options.h", "ur_client_library/src/primary/primary_client.cpp:36", "build"], ["include", "sys/stat.h", "ur_client_library/src/ur/dashboard_client_implementation_x.cpp:39", "build"], ["include", "urcl_3rdparty/nlohmann_json/json.hpp", "ur_client_library/src/ur/dashboard_client_implementation_x.cpp:64", "build"], ["include", "urcl_3rdparty/httplib/httplib.h", "ur_client_library/src/ur/dashboard_client_implementation_x.cpp:68", "build"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_bin_parser.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_client_connect_timeout.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_control_interface_teardown.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_control_mode.cpp:31", "test"], ["include", "gmock/gmock.h", "ur_client_library/tests/test_dashboard_client.cpp:37", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_dashboard_client.cpp:38", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_dashboard_client_g5.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_dashboard_client_g5.cpp:35", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_dashboard_client_x.cpp:31", "test"], ["include", "sys/wait.h", "ur_client_library/tests/test_dashboard_client_x.cpp:42", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_dashboard_client_x.cpp:45", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_dashboard_client_x_unit.cpp:43", "test"], ["include", "urcl_3rdparty/httplib/httplib.h", "ur_client_library/tests/test_dashboard_client_x_unit.cpp:52", "test"], ["include", "urcl_3rdparty/nlohmann_json/json.hpp", "ur_client_library/tests/test_dashboard_client_x_unit.cpp:60", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_datatypes.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_deprecated_ur_driver_construction.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_error_code_message.cpp:48", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_external_control_program.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_fake_primary_server.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_helpers.cpp:31", "test"], ["include", "sys/resource.h", "ur_client_library/tests/test_helpers.cpp:44", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_instruction_executor.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_instruction_executor_standalone.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_motion_primitives.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_package_serializer.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_pipeline.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_primary_client.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_primary_client_reconnect.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_primary_parser.cpp:32", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_producer.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_reverse_interface.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_robot_receive_timeout.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_allocations.cpp:39", "test"], ["include", "gmock/gmock.h", "ur_client_library/tests/test_rtde_client.cpp:30", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_client.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_client_fake_server.cpp:35", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_client_reconnect.cpp:35", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_control_package_pause.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_control_package_setup_inputs.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_control_package_setup_outputs.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_control_package_start.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_data_package.cpp:29", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_get_urcontrol_version.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_parser.cpp:29", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_request_protocol_version.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_rtde_writer.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_script_command_interface.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_script_reader.cpp:33", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_script_sender.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_spline_interpolation.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_stream.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_tcp_server.cpp:31", "test"], ["include", "sys/resource.h", "ur_client_library/tests/test_tcp_server.cpp:44", "test"], ["include", "sys/socket.h", "ur_client_library/tests/test_tcp_server.cpp:45", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_tcp_socket.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_tool_communication.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_trajectory_point_interface.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_trajectory_streaming.cpp:40", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_types.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_unique_fd.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_ur_driver.cpp:31", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_ur_driver_tool_voltage.cpp:35", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_utils.h:42", "test"], ["include", "gtest/gtest.h", "ur_client_library/tests/test_version_information.cpp:29", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "ur_client_library",
+ "updated": "2026-12-18T12:23:07Z",
+ "url": "https://github.com/UniversalRobots/Universal_Robots_Client_Library.git",
+ "version": "master",
+ "warn": 0
+}

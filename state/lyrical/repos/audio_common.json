@@ -1,0 +1,832 @@
+{
+ "commit": "5a6e133a0b0e957349066725ed50fdfb90ddedcb",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "audio_capture": {
+   "deny": [],
+   "fingerprint": "41af8f5ba850cb81e06b",
+   "unresolved": false,
+   "warn": []
+  },
+  "audio_common": {
+   "deny": [],
+   "fingerprint": "a448514a6cb17b3c3560",
+   "unresolved": false,
+   "warn": []
+  },
+  "audio_common_msgs": {
+   "deny": [],
+   "fingerprint": "c7238f6c4b8b3aeebbe4",
+   "unresolved": false,
+   "warn": []
+  },
+  "audio_play": {
+   "deny": [],
+   "fingerprint": "73f3fe97bad47e6128a5",
+   "unresolved": false,
+   "warn": []
+  },
+  "sound_play": {
+   "deny": [],
+   "fingerprint": "0aa023c8f02fdc95da08",
+   "unresolved": false,
+   "warn": []
+  },
+  "sound_play_msgs": {
+   "deny": [],
+   "fingerprint": "2d2a790753ec598e7683",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "audio_capture": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 47]],
+    "children": {
+     "author": 15,
+     "build_depend": 24,
+     "buildtool_depend": 21,
+     "description": 8,
+     "exec_depend": 33,
+     "export": 46,
+     "license": 16,
+     "maintainer": 13,
+     "name": 6,
+     "url": 17,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "boost",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "diagnostic_updater",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "libgstreamer1.0-dev",
+      null,
+      {},
+      30
+     ],
+     [
+      "build_depend",
+      "libgstreamer-plugins-base1.0-dev",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "diagnostic_updater",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "launch_xml",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-alsa",
+      null,
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-base",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-good",
+      null,
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-ugly",
+      null,
+      {},
+      44
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "audio_capture",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 16]],
+    "line": 5,
+    "maintainer": [["Austin Hendrix", true, 13], ["Shingo Kitagawa", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["audio_capture", 6]],
+    "root": "package",
+    "url": [["website", 17], ["repository", 18], ["bugtracker", 19]],
+    "version": [["0.4.2", null, 7]]
+   },
+   "path": "audio_common/audio_capture",
+   "refs": [["find_package", "ament_cmake", "audio_common/audio_capture/CMakeLists.txt:4", "build"], ["find_package", "rclcpp", "audio_common/audio_capture/CMakeLists.txt:5", "build"], ["find_package", "rclcpp_components", "audio_common/audio_capture/CMakeLists.txt:6", "build"], ["find_package", "audio_common_msgs", "audio_common/audio_capture/CMakeLists.txt:7", "build"], ["find_package", "diagnostic_updater", "audio_common/audio_capture/CMakeLists.txt:8", "build"], ["find_package", "PkgConfig", "audio_common/audio_capture/CMakeLists.txt:9", "build"], ["find_package", "Boost", "audio_common/audio_capture/CMakeLists.txt:12", "build"], ["include", "gst/gst.h", "audio_common/audio_capture/src/audio_capture_node.cpp:2", "build"], ["include", "gst/app/gstappsink.h", "audio_common/audio_capture/src/audio_capture_node.cpp:3", "build"], ["include", "boost/thread.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:4", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:6", "build"], ["include", "diagnostic_updater/publisher.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:8", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:9", "build"], ["include", "audio_common_msgs/msg/audio_data.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:11", "build"], ["include", "audio_common_msgs/msg/audio_data_stamped.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:12", "build"], ["include", "audio_common_msgs/msg/audio_info.hpp", "audio_common/audio_capture/src/audio_capture_node.cpp:13", "build"]]
+  },
+  "audio_common": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 19,
+     "description": 8,
+     "exec_depend": 21,
+     "export": 27,
+     "license": 14,
+     "maintainer": 11,
+     "name": 6,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "audio_capture",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "audio_play",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "sound_play_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "sound_play",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "audio_common",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 5,
+    "maintainer": [["Austin Hendrix", true, 11], ["Shingo Kitagawa", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["audio_common", 6]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["0.4.2", null, 7]]
+   },
+   "path": "audio_common/audio_common",
+   "refs": [["find_package", "ament_cmake", "audio_common/audio_common/CMakeLists.txt:4", "build"]]
+  },
+  "audio_common_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 19,
+     "depend": 22,
+     "description": 8,
+     "exec_depend": 24,
+     "export": 28,
+     "license": 14,
+     "maintainer": 11,
+     "member_of_group": 26,
+     "name": 6,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "audio_common_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 5,
+    "maintainer": [["Austin Hendrix", true, 11], ["Shingo Kitagawa", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["audio_common_msgs", 6]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["0.4.2", null, 7]]
+   },
+   "path": "audio_common/audio_common_msgs",
+   "refs": [["find_package", "ament_cmake", "audio_common/audio_common_msgs/CMakeLists.txt:4", "build"], ["find_package", "rosidl_default_generators", "audio_common/audio_common_msgs/CMakeLists.txt:5", "build"], ["find_package", "std_msgs", "audio_common/audio_common_msgs/CMakeLists.txt:6", "build"]]
+  },
+  "audio_play": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "author": 13,
+     "build_depend": 22,
+     "buildtool_depend": 19,
+     "description": 8,
+     "exec_depend": 30,
+     "export": 42,
+     "license": 14,
+     "maintainer": 11,
+     "name": 6,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "boost",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "libgstreamer1.0-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "libgstreamer-plugins-base1.0-dev",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "audio_common_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "launch_xml",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-alsa",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-base",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-ugly",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-good",
+      null,
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "audio_play",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 5,
+    "maintainer": [["Austin Hendrix", true, 11], ["Shingo Kitagawa", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["audio_play", 6]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["0.4.2", null, 7]]
+   },
+   "path": "audio_common/audio_play",
+   "refs": [["find_package", "ament_cmake", "audio_common/audio_play/CMakeLists.txt:4", "build"], ["find_package", "rclcpp", "audio_common/audio_play/CMakeLists.txt:5", "build"], ["find_package", "rclcpp_components", "audio_common/audio_play/CMakeLists.txt:6", "build"], ["find_package", "audio_common_msgs", "audio_common/audio_play/CMakeLists.txt:7", "build"], ["find_package", "PkgConfig", "audio_common/audio_play/CMakeLists.txt:8", "build"], ["find_package", "Boost", "audio_common/audio_play/CMakeLists.txt:11", "build"], ["include", "gst/gst.h", "audio_common/audio_play/src/audio_play_node.cpp:1", "build"], ["include", "gst/app/gstappsrc.h", "audio_common/audio_play/src/audio_play_node.cpp:2", "build"], ["include", "boost/thread.hpp", "audio_common/audio_play/src/audio_play_node.cpp:3", "build"], ["include", "rclcpp/rclcpp.hpp", "audio_common/audio_play/src/audio_play_node.cpp:5", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "audio_common/audio_play/src/audio_play_node.cpp:6", "build"], ["include", "audio_common_msgs/msg/audio_data.hpp", "audio_common/audio_play/src/audio_play_node.cpp:8", "build"]]
+  },
+  "sound_play": {
+   "compiles": true,
+   "include": {
+    "sound_play": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 49]],
+    "children": {
+     "author": 13,
+     "build_depend": 24,
+     "build_export_depend": 27,
+     "buildtool_depend": 19,
+     "description": 8,
+     "exec_depend": 29,
+     "export": 48,
+     "license": 14,
+     "maintainer": 11,
+     "name": 6,
+     "test_depend": 43,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "python3-setuptools",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "boost",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "sound_play_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_export_depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "action_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "festival",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "launch_xml",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "sound_play_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-alsa",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-base",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-ugly",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "gstreamer1.0-plugins-good",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "python3-gi",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "sound_play_msgs",
+      null,
+      {},
+      46
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "sound_play",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 5,
+    "maintainer": [["Austin Hendrix", true, 11], ["Shingo Kitagawa", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["sound_play", 6]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["0.4.2", null, 7]]
+   },
+   "path": "audio_common/sound_play",
+   "refs": [["find_package", "ament_cmake", "audio_common/sound_play/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "audio_common/sound_play/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_auto", "audio_common/sound_play/CMakeLists.txt:6", "build"], ["find_package", "sound_play_msgs", "audio_common/sound_play/CMakeLists.txt:7", "build"], ["find_package", "ament_cmake_pytest", "audio_common/sound_play/CMakeLists.txt:42", "test"], ["include", "rclcpp/rclcpp.hpp", "audio_common/sound_play/include/sound_play/sound_play.hpp:42", "build"], ["include", "sound_play_msgs/msg/sound_request.hpp", "audio_common/sound_play/include/sound_play/sound_play.hpp:43", "build"], ["include", "sound_play_msgs/msg/sound_request.hpp", "audio_common/sound_play/test/sound_play_mock_test.cpp:36", "test"], ["include", "gtest/gtest.h", "audio_common/sound_play/test/sound_play_mock_test.cpp:37", "test"], ["include", "rclcpp/rclcpp.hpp", "audio_common/sound_play/test/sound_play_mock_test.cpp:38", "test"]]
+  },
+  "sound_play_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 18,
+     "depend": 21,
+     "description": 8,
+     "exec_depend": 24,
+     "export": 28,
+     "license": 13,
+     "maintainer": 11,
+     "member_of_group": 26,
+     "name": 6,
+     "url": 14,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "sound_play_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 5,
+    "maintainer": [["Shingo Kitagawa", true, 11]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["sound_play_msgs", 6]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15], ["bugtracker", 16]],
+    "version": [["0.4.2", null, 7]]
+   },
+   "path": "audio_common/sound_play_msgs",
+   "refs": [["find_package", "ament_cmake", "audio_common/sound_play_msgs/CMakeLists.txt:4", "build"], ["find_package", "rosidl_default_generators", "audio_common/sound_play_msgs/CMakeLists.txt:5", "build"], ["find_package", "action_msgs", "audio_common/sound_play_msgs/CMakeLists.txt:6", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "audio_common",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/ros-drivers/audio_common.git",
+ "version": "ros2",
+ "warn": 0
+}

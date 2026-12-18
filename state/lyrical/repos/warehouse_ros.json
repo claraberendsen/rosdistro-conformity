@@ -1,0 +1,158 @@
+{
+ "commit": "7dc430f5ba59372d4e32a9cd88a67cdf2aa16d10",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "warehouse_ros": {
+   "deny": [],
+   "fingerprint": "e59a733959a0e6ccdf69",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcpputils", "build", "include", ["warehouse_ros/include/warehouse_ros/impl/query_results_impl.hpp:38"], ["geometry_msgs", "pluginlib", "rclcpp", "std_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "rcutils", "build", "include", ["warehouse_ros/include/warehouse_ros/impl/message_collection_impl.hpp:38"], ["geometry_msgs", "pluginlib", "rclcpp", "std_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "rosidl_runtime_cpp", "build", "include", ["warehouse_ros/include/warehouse_ros/impl/message_collection_impl.hpp:40"], ["geometry_msgs", "rclcpp", "std_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "tf2_msgs", "build", "include", ["warehouse_ros/include/warehouse_ros/transform_collection.h:42"], ["tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  }
+ },
+ "packages": {
+  "warehouse_ros": {
+   "compiles": true,
+   "include": {
+    "warehouse_ros": {
+     "dirs": ["impl"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 5,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 4,
+     "export": 27,
+     "license": 9,
+     "maintainer": 7,
+     "name": 2,
+     "test_depend": 24,
+     "url": 10,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "libboost-dev",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "libssl-dev",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {
+       "version_gte": "1.11.2"
+      },
+      19
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "warehouse_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["MoveIt Release Team", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["warehouse_ros", 2]],
+    "root": "package",
+    "url": [[null, 10]],
+    "version": [["2.0.9", null, 3]]
+   },
+   "path": "warehouse_ros",
+   "refs": [["find_package", "ament_cmake", "warehouse_ros/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "warehouse_ros/CMakeLists.txt:13", "build"], ["find_package", "std_msgs", "warehouse_ros/CMakeLists.txt:14", "build"], ["find_package", "geometry_msgs", "warehouse_ros/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "warehouse_ros/CMakeLists.txt:16", "build"], ["find_package", "tf2", "warehouse_ros/CMakeLists.txt:17", "build"], ["find_package", "tf2_ros", "warehouse_ros/CMakeLists.txt:18", "build"], ["find_package", "tf2_geometry_msgs", "warehouse_ros/CMakeLists.txt:19", "build"], ["find_package", "Boost", "warehouse_ros/CMakeLists.txt:20", "build"], ["find_package", "OpenSSL", "warehouse_ros/CMakeLists.txt:21", "build"], ["find_package", "ament_lint_auto", "warehouse_ros/CMakeLists.txt:80", "test"], ["include", "pluginlib/class_loader.hpp", "warehouse_ros/include/warehouse_ros/database_loader.h:35", "build"], ["include", "boost/format.hpp", "warehouse_ros/include/warehouse_ros/exceptions.h:40", "build"], ["include", "rcutils/allocator.h", "warehouse_ros/include/warehouse_ros/impl/message_collection_impl.hpp:38", "build"], ["include", "rclcpp/serialization.hpp", "warehouse_ros/include/warehouse_ros/impl/message_collection_impl.hpp:39", "build"], ["include", "rosidl_runtime_cpp/traits.hpp", "warehouse_ros/include/warehouse_ros/impl/message_collection_impl.hpp:40", "build"], ["include", "openssl/md5.h", "warehouse_ros/include/warehouse_ros/impl/message_collection_impl.hpp:41", "build"], ["include", "rcpputils/asserts.hpp", "warehouse_ros/include/warehouse_ros/impl/query_results_impl.hpp:38", "build"], ["include", "rclcpp/serialization.hpp", "warehouse_ros/include/warehouse_ros/impl/query_results_impl.hpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "warehouse_ros/include/warehouse_ros/metadata.h:40", "build"], ["include", "boost/shared_ptr.hpp", "warehouse_ros/include/warehouse_ros/metadata.h:41", "build"], ["include", "boost/iterator/iterator_facade.hpp", "warehouse_ros/include/warehouse_ros/query_results.h:42", "build"], ["include", "tf2_ros/transform_listener.hpp", "warehouse_ros/include/warehouse_ros/transform_collection.h:41", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "warehouse_ros/include/warehouse_ros/transform_collection.h:42", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "warehouse_ros/include/warehouse_ros/transform_collection.h:43", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "warehouse_ros/include/warehouse_ros/transform_collection.h:44", "build"], ["include", "tf2_ros/buffer.hpp", "warehouse_ros/include/warehouse_ros/transform_collection.h:45", "build"], ["include", "rclcpp/rclcpp.hpp", "warehouse_ros/src/test_dbloader.cpp:30", "build"], ["include", "boost/foreach.hpp", "warehouse_ros/src/transform_collection.cpp:38", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "warehouse_ros",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/ros-planning/warehouse_ros.git",
+ "version": "ros2",
+ "warn": 4
+}

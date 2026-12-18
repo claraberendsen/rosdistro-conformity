@@ -1,0 +1,517 @@
+{
+ "commit": "596b8952d7ea6a99bd037f8b2b14a2f3cf1bd588",
+ "core": false,
+ "deny": 1,
+ "extractor": 3,
+ "findings": {
+  "dynmsg": {
+   "deny": [["dependency-cycle", "std_msgs", "group", "cycle: dynmsg \u2192 std_msgs \u2192 builtin_interfaces \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_email_cpp \u2192 dynmsg", "dynamic_message_introspection/dynmsg/package.xml:1"]],
+   "fingerprint": "89eb141da3e770cdfa0b",
+   "unresolved": false,
+   "warn": []
+  },
+  "dynmsg_demo": {
+   "deny": [],
+   "fingerprint": "fed805ed881b8ccab88f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:76"], ["rcl", "rcl_action"]],
+    ["transitive-only", "rcutils", "build", "include", ["dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:39", "dynamic_message_introspection/dynmsg_demo/src/typesupport_utils.cpp:24"], ["dynmsg", "rcl", "rcl_action", "rmw"]],
+    ["transitive-only", "rosidl_runtime_c", "test", "include", ["dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:34", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:35", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:51", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:52", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:53"], ["dynmsg", "dynmsg_msgs", "example_interfaces", "geometry_msgs", "rcl", "rcl_action", "rmw", "std_msgs", "test_msgs"]]
+   ]
+  },
+  "dynmsg_msgs": {
+   "deny": [],
+   "fingerprint": "e3ed455638c9ba2e2cc7",
+   "unresolved": false,
+   "warn": []
+  },
+  "test_dynmsg": {
+   "deny": [],
+   "fingerprint": "5537474216b74de2b0ad",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rosidl_runtime_c", "build", "include", ["dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:24", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:25", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:47", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:48", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:49"], ["dynmsg", "std_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "dynmsg": {
+   "compiles": true,
+   "include": {
+    "dynmsg": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 13,
+     "buildtool_export_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "export": 29,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosidl_runtime_c",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosidl_runtime_cpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_c",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "dynmsg",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["dynmsg", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.1.0", null, 5]]
+   },
+   "path": "dynamic_message_introspection/dynmsg",
+   "refs": [["find_package", "ament_cmake", "dynamic_message_introspection/dynmsg/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_ros_core", "dynamic_message_introspection/dynmsg/CMakeLists.txt:12", "build"], ["find_package", "rcutils", "dynamic_message_introspection/dynmsg/CMakeLists.txt:13", "build"], ["find_package", "rosidl_runtime_c", "dynamic_message_introspection/dynmsg/CMakeLists.txt:14", "build"], ["find_package", "rosidl_runtime_cpp", "dynamic_message_introspection/dynmsg/CMakeLists.txt:15", "build"], ["find_package", "rosidl_typesupport_introspection_c", "dynamic_message_introspection/dynmsg/CMakeLists.txt:16", "build"], ["find_package", "rosidl_typesupport_introspection_cpp", "dynamic_message_introspection/dynmsg/CMakeLists.txt:17", "build"], ["find_package", "yaml_cpp_vendor", "dynamic_message_introspection/dynmsg/CMakeLists.txt:18", "build"], ["find_package", "yaml-cpp", "dynamic_message_introspection/dynmsg/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "dynamic_message_introspection/dynmsg/CMakeLists.txt:79", "test"], ["find_package", "ament_cmake_gtest", "dynamic_message_introspection/dynmsg/CMakeLists.txt:82", "test"], ["find_package", "std_msgs", "dynamic_message_introspection/dynmsg/CMakeLists.txt:83", "test"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/dynmsg/include/dynmsg/message_reading.hpp:19", "build"], ["include", "rcutils/allocator.h", "dynamic_message_introspection/dynmsg/include/dynmsg/msg_parser.hpp:21", "build"], ["include", "rcutils/types/rcutils_ret.h", "dynamic_message_introspection/dynmsg/include/dynmsg/types.h:19", "build"], ["include", "rcutils/allocator.h", "dynamic_message_introspection/dynmsg/include/dynmsg/typesupport.hpp:22", "build"], ["include", "rosidl_typesupport_introspection_c/message_introspection.h", "dynamic_message_introspection/dynmsg/include/dynmsg/typesupport.hpp:23", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "dynamic_message_introspection/dynmsg/include/dynmsg/typesupport.hpp:24", "build"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/dynmsg/include/dynmsg/yaml_utils.hpp:18", "build"], ["include", "rcutils/logging_macros.h", "dynamic_message_introspection/dynmsg/src/message_reading_c.cpp:20", "build"], ["include", "rosidl_runtime_c/primitives_sequence.h", "dynamic_message_introspection/dynmsg/src/message_reading_c.cpp:21", "build"], ["include", "rosidl_runtime_c/string.h", "dynamic_message_introspection/dynmsg/src/message_reading_c.cpp:22", "build"], ["include", "rosidl_runtime_c/u16string.h", "dynamic_message_introspection/dynmsg/src/message_reading_c.cpp:23", "build"], ["include", "rosidl_typesupport_introspection_c/message_introspection.h", "dynamic_message_introspection/dynmsg/src/message_reading_c.cpp:24", "build"], ["include", "rosidl_typesupport_introspection_c/field_types.h", "dynamic_message_introspection/dynmsg/src/message_reading_c.cpp:25", "build"], ["include", "dynmsg/config.hpp", "dynamic_message_introspection/dynmsg/src/message_reading_c.cpp:27", "build"], ["include", "rcutils/logging_macros.h", "dynamic_message_introspection/dynmsg/src/message_reading_cpp.cpp:21", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "dynamic_message_introspection/dynmsg/src/message_reading_cpp.cpp:22", "build"], ["include", "dynmsg/config.hpp", "dynamic_message_introspection/dynmsg/src/message_reading_cpp.cpp:24", "build"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:15", "build"], ["include", "rosidl_runtime_c/string.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:19", "build"], ["include", "rosidl_runtime_c/string_functions.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:20", "build"], ["include", "rosidl_runtime_c/u16string.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:21", "build"], ["include", "rosidl_runtime_c/u16string_functions.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:22", "build"], ["include", "rosidl_runtime_c/primitives_sequence_functions.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:23", "build"], ["include", "rosidl_typesupport_introspection_c/field_types.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:24", "build"], ["include", "rcutils/logging_macros.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:25", "build"], ["include", "rcutils/allocator.h", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:26", "build"], ["include", "dynmsg/config.hpp", "dynamic_message_introspection/dynmsg/src/msg_parser_c.cpp:28", "build"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:16", "build"], ["include", "rosidl_runtime_c/string.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:22", "build"], ["include", "rosidl_runtime_c/string_functions.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:23", "build"], ["include", "rosidl_runtime_c/u16string.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:24", "build"], ["include", "rosidl_runtime_c/u16string_functions.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:25", "build"], ["include", "rosidl_runtime_c/primitives_sequence_functions.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:26", "build"], ["include", "rosidl_typesupport_introspection_c/field_types.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:27", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:28", "build"], ["include", "rcutils/logging_macros.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:29", "build"], ["include", "rcutils/allocator.h", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:30", "build"], ["include", "dynmsg/config.hpp", "dynamic_message_introspection/dynmsg/src/msg_parser_cpp.cpp:32", "build"], ["include", "rcutils/allocator.h", "dynamic_message_introspection/dynmsg/src/typesupport.cpp:21", "build"], ["include", "rcutils/logging_macros.h", "dynamic_message_introspection/dynmsg/src/typesupport.cpp:22", "build"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/dynmsg/src/yaml_utils.cpp:15", "build"], ["include", "gtest/gtest.h", "dynamic_message_introspection/dynmsg/test/test_typesupport.cpp:15", "test"], ["include", "gtest/gtest.h", "dynamic_message_introspection/dynmsg/test/test_wide_strings.cpp:15", "test"]]
+  },
+  "dynmsg_demo": {
+   "compiles": true,
+   "include": {
+    "dynmsg_demo": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 12,
+     "buildtool_export_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 30,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "dynmsg",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcl",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rcl_action",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "dynmsg_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "example_interfaces",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "geometry_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "test_msgs",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "dynmsg_demo",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["dynmsg_demo", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.1.0", null, 5]]
+   },
+   "path": "dynamic_message_introspection/dynmsg_demo",
+   "refs": [["find_package", "ament_cmake", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:10", "build"], ["find_package", "ament_cmake_ros_core", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:11", "build"], ["find_package", "dynmsg", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:12", "build"], ["find_package", "rcl", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:13", "build"], ["find_package", "rcl_action", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:14", "build"], ["find_package", "rmw", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:15", "build"], ["find_package", "yaml_cpp_vendor", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:16", "build"], ["find_package", "ament_lint_auto", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:70", "test"], ["find_package", "ament_cmake_gtest", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:76", "test"], ["find_package", "test_msgs", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:77", "test"], ["find_package", "example_interfaces", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:78", "test"], ["find_package", "dynmsg_msgs", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:79", "test"], ["find_package", "geometry_msgs", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:80", "test"], ["find_package", "std_msgs", "dynamic_message_introspection/dynmsg_demo/CMakeLists.txt:81", "test"], ["include", "dynmsg/typesupport.hpp", "dynamic_message_introspection/dynmsg_demo/include/dynmsg_demo/typesupport_utils.hpp:21", "build"], ["include", "rcl/node.h", "dynamic_message_introspection/dynmsg_demo/include/dynmsg_demo/typesupport_utils.hpp:23", "build"], ["include", "rcl/types.h", "dynamic_message_introspection/dynmsg_demo/include/dynmsg_demo/typesupport_utils.hpp:24", "build"], ["include", "dynmsg/message_reading.hpp", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:23", "build"], ["include", "dynmsg/msg_parser.hpp", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:24", "build"], ["include", "rcl/context.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:28", "build"], ["include", "rcl/error_handling.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:29", "build"], ["include", "rcl/graph.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:30", "build"], ["include", "rcl/init_options.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:31", "build"], ["include", "rcl/node_options.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:32", "build"], ["include", "rcl/node.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:33", "build"], ["include", "rcl/rcl.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:34", "build"], ["include", "rcl/subscription.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:35", "build"], ["include", "rcl/types.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:36", "build"], ["include", "rcl_action/graph.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:37", "build"], ["include", "rcutils/logging_macros.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:39", "build"], ["include", "rmw/rmw.h", "dynamic_message_introspection/dynmsg_demo/src/cli_tool.cpp:40", "build"], ["include", "rcl/error_handling.h", "dynamic_message_introspection/dynmsg_demo/src/typesupport_utils.cpp:22", "build"], ["include", "rcl/graph.h", "dynamic_message_introspection/dynmsg_demo/src/typesupport_utils.cpp:23", "build"], ["include", "rcutils/logging_macros.h", "dynamic_message_introspection/dynmsg_demo/src/typesupport_utils.cpp:24", "build"], ["include", "gtest/gtest.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:15", "test"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:16", "test"], ["include", "dynmsg/config.hpp", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:22", "test"], ["include", "dynmsg/msg_parser.hpp", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:23", "test"], ["include", "dynmsg_msgs/msg/wide_string.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:26", "test"], ["include", "std_msgs/msg/string.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:27", "test"], ["include", "test_msgs/msg/basic_types.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:28", "test"], ["include", "test_msgs/msg/defaults.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:29", "test"], ["include", "test_msgs/msg/nested.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:30", "test"], ["include", "test_msgs/msg/arrays.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:31", "test"], ["include", "test_msgs/msg/bounded_sequences.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:32", "test"], ["include", "test_msgs/msg/unbounded_sequences.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:33", "test"], ["include", "rosidl_runtime_c/primitives_sequence_functions.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:34", "test"], ["include", "rosidl_runtime_c/string_functions.h", "dynamic_message_introspection/dynmsg_demo/test/msg_parser_test.cpp:35", "test"], ["include", "gtest/gtest.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:15", "test"], ["include", "dynmsg/config.hpp", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:23", "test"], ["include", "dynmsg/message_reading.hpp", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:24", "test"], ["include", "dynmsg/string_utils.hpp", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:25", "test"], ["include", "example_interfaces/msg/bool.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:28", "test"], ["include", "example_interfaces/msg/byte.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:29", "test"], ["include", "example_interfaces/msg/char.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:30", "test"], ["include", "example_interfaces/msg/float32.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:31", "test"], ["include", "example_interfaces/msg/float64.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:32", "test"], ["include", "example_interfaces/msg/int8.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:33", "test"], ["include", "example_interfaces/msg/u_int8.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:34", "test"], ["include", "example_interfaces/msg/int16.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:35", "test"], ["include", "example_interfaces/msg/u_int16.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:36", "test"], ["include", "example_interfaces/msg/int32.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:37", "test"], ["include", "example_interfaces/msg/u_int32.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:38", "test"], ["include", "example_interfaces/msg/int64.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:39", "test"], ["include", "example_interfaces/msg/u_int64.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:40", "test"], ["include", "example_interfaces/msg/string.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:41", "test"], ["include", "example_interfaces/msg/w_string.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:42", "test"], ["include", "test_msgs/msg/arrays.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:43", "test"], ["include", "test_msgs/msg/basic_types.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:44", "test"], ["include", "test_msgs/msg/bounded_sequences.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:45", "test"], ["include", "test_msgs/msg/unbounded_sequences.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:46", "test"], ["include", "test_msgs/msg/nested.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:47", "test"], ["include", "test_msgs/msg/strings.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:48", "test"], ["include", "test_msgs/msg/w_strings.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:49", "test"], ["include", "rosidl_runtime_c/primitives_sequence_functions.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:51", "test"], ["include", "rosidl_runtime_c/string_functions.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:52", "test"], ["include", "rosidl_runtime_c/u16string_functions.h", "dynamic_message_introspection/dynmsg_demo/test/test_read_msg_buffer.cpp:53", "test"]]
+  },
+  "dynmsg_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 9,
+     "build_depend": 14,
+     "buildtool_depend": 12,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 21,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "dynmsg_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Geoffrey Biggs", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 21]],
+    "metapackage": null,
+    "name": [["dynmsg_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.1.0", null, 5]]
+   },
+   "path": "dynamic_message_introspection/dynmsg_msgs",
+   "refs": [["find_package", "ament_cmake", "dynamic_message_introspection/dynmsg_msgs/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "dynamic_message_introspection/dynmsg_msgs/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "dynamic_message_introspection/dynmsg_msgs/CMakeLists.txt:15", "test"]]
+  },
+  "test_dynmsg": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 13,
+     "depend": 16,
+     "description": 6,
+     "export": 26,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "dynmsg",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "test_msgs",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "test_dynmsg",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christophe Bedard", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["test_dynmsg", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.1.0", null, 5]]
+   },
+   "path": "dynamic_message_introspection/test_dynmsg",
+   "refs": [["find_package", "ament_cmake", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_ros_core", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:9", "build"], ["find_package", "dynmsg", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:10", "build"], ["find_package", "std_msgs", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:11", "build"], ["find_package", "ament_lint_auto", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:44", "test"], ["find_package", "ament_cmake_gtest", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:47", "test"], ["find_package", "builtin_interfaces", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:48", "test"], ["find_package", "rcl_interfaces", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:49", "test"], ["find_package", "test_msgs", "dynamic_message_introspection/test_dynmsg/CMakeLists.txt:50", "test"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:15", "build"], ["include", "dynmsg/message_reading.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:19", "build"], ["include", "dynmsg/msg_parser.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:20", "build"], ["include", "dynmsg/typesupport.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:21", "build"], ["include", "dynmsg/yaml_utils.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:22", "build"], ["include", "rosidl_runtime_c/primitives_sequence_functions.h", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:24", "build"], ["include", "rosidl_runtime_c/string_functions.h", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:25", "build"], ["include", "std_msgs/msg/header.h", "dynamic_message_introspection/test_dynmsg/examples/conversion_c.cpp:26", "build"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/test_dynmsg/examples/conversion_cpp.cpp:15", "build"], ["include", "dynmsg/message_reading.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_cpp.cpp:19", "build"], ["include", "dynmsg/msg_parser.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_cpp.cpp:20", "build"], ["include", "dynmsg/typesupport.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_cpp.cpp:21", "build"], ["include", "dynmsg/yaml_utils.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_cpp.cpp:22", "build"], ["include", "std_msgs/msg/header.hpp", "dynamic_message_introspection/test_dynmsg/examples/conversion_cpp.cpp:24", "build"], ["include", "gtest/gtest.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:16", "test"], ["include", "yaml-cpp/yaml.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:17", "test"], ["include", "dynmsg/message_reading.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:23", "test"], ["include", "dynmsg/msg_parser.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:24", "test"], ["include", "dynmsg/typesupport.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:25", "test"], ["include", "dynmsg/yaml_utils.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:26", "test"], ["include", "builtin_interfaces/msg/time.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:28", "test"], ["include", "builtin_interfaces/msg/time.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:29", "test"], ["include", "rcl_interfaces/msg/parameter.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:30", "test"], ["include", "rcl_interfaces/msg/parameter.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:31", "test"], ["include", "rcl_interfaces/msg/parameter_event.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:32", "test"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:33", "test"], ["include", "std_msgs/msg/string.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:34", "test"], ["include", "std_msgs/msg/string.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:35", "test"], ["include", "std_msgs/msg/header.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:36", "test"], ["include", "std_msgs/msg/header.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:37", "test"], ["include", "test_msgs/msg/arrays.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:38", "test"], ["include", "test_msgs/msg/arrays.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:39", "test"], ["include", "test_msgs/msg/basic_types.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:40", "test"], ["include", "test_msgs/msg/basic_types.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:41", "test"], ["include", "test_msgs/msg/nested.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:42", "test"], ["include", "test_msgs/msg/nested.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:43", "test"], ["include", "test_msgs/msg/unbounded_sequences.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:44", "test"], ["include", "test_msgs/msg/unbounded_sequences.hpp", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:45", "test"], ["include", "rosidl_runtime_c/primitives_sequence_functions.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:47", "test"], ["include", "rosidl_runtime_c/string_functions.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:48", "test"], ["include", "rosidl_runtime_c/u16string_functions.h", "dynamic_message_introspection/test_dynmsg/test/test_conversion.cpp:49", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "dynamic_message_introspection",
+ "updated": "2026-12-16T02:52:17Z",
+ "url": "https://github.com/osrf/dynamic_message_introspection.git",
+ "version": "main",
+ "warn": 4
+}

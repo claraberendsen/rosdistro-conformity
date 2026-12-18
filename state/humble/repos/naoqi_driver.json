@@ -1,0 +1,253 @@
+{
+ "commit": "10c4ca969642ff8298495f8116ab880890624acd",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "naoqi_driver": {
+   "deny": [],
+   "fingerprint": "27fcff0c2588d1aa2812",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "builtin_interfaces", "build", "include", ["naoqi_driver/src/helpers/recorder_helpers.hpp:22"], ["action_msgs", "cv_bridge", "diagnostic_msgs", "diagnostic_updater", "geometry_msgs", "image_transport", "naoqi_bridge_msgs", "rclcpp", "rclcpp_action", "robot_state_publisher", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]],
+    ["transitive-only", "nav_msgs", "build", "include", ["naoqi_driver/src/converters/odom.hpp:31"], ["naoqi_bridge_msgs"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["naoqi_driver/src/converters/log.hpp:22", "naoqi_driver/src/publishers/log.hpp:30", "naoqi_driver/src/recorder/log.hpp:36"], ["diagnostic_updater", "image_transport", "rclcpp", "rclcpp_action", "robot_state_publisher", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "std_msgs", "build", "include", ["naoqi_driver/include/naoqi_driver/recorder/globalrecorder.hpp:46", "naoqi_driver/src/converters/log.cpp:23", "naoqi_driver/src/publishers/log.hpp:31", "naoqi_driver/src/subscribers/speech.hpp:31", "naoqi_driver/src/tools/robot_description.hpp:28"], ["cv_bridge", "diagnostic_msgs", "diagnostic_updater", "geometry_msgs", "image_transport", "naoqi_bridge_msgs", "rclcpp", "rclcpp_action", "robot_state_publisher", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]],
+    ["transitive-only", "tf2", "build", "include", ["naoqi_driver/src/converters/nao_footprint.hpp:26", "naoqi_driver/src/helpers/transform_helpers.hpp:24", "naoqi_driver/src/subscribers/moveto.hpp:32"], ["robot_state_publisher", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "urdf", "build", "include", ["naoqi_driver/src/converters/joint_state.cpp:27", "naoqi_driver/src/converters/joint_state.hpp:32"], ["kdl_parser", "robot_state_publisher"]]
+   ]
+  }
+ },
+ "packages": {
+  "naoqi_driver": {
+   "compiles": true,
+   "include": {
+    "naoqi_driver": {
+     "dirs": ["converter", "event", "publisher", "recorder", "service", "subscriber"],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 48]],
+    "children": {
+     "author": 7,
+     "build_depend": 32,
+     "buildtool_depend": 15,
+     "conflict": 42,
+     "depend": 18,
+     "description": 5,
+     "export": 47,
+     "license": 13,
+     "maintainer": 8,
+     "member_of_group": 45,
+     "name": 3,
+     "test_depend": 39,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "kdl_parser",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "naoqi_bridge_msgs",
+      null,
+      {
+       "version_gte": "2.0.0"
+      },
+      24
+     ],
+     [
+      "depend",
+      "naoqi_libqi",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "naoqi_libqicore",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "robot_state_publisher",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      30
+     ],
+     [
+      "build_depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "build_depend",
+      "diagnostic_updater",
+      null,
+      {},
+      33
+     ],
+     [
+      "build_depend",
+      "geometry_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "build_depend",
+      "sensor_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "build_depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "build_depend",
+      "tf2_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      40
+     ],
+     [
+      "conflict",
+      "nao_driver",
+      null,
+      {},
+      42
+     ],
+     [
+      "conflict",
+      "naoqi_rosbridge",
+      null,
+      {},
+      43
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "naoqi_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Victor Pal\u00e9ologue", true, 8], ["Marine Chamoux", true, 9], ["Maxime Busy", true, 10], ["Surya Ambrose", true, 11], ["Karsten Knese", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 45]],
+    "metapackage": null,
+    "name": [["naoqi_driver", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["2.1.2", null, 4]]
+   },
+   "path": "naoqi_driver",
+   "refs": [["find_package", "ament_cmake", "naoqi_driver/CMakeLists.txt:4", "build"], ["find_package", "rclcpp", "naoqi_driver/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "naoqi_driver/CMakeLists.txt:6", "build"], ["find_package", "cv_bridge", "naoqi_driver/CMakeLists.txt:7", "build"], ["find_package", "ament_index_cpp", "naoqi_driver/CMakeLists.txt:8", "build"], ["find_package", "diagnostic_msgs", "naoqi_driver/CMakeLists.txt:9", "build"], ["find_package", "diagnostic_updater", "naoqi_driver/CMakeLists.txt:10", "build"], ["find_package", "geometry_msgs", "naoqi_driver/CMakeLists.txt:11", "build"], ["find_package", "image_transport", "naoqi_driver/CMakeLists.txt:12", "build"], ["find_package", "kdl_parser", "naoqi_driver/CMakeLists.txt:13", "build"], ["find_package", "naoqi_bridge_msgs", "naoqi_driver/CMakeLists.txt:14", "build"], ["find_package", "naoqi_libqi", "naoqi_driver/CMakeLists.txt:15", "build"], ["find_package", "naoqi_libqicore", "naoqi_driver/CMakeLists.txt:16", "build"], ["find_package", "robot_state_publisher", "naoqi_driver/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "naoqi_driver/CMakeLists.txt:18", "build"], ["find_package", "tf2_geometry_msgs", "naoqi_driver/CMakeLists.txt:19", "build"], ["find_package", "tf2_msgs", "naoqi_driver/CMakeLists.txt:20", "build"], ["find_package", "tf2_ros", "naoqi_driver/CMakeLists.txt:21", "build"], ["find_package", "OpenCV", "naoqi_driver/CMakeLists.txt:22", "build"], ["find_package", "Boost", "naoqi_driver/CMakeLists.txt:23", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/include/naoqi_driver/converter/converter.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/include/naoqi_driver/converter/converter.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/converter/converter.hpp:26", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/include/naoqi_driver/event/event.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/include/naoqi_driver/event/event.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/event/event.hpp:26", "build"], ["include", "boost/property_tree/ptree.hpp", "naoqi_driver/include/naoqi_driver/naoqi_driver.hpp:28", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/include/naoqi_driver/naoqi_driver.hpp:29", "build"], ["include", "qi/session.hpp", "naoqi_driver/include/naoqi_driver/naoqi_driver.hpp:34", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/include/naoqi_driver/publisher/publisher.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/include/naoqi_driver/publisher/publisher.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/publisher/publisher.hpp:26", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/include/naoqi_driver/recorder/globalrecorder.hpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/recorder/globalrecorder.hpp:40", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "naoqi_driver/include/naoqi_driver/recorder/globalrecorder.hpp:45", "build"], ["include", "std_msgs/msg/int32.hpp", "naoqi_driver/include/naoqi_driver/recorder/globalrecorder.hpp:46", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "naoqi_driver/include/naoqi_driver/recorder/globalrecorder.hpp:47", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/include/naoqi_driver/recorder/recorder.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/include/naoqi_driver/recorder/recorder.hpp:24", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/include/naoqi_driver/recorder/recorder.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/recorder/recorder.hpp:27", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "naoqi_driver/include/naoqi_driver/recorder/recorder.hpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/ros_helpers.hpp:22", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/include/naoqi_driver/ros_helpers.hpp:23", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/include/naoqi_driver/service/service.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/include/naoqi_driver/service/service.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/service/service.hpp:26", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/include/naoqi_driver/subscriber/subscriber.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/include/naoqi_driver/subscriber/subscriber.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/include/naoqi_driver/subscriber/subscriber.hpp:26", "build"], ["include", "qi/anyobject.hpp", "naoqi_driver/include/naoqi_driver/tools.hpp:30", "build"], ["include", "boost/algorithm/string.hpp", "naoqi_driver/src/actions/listen.cpp:2", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "naoqi_driver/src/actions/listen.hpp:1", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/actions/listen.hpp:2", "build"], ["include", "naoqi_bridge_msgs/action/listen.hpp", "naoqi_driver/src/actions/listen.hpp:3", "build"], ["include", "qi/anymodule.hpp", "naoqi_driver/src/autoload_registration.cpp:26", "build"], ["include", "naoqi_bridge_msgs/msg/audio_buffer.hpp", "naoqi_driver/src/converters/audio.hpp:30", "build"], ["include", "qi/anymodule.hpp", "naoqi_driver/src/converters/audio.hpp:35", "build"], ["include", "cv_bridge/cv_bridge.hpp", "naoqi_driver/src/converters/camera.cpp:31", "build"], ["include", "cv_bridge/cv_bridge.h", "naoqi_driver/src/converters/camera.cpp:33", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "naoqi_driver/src/converters/camera.cpp:40", "build"], ["include", "image_transport/image_transport.hpp", "naoqi_driver/src/converters/camera.hpp:31", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "naoqi_driver/src/converters/camera_info_definitions.hpp:21", "build"], ["include", "boost/assign/list_of.hpp", "naoqi_driver/src/converters/camera_info_definitions.hpp:22", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/converters/converter_base.hpp:30", "build"], ["include", "qi/anyobject.hpp", "naoqi_driver/src/converters/converter_base.hpp:31", "build"], ["include", "diagnostic_updater/diagnostic_status_wrapper.hpp", "naoqi_driver/src/converters/diagnostics.cpp:27", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "naoqi_driver/src/converters/diagnostics.hpp:31", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "naoqi_driver/src/converters/imu.cpp:28", "build"], ["include", "sensor_msgs/msg/imu.hpp", "naoqi_driver/src/converters/imu.hpp:31", "build"], ["include", "boost/assign/list_of.hpp", "naoqi_driver/src/converters/info.cpp:27", "build"], ["include", "naoqi_bridge_msgs/msg/string_stamped.hpp", "naoqi_driver/src/converters/info.hpp:31", "build"], ["include", "urdf/model.h", "naoqi_driver/src/converters/joint_state.cpp:27", "build"], ["include", "kdl_parser/kdl_parser.hpp", "naoqi_driver/src/converters/joint_state.cpp:28", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "naoqi_driver/src/converters/joint_state.cpp:29", "build"], ["include", "urdf/model.h", "naoqi_driver/src/converters/joint_state.hpp:32", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "naoqi_driver/src/converters/joint_state.hpp:33", "build"], ["include", "tf2_ros/buffer.h", "naoqi_driver/src/converters/joint_state.hpp:34", "build"], ["include", "robot_state_publisher/robot_state_publisher.hpp", "naoqi_driver/src/converters/joint_state.hpp:35", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "naoqi_driver/src/converters/laser.hpp:31", "build"], ["include", "qicore/logmessage.hpp", "naoqi_driver/src/converters/log.cpp:20", "build"], ["include", "std_msgs/msg/string.hpp", "naoqi_driver/src/converters/log.cpp:23", "build"], ["include", "boost/algorithm/string.hpp", "naoqi_driver/src/converters/log.cpp:25", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/src/converters/log.cpp:26", "build"], ["include", "rcutils/logging.h", "naoqi_driver/src/converters/log.hpp:21", "build"], ["include", "rcl_interfaces/msg/log.hpp", "naoqi_driver/src/converters/log.hpp:22", "build"], ["include", "qicore/logmanager.hpp", "naoqi_driver/src/converters/log.hpp:28", "build"], ["include", "qicore/loglistener.hpp", "naoqi_driver/src/converters/log.hpp:29", "build"], ["include", "naoqi_bridge_msgs/msg/bool_stamped.hpp", "naoqi_driver/src/converters/memory/bool.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/float_stamped.hpp", "naoqi_driver/src/converters/memory/float.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/int_stamped.hpp", "naoqi_driver/src/converters/memory/int.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/string_stamped.hpp", "naoqi_driver/src/converters/memory/string.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/memory_list.hpp", "naoqi_driver/src/converters/memory_list.hpp:31", "build"], ["include", "tf2/LinearMath/Transform.h", "naoqi_driver/src/converters/nao_footprint.hpp:26", "build"], ["include", "geometry_msgs/msg/transform.hpp", "naoqi_driver/src/converters/nao_footprint.hpp:27", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "naoqi_driver/src/converters/nao_footprint.hpp:28", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "naoqi_driver/src/converters/odom.cpp:25", "build"], ["include", "nav_msgs/msg/odometry.hpp", "naoqi_driver/src/converters/odom.hpp:31", "build"], ["include", "sensor_msgs/msg/range.hpp", "naoqi_driver/src/converters/sonar.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/bumper.hpp", "naoqi_driver/src/converters/touch.hpp:30", "build"], ["include", "naoqi_bridge_msgs/msg/hand_touch.hpp", "naoqi_driver/src/converters/touch.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/head_touch.hpp", "naoqi_driver/src/converters/touch.hpp:32", "build"], ["include", "qi/anymodule.hpp", "naoqi_driver/src/converters/touch.hpp:37", "build"], ["include", "qi/messaging/authprovider.hpp", "naoqi_driver/src/driver_authenticator.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/event/audio.cpp:21", "build"], ["include", "qi/anyobject.hpp", "naoqi_driver/src/event/audio.cpp:23", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/src/event/audio.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/src/event/audio.hpp:24", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/src/event/audio.hpp:25", "build"], ["include", "boost/enable_shared_from_this.hpp", "naoqi_driver/src/event/audio.hpp:26", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/event/audio.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/event/audio.hpp:30", "build"], ["include", "naoqi_bridge_msgs/msg/audio_buffer.h", "naoqi_driver/src/event/audio.hpp:31", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/src/event/basic.hpp:23", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/src/event/basic.hpp:24", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/src/event/basic.hpp:25", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/event/basic.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/event/basic.hpp:29", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/src/event/basic.hxx:21", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/event/basic.hxx:23", "build"], ["include", "qi/anyobject.hpp", "naoqi_driver/src/event/basic.hxx:25", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/src/event/touch.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/event/touch.cpp:23", "build"], ["include", "qi/anyobject.hpp", "naoqi_driver/src/event/touch.cpp:25", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/src/event/touch.hpp:24", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/src/event/touch.hpp:25", "build"], ["include", "boost/enable_shared_from_this.hpp", "naoqi_driver/src/event/touch.hpp:26", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/event/touch.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/event/touch.hpp:30", "build"], ["include", "naoqi_bridge_msgs/msg/bumper.hpp", "naoqi_driver/src/event/touch.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/hand_touch.hpp", "naoqi_driver/src/event/touch.hpp:32", "build"], ["include", "naoqi_bridge_msgs/msg/head_touch.hpp", "naoqi_driver/src/event/touch.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/external_registration.cpp:20", "build"], ["include", "qi/applicationsession.hpp", "naoqi_driver/src/external_registration.cpp:21", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/external_registration.cpp:22", "build"], ["include", "qi/anymodule.hpp", "naoqi_driver/src/external_registration.cpp:23", "build"], ["include", "boost/property_tree/ptree.hpp", "naoqi_driver/src/helpers/driver_helpers.cpp:19", "build"], ["include", "boost/property_tree/xml_parser.hpp", "naoqi_driver/src/helpers/driver_helpers.cpp:20", "build"], ["include", "naoqi_bridge_msgs/msg/robot_info.hpp", "naoqi_driver/src/helpers/driver_helpers.hpp:25", "build"], ["include", "naoqi_bridge_msgs/srv/set_string.hpp", "naoqi_driver/src/helpers/driver_helpers.hpp:26", "build"], ["include", "qi/applicationsession.hpp", "naoqi_driver/src/helpers/driver_helpers.hpp:28", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/helpers/filesystem_helpers.hpp:23", "build"], ["include", "boost/filesystem.hpp", "naoqi_driver/src/helpers/filesystem_helpers.hpp:25", "build"], ["include", "boost/filesystem/operations.hpp", "naoqi_driver/src/helpers/filesystem_helpers.hpp:26", "build"], ["include", "boost/algorithm/string/replace.hpp", "naoqi_driver/src/helpers/filesystem_helpers.hpp:27", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "naoqi_driver/src/helpers/filesystem_helpers.hpp:30", "build"], ["include", "builtin_interfaces/msg/time.hpp", "naoqi_driver/src/helpers/recorder_helpers.hpp:22", "build"], ["include", "geometry_msgs/msg/transform.hpp", "naoqi_driver/src/helpers/transform_helpers.hpp:22", "build"], ["include", "geometry_msgs/msg/pose.hpp", "naoqi_driver/src/helpers/transform_helpers.hpp:23", "build"], ["include", "tf2/LinearMath/Matrix3x3.h", "naoqi_driver/src/helpers/transform_helpers.hpp:24", "build"], ["include", "boost/property_tree/json_parser.hpp", "naoqi_driver/src/naoqi_driver.cpp:21", "build"], ["include", "tf2_ros/buffer.h", "naoqi_driver/src/naoqi_driver.cpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/publishers/basic.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/publishers/camera.hpp:24", "build"], ["include", "image_transport/image_transport.hpp", "naoqi_driver/src/publishers/camera.hpp:25", "build"], ["include", "sensor_msgs/msg/image.hpp", "naoqi_driver/src/publishers/camera.hpp:26", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "naoqi_driver/src/publishers/camera.hpp:27", "build"], ["include", "naoqi_bridge_msgs/msg/string_stamped.hpp", "naoqi_driver/src/publishers/info.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/publishers/joint_state.hpp:24", "build"], ["include", "geometry_msgs/msg/transform.hpp", "naoqi_driver/src/publishers/joint_state.hpp:25", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "naoqi_driver/src/publishers/joint_state.hpp:26", "build"], ["include", "tf2_ros/transform_broadcaster.h", "naoqi_driver/src/publishers/joint_state.hpp:27", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/src/publishers/joint_state.hpp:29", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/src/publishers/joint_state.hpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/publishers/log.hpp:29", "build"], ["include", "rcl_interfaces/msg/log.hpp", "naoqi_driver/src/publishers/log.hpp:30", "build"], ["include", "std_msgs/msg/string.hpp", "naoqi_driver/src/publishers/log.hpp:31", "build"], ["include", "boost/algorithm/string.hpp", "naoqi_driver/src/publishers/log.hpp:36", "build"], ["include", "boost/thread/mutex.hpp", "naoqi_driver/src/publishers/log.hpp:37", "build"], ["include", "qi/anyobject.hpp", "naoqi_driver/src/publishers/log.hpp:42", "build"], ["include", "qicore/logmessage.hpp", "naoqi_driver/src/publishers/log.hpp:43", "build"], ["include", "qicore/logmanager.hpp", "naoqi_driver/src/publishers/log.hpp:44", "build"], ["include", "qicore/loglistener.hpp", "naoqi_driver/src/publishers/log.hpp:45", "build"], ["include", "../publisher_base.hpp", "naoqi_driver/src/publishers/memory/bool.hpp:24", "build"], ["include", "naoqi_bridge_msgs/msg/bool_stamped.hpp", "naoqi_driver/src/publishers/memory/bool.hpp:29", "build"], ["include", "../publisher_base.hpp", "naoqi_driver/src/publishers/memory/float.hpp:24", "build"], ["include", "naoqi_bridge_msgs/msg/float_stamped.hpp", "naoqi_driver/src/publishers/memory/float.hpp:29", "build"], ["include", "../publisher_base.hpp", "naoqi_driver/src/publishers/memory/int.hpp:24", "build"], ["include", "naoqi_bridge_msgs/msg/int_stamped.hpp", "naoqi_driver/src/publishers/memory/int.hpp:29", "build"], ["include", "../publisher_base.hpp", "naoqi_driver/src/publishers/memory/string.hpp:24", "build"], ["include", "naoqi_bridge_msgs/msg/string_stamped.hpp", "naoqi_driver/src/publishers/memory/string.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/publishers/sonar.hpp:24", "build"], ["include", "sensor_msgs/msg/range.hpp", "naoqi_driver/src/publishers/sonar.hpp:25", "build"], ["include", "boost/circular_buffer.hpp", "naoqi_driver/src/recorder/basic.hpp:31", "build"], ["include", "rclcpp/duration.hpp", "naoqi_driver/src/recorder/basic_event.hpp:27", "build"], ["include", "boost/circular_buffer.hpp", "naoqi_driver/src/recorder/camera.hpp:24", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "naoqi_driver/src/recorder/camera.hpp:35", "build"], ["include", "sensor_msgs/msg/image.hpp", "naoqi_driver/src/recorder/camera.hpp:36", "build"], ["include", "boost/circular_buffer.hpp", "naoqi_driver/src/recorder/diagnostics.hpp:24", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "naoqi_driver/src/recorder/diagnostics.hpp:35", "build"], ["include", "boost/filesystem.hpp", "naoqi_driver/src/recorder/globalrecorder.cpp:33", "build"], ["include", "boost/make_shared.hpp", "naoqi_driver/src/recorder/globalrecorder.cpp:34", "build"], ["include", "boost/shared_ptr.hpp", "naoqi_driver/src/recorder/globalrecorder.cpp:35", "build"], ["include", "qi/log.hpp", "naoqi_driver/src/recorder/globalrecorder.cpp:40", "build"], ["include", "boost/circular_buffer.hpp", "naoqi_driver/src/recorder/joint_state.hpp:24", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "naoqi_driver/src/recorder/joint_state.hpp:35", "build"], ["include", "boost/circular_buffer.hpp", "naoqi_driver/src/recorder/log.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/recorder/log.hpp:35", "build"], ["include", "rcl_interfaces/msg/log.hpp", "naoqi_driver/src/recorder/log.hpp:36", "build"], ["include", "boost/circular_buffer.hpp", "naoqi_driver/src/recorder/sonar.hpp:24", "build"], ["include", "sensor_msgs/msg/range.hpp", "naoqi_driver/src/recorder/sonar.hpp:35", "build"], ["include", "qi/os.hpp", "naoqi_driver/src/ros_env.hpp:25", "build"], ["include", "boost/algorithm/string.hpp", "naoqi_driver/src/ros_env.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/services/get_language.hpp:24", "build"], ["include", "naoqi_bridge_msgs/srv/get_string.hpp", "naoqi_driver/src/services/get_language.hpp:26", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/services/get_language.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/services/robot_config.hpp:24", "build"], ["include", "naoqi_bridge_msgs/srv/get_robot_info.hpp", "naoqi_driver/src/services/robot_config.hpp:26", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/services/robot_config.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/services/set_language.hpp:24", "build"], ["include", "naoqi_bridge_msgs/srv/set_string.hpp", "naoqi_driver/src/services/set_language.hpp:26", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/services/set_language.hpp:27", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "naoqi_driver/src/subscribers/moveto.cpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/subscribers/moveto.hpp:29", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "naoqi_driver/src/subscribers/moveto.hpp:30", "build"], ["include", "tf2_ros/buffer.h", "naoqi_driver/src/subscribers/moveto.hpp:31", "build"], ["include", "tf2/time.h", "naoqi_driver/src/subscribers/moveto.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/subscribers/speech.hpp:30", "build"], ["include", "std_msgs/msg/string.hpp", "naoqi_driver/src/subscribers/speech.hpp:31", "build"], ["include", "qi/session.hpp", "naoqi_driver/src/subscribers/subscriber_base.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "naoqi_driver/src/subscribers/teleop.hpp:30", "build"], ["include", "geometry_msgs/msg/twist.hpp", "naoqi_driver/src/subscribers/teleop.hpp:31", "build"], ["include", "naoqi_bridge_msgs/msg/joint_angles_with_speed.hpp", "naoqi_driver/src/subscribers/teleop.hpp:32", "build"], ["include", "qi/anyvalue.hpp", "naoqi_driver/src/tools/from_any_value.hpp:31", "build"], ["include", "rclcpp/node.hpp", "naoqi_driver/src/tools/robot_description.cpp:18", "build"], ["include", "std_msgs/msg/string.hpp", "naoqi_driver/src/tools/robot_description.hpp:28", "build"], ["include", "rclcpp/publisher.hpp", "naoqi_driver/src/tools/robot_description.hpp:29", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "naoqi_driver",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/ros-naoqi/naoqi_driver2.git",
+ "version": "main",
+ "warn": 6
+}
