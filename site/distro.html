@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>package.xml conformity</title>
+<style>
+  :root {
+    --surface: #ffffff; --surface-2: #f6f6f6; --text: #191919; --text-2: #666666;
+    --grid: #e7e7e7; --series: #257de0; --series-hover: #1b64b8;
+    --critical: #dc3c3d; --warning: #fbb315; --on-warning: #0b0b0b; --focus: #257de0;
+    --edge: #c9c9c9; --node-stroke: #b5b5b5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --surface: #191919; --surface-2: #222222; --text: #efefef; --text-2: #9c9c9c;
+      --grid: #303030; --series: #338ced; --series-hover: #5ea6f2; --focus: #338ced;
+      --edge: #4a4a4a; --node-stroke: #5a5a5a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--text);
+         font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 28px 24px 64px; }
+  .crumb { margin: 0 0 10px; font-size: 13px; }
+  .crumb a { color: var(--series); }
+  .delta-up { color: var(--critical); font-weight: 600; }
+  .delta-down { color: var(--text-2); }
+  .run h3 { font-size: 14px; margin: 22px 0 6px; font-weight: 600; }
+  .run ul { margin: 4px 0 0; padding-left: 18px; }
+  .err { color: var(--critical); }
+  h1 { font-size: 22px; margin: 0 0 4px; font-weight: 600; }
+  h2 { font-size: 16px; margin: 32px 0 4px; font-weight: 600; }
+  .sub { color: var(--text-2); margin: 0 0 20px; }
+  a { color: var(--series); }
+  code, .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; }
+
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .tile { background: var(--surface-2); border-radius: 8px; padding: 14px 16px; }
+  .tile .v { font-size: 28px; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tile .l { color: var(--text-2); font-size: 12.5px; margin-top: 4px; }
+
+  .chart { position: relative; margin-top: 8px; }
+  .bar-row { display: grid; grid-template-columns: 210px 1fr; align-items: center; height: 24px;
+             cursor: pointer; border-radius: 4px; outline: none; }
+  .bar-row:hover, .bar-row:focus-visible { background: var(--surface-2); }
+  .bar-row.active .bar { background: var(--series-hover); }
+  .bar-name { color: var(--text-2); text-align: right; padding-right: 10px; overflow: hidden;
+              text-overflow: ellipsis; white-space: nowrap; font-size: 12.5px; }
+  .bar-track { position: relative; height: 100%; display: flex; align-items: center;
+               border-left: 1px solid var(--grid); }
+  .bar { height: 14px; background: var(--series); border-radius: 0 4px 4px 0; min-width: 2px; }
+  .bar-row:hover .bar, .bar-row:focus-visible .bar { background: var(--series-hover); }
+  .bar-val { margin-left: 6px; font-size: 12px; font-variant-numeric: tabular-nums; }
+  .tooltip { position: fixed; pointer-events: none; background: var(--surface); color: var(--text);
+             border: 1px solid var(--grid); border-radius: 6px; padding: 8px 10px; font-size: 12.5px;
+             box-shadow: 0 4px 16px rgba(0,0,0,.12); display: none; z-index: 10; min-width: 160px; }
+  .tooltip .t { font-weight: 600; margin-bottom: 4px; }
+  .tooltip .r { display: flex; justify-content: space-between; gap: 16px; }
+  .tooltip .r b { font-variant-numeric: tabular-nums; }
+  .tooltip .r span { color: var(--text-2); }
+
+  .tabs { display: flex; gap: 4px; margin-top: 32px; border-bottom: 1px solid var(--grid); }
+  .tab { background: none; border: 0; padding: 8px 14px; color: var(--text-2); font: inherit;
+         cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--series); font-weight: 600; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0; }
+  input[type=search], select { font: inherit; padding: 6px 10px; border: 1px solid var(--grid);
+         border-radius: 6px; background: var(--surface); color: var(--text); }
+  input[type=search] { min-width: 260px; }
+  .seg { display: inline-flex; border: 1px solid var(--grid); border-radius: 6px; overflow: hidden; }
+  .seg button { font: inherit; border: 0; background: var(--surface); color: var(--text-2);
+                padding: 6px 12px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--grid); }
+  .seg button[aria-pressed="true"] { background: var(--surface-2); color: var(--text); font-weight: 600; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; background: var(--surface-2);
+          border-radius: 999px; padding: 3px 6px 3px 10px; font-size: 12.5px; }
+  .chip button { border: 0; background: none; color: var(--text-2); cursor: pointer; font-size: 14px; }
+  .count { color: var(--text-2); font-size: 12.5px; margin-left: auto; }
+  button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+  th { color: var(--text-2); font-weight: 500; font-size: 12.5px; white-space: nowrap; user-select: none; }
+  th.sort { cursor: pointer; }
+  th.sort::after { content: " \2195"; opacity: .4; }
+  th.asc::after { content: " \2191"; opacity: 1; }
+  th.desc::after { content: " \2193"; opacity: 1; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  #panel-findings th:last-child, td.loc { width: 30%; }
+  td.loc { overflow-wrap: anywhere; }
+  td.via { min-width: 150px; max-width: 300px; overflow-wrap: anywhere; }
+  td.loc { word-break: break-all; }
+  .badge { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600;
+           padding: 1px 7px; border-radius: 4px; white-space: nowrap; }
+  .badge.deny { background: var(--critical); color: #fff; }
+  .badge.warn { background: var(--warning); color: var(--on-warning); }
+  .muted { color: var(--text-2); }
+  .more { margin: 12px 0; font: inherit; padding: 6px 14px; border: 1px solid var(--grid);
+          background: var(--surface); color: var(--text); border-radius: 6px; cursor: pointer; }
+
+  .repo-fix { border: 1px solid var(--grid); border-radius: 8px; margin: 12px 0; }
+  .repo-fix > summary { padding: 10px 14px; cursor: pointer; display: flex; gap: 10px; align-items: baseline; }
+  .repo-fix > summary .name { font-weight: 600; }
+  .pkg-fix { padding: 4px 14px 14px; border-top: 1px solid var(--grid); }
+  .pkg-fix h3 { font-size: 14px; margin: 12px 0 6px; }
+  pre { background: var(--surface-2); padding: 10px 12px; border-radius: 6px; margin: 6px 0; overflow-x: auto; position: relative; }
+  .copy { position: absolute; top: 6px; right: 6px; font: inherit; font-size: 12px; padding: 2px 8px;
+          border: 1px solid var(--grid); border-radius: 4px; background: var(--surface); color: var(--text-2); cursor: pointer; }
+  ul.ev { margin: 4px 0 0; padding-left: 18px; }
+  ul.ev li { word-break: break-all; }
+  .pkg-link { background: none; border: 0; padding: 0; font: inherit; color: var(--series); cursor: pointer; text-align: left; }
+  .pkg-link:hover { text-decoration: underline; }
+  details.lines summary { cursor: pointer; color: var(--text-2); font-size: 12px; }
+  details.lines ul { margin: 4px 0 0; padding-left: 16px; }
+
+  .gbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 8px; }
+  .gbar input[type=text] { font: inherit; padding: 6px 10px; border: 1px solid var(--grid); border-radius: 6px;
+         background: var(--surface); color: var(--text); min-width: 320px; }
+  .gbar label { color: var(--text-2); display: inline-flex; gap: 6px; align-items: center; }
+  .gbar .back { font: inherit; padding: 5px 10px; border: 1px solid var(--grid); border-radius: 6px;
+         background: var(--surface); color: var(--text); cursor: pointer; }
+  .gsum { color: var(--text-2); margin: 4px 0 10px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12.5px; color: var(--text-2); margin-bottom: 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend svg { overflow: visible; }
+  .gwrap { overflow: auto; border: 1px solid var(--grid); border-radius: 8px; max-height: 72vh; background: var(--surface); }
+  svg.dep { display: block; font: 12px system-ui, -apple-system, "Segoe UI", sans-serif; }
+  svg.dep .layer-label { fill: var(--text-2); font-size: 11px; }
+  svg.dep .e { fill: none; stroke: var(--edge); stroke-width: 1; }
+  svg.dep .e.direct { stroke: var(--series); stroke-width: 1.5; }
+  svg.dep .e.test { stroke: var(--series); stroke-width: 1.5; stroke-dasharray: 2 3; }
+  svg.dep .e.warnpath { stroke: var(--warning); stroke-width: 2; }
+  svg.dep .e.use-warn { stroke: var(--warning); stroke-width: 2; stroke-dasharray: 6 4; }
+  svg.dep .e.use-deny { stroke: var(--critical); stroke-width: 2; stroke-dasharray: 6 4; }
+  svg.dep .n rect { fill: var(--surface); stroke: var(--node-stroke); stroke-width: 1; }
+  svg.dep .n text { fill: var(--text); }
+  svg.dep .n { cursor: pointer; }
+  svg.dep .n.root rect { fill: var(--text); stroke: var(--text); }
+  svg.dep .n.root text { fill: var(--surface); font-weight: 600; }
+  svg.dep .n.direct rect { stroke: var(--series); stroke-width: 1.5; }
+  svg.dep .n.warn rect { fill: var(--warning); stroke: var(--warning); }
+  svg.dep .n.warn text { fill: var(--on-warning); font-weight: 600; }
+  svg.dep .n.deny rect { fill: var(--critical); stroke: var(--critical); }
+  svg.dep .n.deny text { fill: #fff; font-weight: 600; }
+  svg.dep.focus .e:not(.hl) { opacity: .12; }
+  svg.dep.focus .n:not(.hl) { opacity: .35; }
+  svg.dep .e.back { display: none; }
+  svg.dep .e.back.hl { display: inline; }
+  svg.dep .e.hl { stroke-width: 2.2; }
+  svg.dep .e.hl:not(.warnpath):not(.use-warn):not(.use-deny) { stroke: var(--series-hover); }
+  svg.dep .n.hl rect { stroke-width: 2; }
+  .scope-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+  .core-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid var(--series);
+              color: var(--series); border-radius: 999px; font-size: 11px; line-height: 16px; vertical-align: 1px;
+              font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 500; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <p class="crumb"><a href="../index.html">← all distributions</a></p>
+  <h1 id="title">package.xml conformity</h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="sub" id="runinfo"></p>
+
+  <div class="scope-row">
+    <span class="muted">Show</span>
+    <span class="seg" id="scope" role="group" aria-label="Repositories in scope">
+      <button data-v="all" aria-pressed="true">all repositories</button>
+      <button data-v="core" aria-pressed="false">ROS 2 core</button>
+      <button data-v="other" aria-pressed="false">not core</button>
+    </span>
+    <span class="muted" id="scopenote"></span>
+  </div>
+  <section class="tiles" id="tiles" aria-label="Summary"></section>
+
+  <h2 id="charttitle">Repositories with the most deny findings</h2>
+  <p class="sub">Deny findings per repository (undeclared dependencies, dependency cycles, REP 149 manifest rules), top 20. Click a bar to filter the tabs below to that repository. All repositories are in the <em>Repositories</em> tab.</p>
+  <div class="chart" id="chart" role="list"></div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-tab="findings" aria-selected="true">Findings</button>
+    <button class="tab" role="tab" data-tab="fixes" aria-selected="false">Fixes</button>
+    <button class="tab" role="tab" data-tab="repos" aria-selected="false">Repositories</button>
+    <button class="tab" role="tab" data-tab="graph" aria-selected="false">Graph</button>
+    <button class="tab" role="tab" data-tab="changes" aria-selected="false">Changes</button>
+    <button class="tab" role="tab" data-tab="rules" aria-selected="false">Rules</button>
+  </div>
+
+  <div class="filters" id="filters">
+    <input type="search" id="q" placeholder="Search repository, package, dependency, file…" aria-label="Search">
+    <span class="seg" id="sev" role="group" aria-label="Severity">
+      <button data-v="deny" aria-pressed="true">deny</button>
+      <button data-v="warn" aria-pressed="false">warn</button>
+      <button data-v="all" aria-pressed="false">both</button>
+    </span>
+    <span class="seg" id="kind" role="group" aria-label="Kind">
+      <button data-v="all" aria-pressed="true">all code</button>
+      <button data-v="build" aria-pressed="false">build</button>
+      <button data-v="test" aria-pressed="false">test</button>
+      <button data-v="manifest" aria-pressed="false">manifest</button>
+    </span>
+    <select id="rule" aria-label="Rule"><option value="">All rules</option></select>
+    <select id="repo" aria-label="Repository"><option value="">All repositories</option></select>
+    <span id="repochip" hidden class="chip"><span></span><button aria-label="Clear repository filter">×</button></span>
+    <span class="count" id="count"></span>
+  </div>
+
+  <section id="panel-findings">
+    <table>
+      <thead><tr>
+        <th class="sort" data-k="0">Severity</th><th class="sort" data-k="9">Rule</th><th class="sort" data-k="r">Repository</th>
+        <th class="sort" data-k="1">Package</th><th class="sort" data-k="2">Uses</th>
+        <th class="sort" data-k="3">Kind</th><th class="sort" data-k="4">Via</th><th>Location</th>
+      </tr></thead>
+      <tbody id="findings"></tbody>
+    </table>
+    <button class="more" id="more" hidden></button>
+  </section>
+
+  <section id="panel-fixes" hidden>
+    <p class="sub">One entry per package with undeclared dependencies: the lines to add to its <code>package.xml</code> and where the code uses them. Test-only uses get <code>&lt;test_depend&gt;</code>.</p>
+    <div id="fixes"></div>
+  </section>
+
+  <section id="panel-graph" hidden>
+    <div class="gbar">
+      <button class="back" id="gback" hidden>← back</button>
+      <input type="text" id="gpkg" list="pkglist" placeholder="Package name…" aria-label="Package" autocomplete="off">
+      <datalist id="pkglist"></datalist>
+      <label><input type="checkbox" id="gtest" checked> include its test dependencies</label>
+    </div>
+    <p class="gsum" id="gsum"></p>
+    <div class="legend" id="legend"></div>
+    <div class="gwrap"><svg class="dep" id="gsvg" role="img"></svg></div>
+    <h2 id="gtitle">Dependencies</h2>
+    <p class="sub">Every workspace package the selected package reaches through its declared dependencies (the table view of the graph), plus what its code uses without declaring. Click a package to show its own graph.</p>
+    <table>
+      <thead><tr><th>Package</th><th>Repository</th><th class="num">Depth</th><th>Reached through</th><th>Status</th><th>Used at</th></tr></thead>
+      <tbody id="gtable"></tbody>
+    </table>
+  </section>
+
+  <section id="panel-rules" hidden>
+    <p class="sub"><a href="https://ros.org/reps/rep-0149.html" target="_blank" rel="noopener noreferrer">REP 149</a> (package manifest format 3) and the dependency rules derived from it. Click a rule to see its findings. A package with a deny finding, or a <code>find_package()</code> named by a CMake variable, isn't conforming.</p>
+    <table>
+      <thead><tr><th>Rule</th><th>Severity</th><th>About</th><th>Requirement</th><th class="num">deny</th><th class="num">warn</th><th class="num">Packages</th></tr></thead>
+      <tbody id="rules"></tbody>
+    </table>
+  </section>
+
+  <section id="panel-changes" hidden>
+    <p class="sub">What each run found different from the run before: new commits and the findings they added or fixed. Runs with no change aren't listed. The last 50 runs with changes are shown.</p>
+    <div id="changes"></div>
+  </section>
+
+  <section id="panel-repos" hidden>
+    <table>
+      <thead><tr>
+        <th class="sort" data-k="name">Repository</th><th class="sort num" data-k="packages">Packages</th>
+        <th class="sort num" data-k="deny">deny</th><th class="sort num" data-k="new_violations">not in baseline</th>
+        <th class="sort num" data-k="warn">warn</th><th class="sort num" data-k="untrusted" title="Packages with a deny finding or a find_package() whose name is a CMake variable">not conforming</th><th>Source</th><th class="sort" data-k="updated">Last change</th>
+      </tr></thead>
+      <tbody id="repos"></tbody>
+    </table>
+  </section>
+</main>
+<div class="tooltip" id="tip" role="tooltip"></div>
+
+<script type="application/json" id="data">/*DATA*/null</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const S = D.summary;
+  const fmt = n => n.toLocaleString('en-US');
+  const $ = id => document.getElementById(id);
+
+  // All text from the data goes through textContent: names and paths come from upstream repos.
+  function el(tag, props = {}, ...kids) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(props)) {
+      if (k === 'text') e.textContent = v;
+      else if (k === 'class') e.className = v;
+      else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v);
+    }
+    for (const k of kids) if (k != null) e.append(k);
+    return e;
+  }
+  const safeLink = (url, text) => /^https:\/\/github\.com\//.test(url)
+    ? el('a', {href: url, target: '_blank', rel: 'noopener noreferrer', text}) : el('span', {text});
+  const repoOf = pkg => D.pkg_repo[pkg] || '';
+  // "repo/path/file.cpp:12" -> GitHub link at the scanned commit (null if not on GitHub)
+  function linkOf(where) {
+    const i = where.lastIndexOf(':'), file = where.slice(0, i), line = where.slice(i + 1);
+    const repo = file.split('/')[0], r = D.repos[repo];
+    if (!r || !r.url || !r.commit || !/^https:\/\/github\.com\//.test(r.url)) return null;
+    return `${r.url.replace(/\.git$/, '')}/blob/${r.commit}/${file.slice(repo.length + 1)}#L${line}`;
+  }
+  const locLink = where => safeLink(linkOf(where), where.split('/').slice(1).join('/'));
+  // A finding's location, with the other lines of a grouped warning folded underneath
+  function locCell(f) {
+    const td = el('td', {class: 'loc mono'}, locLink(f[5]));
+    if (f[6] && f[6].length > 1) {
+      td.append(el('details', {class: 'lines'}, el('summary', {text: `+${f[6].length - 1} more lines`}),
+        el('ul', {}, ...f[6].slice(1).map(w => el('li', {}, locLink(w))))));
+    }
+    return td;
+  }
+  const pkgButton = name => el('button', {class: 'pkg-link mono', text: name, title: 'Show its dependency graph',
+    onclick: () => openGraph(name)});
+
+  // ---- header and tiles
+  const distro = S.distro || 'distribution';
+  document.title = `package.xml conformity: ${distro}`;
+  $('title').textContent = `package.xml conformity: ${distro}`;
+  $('subtitle').textContent = `Every source repository in ${distro}/distribution.yaml, checked against REP 149 (package manifest format 3) and for dependencies the code uses but package.xml doesn't declare.`;
+  // ---- scope: all repositories, the ROS 2 core (ros2/ros2 ros2.repos) or the rest
+  const coreCount = Object.values(D.repos).filter(i => i.core).length;
+  const inScope = repo => state.scope === 'all' || (!!(D.repos[repo] || {}).core === (state.scope === 'core'));
+  const coreTag = repo => (D.repos[repo] || {}).core ? el('span', {class: 'core-tag', text: 'core', title: 'In ros2/ros2 ros2.repos'}) : null;
+  function renderTiles() {
+    const repos = Object.keys(D.repos).filter(inScope);
+    const sumOf = k => repos.reduce((a, r) => a + (k === 'untrusted' ? D.repos[r].untrusted.length : D.repos[r][k]), 0);
+    const fs = D.findings.filter(f => inScope(repoOf(f[1])));
+    const deny = fs.filter(f => f[0] === 'deny'), warn = fs.filter(f => f[0] === 'warn');
+    const pkgs = sumOf('packages'), untrusted = sumOf('untrusted');
+    const tiles = [
+      [fmt(deny.length), `deny findings in ${fmt(new Set(deny.map(f => f[1])).size)} packages: ${fmt(deny.filter(f => f[9] === 'undeclared-dependency').length)} undeclared dependencies, ${fmt(deny.filter(f => !DEP_RULES.has(f[9])).length)} REP 149 manifest findings`],
+      [`${fmt(repos.filter(r => D.repos[r].deny === 0).length)} / ${fmt(repos.length)}`, 'repositories with no deny finding'],
+      [fmt(pkgs), 'packages checked'],
+      [fmt(warn.length), `warnings in ${fmt(new Set(warn.map(f => f[1])).size)} packages: ${fmt(warn.filter(f => f[9] === 'transitive-only').length)} transitive-only dependencies, ${fmt(warn.filter(f => !DEP_RULES.has(f[9])).length)} REP 149 manifest warnings`],
+      [fmt(sumOf('new_violations')), 'deny findings not in the baseline'],
+      [pkgs ? `${((pkgs - untrusted) / pkgs * 100).toFixed(1)}%` : '—', `conforming packages (${fmt(untrusted)} have a deny finding or a dependency that can't be resolved)`],
+    ];
+    $('tiles').replaceChildren(...tiles.map(([v, l]) => el('div', {class: 'tile'}, el('div', {class: 'v', text: v}), el('div', {class: 'l', text: l}))));
+    $('scopenote').textContent = state.scope === 'core' ? `${coreCount} repositories listed in ros2/ros2 ros2.repos`
+      : state.scope === 'other' ? `${Object.keys(D.repos).length - coreCount} repositories not in ros2.repos` : '';
+  }
+
+  // ---- state
+  const state = {q: '', sev: 'deny', kind: 'all', rule: '', repo: '', tab: 'findings', limit: 200, scope: 'all',
+                 fsort: null, fdir: 1, rsort: 'deny', rdir: -1};
+
+  // ---- bar chart: one series, so one hue and no legend; values labelled at the bar end
+  const tip = $('tip');
+  const repoNames = Object.keys(D.repos);
+  const rankRepos = () => repoNames.filter(r => D.repos[r].deny > 0 && inScope(r))
+    .sort((a, b) => D.repos[b].deny - D.repos[a].deny || D.repos[b].warn - D.repos[a].warn || a.localeCompare(b))
+    .slice(0, 20);
+  const ranked = rankRepos();
+  function showTip(r, x, y) {
+    const info = D.repos[r];
+    tip.replaceChildren(el('div', {class: 't', text: r}),
+      ...[['deny', info.deny], ['not in baseline', info.new_violations], ['warn', info.warn],
+          ['packages not conforming', info.untrusted.length], ['packages', info.packages]]
+        .map(([k, v]) => el('div', {class: 'r'}, el('b', {text: fmt(v)}), el('span', {text: k}))));
+    tip.style.display = 'block';
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.min(x + 14, innerWidth - w - 8) + 'px';
+    tip.style.top = Math.min(y + 14, innerHeight - h - 8) + 'px';
+  }
+  function renderChart() {
+  const top = rankRepos();
+  const max = Math.max(1, ...top.map(r => D.repos[r].deny));
+  $('chart').replaceChildren();
+  $('charttitle').textContent = state.scope === 'core' ? 'ROS 2 core repositories with the most deny findings'
+    : state.scope === 'other' ? 'Non-core repositories with the most deny findings' : 'Repositories with the most deny findings';
+  if (!top.length) $('chart').append(el('p', {class: 'muted', text: 'No deny findings in these repositories.'}));
+  for (const r of top) {
+    const row = el('div', {class: 'bar-row', role: 'listitem', tabindex: '0',
+      'aria-label': `${r}: ${D.repos[r].deny} deny findings`,
+      onpointermove: e => showTip(r, e.clientX, e.clientY),
+      onpointerleave: () => { tip.style.display = 'none'; },
+      onfocus: e => { const b = e.target.getBoundingClientRect(); showTip(r, b.left + 210, b.bottom); },
+      onblur: () => { tip.style.display = 'none'; },
+      onclick: () => setRepo(state.repo === r ? '' : r),
+      onkeydown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setRepo(state.repo === r ? '' : r); } },
+    },
+      el('div', {class: 'bar-name', title: r}, r, coreTag(r)),
+      el('div', {class: 'bar-track'},
+        el('div', {class: 'bar', style: `width:${(D.repos[r].deny / max) * 88}%`}),
+        el('span', {class: 'bar-val', text: fmt(D.repos[r].deny)})));
+    row.dataset.repo = r;
+    row.classList.toggle('active', state.repo === r);
+    $('chart').append(row);
+  }
+  }
+  $('scope').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    for (const x of $('scope').children) x.setAttribute('aria-pressed', String(x === b));
+    state.scope = b.dataset.v; state.limit = 200;
+    if (state.repo && !inScope(state.repo)) setRepo(''); else render();
+  });
+
+  // ---- controls
+  for (const r of [...repoNames].sort((a, b) => a.localeCompare(b))) $('repo').append(el('option', {value: r, text: r}));
+  function setRepo(r) {
+    state.repo = r; state.limit = 200;
+    $('repo').value = r;
+    $('repochip').hidden = !r;
+    $('repochip').firstElementChild.textContent = r ? `repository: ${r}` : '';
+    for (const row of $('chart').children) row.classList.toggle('active', row.dataset.repo === r);
+    render();
+  }
+  $('repo').addEventListener('change', e => setRepo(e.target.value));
+  $('repochip').querySelector('button').addEventListener('click', () => setRepo(''));
+  $('q').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); state.limit = 200; render(); });
+  $('rule').addEventListener('change', e => { state.rule = e.target.value; state.limit = 200; render(); });
+  for (const id of ['sev', 'kind']) {
+    $(id).addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      for (const x of $(id).children) x.setAttribute('aria-pressed', String(x === b));
+      state[id] = b.dataset.v; state.limit = 200; render();
+    });
+  }
+  for (const t of document.querySelectorAll('.tab')) {
+    t.addEventListener('click', () => {
+      state.tab = t.dataset.tab;
+      for (const x of document.querySelectorAll('.tab')) x.setAttribute('aria-selected', String(x === t));
+      for (const p of ['findings', 'fixes', 'repos', 'graph', 'changes', 'rules']) $('panel-' + p).hidden = p !== state.tab;
+      $('sev').hidden = $('kind').hidden = $('rule').hidden = state.tab !== 'findings';
+      $('filters').hidden = state.tab === 'graph' || state.tab === 'changes' || state.tab === 'rules';
+      render();
+    });
+  }
+  $('more').addEventListener('click', () => { state.limit += 500; render(); });
+  function sortable(theadSel, keyName, dirName) {
+    for (const th of document.querySelectorAll(theadSel + ' th.sort')) {
+      th.addEventListener('click', () => {
+        const k = th.dataset.k;
+        if (state[keyName] === k) state[dirName] *= -1; else { state[keyName] = k; state[dirName] = 1; }
+        for (const x of document.querySelectorAll(theadSel + ' th')) x.classList.remove('asc', 'desc');
+        th.classList.add(state[dirName] === 1 ? 'asc' : 'desc');
+        render();
+      });
+    }
+  }
+  sortable('#panel-findings', 'fsort', 'fdir');
+  sortable('#panel-repos', 'rsort', 'rdir');
+  document.querySelector('#panel-repos th[data-k="deny"]').classList.add('desc');
+
+  const matches = (...fields) => !state.q || fields.some(f => String(f).toLowerCase().includes(state.q));
+
+  // ---- findings
+  function renderFindings() {
+    let rows = D.findings.filter(f =>
+      (state.sev === 'all' || f[0] === state.sev) &&
+      (state.kind === 'all' || f[3] === state.kind) && (!state.rule || f[9] === state.rule) &&
+      (!state.repo || repoOf(f[1]) === state.repo) && inScope(repoOf(f[1])) &&
+      matches(f[1], f[2], f[5], f[9], repoOf(f[1])));
+    if (state.fsort != null) {
+      const k = state.fsort, get = k === 'r' ? f => repoOf(f[1]) : f => f[k];
+      rows = [...rows].sort((a, b) => String(get(a)).localeCompare(String(get(b))) * state.fdir);
+    } else {  // default: repositories with the most deny first, as in the chart
+      const rank = f => D.repos[repoOf(f[1])] || {deny: 0, warn: 0};
+      rows = [...rows].sort((a, b) => (a[0] === b[0] ? 0 : a[0] === 'deny' ? -1 : 1) ||
+        rank(b).deny - rank(a).deny || rank(b).warn - rank(a).warn ||
+        repoOf(a[1]).localeCompare(repoOf(b[1])) || a[1].localeCompare(b[1]) || a[2].localeCompare(b[2]) ||
+        a[5].localeCompare(b[5], undefined, {numeric: true}));
+    }
+    $('count').textContent = `${fmt(rows.length)} findings`;
+    const body = $('findings');
+    body.replaceChildren(...rows.slice(0, state.limit).map(f => el('tr', {},
+      el('td', {}, el('span', {class: 'badge ' + f[0], text: f[0] === 'deny' ? '✕ deny' : '! warn'}),
+        f[0] === 'deny' && !f[7] ? el('span', {class: 'muted', text: ' baseline'}) : null),
+      el('td', {class: 'mono', text: f[9], title: (RULES[f[9]] || [])[2] || ''}),
+      el('td', {}, repoOf(f[1]), coreTag(repoOf(f[1]))),
+      el('td', {}, pkgButton(f[1])),
+      el('td', {class: 'mono'}, f[2], f[8] ? el('div', {class: 'muted', text: `through ${f[8].join(', ')}`}) : null),
+      el('td', {text: f[3]}),
+      el('td', {class: 'via', text: f[4]}),
+      locCell(f))));
+    const left = rows.length - state.limit;
+    $('more').hidden = left <= 0;
+    $('more').textContent = `Show ${fmt(Math.min(500, left))} more (${fmt(left)} hidden)`;
+  }
+
+  // ---- fixes
+  function renderFixes() {
+    const out = [];
+    let n = 0;
+    const repos = Object.keys(D.fixes).filter(r => Object.keys(D.fixes[r]).length && (!state.repo || r === state.repo) && inScope(r))
+      .sort((a, b) => D.repos[b].deny - D.repos[a].deny || a.localeCompare(b));
+    for (const r of repos) {
+      const pkgs = Object.entries(D.fixes[r]).filter(([p, fx]) => matches(r, p, ...fx.add, ...fx.evidence));
+      if (!pkgs.length) continue;
+      n += pkgs.length;
+      const info = D.repos[r];
+      const det = el('details', {class: 'repo-fix'},
+        el('summary', {}, el('span', {class: 'name', text: r}), coreTag(r),
+          el('span', {class: 'muted', text: `${pkgs.length} package${pkgs.length > 1 ? 's' : ''} · ${fmt(info.deny)} deny`}),
+          info.url ? el('span', {class: 'muted mono', text: `${info.commit ? info.commit.slice(0, 12) : ''}`}) : null));
+      if (repos.length <= 3 || state.repo || state.q) det.open = true;
+      for (const [p, fx] of pkgs.sort((a, b) => a[0].localeCompare(b[0]))) {
+        const xml = fx.add.join('\n');
+        const copy = el('button', {class: 'copy', text: 'copy', onclick: async e => {
+          try { await navigator.clipboard.writeText(xml); e.target.textContent = 'copied'; }
+          catch { e.target.textContent = 'select & copy'; }
+          setTimeout(() => { e.target.textContent = 'copy'; }, 1500);
+        }});
+        det.append(el('div', {class: 'pkg-fix'},
+          el('h3', {}, el('span', {class: 'mono', text: p})),
+          el('div', {class: 'muted'}, 'Add to ', el('code', {text: fx.manifest}), ':'),
+          el('pre', {}, el('code', {text: xml}), copy),
+          el('div', {class: 'muted', text: 'Used at:'}),
+          el('ul', {class: 'ev'}, ...fx.evidence.map(ev => {
+            const i = ev.indexOf(': ');
+            const label = ev.slice(0, i), url = ev.slice(i + 2);
+            return el('li', {}, el('span', {class: 'mono', text: label + ' — '}), safeLink(url, url.replace(/^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[0-9a-f]+\//, '')));
+          }))));
+      }
+      out.push(det);
+    }
+    $('fixes').replaceChildren(...out);
+    $('count').textContent = `${fmt(n)} packages to fix`;
+  }
+
+  // ---- repositories (also the table view of the chart)
+  function renderRepos() {
+    const get = (r, k) => k === 'name' ? r : k === 'untrusted' ? D.repos[r].untrusted.length : k === 'updated' ? (D.repos[r].updated || '') : D.repos[r][k];
+    const rows = repoNames.filter(r => (!state.repo || r === state.repo) && inScope(r) && matches(r))
+      .sort((a, b) => {
+        const x = get(a, state.rsort), y = get(b, state.rsort);
+        return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * state.rdir || a.localeCompare(b);
+      });
+    $('count').textContent = `${fmt(rows.length)} repositories`;
+    $('repos').replaceChildren(...rows.map(r => {
+      const i = D.repos[r];
+      const tr = el('tr', {},
+        el('td', {}, el('a', {href: '#', text: r, onclick: e => { e.preventDefault(); setRepo(r); document.querySelector('[data-tab="findings"]').click(); }}), coreTag(r)),
+        el('td', {class: 'num', text: fmt(i.packages)}),
+        el('td', {class: 'num', text: fmt(i.deny)}),
+        el('td', {class: 'num', text: fmt(i.new_violations)}),
+        el('td', {class: 'num', text: fmt(i.warn)}),
+        el('td', {class: 'num', text: fmt(i.untrusted.length)}),
+        el('td', {class: 'mono'}, i.url ? safeLink(i.url.replace(/\.git$/, '') + (i.commit ? '/tree/' + i.commit : ''), (i.commit || '').slice(0, 12) || i.url) : null,
+          i.error ? el('div', {class: 'err', text: '⚠ stale: ' + i.error, title: 'The last run could not read this repository; results are from the commit shown'}) : null),
+        el('td', {class: 'mono', text: (i.updated || '').slice(0, 10)}));
+      return tr;
+    }));
+  }
+
+  // ---- graph: the declared dependency closure of one package, with its findings
+  const G = D.graph;
+  const SVGNS = 'http://www.w3.org/2000/svg';
+  function sv(tag, attrs = {}, ...kids) {
+    const e = document.createElementNS(SVGNS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+    for (const k of kids) if (k != null) e.append(k);
+    return e;
+  }
+  // Findings per package: deny grouped per dependency here too, so each is one node
+  const byPkg = {};
+  for (const f of D.findings) {
+    if (f[9] !== 'undeclared-dependency' && f[9] !== 'transitive-only') continue;
+    const p = byPkg[f[1]] || (byPkg[f[1]] = {deny: {}, warn: {}});
+    if (f[0] === 'deny') {
+      const d = p.deny[f[2]] || (p.deny[f[2]] = {kind: 'test', lines: []});
+      if (f[3] !== 'test') d.kind = 'build';
+      d.lines.push(f[5]);
+    } else {
+      p.warn[f[2]] = {kind: f[3], lines: f[6], through: f[8]};
+    }
+  }
+  const pkgNames = Object.keys(G).sort();
+  for (const n of pkgNames) $('pkglist').append(el('option', {value: n}));
+  state.gpkg = null; state.ghist = [];
+  // Default: the package with the most findings in the top repository of the chart
+  const topRepo = ranked[0];
+  state.gpkg = Object.keys(byPkg).filter(n => repoOf(n) === topRepo)
+    .sort((a, b) => Object.keys(byPkg[b].deny).length - Object.keys(byPkg[a].deny).length)[0] || pkgNames[0];
+
+  function openGraph(name, push = true) {
+    if (!G[name]) return;
+    if (push && state.gpkg && state.gpkg !== name) state.ghist.push(state.gpkg);
+    state.gpkg = name;
+    document.querySelector('[data-tab="graph"]').click();
+  }
+  $('gpkg').addEventListener('change', e => { if (G[e.target.value]) openGraph(e.target.value); });
+  $('gpkg').addEventListener('keydown', e => { if (e.key === 'Enter' && G[e.target.value]) openGraph(e.target.value); });
+  $('gtest').addEventListener('change', () => renderGraph());
+  $('gback').addEventListener('click', () => { if (state.ghist.length) openGraph(state.ghist.pop(), false); });
+
+  const STATUS = {
+    root: 'selected package',
+    direct: 'declared dependency',
+    test: 'declared test dependency',
+    transitive: 'transitive dependency',
+    warn: 'used directly, only transitive (warn)',
+    deny: 'used, not declared (deny)',
+  };
+  function legend() {
+    const box = (cls, label) => el('span', {}, (() => {
+      const s = sv('svg', {width: 22, height: 14, class: 'dep'});
+      s.append(sv('g', {class: 'n ' + cls}, sv('rect', {x: 1, y: 1, width: 20, height: 12, rx: 3})));
+      return s;
+    })(), label);
+    const line = (cls, label) => el('span', {}, (() => {
+      const s = sv('svg', {width: 28, height: 10, class: 'dep'});
+      s.append(sv('path', {class: 'e ' + cls, d: 'M1 5 L27 5'}));
+      return s;
+    })(), label);
+    $('legend').replaceChildren(box('root', STATUS.root), box('direct', STATUS.direct), box('transitive', STATUS.transitive),
+      box('warn', '! ' + STATUS.warn), box('deny', '✕ ' + STATUS.deny),
+      line('direct', 'declares'), line('test', 'declares (test_depend)'), line('', 'exports (build/run; edges back to an earlier column show on hover)'),
+      line('warnpath', 'path a warned dependency arrives by'), line('use-deny', 'code uses it, undeclared'));
+  }
+
+  function renderGraph() {
+    legend();
+    const root = state.gpkg, withTest = $('gtest').checked;
+    $('gpkg').value = root;
+    $('gback').hidden = !state.ghist.length;
+    const out = n => (n === root && withTest) ? [...G[n].b, ...G[n].t] : (G[n] ? G[n].b : []);
+    // Breadth-first: depth = shortest declared path from the package
+    const depth = {[root]: 0}, parent = {}, order = [root];
+    for (let i = 0; i < order.length; i++) {
+      const u = order[i];
+      for (const v of out(u)) if (!(v in depth)) { depth[v] = depth[u] + 1; parent[v] = u; order.push(v); }
+    }
+    const fx = byPkg[root] || {deny: {}, warn: {}};
+    const keep = x => withTest || x.kind !== 'test';
+    const warn = Object.fromEntries(Object.entries(fx.warn).filter(([, x]) => keep(x)));
+    const deny = Object.fromEntries(Object.entries(fx.deny).filter(([, x]) => keep(x)));
+    const direct = new Set(G[root].b), testDirect = new Set(withTest ? G[root].t : []);
+    const statusOf = n => n === root ? 'root' : deny[n] ? 'deny' : warn[n] ? 'warn'
+      : direct.has(n) ? 'direct' : testDirect.has(n) ? 'test' : 'transitive';
+    const outside = Object.keys(deny).filter(d => !(d in depth)).sort();   // used, no declared path at all
+    const pathTo = n => { const p = []; for (let x = n; x !== undefined && x !== root; x = parent[x]) p.unshift(x); return p; };
+
+    // Layers, ordered by the mean position of their predecessors (fewer crossings)
+    const maxD = Math.max(0, ...order.map(n => depth[n]));
+    const layers = Array.from({length: maxD + 1}, () => []);
+    for (const n of order) layers[depth[n]].push(n);
+    const preds = {};
+    for (const u of order) for (const v of out(u)) (preds[v] || (preds[v] = [])).push(u);
+    const ypos = {[root]: 0};
+    const rank = {deny: 0, warn: 1, direct: 2, test: 3, transitive: 4};
+    for (let d = 1; d < layers.length; d++) {
+      const bc = n => { const ps = (preds[n] || []).filter(u => u in ypos); return ps.length ? ps.reduce((a, u) => a + ypos[u], 0) / ps.length : 0; };
+      layers[d].sort((a, b) => d === 1 ? (rank[statusOf(a)] - rank[statusOf(b)] || a.localeCompare(b)) : (bc(a) - bc(b) || a.localeCompare(b)));
+      layers[d].forEach((n, i) => { ypos[n] = i; });
+    }
+    // Used but not declared at all: under the declared column, after a gap row
+    if (outside.length) {
+      if (!layers[1]) layers[1] = [];
+      if (layers[1].length) layers[1].push(null);
+      layers[1].push(...outside);
+    }
+    const NW = 196, NH = 22, COL = NW + 64, ROW = 30, PAD = 28, TOP = 26;
+    const tallest = Math.max(...layers.map(l => l.length));
+    const xy = {};
+    layers.forEach((l, d) => {
+      const off = (tallest - l.length) * ROW / 2;
+      l.forEach((n, i) => { if (n) xy[n] = [PAD + d * COL, TOP + PAD + off + i * ROW]; });
+    });
+    const W = PAD * 2 + (layers.length - 1) * COL + NW, H = TOP + PAD * 2 + tallest * ROW;
+    const svg = $('gsvg');
+    svg.replaceChildren();
+    svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.setAttribute('aria-label', `Dependency graph of ${root}`);
+    layers.forEach((l, d) => svg.append(sv('text', {class: 'layer-label', x: PAD + d * COL, y: PAD},
+      d === 0 ? '' : d === 1 ? 'declared' : `depth ${d}`)));
+    if (outside.length) svg.append(sv('text', {class: 'layer-label', x: xy[outside[0]][0], y: xy[outside[0]][1] - 6}, 'not declared'));
+
+    // Edges: every declared edge in the closure, then the findings on top
+    const edgeEls = {};
+    const addEdge = (u, v, cls) => {
+      const [x1, y1] = xy[u], [x2, y2] = xy[v];
+      const a = x1 + NW, b = y1 + NH / 2, c = x2, e = y2 + NH / 2, k = Math.max(30, Math.abs(c - a) / 2);
+      const path = sv('path', {class: 'e ' + cls, d: `M${a} ${b} C${a + k} ${b}, ${c - k} ${e}, ${c} ${e}`});
+      for (const n of [u, v]) (edgeEls[n] || (edgeEls[n] = [])).push([path, u === n ? v : u]);
+      return path;
+    };
+    const warnEdges = new Set();
+    for (const dep of Object.keys(warn)) { let x = dep; while (parent[x] !== undefined) { warnEdges.add(parent[x] + '>' + x); x = parent[x]; } }
+    const gEdges = sv('g'), gTop = sv('g');
+    for (const u of order) for (const v of out(u)) {
+      const hot = warnEdges.has(u + '>' + v);
+      // Edges within a column or back to an earlier one only show when hovering an end
+      const cls = hot ? 'warnpath' : u === root ? (testDirect.has(v) ? 'test' : 'direct')
+        : depth[v] <= depth[u] ? 'back' : '';
+      (hot || u === root ? gTop : gEdges).append(addEdge(u, v, cls));
+    }
+    for (const dep of Object.keys(deny)) gTop.append(addEdge(root, dep, 'use-deny'));
+    svg.append(gEdges, gTop);
+
+    // Nodes
+    const nodeEls = {};
+    const trunc = s => s.length > 27 ? s.slice(0, 26) + '…' : s;
+    for (const n of [...order, ...outside]) {
+      const st = statusOf(n), [x, y] = xy[n];
+      const label = (st === 'warn' ? '! ' : st === 'deny' ? '✕ ' : '') + n;
+      const t = sv('text', {x: x + 8, y: y + 15}); t.textContent = trunc(label);
+      const g = sv('g', {class: 'n ' + st, tabindex: 0, role: 'button', 'aria-label': `${n}: ${STATUS[st]}`},
+        sv('rect', {x, y, width: NW, height: NH, rx: 4}), t);
+      nodeEls[n] = g;
+      const focus = on => {
+        svg.classList.toggle('focus', on);
+        g.classList.toggle('hl', on);
+        for (const [p, other] of edgeEls[n] || []) { p.classList.toggle('hl', on); nodeEls[other] && nodeEls[other].classList.toggle('hl', on); }
+      };
+      const tipFor = (cx, cy) => {
+        const f = deny[n] || warn[n];
+        const rows = [['', STATUS[st]], ['repository', (repoOf(n) || '—') + ((D.repos[repoOf(n)] || {}).core ? ' (ROS 2 core)' : '')]];
+        if (n !== root) rows.push(['depth', n in depth ? String(depth[n]) : '—'], ['path', n in depth ? [root, ...pathTo(n)].join(' → ') : 'none declared']);
+        if (warn[n]) rows.push(['through', warn[n].through.join(', ')]);
+        if (f) rows.push(['used at', `${f.lines[0].split('/').slice(1).join('/')}${f.lines.length > 1 ? ` (+${f.lines.length - 1})` : ''}`]);
+        tip.replaceChildren(el('div', {class: 't', text: n}),
+          ...rows.map(([k, v]) => el('div', {class: 'r'}, el('b', {text: v}), el('span', {text: k}))));
+        tip.style.display = 'block';
+        tip.style.left = Math.min(cx + 14, innerWidth - tip.offsetWidth - 8) + 'px';
+        tip.style.top = Math.min(cy + 14, innerHeight - tip.offsetHeight - 8) + 'px';
+      };
+      g.addEventListener('pointerenter', () => focus(true));
+      g.addEventListener('pointermove', e => tipFor(e.clientX, e.clientY));
+      g.addEventListener('pointerleave', () => { focus(false); tip.style.display = 'none'; });
+      g.addEventListener('focus', () => { focus(true); const b = g.getBoundingClientRect(); tipFor(b.left, b.bottom); });
+      g.addEventListener('blur', () => { focus(false); tip.style.display = 'none'; });
+      g.addEventListener('click', () => { tip.style.display = 'none'; if (n !== root && G[n]) openGraph(n); });
+      g.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && n !== root && G[n]) { e.preventDefault(); openGraph(n); } });
+      svg.append(g);
+    }
+
+    // Summary and table view
+    const closure = order.length - 1;
+    $('gsum').textContent = `${root} (${repoOf(root)}) declares ${direct.size} workspace dependenc${direct.size === 1 ? 'y' : 'ies'}` +
+      (withTest ? ` and ${testDirect.size} test dependenc${testDirect.size === 1 ? 'y' : 'ies'}` : '') +
+      `, which reach ${closure} package${closure === 1 ? '' : 's'} in total (${maxD} level${maxD === 1 ? '' : 's'} deep). ` +
+      `Its code uses ${Object.keys(warn).length} of them directly without declaring them (warn), and ${Object.keys(deny).length} package${Object.keys(deny).length === 1 ? '' : 's'} with no declared path (deny).`;
+    $('gtitle').textContent = `Dependencies of ${root}`;
+    const rows = [...order.slice(1), ...outside].sort((a, b) =>
+      rank[statusOf(a)] - rank[statusOf(b)] || (depth[a] ?? 99) - (depth[b] ?? 99) || a.localeCompare(b));
+    $('gtable').replaceChildren(...rows.map(n => {
+      const st = statusOf(n), f = deny[n] || warn[n];
+      const badge = st === 'deny' ? el('span', {class: 'badge deny', text: '✕ deny'})
+        : st === 'warn' ? el('span', {class: 'badge warn', text: '! warn'}) : el('span', {class: 'muted', text: STATUS[st]});
+      const used = el('td', {class: 'loc mono'});
+      if (f) {
+        used.append(locLink(f.lines[0]));
+        if (f.lines.length > 1) used.append(el('details', {class: 'lines'}, el('summary', {text: `+${f.lines.length - 1} more lines`}),
+          el('ul', {}, ...f.lines.slice(1).map(w => el('li', {}, locLink(w))))));
+      }
+      return el('tr', {},
+        el('td', {}, G[n] ? pkgButton(n) : el('span', {class: 'mono', text: n})),
+        el('td', {}, repoOf(n), coreTag(repoOf(n))),
+        el('td', {class: 'num', text: n in depth ? String(depth[n]) : '—'}),
+        el('td', {class: 'mono', text: n in depth ? (pathTo(n).slice(0, -1).join(' → ') || '(declared directly)') : 'no declared path'}),
+        el('td', {}, badge, warn[n] ? el('div', {class: 'muted', text: `through ${warn[n].through.join(', ')}`}) : null),
+        used);
+    }));
+    if (!rows.length) $('gtable').append(el('tr', {}, el('td', {colspan: 6, class: 'muted', text: 'No workspace dependencies.'})));
+  }
+
+  // ---- rules: REP 149 and the dependency rules derived from it
+  const RULES = {
+    'undeclared-dependency': ['deny', 'dependencies', 'The code uses a package (find_package, #include) that nothing in package.xml connects it to: build order and selection can miss it. Derived from REP 149: build_depend declares what "this package requires at build-time".'],
+    'dependency-cycle': ['deny', 'dependencies', 'REP 149: "The dependency graph must be acyclic. No package may directly or indirectly depend on itself", "even when considering group dependencies".'],
+    'transitive-only': ['warn', 'dependencies', 'Used, but reached only through another package\'s exports: declare it directly. A best practice, not a REP requirement.'],
+    'manifest-format': ['warn / deny', 'package', 'REP 149: "you *must* specify format=\\"3\\"". Formats 1 and 2 (REP 127, REP 140) warn; anything else is denied.'],
+    'unknown-tag': ['deny', 'package', 'REP 149: "No other tags are permitted directly under the <package> element."'],
+    'missing-tag': ['deny', 'package', 'REP 149 required tags: <name>, <version>, <description>, <maintainer> and <license> (at least one each).'],
+    'duplicate-tag': ['deny', 'package', '<name>, <version> and <description> appear once ("(multiple)" tags may repeat).'],
+    'name-format': ['deny / warn', 'name', 'REP 149: the name "must start with a letter and contain only lowercase alphabetic, numeric or underscore characters". Dashes are accepted; capitals warn ("with a validation warning").'],
+    'name-folder': ['warn', 'name', 'REP 149: the name "may differ from the folder name into which it is checked out, but that is *not* recommended".'],
+    'version-format': ['deny', 'version', 'REP 149: "MAJOR.MINOR.PATCH where each part is numeric only" (also the compatibility attribute).'],
+    'maintainer-email': ['deny', 'maintainer', 'REP 149: <maintainer> email="name@domain.tld" *(required)*.'],
+    'license-file': ['deny', 'license', 'REP 149: <license file="FILE">: "A path relative to the package.xml file containing the full license text."'],
+    'license-separate': ['warn', 'license', 'REP 149: "For multiple licenses multiple separate tags must be used." Detected from separators (and, or, comma), so a warning.'],
+    'url-type': ['warn', 'url', 'REP 149: type "should be one of the following identifiers: website (default), bugtracker or repository".'],
+    'depend-combined': ['deny', 'dependencies', 'REP 149: "The <depend> tag cannot be used in combination with any of the three equivalent tags for the same package or key name."'],
+    'dependency-version': ['deny', 'dependencies', 'REP 149: version_lt / lte / eq / gte / gt take a version; "Two of these attributes can be used together to describe a version range".'],
+    'condition-syntax': ['deny', 'dependencies', 'REP 149: a condition consists of parentheses, and / or, comparison operators, $variables and literals.'],
+    'group-name': ['warn', 'groups', 'REP 149: "The group name should follow the same rules as the <name> tag."'],
+    'build-type': ['warn', 'export', 'REP 149: "Only one build type should be active after conditions are evaluated."'],
+    'architecture-independent': ['warn', 'export', 'REP 149: <architecture_independent/> "is not appropriate for any package which compiles C or C++ code".'],
+    'metapackage': ['deny', 'export', 'REP 149: "Metapackages only provide execution-time dependencies… Additional buildtool, build or test dependencies are not permitted."'],
+  };
+  const DEP_RULES = new Set(['undeclared-dependency', 'transitive-only', 'dependency-cycle']);
+  function renderRules() {
+    const rows = Object.entries(RULES).map(([rule, [sev, about, text]]) => {
+      const fs = D.findings.filter(f => f[9] === rule && inScope(repoOf(f[1])));
+      const deny = fs.filter(f => f[0] === 'deny').length, warn = fs.length - deny;
+      return el('tr', {},
+        el('td', {class: 'mono'}, fs.length ? el('a', {href: '#', text: rule, onclick: e => {
+          e.preventDefault(); state.rule = rule; $('rule').value = rule;
+          state.sev = deny ? (warn ? 'all' : 'deny') : 'warn';
+          for (const x of $('sev').children) x.setAttribute('aria-pressed', String(x.dataset.v === state.sev));
+          document.querySelector('[data-tab="findings"]').click(); }}) : rule),
+        el('td', {text: sev}), el('td', {text: about}), el('td', {text}),
+        el('td', {class: 'num', text: fmt(deny)}), el('td', {class: 'num', text: fmt(warn)}),
+        el('td', {class: 'num', text: fmt(new Set(fs.map(f => f[1])).size)}));
+    });
+    $('rules').replaceChildren(...rows);
+    $('count').textContent = `${Object.keys(RULES).length} rules`;
+  }
+  for (const rule of Object.keys(RULES)) $('rule').append(el('option', {value: rule, text: rule}));
+
+  // ---- run information and the change log (state/<distro>/distro.json)
+  const RUN = D.run || {}, LAST = RUN.last_run || {};
+  const when = t => t ? t.replace('T', ' ').replace('Z', ' UTC') : '—';
+  if (LAST.finished) {
+    $('runinfo').textContent = `Checked ${when(LAST.finished)}: ${fmt(LAST.checked)} repositories asked for their commit, `
+      + `${fmt(LAST.read)} read again, ${fmt(LAST.evaluated)} of ${fmt(LAST.packages)} packages evaluated (${LAST.seconds} s).`
+      + (Object.keys(LAST.unreachable || {}).length ? ` ${Object.keys(LAST.unreachable).length} unreachable.` : '');
+  }
+  const commitLink = (repo, c) => {
+    const r = D.repos[repo] || {};
+    if (!c[0] || !c[1] || c[0] === c[1]) return el('span', {class: 'mono', text: c[1] ? c[1].slice(0, 12) : (c[0] ? 'removed' : '')});
+    const base = (r.url || '').replace(/\.git$/, '');
+    return safeLink(`${base}/compare/${c[0]}...${c[1]}`, `${c[0].slice(0, 7)}…${c[1].slice(0, 7)}`);
+  };
+  const delta = (pair) => {
+    const [a, b] = pair;
+    if (a == null) return el('span', {text: b == null ? '' : `${fmt(b)} (new)`});
+    if (b == null) return el('span', {text: `${fmt(a)} → removed`});
+    if (a === b) return el('span', {class: 'muted', text: fmt(b)});
+    return el('span', {class: b > a ? 'delta-up' : 'delta-down', text: `${fmt(a)} → ${fmt(b)}`});
+  };
+  function renderChanges() {
+    const runs = (RUN.history || []).map(run => {
+      const changes = run.changes.filter(c => inScope(c.repo));
+      if (!changes.length) return null;
+      const first = changes.length === Object.keys(D.repos).length || run.changes.every(c => c.commit[0] == null);
+      return el('div', {class: 'run'},
+        el('h3', {text: `${when(run.time)} · ${fmt(changes.length)} repositories${first ? ' (first run)' : ''} · deny ${fmt(run.deny)}, warn ${fmt(run.warn)}`}),
+        first ? el('p', {class: 'sub', text: 'Every repository was read for the first time.'}) : el('table', {},
+          el('thead', {}, el('tr', {}, ...['Repository', 'Commit', 'deny', 'warn', 'Findings'].map(h => el('th', {text: h})))),
+          el('tbody', {}, ...changes.map(c => {
+            const lists = [['deny_added', 'new deny'], ['deny_fixed', 'fixed deny'], ['warn_added', 'new warn'], ['warn_fixed', 'gone warn']]
+              .filter(([k]) => c[k]).map(([k, label]) => el('details', {}, el('summary', {text: `${c[k].length} ${label}`}),
+                el('ul', {}, ...c[k].map(x => el('li', {class: 'mono', text: x})))));
+            return el('tr', {},
+              el('td', {}, el('a', {href: '#', text: c.repo, onclick: e => { e.preventDefault(); setRepo(c.repo); document.querySelector('[data-tab="findings"]').click(); }}), coreTag(c.repo)),
+              el('td', {}, commitLink(c.repo, c.commit), c.error ? el('div', {class: 'err', text: '⚠ ' + c.error}) : null),
+              el('td', {class: 'num'}, delta(c.deny)), el('td', {class: 'num'}, delta(c.warn)),
+              el('td', {}, ...lists));
+          }))));
+    }).filter(Boolean);
+    $('changes').replaceChildren(...(runs.length ? runs : [el('p', {class: 'sub', text: 'No changes recorded yet.'})]));
+    $('count').textContent = '';
+  }
+
+  for (const b of $('scope').children) if (b.dataset.v === 'core') b.textContent = `ROS 2 core (${coreCount})`;
+  if (!coreCount) $('scope').hidden = $('scopenote').hidden = true;   // no core list in repos.json
+  function render() {
+    renderTiles();
+    renderChart();
+    if (state.tab === 'findings') renderFindings();
+    else if (state.tab === 'fixes') renderFixes();
+    else if (state.tab === 'graph') renderGraph();
+    else if (state.tab === 'changes') renderChanges();
+    else if (state.tab === 'rules') renderRules();
+    else renderRepos();
+  }
+  // Deep link: <distro>/index.html#repo=<name> opens filtered to that repository
+  const hashRepo = decodeURIComponent((location.hash.match(/^#repo=(.+)$/) || [])[1] || '');
+  if (hashRepo && D.repos[hashRepo]) setRepo(hashRepo); else render();
+})();
+</script>
+</body>
+</html>
