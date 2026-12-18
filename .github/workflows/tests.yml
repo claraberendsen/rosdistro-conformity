@@ -1,0 +1,49 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  # A newer push to the same branch or PR supersedes a running test
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  OPA_VERSION: v1.23.3
+  OPA_SHA256: eb9f15fa31dcef64b0becae753dbd3e27ec6fe7641748614d4ea7903af50bd1c
+
+jobs:
+  test:
+    name: Policy and Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Install Python requirements and OPA
+        run: |
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          curl -fsSL -o "$RUNNER_TEMP/opa" \
+            "https://github.com/open-policy-agent/opa/releases/download/${OPA_VERSION}/opa_linux_amd64_static"
+          echo "${OPA_SHA256}  $RUNNER_TEMP/opa" | sha256sum --check --strict
+          chmod +x "$RUNNER_TEMP/opa"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      # Skipped until the folder exists, so this workflow can land before the code
+      - name: Policy tests
+        if: hashFiles('policy/**') != ''
+        run: opa test policy
+
+      - name: Python tests
+        if: hashFiles('tests/**') != ''
+        run: python3 -m unittest discover -v tests
