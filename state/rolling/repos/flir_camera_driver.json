@@ -1,0 +1,531 @@
+{
+ "commit": "647c180c2da3de423e62670882fc550a24d6b40d",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "flir_camera_description": {
+   "deny": [],
+   "fingerprint": "4b97c645cf6e5117d52e",
+   "unresolved": false,
+   "warn": []
+  },
+  "flir_camera_msgs": {
+   "deny": [],
+   "fingerprint": "b7ef49f7a01aa81867e3",
+   "unresolved": false,
+   "warn": []
+  },
+  "spinnaker_camera_driver": {
+   "deny": [],
+   "fingerprint": "e035ae1ee459b96d62ca",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp_lifecycle", "build", "include", ["flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/lifecycle_types.hpp:22", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/lifecycle_types.hpp:23"], ["camera_info_manager"]]
+   ]
+  },
+  "spinnaker_synchronized_camera_driver": {
+   "deny": [],
+   "fingerprint": "773bad31e3d4f0437769",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "image_transport", "build", "include", ["flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/synchronized_camera_driver.hpp:19", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver.cpp:16"], ["spinnaker_camera_driver"]]
+   ]
+  }
+ },
+ "packages": {
+  "flir_camera_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "urdf",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "flir_camera_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["flir_camera_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.0.5", null, 5]]
+   },
+   "path": "flir_camera_driver/flir_camera_description",
+   "refs": [["find_package", "ament_cmake", "flir_camera_driver/flir_camera_description/CMakeLists.txt:5", "build"], ["find_package", "ament_lint_auto", "flir_camera_driver/flir_camera_description/CMakeLists.txt:13", "test"]]
+  },
+  "flir_camera_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "build_depend": 13,
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 26,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 24,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      11
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "flir_camera_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Bernd Pfrommer", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["flir_camera_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.0.5", null, 5]]
+   },
+   "path": "flir_camera_driver/flir_camera_msgs",
+   "refs": [["find_package", "ament_cmake", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:21", "build"], ["find_package", "builtin_interfaces", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:22", "build"], ["find_package", "rosidl_default_generators", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:23", "build"], ["find_package", "std_msgs", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:24", "build"], ["find_package", "ament_cmake", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:34", "test"], ["find_package", "ament_cmake_copyright", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:35", "test"], ["find_package", "ament_cmake_lint_cmake", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:36", "test"], ["find_package", "ament_cmake_pep257", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:37", "test"], ["find_package", "ament_cmake_xmllint", "flir_camera_driver/flir_camera_msgs/CMakeLists.txt:38", "test"]]
+  },
+  "spinnaker_camera_driver": {
+   "compiles": true,
+   "include": {
+    "spinnaker_camera_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 45]],
+    "children": {
+     "build_depend": 21,
+     "buildtool_depend": 17,
+     "depend": 25,
+     "description": 6,
+     "export": 44,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 40,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "ros_environment",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "python3-distro",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "curl",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "dpkg",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "libusb-1.0-dev",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "ffmpeg",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "libomp-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "yaml-cpp",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "camera_info_manager",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "flir_camera_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      42
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "spinnaker_camera_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2", null, false, 8], ["BSD", null, false, 14]],
+    "line": 3,
+    "maintainer": [["Bernd Pfrommer", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["spinnaker_camera_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.0.5", null, 5]]
+   },
+   "path": "flir_camera_driver/spinnaker_camera_driver",
+   "refs": [["find_package", "SPINNAKER", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:48", "build"], ["find_package", "SPINNAKER", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:66", "build"], ["find_package", "ament_cmake", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:67", "build"], ["find_package", "ament_cmake_ros", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:68", "build"], ["find_package", "camera_info_manager", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:69", "build"], ["find_package", "diagnostic_updater", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:70", "build"], ["find_package", "flir_camera_msgs", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:71", "build"], ["find_package", "image_transport", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:72", "build"], ["find_package", "rclcpp", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:73", "build"], ["find_package", "rclcpp_components", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:74", "build"], ["find_package", "sensor_msgs", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:75", "build"], ["find_package", "std_msgs", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:76", "build"], ["find_package", "yaml-cpp", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:77", "build"], ["find_package", "ament_cmake", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:208", "test"], ["find_package", "ament_cmake_copyright", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:209", "test"], ["find_package", "ament_cmake_cppcheck", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:210", "test"], ["find_package", "ament_cmake_cpplint", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:211", "test"], ["find_package", "ament_cmake_flake8", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:212", "test"], ["find_package", "ament_cmake_lint_cmake", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:213", "test"], ["find_package", "ament_cmake_pep257", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:214", "test"], ["find_package", "ament_cmake_clang_format", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:215", "test"], ["find_package", "ament_cmake_xmllint", "flir_camera_driver/spinnaker_camera_driver/CMakeLists.txt:216", "test"], ["include", "camera_info_manager/camera_info_manager.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:19", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:21", "build"], ["include", "diagnostic_updater/publisher.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:22", "build"], ["include", "flir_camera_msgs/msg/camera_control.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:23", "build"], ["include", "flir_camera_msgs/msg/image_meta_data.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:24", "build"], ["include", "image_transport/image_transport.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:29", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:30", "build"], ["include", "sensor_msgs/msg/image.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:31", "build"], ["include", "std_msgs/msg/float64.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera.hpp:37", "build"], ["include", "image_transport/image_transport.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera_driver.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/camera_driver.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/lifecycle_types.hpp:19", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/lifecycle_types.hpp:22", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/lifecycle_types.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/logging.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/spinnaker_wrapper.hpp:21", "build"], ["include", "camera_info_manager/camera_info_manager.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/utils.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/include/spinnaker_camera_driver/utils.hpp:20", "build"], ["include", "yaml-cpp/yaml.h", "flir_camera_driver/spinnaker_camera_driver/src/camera.cpp:16", "build"], ["include", "image_transport/image_transport.hpp", "flir_camera_driver/spinnaker_camera_driver/src/camera.cpp:22", "build"], ["include", "sensor_msgs/fill_image.hpp", "flir_camera_driver/spinnaker_camera_driver/src/camera.cpp:25", "build"], ["include", "sensor_msgs/image_encodings.hpp", "flir_camera_driver/spinnaker_camera_driver/src/camera.cpp:26", "build"], ["include", "image_transport/image_transport.hpp", "flir_camera_driver/spinnaker_camera_driver/src/camera_driver.cpp:16", "build"], ["include", "rclcpp/node_options.hpp", "flir_camera_driver/spinnaker_camera_driver/src/camera_driver.cpp:17", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "flir_camera_driver/spinnaker_camera_driver/src/camera_driver.cpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/src/camera_driver_node.cpp:17", "build"], ["include", "SpinGenApi/SpinnakerGenApi.h", "flir_camera_driver/spinnaker_camera_driver/src/genicam_utils.hpp:19", "build"], ["include", "SpinGenApi/SpinnakerGenApi.h", "flir_camera_driver/spinnaker_camera_driver/src/spinnaker_wrapper_impl.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_camera_driver/src/spinnaker_wrapper_impl.hpp:25", "build"]]
+  },
+  "spinnaker_synchronized_camera_driver": {
+   "compiles": true,
+   "include": {
+    "spinnaker_synchronized_camera_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "spinnaker_camera_driver",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_black",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "spinnaker_synchronized_camera_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Bernd Pfrommer", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["spinnaker_synchronized_camera_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.0.5", null, 5]]
+   },
+   "path": "flir_camera_driver/spinnaker_synchronized_camera_driver",
+   "refs": [["find_package", "spinnaker_camera_driver", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:36", "build"], ["find_package", "ament_cmake", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:40", "build"], ["find_package", "ament_cmake_ros", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:41", "build"], ["find_package", "rclcpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:42", "build"], ["find_package", "rclcpp_components", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:43", "build"], ["find_package", "ament_cmake", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:115", "test"], ["find_package", "ament_cmake_copyright", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:116", "test"], ["find_package", "ament_cmake_cppcheck", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:117", "test"], ["find_package", "ament_cmake_cpplint", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:118", "test"], ["find_package", "ament_cmake_flake8", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:119", "test"], ["find_package", "ament_cmake_lint_cmake", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:120", "test"], ["find_package", "ament_cmake_pep257", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:121", "test"], ["find_package", "ament_cmake_clang_format", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:122", "test"], ["find_package", "ament_cmake_xmllint", "flir_camera_driver/spinnaker_synchronized_camera_driver/CMakeLists.txt:123", "test"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/exposure_controller_factory.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/exposure_controller_factory.hpp:21", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/follower_exposure_controller.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/follower_exposure_controller.hpp:21", "build"], ["include", "spinnaker_camera_driver/exposure_controller.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/follower_exposure_controller.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/logging.hpp:20", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/master_exposure_controller.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/master_exposure_controller.hpp:21", "build"], ["include", "spinnaker_camera_driver/exposure_controller.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/master_exposure_controller.hpp:22", "build"], ["include", "image_transport/image_transport.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/synchronized_camera_driver.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/synchronized_camera_driver.hpp:23", "build"], ["include", "spinnaker_camera_driver/camera.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/synchronized_camera_driver.hpp:24", "build"], ["include", "spinnaker_camera_driver/lifecycle_types.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/synchronized_camera_driver.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/time_keeper.hpp:20", "build"], ["include", "spinnaker_camera_driver/synchronizer.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/include/spinnaker_synchronized_camera_driver/time_keeper.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/follower_exposure_controller.cpp:16", "build"], ["include", "spinnaker_camera_driver/camera.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/follower_exposure_controller.cpp:17", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/master_exposure_controller.cpp:16", "build"], ["include", "spinnaker_camera_driver/camera.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/master_exposure_controller.cpp:17", "build"], ["include", "image_transport/image_transport.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver.cpp:16", "build"], ["include", "rclcpp/node_options.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver.cpp:17", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver.cpp:18", "build"], ["include", "spinnaker_camera_driver/exposure_controller.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver.cpp:19", "build"], ["include", "spinnaker_camera_driver/lifecycle_types.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver.cpp:20", "build"], ["include", "spinnaker_camera_driver/utils.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver.cpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "flir_camera_driver/spinnaker_synchronized_camera_driver/src/synchronized_camera_driver_node.cpp:17", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "flir_camera_driver",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ros-drivers/flir_camera_driver.git",
+ "version": "ros2-release",
+ "warn": 2
+}

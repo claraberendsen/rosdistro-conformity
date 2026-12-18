@@ -1,0 +1,686 @@
+{
+ "commit": "f869eb5949318026aa29a0dffeaedbf408f37474",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "turtlebot3_applications": {
+   "deny": [],
+   "fingerprint": "733198fc46d9ce1eafbe",
+   "unresolved": false,
+   "warn": []
+  },
+  "turtlebot3_aruco_tracker": {
+   "deny": [],
+   "fingerprint": "aade6cf0a3f97ad0529d",
+   "unresolved": false,
+   "warn": []
+  },
+  "turtlebot3_automatic_parking": {
+   "deny": [],
+   "fingerprint": "aa5d189d4df8a2c59740",
+   "unresolved": false,
+   "warn": []
+  },
+  "turtlebot3_automatic_parking_vision": {
+   "deny": [],
+   "fingerprint": "62b7a54cd90d1f89fcf0",
+   "unresolved": false,
+   "warn": []
+  },
+  "turtlebot3_follower": {
+   "deny": [],
+   "fingerprint": "0c52a664c1672dea56b5",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "nav_msgs", "build", "find_package, include", ["turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:17", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:32", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:33"], ["nav2_msgs"]],
+    ["transitive-only", "rclcpp_action", "build", "include", ["turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:37"], ["tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  },
+  "turtlebot3_panorama": {
+   "deny": [],
+   "fingerprint": "a3ae4b2639ac543f4e51",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcpputils", "build", "include", ["turtlebot3_applications/turtlebot3_panorama/src/panorama.cpp:50"], ["cv_bridge", "geometry_msgs", "image_transport", "nav_msgs", "rclcpp", "sensor_msgs", "tf2", "tf2_geometry_msgs", "turtlebot3_applications_msgs"]]
+   ]
+  },
+  "turtlebot3_yolo_object_detection": {
+   "deny": [],
+   "fingerprint": "4dcd4e9db46206b71f72",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "turtlebot3_applications": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 23,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 30,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_aruco_tracker",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_automatic_parking",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_automatic_parking_vision",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_follower",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_panorama",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "turtlebot3_yolo_object_detection",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "turtlebot3_applications",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["turtlebot3_applications", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.3.3", null, 5]]
+   },
+   "path": "turtlebot3_applications/turtlebot3_applications",
+   "refs": [["find_package", "ament_cmake", "turtlebot3_applications/turtlebot3_applications/CMakeLists.txt:14", "build"]]
+  },
+  "turtlebot3_aruco_tracker": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 21]],
+    "children": {
+     "author": 14,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 20,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "cv_bridge",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "turtlebot3_aruco_tracker",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["turtlebot3_aruco_tracker", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.3.3", null, 5]]
+   },
+   "path": "turtlebot3_applications/turtlebot3_aruco_tracker",
+   "refs": []
+  },
+  "turtlebot3_automatic_parking": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 21]],
+    "children": {
+     "author": 14,
+     "build_depend": 16,
+     "depend": 15,
+     "description": 6,
+     "export": 20,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "geometry_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "nav_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "sensor_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "turtlebot3_automatic_parking",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["turtlebot3_automatic_parking", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.3.3", null, 5]]
+   },
+   "path": "turtlebot3_applications/turtlebot3_automatic_parking",
+   "refs": []
+  },
+  "turtlebot3_automatic_parking_vision": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 24]],
+    "children": {
+     "author": 14,
+     "depend": 17,
+     "description": 6,
+     "export": 23,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "python3-scipy",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "turtlebot3_automatic_parking_vision",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["turtlebot3_automatic_parking_vision", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.3.3", null, 5]]
+   },
+   "path": "turtlebot3_applications/turtlebot3_automatic_parking_vision",
+   "refs": []
+  },
+  "turtlebot3_follower": {
+   "compiles": true,
+   "include": {
+    "turtlebot3_follower": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 15,
+     "depend": 16,
+     "description": 6,
+     "export": 23,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "nav2_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "turtlebot3_follower",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["turtlebot3_follower", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.3.3", null, 5]]
+   },
+   "path": "turtlebot3_applications/turtlebot3_follower",
+   "refs": [["find_package", "ament_cmake", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:14", "build"], ["find_package", "geometry_msgs", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:15", "build"], ["find_package", "nav2_msgs", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:16", "build"], ["find_package", "nav_msgs", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:19", "build"], ["find_package", "tf2", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:20", "build"], ["find_package", "tf2_geometry_msgs", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:21", "build"], ["find_package", "tf2_ros", "turtlebot3_applications/turtlebot3_follower/CMakeLists.txt:22", "build"], ["include", "tf2/LinearMath/Quaternion.h", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:20", "build"], ["include", "tf2_ros/transform_broadcaster.h", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:21", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:22", "build"], ["include", "tf2_ros/transform_listener.h", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:23", "build"], ["include", "tf2_ros/buffer.h", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:24", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:30", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:31", "build"], ["include", "nav_msgs/msg/odometry.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:32", "build"], ["include", "nav_msgs/msg/path.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:33", "build"], ["include", "nav2_msgs/action/navigate_to_pose.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:34", "build"], ["include", "nav2_msgs/action/follow_path.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:36", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:37", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "turtlebot3_applications/turtlebot3_follower/include/turtlebot3_follower/follower.hpp:38", "build"]]
+  },
+  "turtlebot3_panorama": {
+   "compiles": true,
+   "include": {
+    "turtlebot3_panorama": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 19,
+     "depend": 20,
+     "description": 6,
+     "export": 31,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "libboost-system-dev",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "turtlebot3_applications_msgs",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "turtlebot3_panorama",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["turtlebot3_panorama", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.3.3", null, 5]]
+   },
+   "path": "turtlebot3_applications/turtlebot3_panorama",
+   "refs": [["find_package", "ament_cmake", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:24", "build"], ["find_package", "Boost", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:25", "build"], ["find_package", "cv_bridge", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:26", "build"], ["find_package", "geometry_msgs", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:27", "build"], ["find_package", "image_transport", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:28", "build"], ["find_package", "nav_msgs", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:29", "build"], ["find_package", "OpenCV", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:30", "build"], ["find_package", "rclcpp", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:31", "build"], ["find_package", "sensor_msgs", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:32", "build"], ["find_package", "tf2", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:33", "build"], ["find_package", "tf2_geometry_msgs", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:34", "build"], ["find_package", "turtlebot3_applications_msgs", "turtlebot3_applications/turtlebot3_panorama/CMakeLists.txt:35", "build"], ["include", "opencv2/core.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:48", "build"], ["include", "opencv2/highgui.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:49", "build"], ["include", "opencv2/stitching.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:50", "build"], ["include", "rclcpp/rclcpp.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:52", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:53", "build"], ["include", "geometry_msgs/msg/twist.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:54", "build"], ["include", "nav_msgs/msg/odometry.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:55", "build"], ["include", "image_transport/image_transport.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:56", "build"], ["include", "cv_bridge/cv_bridge.h", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:58", "build"], ["include", "cv_bridge/cv_bridge.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:60", "build"], ["include", "turtlebot3_applications_msgs/srv/take_panorama.hpp", "turtlebot3_applications/turtlebot3_panorama/include/turtlebot3_panorama/panorama.hpp:63", "build"], ["include", "tf2/LinearMath/Quaternion.h", "turtlebot3_applications/turtlebot3_panorama/src/panorama.cpp:42", "build"], ["include", "tf2/utils.h", "turtlebot3_applications/turtlebot3_panorama/src/panorama.cpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "turtlebot3_applications/turtlebot3_panorama/src/panorama.cpp:49", "build"], ["include", "rcpputils/filesystem_helper.hpp", "turtlebot3_applications/turtlebot3_panorama/src/panorama.cpp:50", "build"]]
+  },
+  "turtlebot3_yolo_object_detection": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 22]],
+    "children": {
+     "author": 14,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 21,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "cv_bridge",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "image_transport",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "compressed_image_transport",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "turtlebot3_yolo_object_detection",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Pyo", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["turtlebot3_yolo_object_detection", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.3.3", null, 5]]
+   },
+   "path": "turtlebot3_applications/turtlebot3_yolo_object_detection",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "turtlebot3_applications",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/ROBOTIS-GIT/turtlebot3_applications.git",
+ "version": "jazzy",
+ "warn": 3
+}

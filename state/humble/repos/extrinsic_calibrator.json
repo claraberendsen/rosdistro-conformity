@@ -1,0 +1,462 @@
+{
+ "commit": "b616219dba9cf19e74d55e8d334ad09eb0aa153e",
+ "core": false,
+ "deny": 1,
+ "extractor": 3,
+ "findings": {
+  "extrinsic_calibrator": {
+   "deny": [],
+   "fingerprint": "2cf456cc08ed53269c6c",
+   "unresolved": false,
+   "warn": []
+  },
+  "extrinsic_calibrator_core": {
+   "deny": [["undeclared-dependency", "ament_cmake_auto", "build", "find_package", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:20"]],
+   "fingerprint": "bbb266db240cc7aa2846",
+   "unresolved": false,
+   "warn": []
+  },
+  "extrinsic_calibrator_examples": {
+   "deny": [],
+   "fingerprint": "ea384d1cbe554d3b29eb",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_auto", "build", "find_package", ["extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:22"], ["usb_cam"]]
+   ]
+  }
+ },
+ "packages": {
+  "extrinsic_calibrator": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "build_depend": 16,
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 25,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 20,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "extrinsic_calibrator_core",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "extrinsic_calibrator_examples",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "extrinsic_calibrator",
+    "format": "3",
+    "group_depend": [],
+    "license": [["AGPL-3.0-only", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Josep Rueda Collell", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 20]],
+    "metapackage": null,
+    "name": [["extrinsic_calibrator", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.0", null, 5]]
+   },
+   "path": "extrinsic_calibrator/extrinsic_calibrator",
+   "refs": [["find_package", "ament_cmake", "extrinsic_calibrator/extrinsic_calibrator/CMakeLists.txt:4", "build"]]
+  },
+  "extrinsic_calibrator_core": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 37]],
+    "children": {
+     "build_depend": 22,
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 36,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 31,
+     "name": 4,
+     "test_depend": 33,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {
+       "version_gte": "0.3.9"
+      },
+      16
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf_transformations",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "python3-opencv",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "python-opencv-contrib-pip",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "python3-pip",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "python3-prettytable",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      34
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "extrinsic_calibrator_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["AGPL-3.0-only", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Josep Rueda Collell", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 31]],
+    "metapackage": null,
+    "name": [["extrinsic_calibrator_core", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.0", null, 5]]
+   },
+   "path": "extrinsic_calibrator/extrinsic_calibrator_core",
+   "refs": [["find_package", "ament_cmake", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_python", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:13", "build"], ["find_package", "rclpy", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:14", "build"], ["find_package", "cv_bridge", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:15", "build"], ["find_package", "sensor_msgs", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:17", "build"], ["find_package", "tf2_ros", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake_auto", "extrinsic_calibrator/extrinsic_calibrator_core/CMakeLists.txt:20", "build"]]
+  },
+  "extrinsic_calibrator_examples": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "build_depend": 25,
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 27,
+     "export": 34,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 29,
+     "name": 4,
+     "test_depend": 31,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "extrinsic_calibrator_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rviz2",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "tf_transformations",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "usb_cam",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "extrinsic_calibrator_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["AGPL-3.0-only", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Josep Rueda Collell", true, 7], ["Ander Gonzalez", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 29]],
+    "metapackage": null,
+    "name": [["extrinsic_calibrator_examples", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.1.0", null, 5]]
+   },
+   "path": "extrinsic_calibrator/extrinsic_calibrator_examples",
+   "refs": [["find_package", "ament_cmake", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_python", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:13", "build"], ["find_package", "rclpy", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:14", "build"], ["find_package", "cv_bridge", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:15", "build"], ["find_package", "extrinsic_calibrator_core", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:16", "build"], ["find_package", "rviz2", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:19", "build"], ["find_package", "tf2_ros", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:20", "build"], ["find_package", "ament_cmake_auto", "extrinsic_calibrator/extrinsic_calibrator_examples/CMakeLists.txt:22", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "extrinsic_calibrator",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/Ikerlan-KER/extrinsic_calibrator.git",
+ "version": "humble",
+ "warn": 1
+}

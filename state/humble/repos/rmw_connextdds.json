@@ -1,0 +1,396 @@
+{
+ "commit": "b9d6855d693564bcb6c9f4f9bee545834dc2f905",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "rmw_connextdds": {
+   "deny": [],
+   "fingerprint": "8c9d50f45d9b3a14c01d",
+   "unresolved": false,
+   "warn": []
+  },
+  "rmw_connextdds_common": {
+   "deny": [],
+   "fingerprint": "3e1b11afefe8bd72135d",
+   "unresolved": true,
+   "warn": []
+  },
+  "rmw_connextddsmicro": {
+   "deny": [],
+   "fingerprint": "a92467896c65c7ebb241",
+   "unresolved": false,
+   "warn": []
+  },
+  "rti_connext_dds_cmake_module": {
+   "deny": [],
+   "fingerprint": "2301ce3fe539892350c7",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "rmw_connextdds": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 17,
+     "name": 4,
+     "test_depend": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rmw_connextdds_common",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmw_connextdds",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Andrea Sorbini", true, 7]],
+    "member_of_group": [["rmw_implementation_packages", null, 17]],
+    "metapackage": null,
+    "name": [["rmw_connextdds", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.11.6", null, 5]]
+   },
+   "path": "rmw_connextdds/rmw_connextdds",
+   "refs": [["find_package", "ament_cmake", "rmw_connextdds/rmw_connextdds/CMakeLists.txt:24", "build"], ["find_package", "rmw_connextdds_common", "rmw_connextdds/rmw_connextdds/CMakeLists.txt:25", "build"], ["find_package", "ament_lint_auto", "rmw_connextdds/rmw_connextdds/CMakeLists.txt:57", "test"], ["include", "rmw_connextdds/rmw_api_impl.hpp", "rmw_connextdds/rmw_connextdds/src/rmw_api_impl_ndds.cpp:15", "build"]]
+  },
+  "rmw_connextdds_common": {
+   "compiles": true,
+   "include": {
+    "rmw_connextdds": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 25,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rti_connext_dds_cmake_module",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "fastcdr",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rmw_dds_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosidl_runtime_c",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosidl_runtime_cpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_fastrtps_c",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_fastrtps_cpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_c",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmw_connextdds_common",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Andrea Sorbini", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmw_connextdds_common", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.11.6", null, 5]]
+   },
+   "path": "rmw_connextdds/rmw_connextdds_common",
+   "refs": [["find_package", "ament_cmake", "rmw_connextdds/rmw_connextdds_common/CMakeLists.txt:19", "build"], ["find_package", "${pkg_dep}", "rmw_connextdds/rmw_connextdds_common/CMakeLists.txt:124", "build"], ["find_package", "ament_lint_auto", "rmw_connextdds/rmw_connextdds_common/CMakeLists.txt:309", "test"], ["include", "rmw/error_handling.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:29", "build"], ["include", "rmw/impl/cpp/macros.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:30", "build"], ["include", "rmw/event.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:31", "build"], ["include", "rmw/names_and_types.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:32", "build"], ["include", "rmw/get_node_info_and_types.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:33", "build"], ["include", "rmw/get_service_names_and_types.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:34", "build"], ["include", "rmw/get_topic_names_and_types.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:35", "build"], ["include", "rmw/topic_endpoint_info_array.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:36", "build"], ["include", "rmw/get_topic_endpoint_info.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:37", "build"], ["include", "rmw_dds_common/context.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:38", "build"], ["include", "rmw_dds_common/msg/participant_entities_info.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:39", "build"], ["include", "rmw/qos_profiles.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:41", "build"], ["include", "rmw_dds_common/qos.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:42", "build"], ["include", "rcutils/strdup.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:44", "build"], ["include", "rcpputils/scope_exit.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:46", "build"], ["include", "rmw/get_network_flow_endpoints.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:48", "build"], ["include", "rmw/rmw.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:49", "build"], ["include", "rmw/types.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/context.hpp:50", "build"], ["include", "rmw/rmw.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api.hpp:33", "build"], ["include", "rosidl_typesupport_cpp/message_type_support.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api.hpp:34", "build"], ["include", "ndds/ndds_c.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_ndds.hpp:18", "build"], ["include", "rcutils/types.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_ndds.hpp:20", "build"], ["include", "disc_dpde/disc_dpde_discovery_plugin.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_rtime.hpp:19", "build"], ["include", "wh_sm/wh_sm_history.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_rtime.hpp:20", "build"], ["include", "rh_sm/rh_sm_history.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_rtime.hpp:21", "build"], ["include", "netio/netio_udp.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_rtime.hpp:22", "build"], ["include", "netio_shmem/netio_shmem.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_rtime.hpp:23", "build"], ["include", "sec_core/sec_core_c.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/dds_api_rtime.hpp:25", "build"], ["include", "rcutils/logging_macros.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/log.hpp:20", "build"], ["include", "rmw/features.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/rmw_api_impl.hpp:20", "build"], ["include", "rcutils/types/uint8_array.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/rmw_impl.hpp:31", "build"], ["include", "rcpputils/thread_safety_annotations.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/rmw_impl.hpp:32", "build"], ["include", "rosidl_typesupport_fastrtps_c/identifier.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:23", "build"], ["include", "rosidl_typesupport_fastrtps_cpp/identifier.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:24", "build"], ["include", "rosidl_typesupport_fastrtps_cpp/message_type_support.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:25", "build"], ["include", "rosidl_typesupport_fastrtps_cpp/service_type_support.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:26", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:30", "build"], ["include", "rosidl_typesupport_introspection_cpp/identifier.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:31", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:32", "build"], ["include", "rosidl_typesupport_introspection_cpp/service_introspection.hpp", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:33", "build"], ["include", "rosidl_typesupport_introspection_cpp/visibility_control.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:34", "build"], ["include", "rosidl_typesupport_introspection_c/field_types.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:36", "build"], ["include", "rosidl_typesupport_introspection_c/identifier.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:37", "build"], ["include", "rosidl_typesupport_introspection_c/message_introspection.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:38", "build"], ["include", "rosidl_typesupport_introspection_c/service_introspection.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:39", "build"], ["include", "rosidl_typesupport_introspection_c/visibility_control.h", "rmw_connextdds/rmw_connextdds_common/include/rmw_connextdds/type_support.hpp:40", "build"], ["include", "rcpputils/find_and_replace.hpp", "rmw_connextdds/rmw_connextdds_common/src/common/demangle.cpp:20", "build"], ["include", "rcutils/logging_macros.h", "rmw_connextdds/rmw_connextdds_common/src/common/demangle.cpp:21", "build"], ["include", "rcutils/types.h", "rmw_connextdds/rmw_connextdds_common/src/common/demangle.cpp:22", "build"], ["include", "rmw_dds_common/security.hpp", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_context.cpp:24", "build"], ["include", "rcutils/env.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_context.cpp:26", "build"], ["include", "rcutils/filesystem.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_context.cpp:27", "build"], ["include", "rmw/event.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_event.cpp:17", "build"], ["include", "rmw_dds_common/time_utils.hpp", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_impl.cpp:22", "build"], ["include", "rmw/sanity_checks.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_info.cpp:19", "build"], ["include", "rmw/validate_full_topic_name.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_info.cpp:20", "build"], ["include", "rmw/validate_namespace.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_info.cpp:21", "build"], ["include", "rmw/validate_node_name.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_info.cpp:22", "build"], ["include", "rmw/validate_namespace.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_node.cpp:18", "build"], ["include", "rmw/validate_node_name.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_node.cpp:19", "build"], ["include", "rmw/validate_full_topic_name.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_publication.cpp:18", "build"], ["include", "rcutils/env.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_security_log.cpp:17", "build"], ["include", "rmw/validate_full_topic_name.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_service.cpp:18", "build"], ["include", "rmw/validate_full_topic_name.h", "rmw_connextdds/rmw_connextdds_common/src/common/rmw_subscription.cpp:18", "build"], ["include", "rcpputils/scope_exit.hpp", "rmw_connextdds/rmw_connextdds_common/src/ndds/custom_sql_filter.cpp:19", "build"], ["include", "rmw/impl/cpp/key_value.hpp", "rmw_connextdds/rmw_connextdds_common/src/ndds/dds_api_ndds.cpp:19", "build"], ["include", "cdr/cdr_typeObject.h", "rmw_connextdds/rmw_connextdds_common/src/ndds/rmw_type_support_ndds.cpp:22", "build"], ["include", "cdr/cdr_log.h", "rmw_connextdds/rmw_connextdds_common/src/ndds/rmw_type_support_ndds.cpp:26", "build"], ["include", "dds_c/generic/dds_c_sequence_TSeq.gen", "rmw_connextdds/rmw_connextdds_common/src/ndds/rmw_type_support_ndds.cpp:162", "build"], ["include", "dds_c/generic/dds_c_sequence_TSeq.gen", "rmw_connextdds/rmw_connextdds_common/src/ndds/rmw_typecode.cpp:55", "build"], ["include", "rcutils/env.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/dds_api_rtime.cpp:23", "build"], ["include", "dds_c/dds_c_config.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:15", "build"], ["include", "netio/netio_address.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:17", "build"], ["include", "netio/netio_route.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:20", "build"], ["include", "netio/netio_loopback.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:23", "build"], ["include", "netio/netio_udp.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:26", "build"], ["include", "netio/netio_rtps.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:29", "build"], ["include", "reda/reda_sequence.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:32", "build"], ["include", "reda/reda_string.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:35", "build"], ["include", "reda/reda_bufferpool.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:38", "build"], ["include", "dds_c/dds_c_common_impl.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:41", "build"], ["include", "dds_c/dds_c_discovery_plugin.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:44", "build"], ["include", "dds_c/dds_c_string_manager.h", "rmw_connextdds/rmw_connextdds_common/src/rtime/rtime_ext.c:47", "build"]]
+  },
+  "rmw_connextddsmicro": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 17,
+     "name": 4,
+     "test_depend": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rmw_connextdds_common",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmw_connextddsmicro",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Andrea Sorbini", true, 7]],
+    "member_of_group": [["rmw_implementation_packages", null, 17]],
+    "metapackage": null,
+    "name": [["rmw_connextddsmicro", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.11.6", null, 5]]
+   },
+   "path": "rmw_connextdds/rmw_connextddsmicro",
+   "refs": [["find_package", "ament_cmake", "rmw_connextdds/rmw_connextddsmicro/CMakeLists.txt:24", "build"], ["find_package", "rmw_connextdds_common", "rmw_connextdds/rmw_connextddsmicro/CMakeLists.txt:25", "build"], ["find_package", "ament_lint_auto", "rmw_connextdds/rmw_connextddsmicro/CMakeLists.txt:71", "test"], ["include", "rmw_connextdds/rmw_api_impl.hpp", "rmw_connextdds/rmw_connextddsmicro/src/rmw_api_impl_rtime.cpp:15", "build"]]
+  },
+  "rti_connext_dds_cmake_module": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 10,
+     "buildtool_export_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 18,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 15,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rti-connext-dds-6.0.1",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rti_connext_dds_cmake_module",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Andrea Sorbini", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rti_connext_dds_cmake_module", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.11.6", null, 5]]
+   },
+   "path": "rmw_connextdds/rti_connext_dds_cmake_module",
+   "refs": [["find_package", "ament_cmake", "rmw_connextdds/rti_connext_dds_cmake_module/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "rmw_connextdds/rti_connext_dds_cmake_module/CMakeLists.txt:78", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "rmw_connextdds",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/ros2/rmw_connextdds.git",
+ "version": "humble",
+ "warn": 0
+}

@@ -1,0 +1,714 @@
+{
+ "commit": "f04139fe81bc5b6760a85dc981bd4f7914d79145",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "roboplan_ros_cpp": {
+   "deny": [],
+   "fingerprint": "7cb5f81a0a22dd41ff90",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp", "build", "include", ["roboplan_ros/roboplan_ros_cpp/bindings/include/roboplan_ros_cpp_bindings/roboplan_ros_cpp_bindings.hpp:4", "roboplan_ros/roboplan_ros_cpp/bindings/include/roboplan_ros_cpp_bindings/roboplan_ros_cpp_bindings.hpp:5"], ["tf2_eigen"]]
+   ]
+  },
+  "roboplan_ros_examples": {
+   "deny": [],
+   "fingerprint": "1a5936018bdf0252430d",
+   "unresolved": false,
+   "warn": []
+  },
+  "roboplan_ros_franka": {
+   "deny": [],
+   "fingerprint": "c9c8e7a03f5f02706db4",
+   "unresolved": false,
+   "warn": []
+  },
+  "roboplan_ros_py": {
+   "deny": [],
+   "fingerprint": "9b94155c6c0b32e233fe",
+   "unresolved": false,
+   "warn": []
+  },
+  "roboplan_ros_visualization": {
+   "deny": [],
+   "fingerprint": "507c754c419877bde70f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "builtin_interfaces", "build", "find_package", ["roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:26"], ["geometry_msgs", "interactive_markers", "rclcpp", "rclpy", "roboplan_ros_cpp", "rviz2", "sensor_msgs", "std_msgs", "visualization_msgs"]],
+    ["transitive-only", "coal", "build", "include", ["roboplan_ros/roboplan_ros_visualization/src/geometry_visualization.cpp:3", "roboplan_ros/roboplan_ros_visualization/src/geometry_visualization.cpp:4", "roboplan_ros/roboplan_ros_visualization/src/geometry_visualization.cpp:5", "roboplan_ros/roboplan_ros_visualization/test/roboplan_visualizer_test.cpp:8"], ["roboplan_core", "roboplan_ros_cpp"]],
+    ["transitive-only", "pinocchio", "build", "find_package, include", ["roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:30", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/geometry_visualization.hpp:6", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_visualizer.hpp:9", "roboplan_ros/roboplan_ros_visualization/src/roboplan_visualizer.cpp:5", "roboplan_ros/roboplan_ros_visualization/src/roboplan_visualizer.cpp:6"], ["roboplan_core", "roboplan_ros_cpp"]],
+    ["transitive-only", "tf2_eigen", "build", "find_package", ["roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:35"], ["roboplan_ros_cpp"]]
+   ]
+  }
+ },
+ "packages": {
+  "roboplan_ros_cpp": {
+   "compiles": true,
+   "include": {
+    "roboplan_ros_cpp": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "depend": 22,
+     "description": 6,
+     "export": 34,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 31,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "builtin_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "nanobind-dev",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "python3-dev",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "python3-typing-extensions",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "pinocchio",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "roboplan_core",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rosidl_generator_cpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "trajectory_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "tf2_eigen",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_index_cpp",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "roboplan_example_models",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "roboplan_ros_cpp",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Sebastian Castro", true, 7], ["Erik Holum", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["roboplan_ros_cpp", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.9.0", null, 5]]
+   },
+   "path": "roboplan_ros/roboplan_ros_cpp",
+   "refs": [["find_package", "ament_cmake", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:24", "build"], ["find_package", "roboplan_core", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:25", "build"], ["find_package", "Eigen3", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:26", "build"], ["find_package", "geometry_msgs", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:27", "build"], ["find_package", "pinocchio", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:28", "build"], ["find_package", "sensor_msgs", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:29", "build"], ["find_package", "trajectory_msgs", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:30", "build"], ["find_package", "tf2_eigen", "roboplan_ros/roboplan_ros_cpp/CMakeLists.txt:31", "build"], ["include", "nanobind/nanobind.h", "roboplan_ros/roboplan_ros_cpp/bindings/include/roboplan_ros_cpp_bindings/roboplan_ros_cpp_bindings.hpp:3", "build"], ["include", "rclcpp/serialization.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/include/roboplan_ros_cpp_bindings/roboplan_ros_cpp_bindings.hpp:4", "build"], ["include", "rclcpp/serialized_message.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/include/roboplan_ros_cpp_bindings/roboplan_ros_cpp_bindings.hpp:5", "build"], ["include", "nanobind/eigen/dense.h", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:1", "build"], ["include", "nanobind/nanobind.h", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:2", "build"], ["include", "nanobind/stl/optional.h", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:3", "build"], ["include", "nanobind/stl/string.h", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:4", "build"], ["include", "nanobind/stl/vector.h", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:5", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:7", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:8", "build"], ["include", "sensor_msgs/msg/multi_dof_joint_state.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:9", "build"], ["include", "trajectory_msgs/msg/joint_trajectory.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:10", "build"], ["include", "trajectory_msgs/msg/multi_dof_joint_trajectory.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:11", "build"], ["include", "roboplan_bindings/expected.hpp", "roboplan_ros/roboplan_ros_cpp/bindings/src/roboplan_ros_cpp_bindings.cpp:13", "build"], ["include", "Eigen/Dense", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:6", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:7", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:8", "build"], ["include", "pinocchio/spatial/se3.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:9", "build"], ["include", "roboplan/core/scene.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:10", "build"], ["include", "roboplan/core/types.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:11", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:12", "build"], ["include", "sensor_msgs/msg/multi_dof_joint_state.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:13", "build"], ["include", "tl/expected.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:14", "build"], ["include", "trajectory_msgs/msg/joint_trajectory.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:15", "build"], ["include", "trajectory_msgs/msg/joint_trajectory_point.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:16", "build"], ["include", "trajectory_msgs/msg/multi_dof_joint_trajectory.hpp", "roboplan_ros/roboplan_ros_cpp/include/roboplan_ros_cpp/type_conversions.hpp:17", "build"], ["include", "Eigen/Geometry", "roboplan_ros/roboplan_ros_cpp/src/type_conversions.cpp:9", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "roboplan_ros/roboplan_ros_cpp/src/type_conversions.cpp:10", "build"], ["include", "Eigen/Geometry", "roboplan_ros/roboplan_ros_cpp/test/test_type_conversions.cpp:4", "test"], ["include", "gtest/gtest.h", "roboplan_ros/roboplan_ros_cpp/test/test_type_conversions.cpp:5", "test"], ["include", "ament_index_cpp/version.h", "roboplan_ros/roboplan_ros_cpp/test/test_type_conversions.cpp:7", "test"], ["include", "ament_index_cpp/get_package_share_path.hpp", "roboplan_ros/roboplan_ros_cpp/test/test_type_conversions.cpp:9", "test"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "roboplan_ros/roboplan_ros_cpp/test/test_type_conversions.cpp:11", "test"]]
+  },
+  "roboplan_ros_examples": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 15,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 25,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "control_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "roboplan_core",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "visualization_msgs",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "roboplan_ros_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Sebastian Castro", true, 7], ["Erik Holum", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["roboplan_ros_examples", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.9.0", null, 5]]
+   },
+   "path": "roboplan_ros/roboplan_ros_examples/roboplan_ros_examples",
+   "refs": [["find_package", "ament_cmake", "roboplan_ros/roboplan_ros_examples/roboplan_ros_examples/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake_python", "roboplan_ros/roboplan_ros_examples/roboplan_ros_examples/CMakeLists.txt:9", "build"]]
+  },
+  "roboplan_ros_franka": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 26,
+     "export": 39,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "roboplan_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "roboplan_example_models",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "roboplan_oink",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "roboplan_ros_examples",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "roboplan_rrt",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "roboplan_simple_ik",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "roboplan_toppra",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "xacro",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "parallel_gripper_controller",
+      "$ROS_DISTRO != humble",
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "topic_tools",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "roboplan_ros_franka",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Sebastian Castro", true, 7], ["Erik Holum", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["roboplan_ros_franka", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.9.0", null, 5]]
+   },
+   "path": "roboplan_ros/roboplan_ros_examples/roboplan_ros_franka",
+   "refs": [["find_package", "ament_cmake", "roboplan_ros/roboplan_ros_examples/roboplan_ros_franka/CMakeLists.txt:8", "build"]]
+  },
+  "roboplan_ros_py": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 26]],
+    "children": {
+     "depend": 15,
+     "description": 6,
+     "export": 25,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "trajectory_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "roboplan_core",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "roboplan_ros_cpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "roboplan_ros_visualization",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "roboplan_ros_py",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Sebastian Castro", true, 7], ["Erik Holum", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["roboplan_ros_py", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.9.0", null, 5]]
+   },
+   "path": "roboplan_ros/roboplan_ros_py",
+   "refs": []
+  },
+  "roboplan_ros_visualization": {
+   "compiles": true,
+   "include": {
+    "roboplan_ros_visualization": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 38]],
+    "children": {
+     "build_depend": 18,
+     "buildtool_depend": 15,
+     "depend": 22,
+     "description": 6,
+     "exec_depend": 33,
+     "export": 37,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 35,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "nanobind-dev",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "python3-dev",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "python3-typing-extensions",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "interactive_markers",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "roboplan_core",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "roboplan_ros_cpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "roboplan_simple_ik",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "roboplan_ros_visualization",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Sebastian Castro", true, 7], ["Erik Holum", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["roboplan_ros_visualization", 4]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["0.9.0", null, 5]]
+   },
+   "path": "roboplan_ros/roboplan_ros_visualization",
+   "refs": [["find_package", "ament_cmake", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:24", "build"], ["find_package", "ament_cmake_python", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:25", "build"], ["find_package", "builtin_interfaces", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:26", "build"], ["find_package", "Eigen3", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:27", "build"], ["find_package", "geometry_msgs", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:28", "build"], ["find_package", "interactive_markers", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:29", "build"], ["find_package", "pinocchio", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:30", "build"], ["find_package", "roboplan_core", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:31", "build"], ["find_package", "roboplan_ros_cpp", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:32", "build"], ["find_package", "sensor_msgs", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:33", "build"], ["find_package", "std_msgs", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:34", "build"], ["find_package", "tf2_eigen", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:35", "build"], ["find_package", "visualization_msgs", "roboplan_ros/roboplan_ros_visualization/CMakeLists.txt:36", "build"], ["include", "nanobind/eigen/dense.h", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:1", "build"], ["include", "nanobind/nanobind.h", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:2", "build"], ["include", "nanobind/stl/optional.h", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:3", "build"], ["include", "nanobind/stl/shared_ptr.h", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:4", "build"], ["include", "nanobind/stl/string.h", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:5", "build"], ["include", "nanobind/stl/vector.h", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:6", "build"], ["include", "roboplan_bindings/expected.hpp", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:8", "build"], ["include", "roboplan_ros_cpp/type_conversions.hpp", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:9", "build"], ["include", "roboplan_ros_cpp_bindings/roboplan_ros_cpp_bindings.hpp", "roboplan_ros/roboplan_ros_visualization/bindings/src/roboplan_ros_visualization_bindings.cpp:10", "build"], ["include", "pinocchio/multibody/geometry.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/geometry_visualization.hpp:6", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/geometry_visualization.hpp:7", "build"], ["include", "tl/expected.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/geometry_visualization.hpp:8", "build"], ["include", "visualization_msgs/msg/marker.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/geometry_visualization.hpp:9", "build"], ["include", "tl/expected.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/path_visualization.hpp:7", "build"], ["include", "roboplan/core/scene.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/path_visualization.hpp:9", "build"], ["include", "roboplan/core/types.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/path_visualization.hpp:10", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/path_visualization.hpp:11", "build"], ["include", "visualization_msgs/msg/marker.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/path_visualization.hpp:12", "build"], ["include", "Eigen/Dense", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_ik_marker.hpp:9", "build"], ["include", "geometry_msgs/msg/pose.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_ik_marker.hpp:11", "build"], ["include", "roboplan/core/scene.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_ik_marker.hpp:12", "build"], ["include", "visualization_msgs/msg/interactive_marker.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_ik_marker.hpp:13", "build"], ["include", "visualization_msgs/msg/interactive_marker_control.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_ik_marker.hpp:14", "build"], ["include", "visualization_msgs/msg/interactive_marker_feedback.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_ik_marker.hpp:15", "build"], ["include", "visualization_msgs/msg/marker.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_ik_marker.hpp:16", "build"], ["include", "Eigen/Dense", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_visualizer.hpp:8", "build"], ["include", "pinocchio/multibody/geometry.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_visualizer.hpp:9", "build"], ["include", "roboplan/core/scene.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_visualizer.hpp:11", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_visualizer.hpp:12", "build"], ["include", "visualization_msgs/msg/marker.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_visualizer.hpp:13", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "roboplan_ros/roboplan_ros_visualization/include/roboplan_ros_visualization/roboplan_visualizer.hpp:14", "build"], ["include", "coal/BVH/BVH_model.h", "roboplan_ros/roboplan_ros_visualization/src/geometry_visualization.cpp:3", "build"], ["include", "coal/shape/convex.h", "roboplan_ros/roboplan_ros_visualization/src/geometry_visualization.cpp:4", "build"], ["include", "coal/shape/geometric_shapes.h", "roboplan_ros/roboplan_ros_visualization/src/geometry_visualization.cpp:5", "build"], ["include", "roboplan_ros_cpp/type_conversions.hpp", "roboplan_ros/roboplan_ros_visualization/src/geometry_visualization.cpp:7", "build"], ["include", "Eigen/Dense", "roboplan_ros/roboplan_ros_visualization/src/path_visualization.cpp:1", "build"], ["include", "roboplan/core/path_utils.hpp", "roboplan_ros/roboplan_ros_visualization/src/path_visualization.cpp:3", "build"], ["include", "roboplan_ros_cpp/type_conversions.hpp", "roboplan_ros/roboplan_ros_visualization/src/roboplan_ik_marker.cpp:1", "build"], ["include", "pinocchio/algorithm/geometry.hpp", "roboplan_ros/roboplan_ros_visualization/src/roboplan_visualizer.cpp:5", "build"], ["include", "pinocchio/parsers/urdf.hpp", "roboplan_ros/roboplan_ros_visualization/src/roboplan_visualizer.cpp:6", "build"], ["include", "rclcpp/logging.hpp", "roboplan_ros/roboplan_ros_visualization/src/roboplan_visualizer.cpp:8", "build"], ["include", "roboplan_ros_cpp/type_conversions.hpp", "roboplan_ros/roboplan_ros_visualization/src/roboplan_visualizer.cpp:10", "build"], ["include", "gtest/gtest.h", "roboplan_ros/roboplan_ros_visualization/test/roboplan_ik_marker_test.cpp:1", "test"], ["include", "Eigen/Core", "roboplan_ros/roboplan_ros_visualization/test/roboplan_ik_marker_test.cpp:3", "test"], ["include", "visualization_msgs/msg/interactive_marker_feedback.hpp", "roboplan_ros/roboplan_ros_visualization/test/roboplan_ik_marker_test.cpp:5", "test"], ["include", "roboplan/core/scene.hpp", "roboplan_ros/roboplan_ros_visualization/test/roboplan_ik_marker_test.cpp:7", "test"], ["include", "roboplan_ros_cpp/type_conversions.hpp", "roboplan_ros/roboplan_ros_visualization/test/roboplan_ik_marker_test.cpp:8", "test"], ["include", "roboplan_simple_ik/simple_ik.hpp", "roboplan_ros/roboplan_ros_visualization/test/roboplan_ik_marker_test.cpp:10", "test"], ["include", "gtest/gtest.h", "roboplan_ros/roboplan_ros_visualization/test/roboplan_visualizer_test.cpp:1", "test"], ["include", "Eigen/Core", "roboplan_ros/roboplan_ros_visualization/test/roboplan_visualizer_test.cpp:7", "test"], ["include", "coal/shape/geometric_shapes.h", "roboplan_ros/roboplan_ros_visualization/test/roboplan_visualizer_test.cpp:8", "test"], ["include", "roboplan/core/scene.hpp", "roboplan_ros/roboplan_ros_visualization/test/roboplan_visualizer_test.cpp:10", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "roboplan_ros",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/open-planning/roboplan-ros.git",
+ "version": "main",
+ "warn": 5
+}

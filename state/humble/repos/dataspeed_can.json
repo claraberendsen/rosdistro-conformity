@@ -1,0 +1,468 @@
+{
+ "commit": "d0c2727cb1a47c508af115484a74dd325e59160c",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "dataspeed_can": {
+   "deny": [],
+   "fingerprint": "43f3fca3bd8ca07cfecb",
+   "unresolved": false,
+   "warn": []
+  },
+  "dataspeed_can_msg_filters": {
+   "deny": [],
+   "fingerprint": "a3c0fb612c1226d84b21",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcutils", "build", "include", ["dataspeed_can/dataspeed_can_msg_filters/include/dataspeed_can_msg_filters/ApproximateTime.hpp:40"], ["can_msgs", "rclcpp"]]
+   ]
+  },
+  "dataspeed_can_msgs": {
+   "deny": [],
+   "fingerprint": "81a800eddcba0f1e438e",
+   "unresolved": false,
+   "warn": []
+  },
+  "dataspeed_can_tools": {
+   "deny": [],
+   "fingerprint": "cfa4bc3f7a4f501e7dce",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "test", "include", ["dataspeed_can/dataspeed_can_tools/tests/test_iterator.cpp:17", "dataspeed_can/dataspeed_can_tools/tests/test_iterator.cpp:22"], ["rclcpp", "rosbag2_cpp"]]
+   ]
+  },
+  "dataspeed_can_usb": {
+   "deny": [],
+   "fingerprint": "5467fc8228b7eb6bff4a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["dataspeed_can/dataspeed_can_usb/include/dataspeed_can_usb/CanDriver.hpp:42"], ["rclcpp", "rclcpp_components"]]
+   ]
+  }
+ },
+ "packages": {
+  "dataspeed_can": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 17,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 24,
+     "license": 10,
+     "maintainer": 12,
+     "name": 4,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "dataspeed_can_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "dataspeed_can_msg_filters",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "dataspeed_can_tools",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "dataspeed_can_usb",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "dataspeed_can",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Kevin Hallenbeck", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["dataspeed_can", 4]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["2.0.9", null, 5]]
+   },
+   "path": "dataspeed_can/dataspeed_can",
+   "refs": [["find_package", "ament_cmake", "dataspeed_can/dataspeed_can/CMakeLists.txt:3", "build"]]
+  },
+  "dataspeed_can_msg_filters": {
+   "compiles": true,
+   "include": {
+    "dataspeed_can_msg_filters": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 17,
+     "depend": 19,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 12,
+     "name": 4,
+     "test_depend": 22,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "can_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "dataspeed_can_msg_filters",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Kevin Hallenbeck", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["dataspeed_can_msg_filters", 4]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["2.0.9", null, 5]]
+   },
+   "path": "dataspeed_can/dataspeed_can_msg_filters",
+   "refs": [["find_package", "ament_cmake", "dataspeed_can/dataspeed_can_msg_filters/CMakeLists.txt:18", "build"], ["find_package", "can_msgs", "dataspeed_can/dataspeed_can_msg_filters/CMakeLists.txt:19", "build"], ["find_package", "rclcpp", "dataspeed_can/dataspeed_can_msg_filters/CMakeLists.txt:20", "build"], ["find_package", "ament_cmake_gtest", "dataspeed_can/dataspeed_can_msg_filters/CMakeLists.txt:34", "test"], ["include", "can_msgs/msg/frame.hpp", "dataspeed_can/dataspeed_can_msg_filters/include/dataspeed_can_msg_filters/ApproximateTime.hpp:38", "build"], ["include", "rclcpp/time.hpp", "dataspeed_can/dataspeed_can_msg_filters/include/dataspeed_can_msg_filters/ApproximateTime.hpp:39", "build"], ["include", "rcutils/logging_macros.h", "dataspeed_can/dataspeed_can_msg_filters/include/dataspeed_can_msg_filters/ApproximateTime.hpp:40", "build"], ["include", "gtest/gtest.h", "dataspeed_can/dataspeed_can_msg_filters/tests/test.cpp:5", "test"]]
+  },
+  "dataspeed_can_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 11,
+     "build_depend": 18,
+     "buildtool_depend": 17,
+     "depend": 21,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 25,
+     "license": 10,
+     "maintainer": 12,
+     "member_of_group": 23,
+     "name": 4,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "dataspeed_can_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Kevin Hallenbeck", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 23]],
+    "metapackage": null,
+    "name": [["dataspeed_can_msgs", 4]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["2.0.9", null, 5]]
+   },
+   "path": "dataspeed_can/dataspeed_can_msgs",
+   "refs": [["find_package", "ament_cmake", "dataspeed_can/dataspeed_can_msgs/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "dataspeed_can/dataspeed_can_msgs/CMakeLists.txt:6", "build"], ["find_package", "std_msgs", "dataspeed_can/dataspeed_can_msgs/CMakeLists.txt:7", "build"]]
+  },
+  "dataspeed_can_tools": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 5,
+     "export": 26,
+     "license": 9,
+     "maintainer": 11,
+     "name": 3,
+     "test_depend": 24,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "can_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "dataspeed_can_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "dataspeed_can_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Micho Radovnikovich", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["dataspeed_can_tools", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["2.0.9", null, 4]]
+   },
+   "path": "dataspeed_can/dataspeed_can_tools",
+   "refs": [["find_package", "ament_cmake", "dataspeed_can/dataspeed_can_tools/CMakeLists.txt:13", "build"], ["find_package", "std_msgs", "dataspeed_can/dataspeed_can_tools/CMakeLists.txt:14", "build"], ["find_package", "can_msgs", "dataspeed_can/dataspeed_can_tools/CMakeLists.txt:15", "build"], ["find_package", "dataspeed_can_msgs", "dataspeed_can/dataspeed_can_tools/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "dataspeed_can/dataspeed_can_tools/CMakeLists.txt:17", "build"], ["find_package", "rosbag2_cpp", "dataspeed_can/dataspeed_can_tools/CMakeLists.txt:18", "build"], ["include", "rclcpp/serialization.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.cpp:37", "build"], ["include", "rclcpp/node.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:40", "build"], ["include", "rclcpp/generic_publisher.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:41", "build"], ["include", "rosbag2_cpp/writer.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:43", "build"], ["include", "std_msgs/msg/bool.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:47", "build"], ["include", "std_msgs/msg/u_int8.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:48", "build"], ["include", "std_msgs/msg/u_int16.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:49", "build"], ["include", "std_msgs/msg/u_int32.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:50", "build"], ["include", "std_msgs/msg/u_int64.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:51", "build"], ["include", "std_msgs/msg/int8.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:52", "build"], ["include", "std_msgs/msg/int16.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:53", "build"], ["include", "std_msgs/msg/int32.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:54", "build"], ["include", "std_msgs/msg/int64.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:55", "build"], ["include", "std_msgs/msg/float64.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:56", "build"], ["include", "can_msgs/msg/frame.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:59", "build"], ["include", "dataspeed_can_msgs/msg/frame.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:60", "build"], ["include", "dataspeed_can_msgs/msg/frame16.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:61", "build"], ["include", "dataspeed_can_msgs/msg/frame32.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:62", "build"], ["include", "dataspeed_can_msgs/msg/frame48.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:63", "build"], ["include", "dataspeed_can_msgs/msg/frame64.hpp", "dataspeed_can/dataspeed_can_tools/src/CanExtractor.h:64", "build"], ["include", "rosbag2_cpp/reader.hpp", "dataspeed_can/dataspeed_can_tools/src/dbc_bag.cpp:35", "build"], ["include", "rclcpp/rclcpp.hpp", "dataspeed_can/dataspeed_can_tools/src/dbc_node.cpp:35", "build"], ["include", "rclcpp/node.hpp", "dataspeed_can/dataspeed_can_tools/src/dbc_node.cpp:36", "build"], ["include", "rclcpp/subscription.hpp", "dataspeed_can/dataspeed_can_tools/src/dbc_node.cpp:37", "build"], ["include", "can_msgs/msg/frame.hpp", "dataspeed_can/dataspeed_can_tools/src/dbc_node.cpp:39", "build"], ["include", "gtest/gtest.h", "dataspeed_can/dataspeed_can_tools/tests/test_iterator.cpp:8", "test"], ["include", "ament_index_cpp/get_package_share_path.hpp", "dataspeed_can/dataspeed_can_tools/tests/test_iterator.cpp:17", "test"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "dataspeed_can/dataspeed_can_tools/tests/test_iterator.cpp:22", "test"], ["include", "gtest/gtest.h", "dataspeed_can/dataspeed_can_tools/tests/test_message.cpp:8", "test"], ["include", "gtest/gtest.h", "dataspeed_can/dataspeed_can_tools/tests/test_signal.cpp:8", "test"]]
+  },
+  "dataspeed_can_usb": {
+   "compiles": true,
+   "include": {
+    "dataspeed_can_usb": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 17,
+     "depend": 22,
+     "description": 6,
+     "exec_depend": 27,
+     "export": 31,
+     "license": 10,
+     "maintainer": 12,
+     "member_of_group": 20,
+     "name": 4,
+     "test_depend": 29,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "can_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "lusb",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "dataspeed_can_usb",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Kevin Hallenbeck", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 20]],
+    "metapackage": null,
+    "name": [["dataspeed_can_usb", 4]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["2.0.9", null, 5]]
+   },
+   "path": "dataspeed_can/dataspeed_can_usb",
+   "refs": [["find_package", "ament_cmake", "dataspeed_can/dataspeed_can_usb/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "dataspeed_can/dataspeed_can_usb/CMakeLists.txt:19", "build"], ["find_package", "can_msgs", "dataspeed_can/dataspeed_can_usb/CMakeLists.txt:20", "build"], ["find_package", "lusb", "dataspeed_can/dataspeed_can_usb/CMakeLists.txt:21", "build"], ["find_package", "rclcpp", "dataspeed_can/dataspeed_can_usb/CMakeLists.txt:22", "build"], ["find_package", "rclcpp_components", "dataspeed_can/dataspeed_can_usb/CMakeLists.txt:23", "build"], ["find_package", "ament_cmake_gtest", "dataspeed_can/dataspeed_can_usb/CMakeLists.txt:75", "test"], ["include", "rclcpp/rclcpp.hpp", "dataspeed_can/dataspeed_can_usb/include/dataspeed_can_usb/CanDriver.hpp:37", "build"], ["include", "can_msgs/msg/frame.hpp", "dataspeed_can/dataspeed_can_usb/include/dataspeed_can_usb/CanDriver.hpp:40", "build"], ["include", "std_msgs/msg/string.hpp", "dataspeed_can/dataspeed_can_usb/include/dataspeed_can_usb/CanDriver.hpp:41", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "dataspeed_can/dataspeed_can_usb/include/dataspeed_can_usb/CanDriver.hpp:42", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "dataspeed_can/dataspeed_can_usb/src/CanDriver.cpp:329", "build"], ["include", "lusb/UsbDevice.hpp", "dataspeed_can/dataspeed_can_usb/src/CanUsb.cpp:36", "build"], ["include", "gtest/gtest.h", "dataspeed_can/dataspeed_can_usb/tests/test_mac_addr.cpp:5", "test"], ["include", "gtest/gtest.h", "dataspeed_can/dataspeed_can_usb/tests/test_module_version.cpp:5", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "dataspeed_can",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://bitbucket.org/dataspeedinc/dataspeed_can.git",
+ "version": "ros2",
+ "warn": 3
+}

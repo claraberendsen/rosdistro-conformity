@@ -1,0 +1,289 @@
+{
+ "commit": "2a2a7db5aebe17ea05b6ad6e04047ad5cfc0f0ad",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ouster_msgs": {
+   "deny": [],
+   "fingerprint": "54ed23e18bb2a4dc54c8",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros2_ouster": {
+   "deny": [],
+   "fingerprint": "9cbd3945fe70e028c993",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "std_msgs", "build", "find_package", ["ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:8"], ["geometry_msgs", "ouster_msgs", "pcl_conversions", "rclcpp", "rclcpp_components", "rclcpp_lifecycle", "sensor_msgs", "tf2_geometry_msgs", "tf2_ros", "visualization_msgs"]],
+    ["transitive-only", "tf2", "build", "include", ["ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:32"], ["tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  }
+ },
+ "packages": {
+  "ouster_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "export": 22,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 17,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ouster_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Steve Macenski", true, 7], ["Tom Panzarella", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 17]],
+    "metapackage": null,
+    "name": [["ouster_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.0", null, 5]]
+   },
+   "path": "ros2_ouster_drivers/ouster_msgs",
+   "refs": [["find_package", "ament_cmake", "ros2_ouster_drivers/ouster_msgs/CMakeLists.txt:4", "build"], ["find_package", "builtin_interfaces", "ros2_ouster_drivers/ouster_msgs/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "ros2_ouster_drivers/ouster_msgs/CMakeLists.txt:6", "build"], ["find_package", "std_msgs", "ros2_ouster_drivers/ouster_msgs/CMakeLists.txt:7", "build"]]
+  },
+  "ros2_ouster": {
+   "compiles": true,
+   "include": {
+    "ros2_ouster": {
+     "dirs": ["OS1", "interfaces"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "doc_depend": 32,
+     "export": 34,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 29,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "ouster_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "launch",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "launch_ros",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "libpcl-all",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros2_ouster",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Steve Macenski", true, 7], ["Tom Panzarella", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros2_ouster", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.0", null, 5]]
+   },
+   "path": "ros2_ouster_drivers/ros2_ouster",
+   "refs": [["find_package", "ament_cmake", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:4", "build"], ["find_package", "rclcpp", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:5", "build"], ["find_package", "rclcpp_lifecycle", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:6", "build"], ["find_package", "rclcpp_components", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:7", "build"], ["find_package", "std_msgs", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:8", "build"], ["find_package", "std_srvs", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:9", "build"], ["find_package", "sensor_msgs", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:10", "build"], ["find_package", "geometry_msgs", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:11", "build"], ["find_package", "tf2_geometry_msgs", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:12", "build"], ["find_package", "builtin_interfaces", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:13", "build"], ["find_package", "tf2_ros", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:14", "build"], ["find_package", "pcl_conversions", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:15", "build"], ["find_package", "ouster_msgs", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:16", "build"], ["find_package", "PCL", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:17", "build"], ["find_package", "jsoncpp", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "ros2_ouster_drivers/ros2_ouster/CMakeLists.txt:88", "test"], ["include", "arpa/inet.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/OS1.hpp:36", "build"], ["include", "sys/socket.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/OS1.hpp:37", "build"], ["include", "sys/types.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/OS1.hpp:38", "build"], ["include", "json/json.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/OS1.hpp:40", "build"], ["include", "rclcpp/qos.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processor_factories.hpp:22", "build"], ["include", "rclcpp/qos.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/image_processor.hpp:23", "build"], ["include", "sensor_msgs/msg/image.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/image_processor.hpp:27", "build"], ["include", "rclcpp/qos.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/imu_processor.hpp:23", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/imu_processor.hpp:24", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/imu_processor.hpp:25", "build"], ["include", "rclcpp/qos.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/pointcloud_processor.hpp:22", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/pointcloud_processor.hpp:26", "build"], ["include", "rclcpp/qos.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/scan_processor.hpp:22", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/OS1/processors/scan_processor.hpp:26", "build"], ["include", "pcl/point_types.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:22", "build"], ["include", "pcl/point_cloud.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:23", "build"], ["include", "pcl_conversions/pcl_conversions.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:24", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:29", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:30", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:31", "build"], ["include", "tf2/LinearMath/Transform.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:32", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:33", "build"], ["include", "ouster_msgs/msg/metadata.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/conversions.hpp:34", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/interfaces/data_processor_interface.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/interfaces/lifecycle_interface.hpp:19", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/interfaces/lifecycle_interface.hpp:20", "build"], ["include", "sensor_msgs/msg/image.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/ouster_driver.hpp:25", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/ouster_driver.hpp:26", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/ouster_driver.hpp:27", "build"], ["include", "std_srvs/srv/empty.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/ouster_driver.hpp:28", "build"], ["include", "ouster_msgs/srv/get_metadata.hpp", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/ouster_driver.hpp:29", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/ouster_driver.hpp:31", "build"], ["include", "pcl/point_types.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/point_os.hpp:18", "build"], ["include", "pcl/point_types.h", "ros2_ouster_drivers/ros2_ouster/include/ros2_ouster/scan_os.hpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_ouster_drivers/ros2_ouster/src/driver_types.cpp:16", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_ouster_drivers/ros2_ouster/src/driver_types.cpp:17", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_ouster_drivers/ros2_ouster/src/main.cpp:16", "build"], ["include", "rclcpp/qos.hpp", "ros2_ouster_drivers/ros2_ouster/src/ouster_driver.cpp:20", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ros2_ouster_drivers",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/SteveMacenski/ros2_ouster_drivers.git",
+ "version": "foxy-devel",
+ "warn": 2
+}

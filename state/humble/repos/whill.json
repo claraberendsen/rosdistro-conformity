@@ -1,0 +1,348 @@
+{
+ "commit": "3b10e6a59fce6b82e07db6fccc827836316e40f0",
+ "core": false,
+ "deny": 5,
+ "extractor": 3,
+ "findings": {
+  "whill": {
+   "deny": [],
+   "fingerprint": "f4500c80959afb999649",
+   "unresolved": false,
+   "warn": []
+  },
+  "whill_bringup": {
+   "deny": [],
+   "fingerprint": "12fe711304170b68c1b4",
+   "unresolved": false,
+   "warn": []
+  },
+  "whill_description": {
+   "deny": [["undeclared-dependency", "ament_lint_auto", "test", "find_package", "whill/whill_description/CMakeLists.txt:10"]],
+   "fingerprint": "7cac390ec834377db194",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake", "build", "find_package", ["whill/whill_description/CMakeLists.txt:4"], ["urdf"]]
+   ]
+  },
+  "whill_driver": {
+   "deny": [["undeclared-dependency", "geometry_msgs", "build", "find_package", "whill/whill_driver/CMakeLists.txt:13"], ["undeclared-dependency", "geometry_msgs", "build", "include", "whill/whill_driver/include/whill_driver/whill_node.hpp:18"], ["undeclared-dependency", "sensor_msgs", "build", "find_package", "whill/whill_driver/CMakeLists.txt:12"], ["undeclared-dependency", "sensor_msgs", "build", "include", "whill/whill_driver/include/whill_driver/whill_node.hpp:20"]],
+   "fingerprint": "f975a4ea995c8229b577",
+   "unresolved": false,
+   "warn": []
+  },
+  "whill_examples": {
+   "deny": [],
+   "fingerprint": "46d1805fb68fa6a05f00",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "whill": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 14,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "whill_driver",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "whill_bringup",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "whill_examples",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "whill_description",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "whill",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["George Mandokoro", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["whill", 4]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11]],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "whill/whill",
+   "refs": [["find_package", "ament_cmake", "whill/whill/CMakeLists.txt:4", "build"]]
+  },
+  "whill_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 11]],
+    "children": {
+     "description": 6,
+     "export": 10,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [],
+    "description": [[true, 6]],
+    "folder": "whill_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["George Mandokoro", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["whill_bringup", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "whill/whill_bringup",
+   "refs": []
+  },
+  "whill_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 11]],
+    "children": {
+     "description": 6,
+     "exec_depend": 9,
+     "export": 10,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "urdf",
+      null,
+      {},
+      9
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "whill_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["George Mandokoro", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["whill_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "whill/whill_description",
+   "refs": [["find_package", "ament_cmake", "whill/whill_description/CMakeLists.txt:4", "build"], ["find_package", "ament_lint_auto", "whill/whill_description/CMakeLists.txt:10", "test"]]
+  },
+  "whill_driver": {
+   "compiles": true,
+   "include": {
+    "whill_driver": {
+     "dirs": ["model_cr2"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "build_depend": 12,
+     "buildtool_depend": 10,
+     "depend": 11,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 17,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      11
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "whill_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "whill_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["George Mandokoro", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["whill_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "whill/whill_driver",
+   "refs": [["find_package", "ament_cmake", "whill/whill_driver/CMakeLists.txt:8", "build"], ["find_package", "rclcpp", "whill/whill_driver/CMakeLists.txt:9", "build"], ["find_package", "rclcpp_components", "whill/whill_driver/CMakeLists.txt:10", "build"], ["find_package", "std_msgs", "whill/whill_driver/CMakeLists.txt:11", "build"], ["find_package", "sensor_msgs", "whill/whill_driver/CMakeLists.txt:12", "build"], ["find_package", "geometry_msgs", "whill/whill_driver/CMakeLists.txt:13", "build"], ["find_package", "whill_msgs", "whill/whill_driver/CMakeLists.txt:14", "build"], ["include", "sys/epoll.h", "whill/whill_driver/include/whill_driver/model_cr2/hardware/serial_port.hpp:12", "build"], ["include", "whill_msgs/msg/model_cr2_state.hpp", "whill/whill_driver/include/whill_driver/model_cr2/whill.hpp:15", "build"], ["include", "whill_msgs/msg/speed_profile.hpp", "whill/whill_driver/include/whill_driver/model_cr2/whill.hpp:16", "build"], ["include", "rclcpp/rclcpp.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:15", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:16", "build"], ["include", "geometry_msgs/msg/twist.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:18", "build"], ["include", "std_msgs/msg/string.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:19", "build"], ["include", "sensor_msgs/msg/joy.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:20", "build"], ["include", "whill_msgs/msg/model_cr2_state.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:21", "build"], ["include", "whill_msgs/srv/set_battery_saving.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:22", "build"], ["include", "whill_msgs/srv/set_battery_voltage_out.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:23", "build"], ["include", "whill_msgs/srv/set_power.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:24", "build"], ["include", "whill_msgs/srv/set_speed_profile.hpp", "whill/whill_driver/include/whill_driver/whill_node.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "whill/whill_driver/src/entrypoint.cpp:11", "build"], ["include", "sys/ioctl.h", "whill/whill_driver/src/model_cr2/hardware/serial_port.cpp:13", "build"]]
+  },
+  "whill_examples": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 15]],
+    "children": {
+     "depend": 10,
+     "description": 6,
+     "export": 14,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "whill_msgs",
+      null,
+      {},
+      13
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "whill_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["George Mandokoro", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["whill_examples", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "whill/whill_examples",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "whill",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/whill-labs/ros2_whill.git",
+ "version": "humble",
+ "warn": 1
+}

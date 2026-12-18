@@ -1,0 +1,475 @@
+{
+ "commit": "f5d72f3e07cedc8dcf6882646de511a7c8896fd1",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ign_rviz": {
+   "deny": [],
+   "fingerprint": "e5fd7b5087b630992d41",
+   "unresolved": false,
+   "warn": [
+    ["license-separate", "Apache License, Version 2.0", "manifest", "several licenses in one tag", ["ign_rviz/ign_rviz/package.xml:10"], []],
+    ["transitive-only", "ament_cmake", "build", "find_package", ["ign_rviz/ign_rviz/CMakeLists.txt:23"], ["geometry_msgs", "ign_rviz_common", "ign_rviz_plugins", "nav_msgs", "rclcpp", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros", "visualization_msgs"]],
+    ["transitive-only", "ament_index_cpp", "build", "find_package, include", ["ign_rviz/ign_rviz/CMakeLists.txt:24", "ign_rviz/ign_rviz/src/rviz/application.cpp:17", "ign_rviz/ign_rviz/src/rviz/application.cpp:18"], ["ign_rviz_common", "ign_rviz_plugins", "rclcpp", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "std_msgs", "build", "include", ["ign_rviz/ign_rviz/src/rviz/rviz.cpp:29"], ["geometry_msgs", "ign_rviz_common", "ign_rviz_plugins", "nav_msgs", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros", "visualization_msgs"]]
+   ]
+  },
+  "ign_rviz_common": {
+   "deny": [],
+   "fingerprint": "824a6f4686252936022c",
+   "unresolved": false,
+   "warn": [
+    ["license-separate", "Apache License, Version 2.0", "manifest", "several licenses in one tag", ["ign_rviz/ign_rviz_common/package.xml:10"], []],
+    ["transitive-only", "ament_cmake", "build", "find_package", ["ign_rviz/ign_rviz_common/CMakeLists.txt:15"], ["geometry_msgs", "rclcpp", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]],
+    ["transitive-only", "std_msgs", "build", "find_package", ["ign_rviz/ign_rviz_common/CMakeLists.txt:17"], ["geometry_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]]
+   ]
+  },
+  "ign_rviz_plugins": {
+   "deny": [],
+   "fingerprint": "f3a4ae62d1fdb999414e",
+   "unresolved": false,
+   "warn": [
+    ["license-separate", "Apache License, Version 2.0", "manifest", "several licenses in one tag", ["ign_rviz/ign_rviz_plugins/package.xml:10"], []],
+    ["transitive-only", "ament_cmake", "build", "find_package", ["ign_rviz/ign_rviz_plugins/CMakeLists.txt:15"], ["geometry_msgs", "ign_rviz_common", "nav_msgs", "rclcpp", "sensor_msgs", "tf2_msgs", "tf2_ros", "urdf", "visualization_msgs"]],
+    ["transitive-only", "ament_index_cpp", "build", "include", ["ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerManager.cpp:19", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerManager.cpp:20", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:27", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:28"], ["ign_rviz_common", "rclcpp", "tf2_ros", "urdf"]],
+    ["transitive-only", "std_msgs", "build", "find_package, include", ["ign_rviz/ign_rviz_plugins/CMakeLists.txt:20", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerManager.hpp:23", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/RobotModelDisplay.hpp:31"], ["geometry_msgs", "ign_rviz_common", "nav_msgs", "sensor_msgs", "tf2_msgs", "tf2_ros", "visualization_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "ign_rviz": {
+   "compiles": true,
+   "include": {
+    "ignition": {
+     "dirs": ["rviz"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "depend": 12,
+     "description": 6,
+     "export": 32,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 29,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ign_rviz_common",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ign_rviz_plugins",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ignition-math6",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "ignition-gui6",
+      "$IGNITION_VERSION == 'fortress'",
+      {},
+      25
+     ],
+     [
+      "depend",
+      "ignition-common4",
+      "$IGNITION_VERSION == ''",
+      {},
+      26
+     ],
+     [
+      "depend",
+      "ignition-gui6",
+      "$IGNITION_VERSION == ''",
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ign_rviz",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License, Version 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Sarathkrishnan Ramesh", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ign_rviz", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "ign_rviz/ign_rviz",
+   "refs": [["find_package", "Qt5", "ign_rviz/ign_rviz/CMakeLists.txt:15", "build"], ["find_package", "ament_cmake", "ign_rviz/ign_rviz/CMakeLists.txt:23", "build"], ["find_package", "ament_index_cpp", "ign_rviz/ign_rviz/CMakeLists.txt:24", "build"], ["find_package", "geometry_msgs", "ign_rviz/ign_rviz/CMakeLists.txt:25", "build"], ["find_package", "rclcpp", "ign_rviz/ign_rviz/CMakeLists.txt:26", "build"], ["find_package", "sensor_msgs", "ign_rviz/ign_rviz/CMakeLists.txt:27", "build"], ["find_package", "nav_msgs", "ign_rviz/ign_rviz/CMakeLists.txt:28", "build"], ["find_package", "tf2_geometry_msgs", "ign_rviz/ign_rviz/CMakeLists.txt:29", "build"], ["find_package", "tf2_msgs", "ign_rviz/ign_rviz/CMakeLists.txt:30", "build"], ["find_package", "tf2_ros", "ign_rviz/ign_rviz/CMakeLists.txt:31", "build"], ["find_package", "visualization_msgs", "ign_rviz/ign_rviz/CMakeLists.txt:32", "build"], ["find_package", "ign_rviz_common", "ign_rviz/ign_rviz/CMakeLists.txt:35", "build"], ["find_package", "ign_rviz_plugins", "ign_rviz/ign_rviz/CMakeLists.txt:36", "build"], ["find_package", "ignition-math6", "ign_rviz/ign_rviz/CMakeLists.txt:37", "build"], ["find_package", "ignition-gui6", "ign_rviz/ign_rviz/CMakeLists.txt:40", "build"], ["find_package", "ignition-common4", "ign_rviz/ign_rviz/CMakeLists.txt:43", "build"], ["find_package", "ament_lint_auto", "ign_rviz/ign_rviz/CMakeLists.txt:101", "test"], ["include", "ignition/gui/qt.h", "ign_rviz/ign_rviz/include/ignition/rviz/rviz.hpp:24", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz/include/ignition/rviz/rviz.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_rviz/ign_rviz/include/ignition/rviz/rviz.hpp:28", "build"], ["include", "ignition/rviz/plugins/message_display_base.hpp", "ign_rviz/ign_rviz/include/ignition/rviz/rviz.hpp:30", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "ign_rviz/ign_rviz/src/rviz/application.cpp:17", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_rviz/ign_rviz/src/rviz/application.cpp:18", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz/src/rviz/application.cpp:21", "build"], ["include", "ignition/gui/MainWindow.hh", "ign_rviz/ign_rviz/src/rviz/application.cpp:22", "build"], ["include", "ignition/gui/qt.h", "ign_rviz/ign_rviz/src/rviz/application.cpp:23", "build"], ["include", "ignition/common/Console.hh", "ign_rviz/ign_rviz/src/rviz/application.cpp:28", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:21", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:22", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:23", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:24", "build"], ["include", "nav_msgs/msg/path.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:25", "build"], ["include", "sensor_msgs/msg/image.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:26", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:27", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:28", "build"], ["include", "std_msgs/msg/string.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:29", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:30", "build"], ["include", "visualization_msgs/msg/marker.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:31", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "ign_rviz/ign_rviz/src/rviz/rviz.cpp:32", "build"]]
+  },
+  "ign_rviz_common": {
+   "compiles": true,
+   "include": {
+    "ignition": {
+     "dirs": ["rviz"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "depend": 12,
+     "description": 6,
+     "export": 26,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ignition-math6",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "ignition-gui6",
+      "$IGNITION_VERSION == 'fortress'",
+      {},
+      20
+     ],
+     [
+      "depend",
+      "ignition-gui6",
+      "$IGNITION_VERSION == ''",
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ign_rviz_common",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License, Version 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Sarathkrishnan Ramesh", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ign_rviz_common", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "ign_rviz/ign_rviz_common",
+   "refs": [["find_package", "ament_cmake", "ign_rviz/ign_rviz_common/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "ign_rviz/ign_rviz_common/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "ign_rviz/ign_rviz_common/CMakeLists.txt:17", "build"], ["find_package", "geometry_msgs", "ign_rviz/ign_rviz_common/CMakeLists.txt:18", "build"], ["find_package", "tf2_geometry_msgs", "ign_rviz/ign_rviz_common/CMakeLists.txt:19", "build"], ["find_package", "tf2_msgs", "ign_rviz/ign_rviz_common/CMakeLists.txt:20", "build"], ["find_package", "tf2_ros", "ign_rviz/ign_rviz_common/CMakeLists.txt:21", "build"], ["find_package", "Qt5Widgets", "ign_rviz/ign_rviz_common/CMakeLists.txt:23", "build"], ["find_package", "ignition-math6", "ign_rviz/ign_rviz_common/CMakeLists.txt:26", "build"], ["find_package", "ignition-gui6", "ign_rviz/ign_rviz_common/CMakeLists.txt:29", "build"], ["find_package", "ament_lint_auto", "ign_rviz/ign_rviz_common/CMakeLists.txt:92", "test"], ["include", "tf2_ros/buffer.h", "ign_rviz/ign_rviz_common/include/ignition/rviz/common/frame_manager.hpp:19", "build"], ["include", "tf2_ros/transform_listener.h", "ign_rviz/ign_rviz_common/include/ignition/rviz/common/frame_manager.hpp:20", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_common/include/ignition/rviz/common/frame_manager.hpp:21", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "ign_rviz/ign_rviz_common/include/ignition/rviz/common/frame_manager.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_rviz/ign_rviz_common/include/ignition/rviz/common/frame_manager.hpp:30", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_common/src/rviz/common/frame_manager.cpp:15", "build"], ["include", "ignition/gui/MainWindow.hh", "ign_rviz/ign_rviz_common/src/rviz/common/frame_manager.cpp:16", "build"]]
+  },
+  "ign_rviz_plugins": {
+   "compiles": true,
+   "include": {
+    "ignition": {
+     "dirs": ["rviz"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "depend": 12,
+     "description": 6,
+     "export": 33,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ign_rviz_common",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ignition-math6",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "ignition-gui6",
+      "$IGNITION_VERSION == 'fortress'",
+      {},
+      24
+     ],
+     [
+      "depend",
+      "ignition-rendering6",
+      "$IGNITION_VERSION == 'fortress'",
+      {},
+      25
+     ],
+     [
+      "depend",
+      "ignition-common4",
+      "$IGNITION_VERSION == ''",
+      {},
+      26
+     ],
+     [
+      "depend",
+      "ignition-gui6",
+      "$IGNITION_VERSION == ''",
+      {},
+      27
+     ],
+     [
+      "depend",
+      "ignition-rendering6",
+      "$IGNITION_VERSION == ''",
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ign_rviz_plugins",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License, Version 2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Sarathkrishnan Ramesh", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ign_rviz_plugins", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "ign_rviz/ign_rviz_plugins",
+   "refs": [["find_package", "ament_cmake", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:15", "build"], ["find_package", "geometry_msgs", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:16", "build"], ["find_package", "nav_msgs", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:18", "build"], ["find_package", "sensor_msgs", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:19", "build"], ["find_package", "std_msgs", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:20", "build"], ["find_package", "tf2_msgs", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:21", "build"], ["find_package", "tf2_ros", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:22", "build"], ["find_package", "urdf", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:23", "build"], ["find_package", "visualization_msgs", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:24", "build"], ["find_package", "ignition-math6", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:27", "build"], ["find_package", "ignition-gui6", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:29", "build"], ["find_package", "ignition-common4", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:32", "build"], ["find_package", "ignition-rendering6", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:35", "build"], ["find_package", "Qt5Widgets", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:40", "build"], ["find_package", "ign_rviz_common", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:42", "build"], ["find_package", "ament_lint_auto", "ign_rviz/ign_rviz_plugins/CMakeLists.txt:337", "test"], ["include", "ignition/gui/qt.h", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/AxesDisplay.hpp:21", "build"], ["include", "ignition/gui/Plugin.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/AxesDisplay.hpp:22", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/AxesDisplay.hpp:24", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/GPSDisplay.hpp:22", "build"], ["include", "ignition/gui/qt.h", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/GlobalOptions.hpp:19", "build"], ["include", "ignition/gui/Plugin.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/GlobalOptions.hpp:20", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/GlobalOptions.hpp:23", "build"], ["include", "ignition/math/Color.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/GlobalOptions.hpp:24", "build"], ["include", "ignition/rviz/common/frame_manager.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/GlobalOptions.hpp:33", "build"], ["include", "sensor_msgs/msg/image.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/ImageDisplay.hpp:27", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/LaserScanDisplay.hpp:18", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/LaserScanDisplay.hpp:25", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerArrayDisplay.hpp:18", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerArrayDisplay.hpp:25", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerDisplay.hpp:18", "build"], ["include", "visualization_msgs/msg/marker.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerDisplay.hpp:25", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerManager.hpp:18", "build"], ["include", "geometry_msgs/msg/pose.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerManager.hpp:22", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerManager.hpp:23", "build"], ["include", "visualization_msgs/msg/marker.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerManager.hpp:24", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/MarkerManager.hpp:25", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PathDisplay.hpp:18", "build"], ["include", "nav_msgs/msg/path.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PathDisplay.hpp:26", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PointStampedDisplay.hpp:18", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PointStampedDisplay.hpp:28", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PolygonDisplay.hpp:18", "build"], ["include", "geometry_msgs/msg/polygon_stamped.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PolygonDisplay.hpp:25", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PoseArrayDisplay.hpp:18", "build"], ["include", "geometry_msgs/msg/pose_array.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PoseArrayDisplay.hpp:27", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PoseDisplay.hpp:18", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/PoseDisplay.hpp:28", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/RobotModelDisplay.hpp:18", "build"], ["include", "urdf/model.h", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/RobotModelDisplay.hpp:19", "build"], ["include", "std_msgs/msg/string.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/RobotModelDisplay.hpp:31", "build"], ["include", "ignition/rendering.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/TFDisplay.hpp:18", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/TFDisplay.hpp:27", "build"], ["include", "ignition/gui/qt.h", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/message_display_base.hpp:22", "build"], ["include", "ignition/gui/Plugin.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/message_display_base.hpp:23", "build"], ["include", "ignition/gui/MainWindow.hh", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/message_display_base.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/message_display_base.hpp:27", "build"], ["include", "rclcpp/qos.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/message_display_base.hpp:28", "build"], ["include", "ignition/rviz/common/frame_manager.hpp", "ign_rviz/ign_rviz_plugins/include/ignition/rviz/plugins/message_display_base.hpp:30", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/AxesDisplay.cpp:16", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/AxesDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/AxesDisplay.cpp:18", "build"], ["include", "ignition/rviz/common/rviz_events.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/AxesDisplay.cpp:26", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/GPSDisplay.cpp:17", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/GlobalOptions.cpp:15", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/GlobalOptions.cpp:16", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/GlobalOptions.cpp:17", "build"], ["include", "ignition/rviz/common/rviz_events.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/GlobalOptions.cpp:25", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/ImageDisplay.cpp:17", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/ImageDisplay.cpp:18", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/LaserScanDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/LaserScanDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/LaserScanDisplay.cpp:19", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/LaserScanDisplay.cpp:20", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerArrayDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerArrayDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerArrayDisplay.cpp:19", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerArrayDisplay.cpp:20", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerDisplay.cpp:19", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerDisplay.cpp:20", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerManager.cpp:19", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerManager.cpp:20", "build"], ["include", "rclcpp/logger.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerManager.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/MarkerManager.cpp:22", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PathDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PathDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PathDisplay.cpp:19", "build"], ["include", "ignition/math/Quaternion.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PathDisplay.cpp:20", "build"], ["include", "ignition/math/Vector3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PathDisplay.cpp:21", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PathDisplay.cpp:22", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PointStampedDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PointStampedDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PointStampedDisplay.cpp:19", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PointStampedDisplay.cpp:20", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PolygonDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PolygonDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PolygonDisplay.cpp:19", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PolygonDisplay.cpp:20", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseArrayDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseArrayDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseArrayDisplay.cpp:19", "build"], ["include", "ignition/math/Quaternion.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseArrayDisplay.cpp:20", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseArrayDisplay.cpp:21", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseDisplay.cpp:19", "build"], ["include", "ignition/math/Quaternion.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseDisplay.cpp:20", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/PoseDisplay.cpp:21", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:18", "build"], ["include", "ignition/math/Color.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:19", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:20", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:21", "build"], ["include", "ament_index_cpp/get_package_prefix.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:27", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/RobotModelDisplay.cpp:28", "build"], ["include", "ignition/gui/Application.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/TFDisplay.cpp:17", "build"], ["include", "ignition/gui/GuiEvents.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/TFDisplay.cpp:18", "build"], ["include", "ignition/math/Pose3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/TFDisplay.cpp:19", "build"], ["include", "ignition/math/Quaternion.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/TFDisplay.cpp:20", "build"], ["include", "ignition/math/Vector3.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/TFDisplay.cpp:21", "build"], ["include", "ignition/plugin/Register.hh", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/TFDisplay.cpp:22", "build"], ["include", "ignition/rviz/common/rviz_events.hpp", "ign_rviz/ign_rviz_plugins/src/rviz/plugins/TFDisplay.cpp:30", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ign_rviz",
+ "updated": "2026-12-16T02:52:17Z",
+ "url": "https://github.com/ignitionrobotics/ign-rviz.git",
+ "version": "main",
+ "warn": 11
+}

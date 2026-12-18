@@ -1,0 +1,541 @@
+{
+ "commit": "0ab1a7701f081eceadd465a6b5f6689d9c8d0e0b",
+ "core": true,
+ "deny": 2,
+ "extractor": 3,
+ "findings": {
+  "ament_cmake_ros": {
+   "deny": [["dependency-cycle", "rmw_test_fixture_implementation", "group", "cycle: ament_cmake_ros \u2192 rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_connextdds \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros", "ament_cmake_ros/ament_cmake_ros/package.xml:1"]],
+   "fingerprint": "ce9fc5d576f2d09c24cd",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ament_cmake_ros/ament_cmake_ros/package.xml:3"], []]
+   ]
+  },
+  "ament_cmake_ros_core": {
+   "deny": [],
+   "fingerprint": "26ae9608eb7e31be6251",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ament_cmake_ros/ament_cmake_ros_core/package.xml:3"], []]
+   ]
+  },
+  "domain_coordinator": {
+   "deny": [],
+   "fingerprint": "7bc522e522f85990d41a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ament_cmake_ros/domain_coordinator/package.xml:3"], []]
+   ]
+  },
+  "rmw_test_fixture": {
+   "deny": [],
+   "fingerprint": "28168ee3ccf98370f122",
+   "unresolved": false,
+   "warn": []
+  },
+  "rmw_test_fixture_implementation": {
+   "deny": [["dependency-cycle", "rmw_implementation", "group", "cycle: rmw_test_fixture_implementation \u2192 rmw_implementation \u2192 rmw_connextdds \u2192 rmw_dds_common \u2192 rosidl_default_generators \u2192 rosidl_core_generators \u2192 rosidlcpp_typesupport_fastrtps_c \u2192 ament_cmake_ros \u2192 rmw_test_fixture_implementation", "ament_cmake_ros/rmw_test_fixture_implementation/package.xml:1"]],
+   "fingerprint": "7c5e13588368aa7f5b59",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "ament_cmake_ros": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "buildtool_export_depend": 17,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 28,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 25,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rmw_test_fixture_implementation",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ament_cmake_ros",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Brandon Ong", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ament_cmake_ros", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.16.2", null, 5]]
+   },
+   "path": "ament_cmake_ros/ament_cmake_ros",
+   "refs": [["find_package", "ament_cmake", "ament_cmake_ros/ament_cmake_ros/CMakeLists.txt:5", "build"], ["find_package", "ament_lint_auto", "ament_cmake_ros/ament_cmake_ros/CMakeLists.txt:11", "test"]]
+  },
+  "ament_cmake_ros_core": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 15,
+     "buildtool_export_depend": 19,
+     "description": 6,
+     "export": 25,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_export_dependencies",
+      null,
+      {},
+      16
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_export_targets",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_core",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_libraries",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ament_cmake_ros_core",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Brandon Ong", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ament_cmake_ros_core", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.16.2", null, 5]]
+   },
+   "path": "ament_cmake_ros/ament_cmake_ros_core",
+   "refs": [["find_package", "ament_cmake_core", "ament_cmake_ros/ament_cmake_ros_core/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_export_dependencies", "ament_cmake_ros/ament_cmake_ros_core/CMakeLists.txt:6", "build"], ["find_package", "ament_cmake_export_targets", "ament_cmake_ros/ament_cmake_ros_core/CMakeLists.txt:7", "build"], ["find_package", "ament_lint_auto", "ament_cmake_ros/ament_cmake_ros_core/CMakeLists.txt:12", "test"]]
+  },
+  "domain_coordinator": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 22]],
+    "children": {
+     "author": 12,
+     "description": 6,
+     "export": 21,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 15,
+     "version": 5
+    },
+    "deps": [
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_xmllint",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "domain_coordinator",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Brandon Ong", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["domain_coordinator", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.16.2", null, 5]]
+   },
+   "path": "ament_cmake_ros/domain_coordinator",
+   "refs": []
+  },
+  "rmw_test_fixture": {
+   "compiles": false,
+   "include": {
+    "rmw_test_fixture": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 12,
+     "build_depend": 17,
+     "build_export_depend": 19,
+     "buildtool_depend": 14,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "rmw",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_export_depend",
+      "rmw",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmw_test_fixture",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Brandon Ong", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmw_test_fixture", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.16.2", null, 5]]
+   },
+   "path": "ament_cmake_ros/rmw_test_fixture",
+   "refs": [["find_package", "ament_cmake", "ament_cmake_ros/rmw_test_fixture/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_ros_core", "ament_cmake_ros/rmw_test_fixture/CMakeLists.txt:5", "build"], ["find_package", "rmw", "ament_cmake_ros/rmw_test_fixture/CMakeLists.txt:6", "build"], ["find_package", "ament_lint_auto", "ament_cmake_ros/rmw_test_fixture/CMakeLists.txt:27", "test"], ["include", "rmw/macros.h", "ament_cmake_ros/rmw_test_fixture/include/rmw_test_fixture/rmw_test_fixture.h:23", "build"], ["include", "rmw/types.h", "ament_cmake_ros/rmw_test_fixture/include/rmw_test_fixture/rmw_test_fixture.h:24", "build"]]
+  },
+  "rmw_test_fixture_implementation": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 12,
+     "build_depend": 17,
+     "buildtool_depend": 14,
+     "depend": 23,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 33,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 28,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_ros_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "python3-dev",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "rmw_implementation",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "rmw_implementation_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rpyutils",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rmw_test_fixture",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "rmw_test_fixture_implementation",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Brandon Ong", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rmw_test_fixture_implementation", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.16.2", null, 5]]
+   },
+   "path": "ament_cmake_ros/rmw_test_fixture_implementation",
+   "refs": [["find_package", "Python3", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:23", "build"], ["find_package", "ament_cmake", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:25", "build"], ["find_package", "ament_cmake_ros_core", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:26", "build"], ["find_package", "rcpputils", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:28", "build"], ["find_package", "rcutils", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:29", "build"], ["find_package", "rmw", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:30", "build"], ["find_package", "rmw_implementation_cmake", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:31", "build"], ["find_package", "rmw_test_fixture", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:32", "build"], ["find_package", "ament_lint_auto", "ament_cmake_ros/rmw_test_fixture_implementation/CMakeLists.txt:106", "test"], ["include", "rmw_test_fixture_default/rmw_test_fixture_default.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:15", "build"], ["include", "netinet/in.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:39", "build"], ["include", "sys/socket.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:41", "build"], ["include", "rcutils/env.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:45", "build"], ["include", "rcutils/format_string.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:46", "build"], ["include", "rcutils/process.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:47", "build"], ["include", "rcutils/strdup.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:48", "build"], ["include", "rmw/types.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.c:49", "build"], ["include", "rmw/types.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_default/rmw_test_fixture_default.h:23", "build"], ["include", "rmw/macros.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation.cpp:17", "build"], ["include", "rmw/rmw.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation.cpp:18", "build"], ["include", "rmw/types.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation.cpp:19", "build"], ["include", "rmw_test_fixture/rmw_test_fixture.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation.cpp:21", "build"], ["include", "rcpputils/env.hpp", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation.cpp:31", "build"], ["include", "rcpputils/shared_library.hpp", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation.cpp:32", "build"], ["include", "rcutils/allocator.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation_py.c:23", "build"], ["include", "rcutils/strdup.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation_py.c:24", "build"], ["include", "rcutils/types.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation_py.c:25", "build"], ["include", "rmw/convert_rcutils_ret_to_rmw_ret.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation_py.c:26", "build"], ["include", "rmw_test_fixture/rmw_test_fixture.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/rmw_test_fixture_implementation_py.c:27", "build"], ["include", "rcutils/allocator.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/run_rmw_isolated.c:22", "build"], ["include", "rcutils/process.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/run_rmw_isolated.c:23", "build"], ["include", "rcutils/strdup.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/run_rmw_isolated.c:24", "build"], ["include", "rcutils/types.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/run_rmw_isolated.c:25", "build"], ["include", "rmw_test_fixture/rmw_test_fixture.h", "ament_cmake_ros/rmw_test_fixture_implementation/src/run_rmw_isolated.c:27", "build"], ["include", "rmw_test_fixture/rmw_test_fixture.h", "ament_cmake_ros/rmw_test_fixture_implementation/test/rmw_mockmock_test_fixture.c:15", "test"], ["include", "rcutils/env.h", "ament_cmake_ros/rmw_test_fixture_implementation/test/rmw_mockmock_test_fixture.c:17", "test"], ["include", "rmw/types.h", "ament_cmake_ros/rmw_test_fixture_implementation/test/rmw_mockmock_test_fixture.c:18", "test"], ["include", "gtest/gtest.h", "ament_cmake_ros/rmw_test_fixture_implementation/test/test_fixture_start_stop.cpp:15", "test"], ["include", "rmw_test_fixture/rmw_test_fixture.h", "ament_cmake_ros/rmw_test_fixture_implementation/test/test_fixture_start_stop.cpp:16", "test"], ["include", "rcpputils/env.hpp", "ament_cmake_ros/rmw_test_fixture_implementation/test/test_fixture_start_stop.cpp:18", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "ament_cmake_ros",
+ "updated": "2026-12-16T02:52:17Z",
+ "url": "https://github.com/ros2/ament_cmake_ros.git",
+ "version": "rolling",
+ "warn": 3
+}

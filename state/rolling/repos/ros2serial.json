@@ -1,0 +1,1006 @@
+{
+ "commit": "36e60aaa10a96957f2b7e50e8f82304190d0cfb1",
+ "core": false,
+ "deny": 54,
+ "extractor": 3,
+ "findings": {
+  "r2s_arduino": {
+   "deny": [],
+   "fingerprint": "99957c7a27e08beb6de3",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "arduino", "manifest", "folder name", ["ros2serial/ports/arduino/package.xml:4"], []]
+   ]
+  },
+  "r2s_bench_nodes": {
+   "deny": [],
+   "fingerprint": "2412d08b7dabc4935b83",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "bench_pkg", "manifest", "folder name", ["ros2serial/benchmark/bridge/bench_pkg/package.xml:4"], []]
+   ]
+  },
+  "r2s_bridge": {
+   "deny": [["undeclared-dependency", "sensor_msgs", "build", "find_package", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:106"], ["undeclared-dependency", "sensor_msgs", "build", "include", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:25"], ["undeclared-dependency", "sensor_msgs", "build", "include", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:26"], ["undeclared-dependency", "sensor_msgs", "build", "include", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:24"], ["undeclared-dependency", "sensor_msgs", "build", "include", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:25"], ["undeclared-dependency", "tf2_msgs", "build", "find_package", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:108"], ["undeclared-dependency", "tf2_msgs", "build", "include", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:28"], ["undeclared-dependency", "tf2_msgs", "build", "include", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:27"]],
+   "fingerprint": "84ff87e2f6c7acd67310",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "build", "include", ["ros2serial/bridge/r2s_bridge/include/r2s_bridge/server_waker.hpp:13", "ros2serial/bridge/r2s_bridge/src/bridge.cpp:10", "ros2serial/bridge/r2s_bridge/src/bridge.cpp:9", "ros2serial/bridge/r2s_bridge/src/router.cpp:36", "ros2serial/bridge/r2s_bridge/src/router.cpp:37", "ros2serial/bridge/r2s_bridge/src/router.cpp:39", "ros2serial/bridge/r2s_bridge/src/router.cpp:46", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:10", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:13", "ros2serial/bridge/r2s_bridge/test/test_link_waitable.cpp:10", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:9"], ["launch_ros", "rcl_action", "rclcpp", "rclcpp_components"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["ros2serial/bridge/r2s_bridge/src/bridge.cpp:21", "ros2serial/bridge/r2s_bridge/src/router.cpp:24", "ros2serial/bridge/r2s_bridge/src/router.cpp:25"], ["launch_ros", "rcl_action", "rclcpp", "rclcpp_components"]],
+    ["transitive-only", "rcutils", "build", "include", ["ros2serial/bridge/r2s_bridge/src/converter.cpp:16"], ["action_msgs", "diagnostic_msgs", "launch_ros", "rcl_action", "rclcpp", "rclcpp_components", "rcpputils", "rmw", "rosidl_runtime_cpp", "rosidl_typesupport_introspection_cpp"]],
+    ["transitive-only", "rosidl_runtime_c", "build", "include", ["ros2serial/bridge/r2s_bridge/include/r2s_bridge/action_types.hpp:19", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/service_types.hpp:17", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:13", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:14", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:53", "ros2serial/bridge/r2s_bridge/test/test_bridge_threading.cpp:33", "ros2serial/bridge/r2s_bridge/test/test_diagnostics.cpp:32", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:34", "ros2serial/bridge/r2s_bridge/test/test_router_publish_failure.cpp:27"], ["action_msgs", "diagnostic_msgs", "launch_ros", "rcl_action", "rclcpp", "rclcpp_components", "rmw", "rosidl_runtime_cpp", "rosidl_typesupport_introspection_cpp"]],
+    ["transitive-only", "std_msgs", "build", "find_package, include", ["ros2serial/bridge/r2s_bridge/CMakeLists.txt:107", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:27", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:26"], ["diagnostic_msgs"]]
+   ]
+  },
+  "r2s_bridge_tests": {
+   "deny": [],
+   "fingerprint": "e0ec5ee14cddd23c62d6",
+   "unresolved": false,
+   "warn": []
+  },
+  "r2s_core": {
+   "deny": [],
+   "fingerprint": "dcf791579901b06e8e86",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "core", "manifest", "folder name", ["ros2serial/core/package.xml:4"], []]
+   ]
+  },
+  "r2s_cpp": {
+   "deny": [],
+   "fingerprint": "8b9a80b4d12ce2a55ada",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "cpp", "manifest", "folder name", ["ros2serial/cpp/package.xml:4"], []]
+   ]
+  },
+  "r2s_examples": {
+   "deny": [],
+   "fingerprint": "910b16f41263d5928352",
+   "unresolved": false,
+   "warn": []
+  },
+  "r2s_gen": {
+   "deny": [["undeclared-dependency", "builtin_interfaces", "test", "include", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:16"], ["undeclared-dependency", "builtin_interfaces", "test", "include", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:17"], ["undeclared-dependency", "builtin_interfaces", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:33"], ["undeclared-dependency", "builtin_interfaces", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:34"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:18"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:35"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:36"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:37"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:38"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:39"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:40"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:41"], ["undeclared-dependency", "geometry_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:42"], ["undeclared-dependency", "sensor_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:43"], ["undeclared-dependency", "sensor_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:44"], ["undeclared-dependency", "sensor_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:45"], ["undeclared-dependency", "sensor_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:46"], ["undeclared-dependency", "sensor_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:47"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:48"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:49"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:50"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:51"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:52"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:53"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:54"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:55"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:56"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:57"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:58"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:59"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:60"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:61"], ["undeclared-dependency", "std_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:62"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:63"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:64"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:65"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:66"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:67"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:68"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:69"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:70"], ["undeclared-dependency", "std_srvs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:71"], ["undeclared-dependency", "tf2_msgs", "test", "include", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:19"], ["undeclared-dependency", "tf2_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:72"], ["undeclared-dependency", "tf2_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:73"], ["undeclared-dependency", "tf2_msgs", "test", "include", "ros2serial/gen/tests/golden/bundle/ros2serial.h:74"]],
+   "fingerprint": "2b2fcb10781cac09e42a",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "gen", "manifest", "folder name", ["ros2serial/gen/package.xml:4"], []]
+   ]
+  },
+  "r2s_rosidl": {
+   "deny": [],
+   "fingerprint": "854563852df806030b97",
+   "unresolved": false,
+   "warn": []
+  },
+  "ros2serial": {
+   "deny": [],
+   "fingerprint": "e5dcd2b81026d291eee5",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "r2s_arduino": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 13]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "export": 12,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "arduino",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_arduino", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/ports/arduino",
+   "refs": [["find_package", "ament_cmake", "ros2serial/ports/arduino/CMakeLists.txt:10", "build"], ["include", "r2s/r2s_port.h", "ros2serial/ports/arduino/r2s_arduino_port.cpp:8", "build"], ["include", "r2s/r2s_port.h", "ros2serial/ports/arduino/tests/test_arduino_port.cpp:12", "test"]]
+  },
+  "r2s_bench_nodes": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "class_loader",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcl_action",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "r2s_bridge",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosidl_runtime_cpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "bench_pkg",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_bench_nodes", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.5.0", null, 5]]
+   },
+   "path": "ros2serial/benchmark/bridge/bench_pkg",
+   "refs": [["find_package", "action_msgs", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:12", "build"], ["find_package", "ament_cmake", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:13", "build"], ["find_package", "class_loader", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:14", "build"], ["find_package", "diagnostic_msgs", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_components", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:17", "build"], ["find_package", "rcl_action", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:18", "build"], ["find_package", "rmw", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:19", "build"], ["find_package", "r2s_bridge", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:20", "build"], ["find_package", "rosidl_runtime_cpp", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:21", "build"], ["find_package", "rosidl_typesupport_introspection_cpp", "ros2serial/benchmark/bridge/bench_pkg/CMakeLists.txt:22", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/benchmark/bridge/bench_pkg/src/empty_node.cpp:9", "build"], ["include", "class_loader/class_loader.hpp", "ros2serial/benchmark/bridge/bench_pkg/src/executor_bridge.cpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/benchmark/bridge/bench_pkg/src/executor_bridge.cpp:20", "build"], ["include", "rclcpp/executors/events_cbg_executor/events_cbg_executor.hpp", "ros2serial/benchmark/bridge/bench_pkg/src/executor_bridge.cpp:21", "build"], ["include", "rclcpp_components/node_factory.hpp", "ros2serial/benchmark/bridge/bench_pkg/src/executor_bridge.cpp:22", "build"], ["include", "r2s_bridge/bridge.hpp", "ros2serial/benchmark/bridge/bench_pkg/src/executor_bridge.cpp:24", "build"]]
+  },
+  "r2s_bridge": {
+   "compiles": true,
+   "include": {
+    "r2s_bridge": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 37]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 36,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rcl_action",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rmw",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "r2s_core",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rosidl_runtime_cpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rosidl_typesupport_introspection_cpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "class_loader",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "geometry_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "rclcpp_action",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "std_srvs",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "tf2_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "yaml-cpp",
+      null,
+      {},
+      34
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "r2s_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_bridge", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/bridge/r2s_bridge",
+   "refs": [["find_package", "ament_cmake", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:35", "build"], ["find_package", "action_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:36", "build"], ["find_package", "r2s_core", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:37", "build"], ["find_package", "rclcpp", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:38", "build"], ["find_package", "rclcpp_components", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:39", "build"], ["find_package", "rcl_action", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:40", "build"], ["find_package", "rmw", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:41", "build"], ["find_package", "rosidl_runtime_cpp", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:42", "build"], ["find_package", "rosidl_typesupport_introspection_cpp", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:43", "build"], ["find_package", "diagnostic_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:44", "build"], ["find_package", "sensor_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:106", "build"], ["find_package", "std_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:107", "build"], ["find_package", "tf2_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:108", "build"], ["find_package", "ament_lint_auto", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:169", "test"], ["find_package", "ament_cmake_gtest", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:173", "test"], ["find_package", "class_loader", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:174", "test"], ["find_package", "yaml-cpp", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:175", "test"], ["find_package", "geometry_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:274", "test"], ["find_package", "rcl_interfaces", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:275", "test"], ["find_package", "sensor_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:276", "test"], ["find_package", "std_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:277", "test"], ["find_package", "std_srvs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:278", "test"], ["find_package", "tf2_msgs", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:279", "test"], ["find_package", "rclcpp_action", "ros2serial/bridge/r2s_bridge/CMakeLists.txt:350", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/fuzz/bridge_router_harness.hpp:24", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:25", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:26", "build"], ["include", "std_msgs/msg/int32_multi_array.hpp", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:27", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "ros2serial/bridge/r2s_bridge/fuzz/bridge_seed_probe.cpp:28", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:24", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:25", "build"], ["include", "std_msgs/msg/int32_multi_array.hpp", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:26", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "ros2serial/bridge/r2s_bridge/fuzz/fuzz_bridge_converter.cpp:27", "build"], ["include", "rcpputils/shared_library.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/action_types.hpp:18", "build"], ["include", "rosidl_runtime_c/action_type_support_struct.h", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/action_types.hpp:19", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/action_types.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/bridge.hpp:17", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/bridge.hpp:19", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/diagnostics.hpp:14", "build"], ["include", "rclcpp/version.h", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/link_waitable.hpp:12", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/link_waitable.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/router.hpp:22", "build"], ["include", "rcl/service.h", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/server_waker.hpp:13", "build"], ["include", "rcl_action/action_server.h", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/server_waker.hpp:14", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/server_waker.hpp:24", "build"], ["include", "rcpputils/shared_library.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/service_types.hpp:16", "build"], ["include", "rosidl_runtime_c/service_type_support_struct.h", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/service_types.hpp:17", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/service_types.hpp:18", "build"], ["include", "sys/types.h", "ros2serial/bridge/r2s_bridge/include/r2s_bridge/termios_transport.hpp:10", "build"], ["include", "rclcpp/typesupport_helpers.hpp", "ros2serial/bridge/r2s_bridge/src/action_types.cpp:9", "build"], ["include", "rosidl_runtime_cpp/message_initialization.hpp", "ros2serial/bridge/r2s_bridge/src/action_types.cpp:10", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "ros2serial/bridge/r2s_bridge/src/action_types.cpp:11", "build"], ["include", "rcl/error_handling.h", "ros2serial/bridge/r2s_bridge/src/bridge.cpp:9", "build"], ["include", "rcl/timer.h", "ros2serial/bridge/r2s_bridge/src/bridge.cpp:10", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "ros2serial/bridge/r2s_bridge/src/bridge.cpp:21", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2serial/bridge/r2s_bridge/src/bridge.cpp:22", "build"], ["include", "rclcpp/typesupport_helpers.hpp", "ros2serial/bridge/r2s_bridge/src/converter.cpp:14", "build"], ["include", "rcpputils/shared_library.hpp", "ros2serial/bridge/r2s_bridge/src/converter.cpp:15", "build"], ["include", "rcutils/allocator.h", "ros2serial/bridge/r2s_bridge/src/converter.cpp:16", "build"], ["include", "rmw/error_handling.h", "ros2serial/bridge/r2s_bridge/src/converter.cpp:17", "build"], ["include", "rmw/rmw.h", "ros2serial/bridge/r2s_bridge/src/converter.cpp:18", "build"], ["include", "rmw/serialized_message.h", "ros2serial/bridge/r2s_bridge/src/converter.cpp:19", "build"], ["include", "rosidl_runtime_cpp/message_initialization.hpp", "ros2serial/bridge/r2s_bridge/src/converter.cpp:20", "build"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "ros2serial/bridge/r2s_bridge/src/converter.cpp:21", "build"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "ros2serial/bridge/r2s_bridge/src/converter.cpp:22", "build"], ["include", "r2s/r2s_port.h", "ros2serial/bridge/r2s_bridge/src/core_port.cpp:20", "build"], ["include", "r2s/r2s_framer.h", "ros2serial/bridge/r2s_bridge/src/framing.cpp:11", "build"], ["include", "rclcpp/executors/events_cbg_executor/events_cbg_executor.hpp", "ros2serial/bridge/r2s_bridge/src/main.cpp:6", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/src/main.cpp:7", "build"], ["include", "action_msgs/msg/goal_status_array.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:23", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:24", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:25", "build"], ["include", "rclcpp/create_generic_client.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:26", "build"], ["include", "rclcpp/create_publisher.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:27", "build"], ["include", "rclcpp/create_generic_publisher.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:28", "build"], ["include", "rclcpp/create_generic_subscription.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:29", "build"], ["include", "rclcpp/create_generic_service.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:32", "build"], ["include", "rclcpp/generic_service.hpp", "ros2serial/bridge/r2s_bridge/src/router.cpp:33", "build"], ["include", "rcl/error_handling.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:36", "build"], ["include", "rcl/service.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:37", "build"], ["include", "rcl/validate_topic_name.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:39", "build"], ["include", "rmw/validate_full_topic_name.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:40", "build"], ["include", "rcl_action/action_server.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:42", "build"], ["include", "rcl_action/goal_handle.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:43", "build"], ["include", "rcl_action/goal_state_machine.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:44", "build"], ["include", "rcl_action/types.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:45", "build"], ["include", "rcl/time.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:46", "build"], ["include", "r2s/r2s.h", "ros2serial/bridge/r2s_bridge/src/router.cpp:55", "build"], ["include", "rcl_action/wait.h", "ros2serial/bridge/r2s_bridge/src/server_waker.cpp:7", "build"], ["include", "rclcpp/typesupport_helpers.hpp", "ros2serial/bridge/r2s_bridge/src/service_types.cpp:8", "build"], ["include", "rosidl_runtime_cpp/message_initialization.hpp", "ros2serial/bridge/r2s_bridge/src/service_types.cpp:9", "build"], ["include", "r2s/r2s.h", "ros2serial/bridge/r2s_bridge/src/session.cpp:31", "build"], ["include", "r2s/r2s_crc.h", "ros2serial/bridge/r2s_bridge/src/session.cpp:32", "build"], ["include", "r2s/r2s_rcobs.h", "ros2serial/bridge/r2s_bridge/src/session.cpp:33", "build"], ["include", "sys/file.h", "ros2serial/bridge/r2s_bridge/src/termios_transport.cpp:9", "build"], ["include", "sys/ioctl.h", "ros2serial/bridge/r2s_bridge/src/termios_transport.cpp:10", "build"], ["include", "linux/serial.h", "ros2serial/bridge/r2s_bridge/src/termios_transport.cpp:18", "build"], ["include", "rclcpp/typesupport_helpers.hpp", "ros2serial/bridge/r2s_bridge/src/type_support.cpp:14", "build"], ["include", "rcpputils/shared_library.hpp", "ros2serial/bridge/r2s_bridge/src/type_support.cpp:15", "build"], ["include", "r2s/r2s.h", "ros2serial/bridge/r2s_bridge/test/support/frame_helpers.hpp:19", "test"], ["include", "r2s/r2s_crc.h", "ros2serial/bridge/r2s_bridge/test/support/frame_helpers.hpp:20", "test"], ["include", "r2s/r2s_rcobs.h", "ros2serial/bridge/r2s_bridge/test/support/frame_helpers.hpp:21", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:9", "test"], ["include", "rcl/rcl.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:10", "test"], ["include", "rcl_action/rcl_action.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:11", "test"], ["include", "action_msgs/srv/cancel_goal.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:12", "test"], ["include", "rosidl_runtime_c/service_type_support_struct.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:13", "test"], ["include", "rosidl_runtime_c/string_functions.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:14", "test"], ["include", "std_srvs/srv/trigger.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:15", "test"], ["include", "tf2_msgs/action/lookup_transform.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:16", "test"], ["include", "action_msgs/msg/goal_status_array.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:32", "test"], ["include", "geometry_msgs/msg/twist.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:33", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:34", "test"], ["include", "rclcpp/serialization.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:35", "test"], ["include", "rclcpp/serialized_message.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:36", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:37", "test"], ["include", "sensor_msgs/srv/set_camera_info.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:38", "test"], ["include", "std_msgs/msg/bool.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:39", "test"], ["include", "std_msgs/msg/float32.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:40", "test"], ["include", "std_msgs/msg/int32_multi_array.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:41", "test"], ["include", "std_msgs/msg/string.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:42", "test"], ["include", "std_srvs/srv/trigger.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:43", "test"], ["include", "tf2_msgs/action/lookup_transform.hpp", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:44", "test"], ["include", "rosidl_runtime_c/type_hash.h", "ros2serial/bridge/r2s_bridge/test/support/router_fixture.hpp:53", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/support/slot_guard.hpp:11", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/support/spin_helper.hpp:15", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_action_types.cpp:7", "test"], ["include", "action_msgs/srv/cancel_goal.hpp", "ros2serial/bridge/r2s_bridge/test/test_action_types.cpp:16", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_action_types.cpp:17", "test"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "ros2serial/bridge/r2s_bridge/test/test_action_types.cpp:18", "test"], ["include", "tf2_msgs/action/lookup_transform.hpp", "ros2serial/bridge/r2s_bridge/test/test_action_types.cpp:19", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_bridge_diagnostics.cpp:8", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "ros2serial/bridge/r2s_bridge/test/test_bridge_diagnostics.cpp:27", "test"], ["include", "rclcpp/executors/events_cbg_executor/events_cbg_executor.hpp", "ros2serial/bridge/r2s_bridge/test/test_bridge_diagnostics.cpp:28", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_bridge_diagnostics.cpp:29", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_bridge_threading.cpp:7", "test"], ["include", "sys/select.h", "ros2serial/bridge/r2s_bridge/test/test_bridge_threading.cpp:11", "test"], ["include", "geometry_msgs/msg/twist.hpp", "ros2serial/bridge/r2s_bridge/test/test_bridge_threading.cpp:26", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_bridge_threading.cpp:27", "test"], ["include", "std_msgs/msg/float32.hpp", "ros2serial/bridge/r2s_bridge/test/test_bridge_threading.cpp:28", "test"], ["include", "rosidl_runtime_c/type_hash.h", "ros2serial/bridge/r2s_bridge/test/test_bridge_threading.cpp:33", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_component_load.cpp:4", "test"], ["include", "class_loader/class_loader.hpp", "ros2serial/bridge/r2s_bridge/test/test_component_load.cpp:11", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "ros2serial/bridge/r2s_bridge/test/test_component_load.cpp:12", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_component_load.cpp:13", "test"], ["include", "rclcpp_components/node_factory.hpp", "ros2serial/bridge/r2s_bridge/test/test_component_load.cpp:14", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:10", "test"], ["include", "yaml-cpp/yaml.h", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:12", "test"], ["include", "rclcpp/serialization.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:24", "test"], ["include", "rclcpp/serialized_message.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:25", "test"], ["include", "geometry_msgs/msg/pose_array.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:27", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:28", "test"], ["include", "geometry_msgs/msg/twist.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:29", "test"], ["include", "rcl_interfaces/msg/parameter_value.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:30", "test"], ["include", "sensor_msgs/msg/imu.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:31", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:32", "test"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:33", "test"], ["include", "sensor_msgs/msg/range.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:34", "test"], ["include", "std_msgs/msg/bool.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:35", "test"], ["include", "std_msgs/msg/byte.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:36", "test"], ["include", "std_msgs/msg/char.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:37", "test"], ["include", "std_msgs/msg/float32.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:38", "test"], ["include", "std_msgs/msg/float64.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:39", "test"], ["include", "std_msgs/msg/int16.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:40", "test"], ["include", "std_msgs/msg/int32.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:41", "test"], ["include", "std_msgs/msg/int32_multi_array.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:42", "test"], ["include", "std_msgs/msg/int64.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:43", "test"], ["include", "std_msgs/msg/int8.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:44", "test"], ["include", "std_msgs/msg/string.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:45", "test"], ["include", "std_msgs/msg/u_int16.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:46", "test"], ["include", "std_msgs/msg/u_int32.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:47", "test"], ["include", "std_msgs/msg/u_int64.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:48", "test"], ["include", "std_msgs/msg/u_int8.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:49", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:50", "test"], ["include", "rosidl_typesupport_introspection_cpp/field_types.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:53", "test"], ["include", "rosidl_typesupport_introspection_cpp/message_introspection.hpp", "ros2serial/bridge/r2s_bridge/test/test_converter.cpp:54", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_core_port.cpp:7", "test"], ["include", "r2s/r2s_port.h", "ros2serial/bridge/r2s_bridge/test/test_core_port.cpp:23", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_diagnostics.cpp:8", "test"], ["include", "geometry_msgs/msg/twist.hpp", "ros2serial/bridge/r2s_bridge/test/test_diagnostics.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_diagnostics.cpp:23", "test"], ["include", "std_msgs/msg/float32.hpp", "ros2serial/bridge/r2s_bridge/test/test_diagnostics.cpp:24", "test"], ["include", "rosidl_runtime_c/type_hash.h", "ros2serial/bridge/r2s_bridge/test/test_diagnostics.cpp:32", "test"], ["include", "r2s/r2s.h", "ros2serial/bridge/r2s_bridge/test/test_diagnostics.cpp:34", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_diagnostics_msg.cpp:6", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "ros2serial/bridge/r2s_bridge/test/test_diagnostics_msg.cpp:13", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_fake_transport.cpp:4", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_framing.cpp:8", "test"], ["include", "yaml-cpp/yaml.h", "ros2serial/bridge/r2s_bridge/test/test_framing.cpp:10", "test"], ["include", "r2s/r2s_crc.h", "ros2serial/bridge/r2s_bridge/test/test_framing.cpp:27", "test"], ["include", "r2s/r2s_port.h", "ros2serial/bridge/r2s_bridge/test/test_framing.cpp:28", "test"], ["include", "r2s/r2s_rcobs.h", "ros2serial/bridge/r2s_bridge/test/test_framing.cpp:29", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_handshake_walk.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:11", "test"], ["include", "rcl/rcl.h", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:13", "test"], ["include", "geometry_msgs/msg/twist.hpp", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:25", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:26", "test"], ["include", "rosidl_runtime_c/type_hash.h", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:34", "test"], ["include", "r2s/r2s_crc.h", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:37", "test"], ["include", "r2s/r2s_rcobs.h", "ros2serial/bridge/r2s_bridge/test/test_hostile_device.cpp:38", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_link_waitable.cpp:7", "test"], ["include", "rcl/rcl.h", "ros2serial/bridge/r2s_bridge/test/test_link_waitable.cpp:10", "test"], ["include", "rclcpp/version.h", "ros2serial/bridge/r2s_bridge/test/test_link_waitable.cpp:11", "test"], ["include", "rclcpp/executors/events_cbg_executor/events_cbg_executor.hpp", "ros2serial/bridge/r2s_bridge/test/test_link_waitable.cpp:26", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_link_waitable.cpp:27", "test"], ["include", "std_msgs/msg/empty.hpp", "ros2serial/bridge/r2s_bridge/test/test_link_waitable.cpp:28", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_manual_clock.cpp:4", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_parameters.cpp:4", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_parameters.cpp:10", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_reliable_stream.cpp:9", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_ros_clock.cpp:6", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_router_publish_failure.cpp:7", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_router_publish_failure.cpp:19", "test"], ["include", "std_msgs/msg/float32.hpp", "ros2serial/bridge/r2s_bridge/test/test_router_publish_failure.cpp:20", "test"], ["include", "rosidl_runtime_c/type_hash.h", "ros2serial/bridge/r2s_bridge/test/test_router_publish_failure.cpp:27", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_sanitize.cpp:4", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_scheduler.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:7", "test"], ["include", "rcl/service.h", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:9", "test"], ["include", "rcl_action/action_server.h", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:10", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:21", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:22", "test"], ["include", "std_srvs/srv/trigger.hpp", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:23", "test"], ["include", "tf2_msgs/action/lookup_transform.hpp", "ros2serial/bridge/r2s_bridge/test/test_server_waker.cpp:24", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_service_types.cpp:6", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_service_types.cpp:12", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_session.cpp:11", "test"], ["include", "yaml-cpp/yaml.h", "ros2serial/bridge/r2s_bridge/test/test_session.cpp:13", "test"], ["include", "r2s/r2s_crc.h", "ros2serial/bridge/r2s_bridge/test/test_session.cpp:37", "test"], ["include", "r2s/r2s_port.h", "ros2serial/bridge/r2s_bridge/test/test_session.cpp:38", "test"], ["include", "r2s/r2s_rcobs.h", "ros2serial/bridge/r2s_bridge/test/test_session.cpp:39", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_session_without_executor.cpp:4", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2serial/bridge/r2s_bridge/test/test_session_without_executor.cpp:10", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_termios_transport.cpp:4", "test"], ["include", "linux/serial.h", "ros2serial/bridge/r2s_bridge/test/test_termios_transport.cpp:13", "test"], ["include", "sys/ioctl.h", "ros2serial/bridge/r2s_bridge/test/test_termios_transport.cpp:14", "test"], ["include", "r2s/r2s_crc.h", "ros2serial/bridge/r2s_bridge/test/test_termios_transport.cpp:31", "test"], ["include", "r2s/r2s_rcobs.h", "ros2serial/bridge/r2s_bridge/test/test_termios_transport.cpp:32", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_time_sync.cpp:7", "test"], ["include", "gtest/gtest.h", "ros2serial/bridge/r2s_bridge/test/test_type_support.cpp:7", "test"]]
+  },
+  "r2s_bridge_tests": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "r2s_bridge",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "python3-yaml",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "r2s_bridge_tests",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_bridge_tests", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/bridge/r2s_bridge_tests",
+   "refs": [["find_package", "ament_cmake", "ros2serial/bridge/r2s_bridge_tests/CMakeLists.txt:9", "build"], ["find_package", "launch_testing_ament_cmake", "ros2serial/bridge/r2s_bridge_tests/CMakeLists.txt:12", "test"]]
+  },
+  "r2s_core": {
+   "compiles": true,
+   "include": {
+    "r2s": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 13]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "export": 12,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_core", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/core",
+   "refs": [["find_package", "Python3", "ros2serial/core/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake", "ros2serial/core/CMakeLists.txt:19", "build"], ["include", "avr/pgmspace.h", "ros2serial/core/include/r2s/r2s_arch.h:12", "build"], ["include", "avr/pgmspace.h", "ros2serial/core/src/log.c:13", "build"], ["include", "avr/io.h", "ros2serial/core/tests/avr/flash_services.c:12", "test"], ["include", "avr/interrupt.h", "ros2serial/core/tests/avr/flash_services.c:13", "test"], ["include", "avr/sleep.h", "ros2serial/core/tests/avr/flash_services.c:14", "test"]]
+  },
+  "r2s_cpp": {
+   "compiles": true,
+   "include": {
+    "builtin_interfaces": {
+     "dirs": ["msg"],
+     "files": false
+    },
+    "geometry_msgs": {
+     "dirs": ["msg"],
+     "files": false
+    },
+    "r2s": {
+     "dirs": [],
+     "files": true
+    },
+    "sensor_msgs": {
+     "dirs": ["msg"],
+     "files": false
+    },
+    "std_msgs": {
+     "dirs": ["msg"],
+     "files": false
+    },
+    "std_srvs": {
+     "dirs": ["srv"],
+     "files": false
+    },
+    "tf2_msgs": {
+     "dirs": ["action", "msg"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 13]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "export": 12,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "cpp",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_cpp", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/cpp",
+   "refs": [["find_package", "Python3", "ros2serial/cpp/CMakeLists.txt:19", "build"], ["find_package", "ament_cmake", "ros2serial/cpp/CMakeLists.txt:20", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/builtin_interfaces/msg/duration.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/builtin_interfaces/msg/duration.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/builtin_interfaces/msg/time.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/builtin_interfaces/msg/time.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/point.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/point.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/pose.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/pose.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/pose_stamped.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/pose_stamped.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/quaternion.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/quaternion.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/transform.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/transform.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/transform_stamped.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/transform_stamped.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/twist.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/twist.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/geometry_msgs/msg/vector3.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/geometry_msgs/msg/vector3.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/r2s/action.hpp:16", "build"], ["include", "r2s/r2s.h", "ros2serial/cpp/include/r2s/action.hpp:26", "build"], ["include", "r2s/r2s_actions.h", "ros2serial/cpp/include/r2s/action.hpp:27", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/r2s/action.hpp:28", "build"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/include/r2s/action.hpp:29", "build"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/include/r2s/action.hpp:30", "build"], ["include", "r2s/r2s.h", "ros2serial/cpp/include/r2s/dispatch.hpp:14", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/r2s/runtime.hpp:22", "build"], ["include", "r2s/r2s.h", "ros2serial/cpp/include/r2s/runtime.hpp:24", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/r2s/runtime.hpp:25", "build"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/include/r2s/runtime.hpp:26", "build"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/include/r2s/runtime.hpp:27", "build"], ["include", "r2s/r2s_port.h", "ros2serial/cpp/include/r2s/runtime.hpp:28", "build"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/include/r2s/runtime.hpp:29", "build"], ["include", "r2s/r2s_topics.h", "ros2serial/cpp/include/r2s/runtime.hpp:30", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/r2s/service.hpp:15", "build"], ["include", "r2s/r2s.h", "ros2serial/cpp/include/r2s/service.hpp:25", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/r2s/service.hpp:26", "build"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/include/r2s/service.hpp:27", "build"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/include/r2s/service.hpp:28", "build"], ["include", "r2s/r2s_services.h", "ros2serial/cpp/include/r2s/service.hpp:29", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/ros2serial.h:14", "build"], ["include", "r2s/r2s.h", "ros2serial/cpp/include/ros2serial.h:20", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/ros2serial.h:21", "build"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/include/ros2serial.h:22", "build"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/include/ros2serial.h:23", "build"], ["include", "r2s/r2s_port.h", "ros2serial/cpp/include/ros2serial.h:24", "build"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/include/ros2serial.h:25", "build"], ["include", "r2s/r2s_topics.h", "ros2serial/cpp/include/ros2serial.h:26", "build"], ["include", "r2s/r2s_tx.h", "ros2serial/cpp/include/ros2serial.h:27", "build"], ["include", "r2s/r2s.h", "ros2serial/cpp/include/ros2serial.hpp:17", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/ros2serial.hpp:18", "build"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/include/ros2serial.hpp:19", "build"], ["include", "r2s/r2s_port.h", "ros2serial/cpp/include/ros2serial.hpp:20", "build"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/include/ros2serial.hpp:21", "build"], ["include", "r2s/r2s_topics.h", "ros2serial/cpp/include/ros2serial.hpp:22", "build"], ["include", "r2s/r2s_tx.h", "ros2serial/cpp/include/ros2serial.hpp:23", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/sensor_msgs/msg/battery_state.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/sensor_msgs/msg/battery_state.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/sensor_msgs/msg/imu.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/sensor_msgs/msg/imu.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/sensor_msgs/msg/joint_state.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/sensor_msgs/msg/joint_state.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/sensor_msgs/msg/range.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/sensor_msgs/msg/range.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/sensor_msgs/msg/temperature.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/sensor_msgs/msg/temperature.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/bool.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/bool.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/color_rgba.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/color_rgba.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/empty.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/empty.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/float32.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/float32.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/float64.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/float64.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/header.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/header.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/int16.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/int16.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/int32.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/int32.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/int64.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/int64.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/int8.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/int8.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/string.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/string.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/u_int16.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/u_int16.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/u_int32.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/u_int32.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/u_int64.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/u_int64.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_msgs/msg/u_int8.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_msgs/msg/u_int8.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_srvs/srv/empty_request.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_srvs/srv/empty_request.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_srvs/srv/empty_response.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_srvs/srv/empty_response.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_srvs/srv/set_bool_request.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_srvs/srv/set_bool_request.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_srvs/srv/set_bool_response.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_srvs/srv/set_bool_response.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_srvs/srv/trigger_request.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_srvs/srv/trigger_request.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/std_srvs/srv/trigger_response.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/std_srvs/srv/trigger_response.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/tf2_msgs/action/lookup_transform.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/tf2_msgs/action/lookup_transform.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/tf2_msgs/msg/tf2_error.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/tf2_msgs/msg/tf2_error.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/include/tf2_msgs/msg/tf_message.hpp:8", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/include/tf2_msgs/msg/tf_message.hpp:9", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/src/action.cpp:13", "build"], ["include", "r2s/r2s_actions.h", "ros2serial/cpp/src/action.cpp:23", "build"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/src/runtime.cpp:22", "build"], ["include", "r2s/r2s_tx.h", "ros2serial/cpp/src/runtime.cpp:23", "build"], ["include", "r2s/r2s_arch.h", "ros2serial/cpp/src/service.cpp:13", "build"], ["include", "r2s/r2s_services.h", "ros2serial/cpp/src/service.cpp:20", "build"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/tests/nodiscard_publish.cpp:10", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/support/hooks.cpp:12", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_action.cpp:20", "test"], ["include", "r2s/r2s_actions.h", "ros2serial/cpp/tests/test_action.cpp:21", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/tests/test_action.cpp:22", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/tests/test_action.cpp:23", "test"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/tests/test_action.cpp:24", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_bool.cpp:16", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/tests/test_bool.cpp:17", "test"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/tests/test_bool.cpp:18", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_init_order.cpp:11", "test"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/tests/test_init_order.cpp:12", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/cpp/tests/test_init_order.cpp:13", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_runtime.cpp:17", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/tests/test_runtime.cpp:18", "test"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/tests/test_runtime.cpp:19", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/tests/test_runtime.cpp:20", "test"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/tests/test_runtime.cpp:21", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/cpp/tests/test_runtime.cpp:22", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_service.cpp:17", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/tests/test_service.cpp:18", "test"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/tests/test_service.cpp:19", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/tests/test_service.cpp:20", "test"], ["include", "r2s/r2s_services.h", "ros2serial/cpp/tests/test_service.cpp:21", "test"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/tests/test_service.cpp:22", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_static.cpp:19", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/tests/test_static.cpp:20", "test"], ["include", "r2s/r2s_error.h", "ros2serial/cpp/tests/test_static.cpp:21", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/tests/test_static.cpp:22", "test"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/tests/test_static.cpp:23", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/cpp/tests/test_static.cpp:24", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_static_link.cpp:19", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/cpp/tests/test_static_link.cpp:20", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/cpp/tests/test_static_link.cpp:21", "test"], ["include", "r2s/r2s_session.h", "ros2serial/cpp/tests/test_static_link.cpp:22", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/cpp/tests/test_static_link.cpp:23", "test"], ["include", "r2s/r2s_varint.h", "ros2serial/cpp/tests/test_static_link.cpp:24", "test"], ["include", "r2s/r2s.h", "ros2serial/cpp/tests/test_time.cpp:16", "test"]]
+  },
+  "r2s_examples": {
+   "compiles": true,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 12,
+     "description": 8,
+     "exec_depend": 15,
+     "export": 19,
+     "license": 10,
+     "maintainer": 9,
+     "member_of_group": 17,
+     "name": 6,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "r2s_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 10]],
+    "line": 5,
+    "maintainer": [["Alexis Pojomovsky", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 17]],
+    "metapackage": null,
+    "name": [["r2s_examples", 6]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 7]]
+   },
+   "path": "ros2serial/examples/r2s_examples",
+   "refs": [["find_package", "ament_cmake", "ros2serial/examples/r2s_examples/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "ros2serial/examples/r2s_examples/CMakeLists.txt:10", "build"], ["include", "avr/interrupt.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:10", "build"], ["include", "avr/io.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:11", "build"], ["include", "r2s/r2s.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:15", "build"], ["include", "r2s/r2s_actions.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:16", "build"], ["include", "r2s/r2s_port.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:17", "build"], ["include", "r2s/r2s_rx.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:18", "build"], ["include", "r2s/r2s_services.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:19", "build"], ["include", "r2s/r2s_session.h", "ros2serial/examples/r2s_examples/custom_firmware/main.c:20", "build"]]
+  },
+  "r2s_gen": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 24]],
+    "children": {
+     "description": 6,
+     "exec_depend": 12,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "python3-yaml",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "python3-jsonschema",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "r2s_arduino",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "r2s_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "r2s_cpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "python3-venv",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "python3-hypothesis",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "python3-wheel",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "gen",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8], ["Apache-2.0", null, false, 9], ["BSD-3-Clause", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_gen", 4]],
+    "root": "package",
+    "url": [["repository", 11]],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/gen",
+   "refs": [["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/codec_diff_harness.c:14", "test"], ["include", "r2s/r2s_port.h", "ros2serial/gen/tests/codec_diff_harness.c:15", "test"], ["include", "r2s/r2s_arch.h", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:8", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:9", "test"], ["include", "builtin_interfaces/msg/duration.hpp", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:16", "test"], ["include", "builtin_interfaces/msg/time.hpp", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:17", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:18", "test"], ["include", "tf2_msgs/msg/tf2_error.hpp", "ros2serial/gen/tests/golden/actions/lookup_transform.hpp:19", "test"], ["include", "r2s/r2s_arch.h", "ros2serial/gen/tests/golden/actions/spin.hpp:8", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/actions/spin.hpp:9", "test"], ["include", "r2s/r2s_actions.h", "ros2serial/gen/tests/golden/actions_emit/actions.h:12", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/bundle/r2s_bundled.c:4", "test"], ["include", "r2s/r2s_arch.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:14", "test"], ["include", "r2s/r2s.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:20", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:21", "test"], ["include", "r2s/r2s_error.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:22", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:23", "test"], ["include", "r2s/r2s_port.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:24", "test"], ["include", "r2s/r2s_session.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:25", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:26", "test"], ["include", "r2s/r2s_tx.h", "ros2serial/gen/tests/golden/bundle/ros2serial.h:27", "test"], ["include", "builtin_interfaces/msg/duration.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:33", "test"], ["include", "builtin_interfaces/msg/time.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:34", "test"], ["include", "geometry_msgs/msg/point.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:35", "test"], ["include", "geometry_msgs/msg/pose.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:36", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:37", "test"], ["include", "geometry_msgs/msg/quaternion.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:38", "test"], ["include", "geometry_msgs/msg/transform.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:39", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:40", "test"], ["include", "geometry_msgs/msg/twist.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:41", "test"], ["include", "geometry_msgs/msg/vector3.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:42", "test"], ["include", "sensor_msgs/msg/battery_state.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:43", "test"], ["include", "sensor_msgs/msg/imu.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:44", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:45", "test"], ["include", "sensor_msgs/msg/range.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:46", "test"], ["include", "sensor_msgs/msg/temperature.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:47", "test"], ["include", "std_msgs/msg/bool.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:48", "test"], ["include", "std_msgs/msg/color_rgba.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:49", "test"], ["include", "std_msgs/msg/empty.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:50", "test"], ["include", "std_msgs/msg/float32.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:51", "test"], ["include", "std_msgs/msg/float64.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:52", "test"], ["include", "std_msgs/msg/header.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:53", "test"], ["include", "std_msgs/msg/int16.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:54", "test"], ["include", "std_msgs/msg/int32.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:55", "test"], ["include", "std_msgs/msg/int64.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:56", "test"], ["include", "std_msgs/msg/int8.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:57", "test"], ["include", "std_msgs/msg/string.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:58", "test"], ["include", "std_msgs/msg/u_int16.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:59", "test"], ["include", "std_msgs/msg/u_int32.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:60", "test"], ["include", "std_msgs/msg/u_int64.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:61", "test"], ["include", "std_msgs/msg/u_int8.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:62", "test"], ["include", "std_srvs/srv/empty.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:63", "test"], ["include", "std_srvs/srv/empty_request.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:64", "test"], ["include", "std_srvs/srv/empty_response.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:65", "test"], ["include", "std_srvs/srv/set_bool.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:66", "test"], ["include", "std_srvs/srv/set_bool_request.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:67", "test"], ["include", "std_srvs/srv/set_bool_response.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:68", "test"], ["include", "std_srvs/srv/trigger.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:69", "test"], ["include", "std_srvs/srv/trigger_request.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:70", "test"], ["include", "std_srvs/srv/trigger_response.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:71", "test"], ["include", "tf2_msgs/action/lookup_transform.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:72", "test"], ["include", "tf2_msgs/msg/tf2_error.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:73", "test"], ["include", "tf2_msgs/msg/tf_message.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:74", "test"], ["include", "r2s/runtime.hpp", "ros2serial/gen/tests/golden/bundle/ros2serial.h:83", "test"], ["include", "r2s/r2s.h", "ros2serial/gen/tests/golden/bundle/ros2serial.hpp:17", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/bundle/ros2serial.hpp:18", "test"], ["include", "r2s/r2s_error.h", "ros2serial/gen/tests/golden/bundle/ros2serial.hpp:19", "test"], ["include", "r2s/r2s_port.h", "ros2serial/gen/tests/golden/bundle/ros2serial.hpp:20", "test"], ["include", "r2s/r2s_session.h", "ros2serial/gen/tests/golden/bundle/ros2serial.hpp:21", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/gen/tests/golden/bundle/ros2serial.hpp:22", "test"], ["include", "r2s/r2s_tx.h", "ros2serial/gen/tests/golden/bundle/ros2serial.hpp:23", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.c:4", "test"], ["include", "r2s/r2s.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.c:157", "test"], ["include", "r2s/r2s_error.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.c:158", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.c:159", "test"], ["include", "r2s/r2s_session.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.c:160", "test"], ["include", "r2s/r2s_tx.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.c:161", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.h:66", "test"], ["include", "r2s/r2s_port.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.h:67", "test"], ["include", "r2s/r2s_session.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.h:68", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.h:69", "test"], ["include", "r2s/r2s_services.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.h:95", "test"], ["include", "r2s/r2s_actions.h", "ros2serial/gen/tests/golden/custom_firmware/r2s_generated.h:119", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/descriptors/float32_twist.c:4", "test"], ["include", "r2s/r2s_services.h", "ros2serial/gen/tests/golden/services/services.h:12", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/topics/posix.c:4", "test"], ["include", "r2s/r2s.h", "ros2serial/gen/tests/golden/topics/posix.c:127", "test"], ["include", "r2s/r2s_error.h", "ros2serial/gen/tests/golden/topics/posix.c:128", "test"], ["include", "r2s/r2s_framer.h", "ros2serial/gen/tests/golden/topics/posix.c:129", "test"], ["include", "r2s/r2s_session.h", "ros2serial/gen/tests/golden/topics/posix.c:130", "test"], ["include", "r2s/r2s_tx.h", "ros2serial/gen/tests/golden/topics/posix.c:131", "test"], ["include", "r2s/r2s_codec.h", "ros2serial/gen/tests/golden/topics/posix.h:56", "test"], ["include", "r2s/r2s_port.h", "ros2serial/gen/tests/golden/topics/posix.h:57", "test"], ["include", "r2s/r2s_session.h", "ros2serial/gen/tests/golden/topics/posix.h:58", "test"], ["include", "r2s/r2s_topics.h", "ros2serial/gen/tests/golden/topics/posix.h:59", "test"]]
+  },
+  "r2s_rosidl": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 17]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "export": 16,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "r2s_gen",
+      null,
+      {},
+      11
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      14
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "r2s_rosidl",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["r2s_rosidl", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/rosidl/r2s_rosidl",
+   "refs": [["find_package", "ament_cmake", "ros2serial/rosidl/r2s_rosidl/CMakeLists.txt:9", "build"], ["find_package", "ament_lint_auto", "ros2serial/rosidl/r2s_rosidl/CMakeLists.txt:21", "test"]]
+  },
+  "ros2serial": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 18,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "r2s_bridge",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "r2s_gen",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "r2s_arduino",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "r2s_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "r2s_cpp",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ros2serial",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Alexis Pojomovsky", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ros2serial", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.6.0", null, 5]]
+   },
+   "path": "ros2serial/ros2serial",
+   "refs": [["find_package", "ament_cmake", "ros2serial/ros2serial/CMakeLists.txt:9", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ros2serial",
+ "updated": "2026-12-18T12:29:40Z",
+ "url": "https://github.com/apojomovsky/ros2serial.git",
+ "version": "master",
+ "warn": 10
+}

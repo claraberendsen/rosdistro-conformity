@@ -1,0 +1,609 @@
+{
+ "commit": "1bc420ce10d7859dbb6a57354d606e8e9facb3c6",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "openarm": {
+   "deny": [],
+   "fingerprint": "a7edeb9a4a86a4464cc8",
+   "unresolved": false,
+   "warn": []
+  },
+  "openarm_bimanual_moveit_config": {
+   "deny": [],
+   "fingerprint": "5197215fd52670635ee2",
+   "unresolved": false,
+   "warn": []
+  },
+  "openarm_bringup": {
+   "deny": [],
+   "fingerprint": "416e188188b817d3e980",
+   "unresolved": false,
+   "warn": []
+  },
+  "openarm_hardware": {
+   "deny": [],
+   "fingerprint": "4ee116a47facc2aa83b1",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp_lifecycle", "build", "find_package, include", ["openarm/openarm_hardware/CMakeLists.txt:27", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:32"], ["hardware_interface"]]
+   ]
+  }
+ },
+ "packages": {
+  "openarm": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "buildtool_depend": 25,
+     "description": 21,
+     "exec_depend": 27,
+     "export": 34,
+     "license": 23,
+     "maintainer": 22,
+     "name": 19,
+     "test_depend": 31,
+     "version": 20
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "openarm_bringup",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "openarm_description",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "openarm_hardware",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "openarm_bimanual_moveit_config",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 21]],
+    "folder": "openarm",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 23]],
+    "line": 18,
+    "maintainer": [["Enactic, Inc.", true, 22]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["openarm", 19]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 20]]
+   },
+   "path": "openarm/openarm",
+   "refs": [["find_package", "ament_cmake", "openarm/openarm/CMakeLists.txt:22", "build"]]
+  },
+  "openarm_bimanual_moveit_config": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 62]],
+    "children": {
+     "author": 32,
+     "buildtool_depend": 34,
+     "description": 21,
+     "exec_depend": 36,
+     "export": 61,
+     "license": 26,
+     "maintainer": 24,
+     "name": 19,
+     "test_depend": 55,
+     "url": 28,
+     "version": 20
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_move_group",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "moveit_kinematics",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "moveit_planners",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "moveit_simple_controller_manager",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      44
+     ],
+     [
+      "exec_depend",
+      "moveit_configs_utils",
+      null,
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_visualization",
+      null,
+      {},
+      46
+     ],
+     [
+      "exec_depend",
+      "moveit_setup_assistant",
+      null,
+      {},
+      47
+     ],
+     [
+      "exec_depend",
+      "openarm_description",
+      null,
+      {},
+      48
+     ],
+     [
+      "exec_depend",
+      "openarm_bringup",
+      null,
+      {},
+      49
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      50
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      51
+     ],
+     [
+      "exec_depend",
+      "rviz_common",
+      null,
+      {},
+      52
+     ],
+     [
+      "exec_depend",
+      "rviz_default_plugins",
+      null,
+      {},
+      53
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      55
+     ],
+     [
+      "test_depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      56
+     ],
+     [
+      "test_depend",
+      "launch_pytest",
+      null,
+      {},
+      57
+     ],
+     [
+      "test_depend",
+      "moveit_msgs",
+      null,
+      {},
+      58
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      59
+     ]
+    ],
+    "description": [[true, 21]],
+    "folder": "openarm_bimanual_moveit_config",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 26]],
+    "line": 18,
+    "maintainer": [["Enactic, Inc.", true, 24]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["openarm_bimanual_moveit_config", 19]],
+    "root": "package",
+    "url": [["website", 28], ["bugtracker", 29], ["repository", 30]],
+    "version": [["0.3.0", null, 20]]
+   },
+   "path": "openarm/openarm_bimanual_moveit_config",
+   "refs": [["find_package", "ament_cmake", "openarm/openarm_bimanual_moveit_config/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake_pytest", "openarm/openarm_bimanual_moveit_config/CMakeLists.txt:31", "test"]]
+  },
+  "openarm_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 48]],
+    "children": {
+     "buildtool_depend": 25,
+     "description": 21,
+     "exec_depend": 27,
+     "export": 47,
+     "license": 23,
+     "maintainer": 22,
+     "name": 19,
+     "test_depend": 38,
+     "version": 20
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      25
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "python3-yaml",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ros2_controllers",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "openarm_description",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "openarm_hardware",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "iproute2",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "launch_pytest",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      45
+     ]
+    ],
+    "description": [[true, 21]],
+    "folder": "openarm_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 23]],
+    "line": 18,
+    "maintainer": [["Enactic, Inc.", true, 22]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["openarm_bringup", 19]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 20]]
+   },
+   "path": "openarm/openarm_bringup",
+   "refs": [["find_package", "ament_cmake", "openarm/openarm_bringup/CMakeLists.txt:23", "build"], ["find_package", "ament_cmake_python", "openarm/openarm_bringup/CMakeLists.txt:24", "build"], ["find_package", "ament_lint_auto", "openarm/openarm_bringup/CMakeLists.txt:31", "test"], ["find_package", "ament_cmake_pytest", "openarm/openarm_bringup/CMakeLists.txt:41", "test"]]
+  },
+  "openarm_hardware": {
+   "compiles": true,
+   "include": {
+    "openarm_hardware": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 37]],
+    "children": {
+     "buildtool_depend": 25,
+     "depend": 27,
+     "description": 21,
+     "export": 36,
+     "license": 23,
+     "maintainer": 22,
+     "name": 19,
+     "test_depend": 32,
+     "version": 20
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "openarm_can",
+      null,
+      {
+       "version_gte": "1.4.0"
+      },
+      29
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      34
+     ]
+    ],
+    "description": [[true, 21]],
+    "folder": "openarm_hardware",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 23]],
+    "line": 18,
+    "maintainer": [["Enactic, Inc.", true, 22]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["openarm_hardware", 19]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.0", null, 20]]
+   },
+   "path": "openarm/openarm_hardware",
+   "refs": [["find_package", "ament_cmake", "openarm/openarm_hardware/CMakeLists.txt:23", "build"], ["find_package", "hardware_interface", "openarm/openarm_hardware/CMakeLists.txt:24", "build"], ["find_package", "pluginlib", "openarm/openarm_hardware/CMakeLists.txt:25", "build"], ["find_package", "rclcpp", "openarm/openarm_hardware/CMakeLists.txt:26", "build"], ["find_package", "rclcpp_lifecycle", "openarm/openarm_hardware/CMakeLists.txt:27", "build"], ["find_package", "OpenArmCAN", "openarm/openarm_hardware/CMakeLists.txt:31", "build"], ["include", "openarm/can/socket/openarm.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:19", "build"], ["include", "openarm/damiao_motor/dm_motor_constants.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:20", "build"], ["include", "hardware_interface/handle.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:26", "build"], ["include", "hardware_interface/hardware_info.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:27", "build"], ["include", "hardware_interface/system_interface.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:28", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:29", "build"], ["include", "rclcpp/macros.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:31", "build"], ["include", "rclcpp_lifecycle/state.hpp", "openarm/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:32", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "openarm/openarm_hardware/src/openarm_simple_hardware.cpp:23", "build"], ["include", "rclcpp/logging.hpp", "openarm/openarm_hardware/src/openarm_simple_hardware.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "openarm/openarm_hardware/src/openarm_simple_hardware.cpp:25", "build"], ["include", "pluginlib/class_list_macros.hpp", "openarm/openarm_hardware/src/openarm_simple_hardware.cpp:503", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "openarm",
+ "updated": "2026-12-18T12:23:07Z",
+ "url": "https://github.com/reazon-research/openarm_ros2.git",
+ "version": "main",
+ "warn": 1
+}

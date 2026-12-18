@@ -1,0 +1,4094 @@
+{
+ "commit": "8d4c7e8946b7ceaba3735ea1bf8b3639d15db77f",
+ "core": false,
+ "deny": 2,
+ "extractor": 3,
+ "findings": {
+  "ecl_command_line": {
+   "deny": [],
+   "fingerprint": "470cd7f6c1fc81c660d1",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_command_line/package.xml:2"], []]
+   ]
+  },
+  "ecl_concepts": {
+   "deny": [],
+   "fingerprint": "cca61800f91ad518ef8e",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_concepts/package.xml:2"], []]
+   ]
+  },
+  "ecl_containers": {
+   "deny": [],
+   "fingerprint": "d139e67f732de958ffd3",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_containers/package.xml:2"], []],
+    ["transitive-only", "ecl_concepts", "build", "include", ["ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:27", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:28", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:29", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:27", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:28", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:29", "ecl_core/ecl_containers/include/ecl/containers/stencil/stencil.hpp:24", "ecl_core/ecl_containers/include/ecl/containers/stencil/stencil.hpp:25", "ecl_core/ecl_containers/src/test/stencil.cpp:29"], ["ecl_converters", "ecl_formatters", "ecl_utilities"]]
+   ]
+  },
+  "ecl_converters": {
+   "deny": [],
+   "fingerprint": "21be5c1262cf20b9572c",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_converters/package.xml:2"], []]
+   ]
+  },
+  "ecl_core": {
+   "deny": [],
+   "fingerprint": "526f96fbd18809e027e2",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_core/package.xml:2"], []]
+   ]
+  },
+  "ecl_core_apps": {
+   "deny": [],
+   "fingerprint": "c33cef14032e2bb19f6b",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_core_apps/package.xml:2"], []],
+    ["transitive-only", "ecl_time", "build", "include", ["ecl_core/ecl_core_apps/src/benchmarks/containers.cpp:18", "ecl_core/ecl_core_apps/src/benchmarks/containers.cpp:19", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:16", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:17", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:16", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:17", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:17", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:18", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:19", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:20", "ecl_core/ecl_core_apps/src/benchmarks/exceptions.cpp:14", "ecl_core/ecl_core_apps/src/benchmarks/exceptions.cpp:15", "ecl_core/ecl_core_apps/src/benchmarks/files.cpp:16", "ecl_core/ecl_core_apps/src/benchmarks/snooze.cpp:16", "ecl_core/ecl_core_apps/src/benchmarks/snooze.cpp:17", "ecl_core/ecl_core_apps/src/benchmarks/streams.cpp:16", "ecl_core/ecl_core_apps/src/benchmarks/string_conversions.cpp:20", "ecl_core/ecl_core_apps/src/benchmarks/string_conversions.cpp:21", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:26", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:27", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:25", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:26"], ["ecl_devices", "ecl_ipc", "ecl_sigslots", "ecl_streams", "ecl_threads"]]
+   ]
+  },
+  "ecl_devices": {
+   "deny": [],
+   "fingerprint": "1b0c04910ae782608106",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_devices/package.xml:2"], []],
+    ["transitive-only", "ecl_concepts", "build", "include", ["ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:32", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:31"], ["ecl_containers", "ecl_threads", "ecl_utilities"]],
+    ["transitive-only", "ecl_exceptions", "build", "include", ["ecl_core/ecl_devices/include/ecl/devices/console.hpp:22", "ecl_core/ecl_devices/include/ecl/devices/detail/exception_handler_pos.hpp:26", "ecl_core/ecl_devices/include/ecl/devices/detail/socket_exception_handler_pos.hpp:28", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:33", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:34", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:32", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:33", "ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:28", "ecl_core/ecl_devices/include/ecl/devices/serial_w32.hpp:28", "ecl_core/ecl_devices/include/ecl/devices/shared_file.hpp:29", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:35", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:36", "ecl_core/ecl_devices/src/lib/console.cpp:15", "ecl_core/ecl_devices/src/lib/detail/exception_handler_pos.cpp:21", "ecl_core/ecl_devices/src/lib/detail/socket_exception_handler_pos.cpp:24", "ecl_core/ecl_devices/src/lib/ofile_pos.cpp:23", "ecl_core/ecl_devices/src/lib/ofile_w32.cpp:23", "ecl_core/ecl_devices/src/lib/serial_pos.cpp:26", "ecl_core/ecl_devices/src/lib/serial_pos.cpp:27", "ecl_core/ecl_devices/src/lib/serial_w32.cpp:20", "ecl_core/ecl_devices/src/lib/shared_file.cpp:23", "ecl_core/ecl_devices/src/lib/shared_file.cpp:24", "ecl_core/ecl_devices/src/lib/socket_client_pos.cpp:24", "ecl_core/ecl_devices/src/lib/socket_server_pos.cpp:22", "ecl_core/ecl_devices/src/test/files.cpp:16"], ["ecl_containers", "ecl_threads"]],
+    ["transitive-only", "ecl_time", "build", "include", ["ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:30", "ecl_core/ecl_devices/src/examples/serial_timeouts.cpp:22", "ecl_core/ecl_devices/src/test/shared_files.cpp:15"], ["ecl_threads"]]
+   ]
+  },
+  "ecl_eigen": {
+   "deny": [],
+   "fingerprint": "63dd5702e7f4f330e74b",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_eigen/package.xml:2"], []]
+   ]
+  },
+  "ecl_exceptions": {
+   "deny": [],
+   "fingerprint": "0ee35a78153ce9722998",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_exceptions/package.xml:2"], []]
+   ]
+  },
+  "ecl_filesystem": {
+   "deny": [["undeclared-dependency", "ecl_time_lite", "build", "include", "ecl_core/ecl_filesystem/include/ecl/filesystem.hpp:17"]],
+   "fingerprint": "ea7aa185665486f9266e",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_filesystem/package.xml:2"], []]
+   ]
+  },
+  "ecl_formatters": {
+   "deny": [],
+   "fingerprint": "b9c7557e8f8a5ba091cf",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_formatters/package.xml:2"], []]
+   ]
+  },
+  "ecl_geometry": {
+   "deny": [],
+   "fingerprint": "b6761c4b775402c355bd",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_geometry/package.xml:2"], []],
+    ["transitive-only", "ecl_concepts", "build", "include", ["ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:21", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:22", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:23", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:24", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:25", "ecl_core/ecl_geometry/include/ecl/geometry/smooth_linear_spline.hpp:20", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:21", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:22", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:21", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:22", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:23"], ["ecl_containers", "ecl_formatters", "ecl_linear_algebra"]],
+    ["transitive-only", "ecl_errors", "build", "include", ["ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:28", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:24"], ["ecl_containers", "ecl_exceptions", "ecl_formatters", "ecl_linear_algebra"]],
+    ["transitive-only", "ecl_utilities", "build", "include", ["ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:26", "ecl_core/ecl_geometry/include/ecl/geometry/linear_segment.hpp:15", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:29", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:25", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:26"], ["ecl_containers"]]
+   ]
+  },
+  "ecl_ipc": {
+   "deny": [],
+   "fingerprint": "282bf09077814455d99b",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_ipc/package.xml:2"], []]
+   ]
+  },
+  "ecl_linear_algebra": {
+   "deny": [],
+   "fingerprint": "fa00853e6c391e3feb2f",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_linear_algebra/package.xml:2"], []],
+    ["transitive-only", "ecl_config", "build", "include", ["ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:15", "ecl_core/ecl_linear_algebra/src/lib/sophus_helpers.cpp:9"], ["ecl_converters", "ecl_exceptions", "ecl_formatters", "ecl_math"]],
+    ["transitive-only", "ecl_mpl", "build", "include", ["ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/formatters.hpp:21"], ["ecl_converters", "ecl_formatters", "ecl_math"]],
+    ["transitive-only", "ecl_type_traits", "build", "include", ["ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/formatters.hpp:22"], ["ecl_converters", "ecl_formatters", "ecl_math"]]
+   ]
+  },
+  "ecl_manipulators": {
+   "deny": [],
+   "fingerprint": "e9dedd1a4fcd0171224d",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_manipulators/package.xml:2"], []],
+    ["transitive-only", "ecl_concepts", "build", "include", ["ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:31"], ["ecl_formatters", "ecl_geometry"]],
+    ["transitive-only", "ecl_containers", "build", "include", ["ecl_core/ecl_manipulators/include/ecl/manipulators/waypoint.hpp:23", "ecl_core/ecl_manipulators/src/test/trajectories.cpp:16", "ecl_core/ecl_manipulators/src/test/waypoints.cpp:14"], ["ecl_geometry"]],
+    ["transitive-only", "ecl_math", "build", "include", ["ecl_core/ecl_manipulators/src/lib/trajectory.cpp:18"], ["ecl_geometry"]],
+    ["transitive-only", "ecl_utilities", "build", "include", ["ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:35", "ecl_core/ecl_manipulators/include/ecl/manipulators/waypoint.hpp:24"], ["ecl_geometry"]]
+   ]
+  },
+  "ecl_math": {
+   "deny": [],
+   "fingerprint": "f8c103fd5e3b44247414",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_math/package.xml:2"], []]
+   ]
+  },
+  "ecl_mobile_robot": {
+   "deny": [],
+   "fingerprint": "241a10c792815f01fb59",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_mobile_robot/package.xml:2"], []],
+    ["transitive-only", "ecl_config", "build", "include", ["ecl_core/ecl_mobile_robot/include/ecl/mobile_robot/kinematics/differential_drive.hpp:19", "ecl_core/ecl_mobile_robot/include/ecl/mobile_robot/macros.hpp:19", "ecl_core/ecl_mobile_robot/include/ecl/mobile_robot/macros.hpp:20"], ["ecl_errors", "ecl_formatters", "ecl_geometry", "ecl_linear_algebra", "ecl_math"]]
+   ]
+  },
+  "ecl_mpl": {
+   "deny": [["undeclared-dependency", "ecl_type_traits", "build", "include", "ecl_core/ecl_mpl/include/ecl/mpl/enable_if.hpp:49"]],
+   "fingerprint": "1306fc2a61423d31a571",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_mpl/package.xml:2"], []]
+   ]
+  },
+  "ecl_sigslots": {
+   "deny": [],
+   "fingerprint": "d31c8195886815cd0730",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_sigslots/package.xml:2"], []],
+    ["transitive-only", "ecl_exceptions", "build", "include", ["ecl_core/ecl_sigslots/include/ecl/sigslots/manager.hpp:24", "ecl_core/ecl_sigslots/src/test/sigslots.cpp:16"], ["ecl_threads"]],
+    ["transitive-only", "ecl_utilities", "build", "include", ["ecl_core/ecl_sigslots/include/ecl/sigslots/manager.hpp:26", "ecl_core/ecl_sigslots/include/ecl/sigslots/signal.hpp:22", "ecl_core/ecl_sigslots/include/ecl/sigslots/sigslot.hpp:26", "ecl_core/ecl_sigslots/include/ecl/sigslots/sigslot.hpp:27", "ecl_core/ecl_sigslots/include/ecl/sigslots/slot.hpp:23"], ["ecl_threads"]]
+   ]
+  },
+  "ecl_statistics": {
+   "deny": [],
+   "fingerprint": "5972b72dfcc705ef6c6a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_statistics/package.xml:2"], []]
+   ]
+  },
+  "ecl_streams": {
+   "deny": [],
+   "fingerprint": "05726a3df9ef172f557e",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_streams/package.xml:2"], []],
+    ["transitive-only", "ecl_config", "build", "include", ["ecl_core/ecl_streams/include/ecl/streams/file_streams.hpp:20", "ecl_core/ecl_streams/include/ecl/streams/log_stream.hpp:21", "ecl_core/ecl_streams/include/ecl/streams/macros.hpp:19", "ecl_core/ecl_streams/include/ecl/streams/macros.hpp:20", "ecl_core/ecl_streams/include/ecl/streams/manipulators/clear_screen.hpp:22", "ecl_core/ecl_streams/include/ecl/streams/manipulators/end_of_line.hpp:19", "ecl_core/ecl_streams/include/ecl/streams/manipulators/manipulator.hpp:19", "ecl_core/ecl_streams/include/ecl/streams/serial_stream.hpp:20", "ecl_core/ecl_streams/include/ecl/streams/shared_file_stream.hpp:20", "ecl_core/ecl_streams/include/ecl/streams/socket_streams.hpp:24", "ecl_core/ecl_streams/include/ecl/streams/string_stream.hpp:22", "ecl_core/ecl_streams/include/ecl/streams/text_stream.hpp:21", "ecl_core/ecl_streams/include/ecl/streams/text_streams/base_text_stream.hpp:19", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:25", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:26", "ecl_core/ecl_streams/include/ecl/streams/text_streams/output_text_stream.hpp:24"], ["ecl_concepts", "ecl_converters", "ecl_devices", "ecl_errors", "ecl_time", "ecl_type_traits"]],
+    ["transitive-only", "ecl_exceptions", "build", "include", ["ecl_core/ecl_streams/include/ecl/streams/file_streams.hpp:22", "ecl_core/ecl_streams/include/ecl/streams/log_stream.hpp:23", "ecl_core/ecl_streams/include/ecl/streams/serial_stream.hpp:22", "ecl_core/ecl_streams/include/ecl/streams/shared_file_stream.hpp:21", "ecl_core/ecl_streams/include/ecl/streams/socket_streams.hpp:26", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:27", "ecl_core/ecl_streams/include/ecl/streams/text_streams/output_text_stream.hpp:25", "ecl_core/ecl_streams/src/test/file_streams.cpp:15"], ["ecl_converters", "ecl_devices", "ecl_time"]],
+    ["transitive-only", "ecl_threads", "build", "find_package, include", ["ecl_core/ecl_streams/CMakeLists.txt:22", "ecl_core/ecl_streams/src/examples/log_streams.cpp:14"], ["ecl_devices"]]
+   ]
+  },
+  "ecl_threads": {
+   "deny": [],
+   "fingerprint": "ba4853cc068429d4ae30",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_threads/package.xml:2"], []]
+   ]
+  },
+  "ecl_time": {
+   "deny": [],
+   "fingerprint": "e0291da2a9ad86a8a6ca",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_time/package.xml:2"], []]
+   ]
+  },
+  "ecl_type_traits": {
+   "deny": [],
+   "fingerprint": "e8626e108891efe098d5",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_type_traits/package.xml:2"], []]
+   ]
+  },
+  "ecl_utilities": {
+   "deny": [],
+   "fingerprint": "bfa09052b686f27e8604",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_core/ecl_utilities/package.xml:2"], []]
+   ]
+  }
+ },
+ "packages": {
+  "ecl_command_line": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["command_line"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 14,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 21,
+     "export": 27,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 23,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_command_line",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_command_line", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_command_line",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_command_line/CMakeLists.txt:12", "build"], ["find_package", "ecl_build", "ecl_core/ecl_command_line/CMakeLists.txt:13", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_command_line/src/test/command_line.cpp:15", "test"]]
+  },
+  "ecl_concepts": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["concepts"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "author": 15,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 24,
+     "export": 32,
+     "license": 11,
+     "maintainer": 10,
+     "name": 3,
+     "test_depend": 28,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_concepts",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_concepts", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_concepts",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_concepts/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_concepts/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_concepts/CMakeLists.txt:18", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_concepts/CMakeLists.txt:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_concepts/include/ecl/concepts/containers.hpp:19", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_concepts/include/ecl/concepts/containers.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_concepts/include/ecl/concepts/nullary_function.hpp:19", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_concepts/src/test/concepts.cpp:14", "test"]]
+  },
+  "ecl_containers": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["containers"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 48]],
+    "children": {
+     "author": 18,
+     "build_depend": 22,
+     "buildtool_depend": 20,
+     "description": 5,
+     "exec_depend": 33,
+     "export": 47,
+     "license": 14,
+     "maintainer": 13,
+     "name": 3,
+     "test_depend": 43,
+     "url": 15,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "ecl_formatters",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "ecl_converters",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "ecl_mpl",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      30
+     ],
+     [
+      "build_depend",
+      "ecl_utilities",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "ecl_formatters",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "ecl_converters",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "ecl_utilities",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      45
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_containers",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_containers", 3]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_containers",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_containers/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_containers/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_containers/CMakeLists.txt:18", "build"], ["find_package", "ecl_converters", "ecl_core/ecl_containers/CMakeLists.txt:19", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_containers/CMakeLists.txt:20", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_containers/CMakeLists.txt:21", "build"], ["find_package", "ecl_formatters", "ecl_core/ecl_containers/CMakeLists.txt:22", "build"], ["find_package", "ecl_mpl", "ecl_core/ecl_containers/CMakeLists.txt:23", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_containers/CMakeLists.txt:24", "build"], ["find_package", "ecl_utilities", "ecl_core/ecl_containers/CMakeLists.txt:25", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_dynamic_mem_check.hpp:22", "build"], ["include", "ecl/utilities/blueprints.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_dynamic_mem_check.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_dynamic_no_mem_check.hpp:20", "build"], ["include", "ecl/utilities/blueprints.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_dynamic_no_mem_check.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:26", "build"], ["include", "ecl/concepts/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:27", "build"], ["include", "ecl/concepts/blueprints.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:28", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:29", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:30", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_mem_check.hpp:31", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:26", "build"], ["include", "ecl/concepts/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:27", "build"], ["include", "ecl/concepts/blueprints.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:28", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:29", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:30", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/array_no_mem_check.hpp:31", "build"], ["include", "ecl/converters/to_byte_array.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/converters.hpp:26", "build"], ["include", "ecl/converters/from_byte_array.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/converters.hpp:27", "build"], ["include", "ecl/converters/converter.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/converters.hpp:28", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/converters.hpp:29", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/formatters.hpp:20", "build"], ["include", "ecl/formatters/common.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/formatters.hpp:21", "build"], ["include", "ecl/formatters/number.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/formatters.hpp:22", "build"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_containers/include/ecl/containers/array/formatters.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/common/formatters.hpp:20", "build"], ["include", "ecl/formatters/common.hpp", "ecl_core/ecl_containers/include/ecl/containers/common/formatters.hpp:21", "build"], ["include", "ecl/formatters/number.hpp", "ecl_core/ecl_containers/include/ecl/containers/common/formatters.hpp:22", "build"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_containers/include/ecl/containers/common/formatters.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/fifo.hpp:23", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_containers/include/ecl/containers/fifo.hpp:24", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_containers/include/ecl/containers/fifo.hpp:25", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/initialiser.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_containers/include/ecl/containers/initialiser.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/formatters.hpp:22", "build"], ["include", "ecl/formatters/common.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/formatters.hpp:23", "build"], ["include", "ecl/formatters/number.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/formatters.hpp:24", "build"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/formatters.hpp:25", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/push_and_pop_dynamic.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/push_and_pop_fixed.hpp:24", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/push_and_pop_fixed.hpp:25", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_containers/include/ecl/containers/push_and_pop/push_and_pop_fixed.hpp:26", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/converters.hpp:19", "build"], ["include", "ecl/converters/from_byte_array.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/converters.hpp:20", "build"], ["include", "ecl/converters/to_byte_array.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/converters.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/formatters.hpp:20", "build"], ["include", "ecl/formatters/common.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/formatters.hpp:21", "build"], ["include", "ecl/formatters/number.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/formatters.hpp:22", "build"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/formatters.hpp:23", "build"], ["include", "ecl/mpl/enable_if.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/formatters.hpp:24", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/formatters.hpp:25", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/stencil.hpp:22", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/stencil.hpp:23", "build"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/stencil.hpp:24", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_containers/include/ecl/containers/stencil/stencil.hpp:25", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_containers/src/examples/formatters.cpp:16", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_containers/src/test/arrays.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_containers/src/test/arrays_mem_check.cpp:19", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_containers/src/test/container_converters.cpp:14", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_containers/src/test/fifo.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_containers/src/test/push_and_pop.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_containers/src/test/stencil.cpp:25", "test"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_containers/src/test/stencil.cpp:29", "test"]]
+  },
+  "ecl_converters": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["converters"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "author": 17,
+     "build_depend": 21,
+     "buildtool_depend": 19,
+     "description": 5,
+     "exec_depend": 30,
+     "export": 42,
+     "license": 13,
+     "maintainer": 12,
+     "name": 3,
+     "test_depend": 38,
+     "url": 14,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "ecl_mpl",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "ecl_concepts",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_concepts",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_converters",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_converters", 3]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15], ["bugtracker", 16]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_converters",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_converters/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_converters/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_converters/CMakeLists.txt:18", "build"], ["find_package", "ecl_concepts", "ecl_core/ecl_converters/CMakeLists.txt:19", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_converters/CMakeLists.txt:20", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_converters/CMakeLists.txt:21", "build"], ["find_package", "ecl_mpl", "ecl_core/ecl_converters/CMakeLists.txt:22", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_converters/CMakeLists.txt:23", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_converters/include/ecl/converters/char.hpp:24", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_converters/include/ecl/converters/char_strings.hpp:27", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_converters/include/ecl/converters/char_strings.hpp:28", "build"], ["include", "ecl/mpl/converters.hpp", "ecl_core/ecl_converters/include/ecl/converters/char_strings.hpp:29", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_converters/include/ecl/converters/converter.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_converters/include/ecl/converters/from_byte_array.hpp:20", "build"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_converters/include/ecl/converters/from_byte_array.hpp:21", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_converters/include/ecl/converters/from_byte_array.hpp:22", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_converters/include/ecl/converters/from_byte_array.hpp:23", "build"], ["include", "ecl/mpl/converters.hpp", "ecl_core/ecl_converters/include/ecl/converters/from_byte_array.hpp:24", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_converters/include/ecl/converters/from_byte_array.hpp:25", "build"], ["include", "ecl/type_traits/numeric_limits.hpp", "ecl_core/ecl_converters/include/ecl/converters/from_byte_array.hpp:26", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_converters/include/ecl/converters/integers.hpp:23", "build"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_converters/include/ecl/converters/to_byte_array.hpp:20", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_converters/include/ecl/converters/to_byte_array.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_converters/include/ecl/converters/to_byte_array.hpp:22", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_converters/include/ecl/converters/to_byte_array.hpp:23", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_converters/include/ecl/converters/to_byte_array.hpp:24", "build"], ["include", "ecl/type_traits/numeric_limits.hpp", "ecl_core/ecl_converters/include/ecl/converters/to_byte_array.hpp:25", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_converters/src/test/byte_array_converters.cpp:15", "test"], ["include", "ecl/config/portable_types.hpp", "ecl_core/ecl_converters/src/test/byte_array_converters.cpp:16", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_converters/src/test/converters.cpp:14", "test"]]
+  },
+  "ecl_core": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 42]],
+    "children": {
+     "author": 15,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 19,
+     "export": 41,
+     "license": 11,
+     "maintainer": 10,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "ecl_command_line",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ecl_concepts",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_containers",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ecl_converters",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_core_apps",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_devices",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_eigen",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ecl_formatters",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_geometry",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_ipc",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_math",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_sigslots",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_statistics",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "ecl_streams",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "ecl_threads",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "ecl_time",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "ecl_utilities",
+      null,
+      {},
+      39
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_core",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_core", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_core",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_core/CMakeLists.txt:3", "build"]]
+  },
+  "ecl_core_apps": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 57]],
+    "children": {
+     "author": 15,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 38,
+     "export": 56,
+     "license": 11,
+     "maintainer": 10,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_command_line",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_converters",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_containers",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "ecl_devices",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "ecl_formatters",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "ecl_geometry",
+      null,
+      {},
+      30
+     ],
+     [
+      "build_depend",
+      "ecl_ipc",
+      null,
+      {},
+      31
+     ],
+     [
+      "build_depend",
+      "ecl_sigslots",
+      null,
+      {},
+      32
+     ],
+     [
+      "build_depend",
+      "ecl_streams",
+      null,
+      {},
+      33
+     ],
+     [
+      "build_depend",
+      "ecl_threads",
+      null,
+      {},
+      34
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      35
+     ],
+     [
+      "build_depend",
+      "ecl_time_lite",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      38
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "ecl_command_line",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "ecl_converters",
+      null,
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "ecl_containers",
+      null,
+      {},
+      44
+     ],
+     [
+      "exec_depend",
+      "ecl_devices",
+      null,
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      46
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      47
+     ],
+     [
+      "exec_depend",
+      "ecl_formatters",
+      null,
+      {},
+      48
+     ],
+     [
+      "exec_depend",
+      "ecl_geometry",
+      null,
+      {},
+      49
+     ],
+     [
+      "exec_depend",
+      "ecl_ipc",
+      null,
+      {},
+      50
+     ],
+     [
+      "exec_depend",
+      "ecl_sigslots",
+      null,
+      {},
+      51
+     ],
+     [
+      "exec_depend",
+      "ecl_streams",
+      null,
+      {},
+      52
+     ],
+     [
+      "exec_depend",
+      "ecl_threads",
+      null,
+      {},
+      53
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      54
+     ],
+     [
+      "exec_depend",
+      "ecl_time_lite",
+      null,
+      {},
+      55
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_core_apps",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_core_apps", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_core_apps",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_core_apps/CMakeLists.txt:19", "build"], ["find_package", "ecl_build", "ecl_core/ecl_core_apps/CMakeLists.txt:20", "build"], ["find_package", "ecl_config", "ecl_core/ecl_core_apps/CMakeLists.txt:21", "build"], ["find_package", "ecl_linear_algebra", "ecl_core/ecl_core_apps/CMakeLists.txt:22", "build"], ["find_package", "ecl_command_line", "ecl_core/ecl_core_apps/CMakeLists.txt:23", "build"], ["find_package", "ecl_converters", "ecl_core/ecl_core_apps/CMakeLists.txt:24", "build"], ["find_package", "ecl_containers", "ecl_core/ecl_core_apps/CMakeLists.txt:25", "build"], ["find_package", "ecl_devices", "ecl_core/ecl_core_apps/CMakeLists.txt:26", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_core_apps/CMakeLists.txt:27", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_core_apps/CMakeLists.txt:28", "build"], ["find_package", "ecl_formatters", "ecl_core/ecl_core_apps/CMakeLists.txt:29", "build"], ["find_package", "ecl_geometry", "ecl_core/ecl_core_apps/CMakeLists.txt:30", "build"], ["find_package", "ecl_ipc", "ecl_core/ecl_core_apps/CMakeLists.txt:31", "build"], ["find_package", "ecl_sigslots", "ecl_core/ecl_core_apps/CMakeLists.txt:32", "build"], ["find_package", "ecl_streams", "ecl_core/ecl_core_apps/CMakeLists.txt:33", "build"], ["find_package", "ecl_threads", "ecl_core/ecl_core_apps/CMakeLists.txt:34", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_core_apps/CMakeLists.txt:35", "build"], ["find_package", "ecl_time_lite", "ecl_core/ecl_core_apps/CMakeLists.txt:36", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_core_apps/src/benchmarks/containers.cpp:16", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/containers.cpp:17", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/containers.cpp:18", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/benchmarks/containers.cpp:19", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:14", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:15", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:16", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:17", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:18", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_decompositions.cpp:19", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:14", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:15", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:16", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:17", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:18", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_inverse.cpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:15", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:16", "build"], ["include", "ecl/time/duration.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:17", "build"], ["include", "ecl/time/cpuwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:18", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:19", "build"], ["include", "ecl/time/time_data.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:20", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen3_transforms.cpp:21", "build"], ["include", "ecl/time.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen_sparse.cpp:20", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen_sparse.cpp:21", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen_sparse.cpp:22", "build"], ["include", "ecl/linear_algebra/sparse.hpp", "ecl_core/ecl_core_apps/src/benchmarks/eigen_sparse.cpp:23", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/exceptions.cpp:13", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/exceptions.cpp:14", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/benchmarks/exceptions.cpp:15", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_core_apps/src/benchmarks/exceptions.cpp:16", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/files.cpp:15", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/files.cpp:16", "build"], ["include", "ecl/devices/ofile.hpp", "ecl_core/ecl_core_apps/src/benchmarks/files.cpp:17", "build"], ["include", "ecl/devices/shared_file.hpp", "ecl_core/ecl_core_apps/src/benchmarks/files.cpp:18", "build"], ["include", "ecl/streams/log_stream.hpp", "ecl_core/ecl_core_apps/src/benchmarks/files.cpp:19", "build"], ["include", "ecl/streams/text_stream.hpp", "ecl_core/ecl_core_apps/src/benchmarks/files.cpp:20", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_core_apps/src/benchmarks/flops.cpp:117", "build"], ["include", "ecl/command_line.hpp", "ecl_core/ecl_core_apps/src/benchmarks/flops.cpp:118", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/flops.cpp:119", "build"], ["include", "sys/times.h", "ecl_core/ecl_core_apps/src/benchmarks/flops.cpp:149", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/snooze.cpp:14", "build"], ["include", "ecl/time_lite/functions.hpp", "ecl_core/ecl_core_apps/src/benchmarks/snooze.cpp:15", "build"], ["include", "ecl/time/snooze.hpp", "ecl_core/ecl_core_apps/src/benchmarks/snooze.cpp:16", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/benchmarks/snooze.cpp:17", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/streams.cpp:15", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/streams.cpp:16", "build"], ["include", "ecl/streams.hpp", "ecl_core/ecl_core_apps/src/benchmarks/streams.cpp:17", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_core_apps/src/benchmarks/streams.cpp:18", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/benchmarks/string_conversions.cpp:19", "build"], ["include", "ecl/time/stopwatch.hpp", "ecl_core/ecl_core_apps/src/benchmarks/string_conversions.cpp:20", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/benchmarks/string_conversions.cpp:21", "build"], ["include", "ecl/converters.hpp", "ecl_core/ecl_core_apps/src/benchmarks/string_conversions.cpp:22", "build"], ["include", "ecl/command_line.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:16", "build"], ["include", "ecl/converters.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:17", "build"], ["include", "ecl/errors.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:18", "build"], ["include", "ecl/ipc.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:19", "build"], ["include", "ecl/time.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:20", "build"], ["include", "ecl/threads.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:21", "build"], ["include", "ecl/devices/serial.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:22", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_core_apps/src/utils/hex.cpp:23", "build"], ["include", "ecl/threads/priority.hpp", "ecl_core/ecl_core_apps/src/utils/process_statistics.cpp:19", "build"], ["include", "ecl/command_line.hpp", "ecl_core/ecl_core_apps/src/utils/quaternion2yaw.cpp:12", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_core_apps/src/utils/quaternion2yaw.cpp:13", "build"], ["include", "ecl/math.hpp", "ecl_core/ecl_core_apps/src/utils/quaternion2yaw.cpp:14", "build"], ["include", "ecl/command_line.hpp", "ecl_core/ecl_core_apps/src/utils/serial.cpp:15", "build"], ["include", "ecl/errors.hpp", "ecl_core/ecl_core_apps/src/utils/serial.cpp:16", "build"], ["include", "ecl/ipc.hpp", "ecl_core/ecl_core_apps/src/utils/serial.cpp:17", "build"], ["include", "ecl/time.hpp", "ecl_core/ecl_core_apps/src/utils/serial.cpp:18", "build"], ["include", "ecl/threads.hpp", "ecl_core/ecl_core_apps/src/utils/serial.cpp:19", "build"], ["include", "ecl/devices/serial.hpp", "ecl_core/ecl_core_apps/src/utils/serial.cpp:20", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_core_apps/src/utils/serial.cpp:21", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:12", "build"], ["include", "ecl/command_line.hpp", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:23", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:24", "build"], ["include", "ecl/threads/thread.hpp", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:25", "build"], ["include", "ecl/time/sleep.hpp", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:26", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:27", "build"], ["include", "ecl/devices/socket.hpp", "ecl_core/ecl_core_apps/src/utils/socket_client.cpp:28", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:13", "build"], ["include", "ecl/command_line.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:23", "build"], ["include", "ecl/threads/thread.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:24", "build"], ["include", "ecl/time/sleep.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:25", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:26", "build"], ["include", "ecl/devices/socket_connection_status.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:27", "build"], ["include", "ecl/devices/socket.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:28", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_core_apps/src/utils/socket_server.cpp:29", "build"], ["include", "ecl/command_line.hpp", "ecl_core/ecl_core_apps/src/utils/yaw2quaternion.cpp:12", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_core_apps/src/utils/yaw2quaternion.cpp:13", "build"]]
+  },
+  "ecl_devices": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["devices"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "author": 13,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 27,
+     "export": 40,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "test_depend": 36,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_containers",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_mpl",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_threads",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_utilities",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_containers",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_threads",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_utilities",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_devices",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_devices", 3]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_devices",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_devices/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_devices/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_devices/CMakeLists.txt:18", "build"], ["find_package", "ecl_containers", "ecl_core/ecl_devices/CMakeLists.txt:19", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_devices/CMakeLists.txt:20", "build"], ["find_package", "ecl_mpl", "ecl_core/ecl_devices/CMakeLists.txt:21", "build"], ["find_package", "ecl_threads", "ecl_core/ecl_devices/CMakeLists.txt:22", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_devices/CMakeLists.txt:23", "build"], ["find_package", "ecl_utilities", "ecl_core/ecl_devices/CMakeLists.txt:24", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_devices/include/ecl/devices/console.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/console.hpp:22", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/error_handler.hpp:19", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/error_handler.hpp:26", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/exception_handler_pos.hpp:19", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/exception_handler_pos.hpp:26", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/socket_error_handler_pos.hpp:19", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/socket_error_handler_pos.hpp:29", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/socket_exception_handler_pos.hpp:19", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/detail/socket_exception_handler_pos.hpp:28", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_devices/include/ecl/devices/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/macros.hpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:19", "build"], ["include", "sys/types.h", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:26", "build"], ["include", "sys/stat.h", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:27", "build"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:32", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:33", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_pos.hpp:34", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:19", "build"], ["include", "sys/types.h", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:26", "build"], ["include", "sys/stat.h", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:27", "build"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:31", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:32", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/ofile_w32.hpp:33", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial.hpp:20", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:19", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:28", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:29", "build"], ["include", "ecl/time/snooze.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:30", "build"], ["include", "ecl/utilities/parameter.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:31", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_pos.hpp:32", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_w32.hpp:19", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_w32.hpp:28", "build"], ["include", "ecl/utilities/parameter.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_w32.hpp:29", "build"], ["include", "ecl/threads/thread.hpp", "ecl_core/ecl_devices/include/ecl/devices/serial_w32.hpp:30", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/shared_file.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/shared_file.hpp:29", "build"], ["include", "ecl/threads/mutex.hpp", "ecl_core/ecl_devices/include/ecl/devices/shared_file.hpp:30", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/socket.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:21", "build"], ["include", "arpa/inet.h", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:30", "build"], ["include", "sys/ioctl.h", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:33", "build"], ["include", "sys/socket.h", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:34", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:35", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/include/ecl/devices/socket_client_pos.hpp:36", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/include/ecl/devices/socket_server_pos.hpp:21", "build"], ["include", "arpa/inet.h", "ecl_core/ecl_devices/include/ecl/devices/socket_server_pos.hpp:29", "build"], ["include", "sys/ioctl.h", "ecl_core/ecl_devices/include/ecl/devices/socket_server_pos.hpp:30", "build"], ["include", "sys/socket.h", "ecl_core/ecl_devices/include/ecl/devices/socket_server_pos.hpp:32", "build"], ["include", "ecl/mpl.hpp", "ecl_core/ecl_devices/include/ecl/devices/traits.hpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_devices/src/examples/serial_timeouts.cpp:14", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_devices/src/examples/serial_timeouts.cpp:22", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/console.cpp:15", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/detail/error_handler.cpp:13", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_devices/src/lib/detail/error_handler.cpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/detail/exception_handler_pos.cpp:13", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/detail/exception_handler_pos.cpp:21", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/detail/socket_exception_handler_pos.cpp:13", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/detail/socket_exception_handler_pos.cpp:24", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/ofile_pos.cpp:13", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_devices/src/lib/ofile_pos.cpp:23", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/ofile_w32.cpp:13", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_devices/src/lib/ofile_w32.cpp:23", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/serial_pos.cpp:13", "build"], ["include", "sys/ioctl.h", "ecl_core/ecl_devices/src/lib/serial_pos.cpp:22", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/serial_pos.cpp:26", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_devices/src/lib/serial_pos.cpp:27", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_devices/src/lib/serial_pos.cpp:35", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_devices/src/lib/serial_w32.cpp:13", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/serial_w32.cpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/shared_file.cpp:13", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_devices/src/lib/shared_file.cpp:22", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/shared_file.cpp:23", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_devices/src/lib/shared_file.cpp:24", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/socket_client_pos.cpp:13", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/socket_client_pos.cpp:24", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_devices/src/lib/socket_server_pos.cpp:13", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/lib/socket_server_pos.cpp:22", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_devices/src/test/files.cpp:15", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_devices/src/test/files.cpp:16", "test"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_devices/src/test/files.cpp:17", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_devices/src/test/shared_files.cpp:13", "test"], ["include", "ecl/threads/thread.hpp", "ecl_core/ecl_devices/src/test/shared_files.cpp:14", "test"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_devices/src/test/shared_files.cpp:15", "test"]]
+  },
+  "ecl_eigen": {
+   "compiles": false,
+   "include": {
+    "ecl": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 13,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 19,
+     "export": 21,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "eigen",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_eigen",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_eigen", 3]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_eigen",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_eigen/CMakeLists.txt:16", "build"], ["find_package", "Eigen3", "ecl_core/ecl_eigen/CMakeLists.txt:26", "build"]]
+  },
+  "ecl_exceptions": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["exceptions"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 15,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 24,
+     "export": 28,
+     "license": 11,
+     "maintainer": 10,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_exceptions",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_exceptions", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_exceptions",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_exceptions/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_exceptions/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_exceptions/CMakeLists.txt:18", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_exceptions/CMakeLists.txt:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/data_exception.hpp:22", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/data_exception.hpp:31", "build"], ["include", "ecl/errors/macros.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/data_exception.hpp:33", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/exception.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/macros.hpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/posix_error_handler.hpp:24", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/standard_exception.hpp:22", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/standard_exception.hpp:31", "build"], ["include", "ecl/errors/macros.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions/standard_exception.hpp:32", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/include/ecl/exceptions.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/src/examples/exception_tracer.cpp:21", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/src/examples/exceptions.cpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/src/examples/exceptions.cpp:29", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_exceptions/src/lib/standard_exception.cpp:12", "build"]]
+  },
+  "ecl_filesystem": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["filesystem"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 13,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 22,
+     "export": 31,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "test_depend": 27,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_filesystem",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_filesystem", 3]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_filesystem",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_filesystem/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_filesystem/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_filesystem/CMakeLists.txt:18", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_filesystem/CMakeLists.txt:19", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_filesystem/include/ecl/filesystem/errors.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_filesystem/include/ecl/filesystem/errors.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_filesystem/include/ecl/filesystem/macros.hpp:17", "build"], ["include", "ecl/filesystem/config.hpp", "ecl_core/ecl_filesystem/include/ecl/filesystem/realpath.hpp:22", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_filesystem/include/ecl/filesystem/realpath.hpp:32", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_core/ecl_filesystem/include/ecl/filesystem.hpp:17", "build"], ["include", "ecl/filesystem/config.hpp", "ecl_core/ecl_filesystem/src/lib/realpath.cpp:10", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_filesystem/src/lib/realpath.cpp:23", "build"], ["include", "ecl/filesystem/config.hpp", "ecl_core/ecl_filesystem/src/test/realpath.cpp:10", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_filesystem/src/test/realpath.cpp:19", "test"]]
+  },
+  "ecl_formatters": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["formatters"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 15,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 25,
+     "export": 29,
+     "license": 11,
+     "maintainer": 10,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_converters",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_converters",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_formatters",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_formatters", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_formatters",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_formatters/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_formatters/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_formatters/CMakeLists.txt:18", "build"], ["find_package", "ecl_converters", "ecl_core/ecl_formatters/CMakeLists.txt:19", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_formatters/CMakeLists.txt:20", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_formatters/include/ecl/formatters/floats.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_formatters/include/ecl/formatters/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_formatters/include/ecl/formatters/macros.hpp:20", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_formatters/include/ecl/formatters/number.hpp:20", "build"], ["include", "ecl/converters/char_strings.hpp", "ecl_core/ecl_formatters/include/ecl/formatters/number.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_formatters/include/ecl/formatters/strings.hpp:20", "build"]]
+  },
+  "ecl_geometry": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["geometry"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 45]],
+    "children": {
+     "author": 14,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 29,
+     "export": 44,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 40,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_containers",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_formatters",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_math",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "ecl_mpl",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_containers",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_formatters",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "ecl_math",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      42
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_geometry",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_geometry", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_geometry",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_geometry/CMakeLists.txt:19", "build"], ["find_package", "ecl_build", "ecl_core/ecl_geometry/CMakeLists.txt:20", "build"], ["find_package", "ecl_config", "ecl_core/ecl_geometry/CMakeLists.txt:21", "build"], ["find_package", "ecl_containers", "ecl_core/ecl_geometry/CMakeLists.txt:22", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_geometry/CMakeLists.txt:23", "build"], ["find_package", "ecl_formatters", "ecl_core/ecl_geometry/CMakeLists.txt:24", "build"], ["find_package", "ecl_linear_algebra", "ecl_core/ecl_geometry/CMakeLists.txt:25", "build"], ["find_package", "ecl_math", "ecl_core/ecl_geometry/CMakeLists.txt:26", "build"], ["find_package", "ecl_mpl", "ecl_core/ecl_geometry/CMakeLists.txt:27", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_geometry/CMakeLists.txt:28", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/angle.hpp:20", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/angle.hpp:21", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/angle.hpp:22", "build"], ["include", "ecl/mpl/enable_if.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/angle.hpp:23", "build"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/angle.hpp:24", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cartesian_point.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cartesian_point.hpp:22", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cartesian_point.hpp:23", "build"], ["include", "ecl/math.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cartesian_point.hpp:24", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:20", "build"], ["include", "ecl/concepts/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:21", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:22", "build"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:23", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:24", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:25", "build"], ["include", "ecl/utilities/blueprints.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/cubic_spline.hpp:26", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/function_math.hpp:19", "build"], ["include", "ecl/mpl.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/homogeneous_point.hpp:22", "build"], ["include", "ecl/type_traits.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/homogeneous_point.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/homogeneous_point.hpp:25", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/homogeneous_point.hpp:26", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/homogeneous_point.hpp:27", "build"], ["include", "ecl/math.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/homogeneous_point.hpp:28", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:23", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:24", "build"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:25", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:26", "build"], ["include", "ecl/mpl/enable_if.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:27", "build"], ["include", "ecl/type_traits/traits.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:28", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose2d.hpp:29", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose3d.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/legacy_pose3d.hpp:23", "build"], ["include", "ecl/utilities/parameter.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/linear_segment.hpp:15", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/macros.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/odometry_helper.hpp:15", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/odometry_typedefs.hpp:15", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/odometry_typedefs.hpp:16", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/pascals_triangle.hpp:19", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/pascals_triangle.hpp:20", "build"], ["include", "ecl/formatters/common.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/pascals_triangle.hpp:21", "build"], ["include", "ecl/formatters/number.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/pascals_triangle.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:23", "build"], ["include", "ecl/concepts/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:24", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:25", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:26", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:27", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:28", "build"], ["include", "ecl/utilities/blueprints.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:29", "build"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/polynomial.hpp:30", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/pose2d.hpp:21", "build"], ["include", "ecl/mpl/enable_if.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/pose2d.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/smooth_linear_spline.hpp:19", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/smooth_linear_spline.hpp:20", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/smooth_linear_spline.hpp:21", "build"], ["include", "ecl/exceptions/data_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/smooth_linear_spline.hpp:22", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/smooth_linear_spline.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/spline_function.hpp:19", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/spline_function.hpp:20", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/spline_function.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:20", "build"], ["include", "ecl/concepts/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:21", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:22", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:23", "build"], ["include", "ecl/errors/compile_time_assert.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:24", "build"], ["include", "ecl/utilities/blueprints.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:25", "build"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_function.hpp:26", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:20", "build"], ["include", "ecl/concepts/macros.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:21", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:22", "build"], ["include", "ecl/concepts/containers.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:23", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:24", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:25", "build"], ["include", "ecl/utilities/blueprints.hpp", "ecl_core/ecl_geometry/include/ecl/geometry/tension_spline.hpp:26", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/include/ecl/geometry.hpp:22", "build"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/src/lib/angle.cpp:17", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/src/lib/cubic_spline.cpp:16", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/src/lib/cubic_spline_blueprints.cpp:16", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/src/lib/cubic_spline_blueprints.cpp:17", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/src/lib/odometry_helper.cpp:8", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/src/lib/polynomial.cpp:18", "build"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/src/lib/polynomial.cpp:19", "build"], ["include", "ecl/math/fuzzy.hpp", "ecl_core/ecl_geometry/src/lib/polynomial.cpp:20", "build"], ["include", "ecl/math/simple.hpp", "ecl_core/ecl_geometry/src/lib/polynomial.cpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/src/lib/smooth_linear_spline.cpp:17", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/src/lib/tension_spline_blueprints.cpp:15", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_geometry/src/lib/tension_spline_blueprints.cpp:16", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/angles.cpp:15", "test"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/src/test/angles.cpp:16", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/cartesian_points.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/cubic_splines.cpp:14", "test"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/src/test/cubic_splines.cpp:15", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/homogeneous_points.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/legacy_pose2d.cpp:20", "test"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/src/test/legacy_pose2d.cpp:21", "test"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/src/test/legacy_pose2d.cpp:22", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/legacy_pose3d.cpp:20", "test"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/src/test/legacy_pose3d.cpp:21", "test"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/src/test/legacy_pose3d.cpp:22", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/linear_segment.cpp:13", "test"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/src/test/linear_segment.cpp:14", "test"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_geometry/src/test/odometry_helper.cpp:15", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/odometry_helper.cpp:16", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/polynomials.cpp:14", "test"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_geometry/src/test/polynomials.cpp:15", "test"], ["include", "ecl/formatters/strings.hpp", "ecl_core/ecl_geometry/src/test/polynomials.cpp:16", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/pose2d.cpp:13", "test"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_geometry/src/test/pose2d.cpp:14", "test"], ["include", "ecl/math/constants.hpp", "ecl_core/ecl_geometry/src/test/pose2d.cpp:15", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/smooth_linear_splines.cpp:15", "test"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/src/test/smooth_linear_splines.cpp:16", "test"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_geometry/src/test/smooth_linear_splines.cpp:17", "test"], ["include", "ecl/formatters/strings.hpp", "ecl_core/ecl_geometry/src/test/smooth_linear_splines.cpp:18", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/tension_function.cpp:15", "test"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_geometry/src/test/tension_function.cpp:16", "test"], ["include", "ecl/formatters/strings.hpp", "ecl_core/ecl_geometry/src/test/tension_function.cpp:17", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_geometry/src/test/tension_splines.cpp:15", "test"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_geometry/src/test/tension_splines.cpp:16", "test"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_geometry/src/test/tension_splines.cpp:17", "test"], ["include", "ecl/formatters/strings.hpp", "ecl_core/ecl_geometry/src/test/tension_splines.cpp:18", "test"]]
+  },
+  "ecl_ipc": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["ipc"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 44]],
+    "children": {
+     "author": 17,
+     "build_depend": 21,
+     "buildtool_depend": 19,
+     "description": 5,
+     "exec_depend": 30,
+     "export": 43,
+     "license": 13,
+     "maintainer": 12,
+     "name": 3,
+     "test_depend": 39,
+     "url": 14,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "ecl_threads",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "ecl_time_lite",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "ecl_time",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "ecl_threads",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "ecl_time_lite",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "ecl_time",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      41
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_ipc",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_ipc", 3]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15], ["bugtracker", 16]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_ipc",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_ipc/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_ipc/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_ipc/CMakeLists.txt:18", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_ipc/CMakeLists.txt:19", "build"], ["find_package", "ecl_time_lite", "ecl_core/ecl_ipc/CMakeLists.txt:20", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_ipc/CMakeLists.txt:21", "build"], ["find_package", "ecl_threads", "ecl_core/ecl_ipc/CMakeLists.txt:22", "build"], ["find_package", "ecl_time", "ecl_core/ecl_ipc/CMakeLists.txt:23", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/semaphore.hpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/semaphore_pos.hpp:19", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/semaphore_pos.hpp:44", "build"], ["include", "ecl/time/duration.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/semaphore_pos.hpp:45", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/shared_memory.hpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/shared_memory_pos.hpp:21", "build"], ["include", "bits/posix_opt.h", "ecl_core/ecl_ipc/include/ecl/ipc/shared_memory_pos.hpp:25", "build"], ["include", "sys/mman.h", "ecl_core/ecl_ipc/include/ecl/ipc/shared_memory_pos.hpp:47", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/shared_memory_pos.hpp:49", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/shared_memory_pos.hpp:50", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_ipc/include/ecl/ipc/shared_memory_pos.hpp:51", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_ipc/src/lib/semaphore_pos.cpp:19", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_ipc/src/lib/semaphore_pos.cpp:20", "build"], ["include", "ecl/time_lite/functions.hpp", "ecl_core/ecl_ipc/src/lib/semaphore_pos.cpp:21", "build"], ["include", "sys/mman.h", "ecl_core/ecl_ipc/src/lib/shared_memory_pos.cpp:27", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_ipc/src/lib/shared_memory_pos.cpp:30", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_ipc/src/test/semaphores.cpp:15", "test"], ["include", "ecl/time/sleep.hpp", "ecl_core/ecl_ipc/src/test/semaphores.cpp:16", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_ipc/src/test/semaphores_timed.cpp:15", "test"], ["include", "ecl/time/sleep.hpp", "ecl_core/ecl_ipc/src/test/semaphores_timed.cpp:16", "test"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_ipc/src/test/semaphores_timed.cpp:17", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_ipc/src/test/shared_memory.cpp:19", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_ipc/src/test/shared_memory.cpp:20", "test"], ["include", "ecl/time/sleep.hpp", "ecl_core/ecl_ipc/src/test/shared_memory.cpp:21", "test"]]
+  },
+  "ecl_linear_algebra": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["linear_algebra"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 13,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 26,
+     "export": 39,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "test_depend": 35,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_converters",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_eigen",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_formatters",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_math",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "sophus",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ecl_converters",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_eigen",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_formatters",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_math",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "sophus",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_linear_algebra",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_linear_algebra", 3]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_linear_algebra",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_linear_algebra/CMakeLists.txt:19", "build"], ["find_package", "ecl_build", "ecl_core/ecl_linear_algebra/CMakeLists.txt:20", "build"], ["find_package", "ecl_eigen", "ecl_core/ecl_linear_algebra/CMakeLists.txt:21", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_linear_algebra/CMakeLists.txt:22", "build"], ["find_package", "ecl_formatters", "ecl_core/ecl_linear_algebra/CMakeLists.txt:23", "build"], ["find_package", "ecl_math", "ecl_core/ecl_linear_algebra/CMakeLists.txt:24", "build"], ["find_package", "Sophus", "ecl_core/ecl_linear_algebra/CMakeLists.txt:26", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/formatters.hpp:19", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/formatters.hpp:20", "build"], ["include", "ecl/mpl/enable_if.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/formatters.hpp:21", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/formatters.hpp:22", "build"], ["include", "unsupported/Eigen/NonLinearOptimization", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/unsupported/nonlinear_optimization.hpp:23", "build"], ["include", "unsupported/Eigen/NumericalDiff", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen/unsupported/numerical_diff.hpp:23", "build"], ["include", "Eigen/Cholesky", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:21", "build"], ["include", "Eigen/Core", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:22", "build"], ["include", "Eigen/Dense", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:23", "build"], ["include", "Eigen/Eigenvalues", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:24", "build"], ["include", "Eigen/Geometry", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:25", "build"], ["include", "Eigen/Householder", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:26", "build"], ["include", "Eigen/Jacobi", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:27", "build"], ["include", "Eigen/LU", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:29", "build"], ["include", "Eigen/QR", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:30", "build"], ["include", "Eigen/Sparse", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:33", "build"], ["include", "Eigen/StdDeque", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:34", "build"], ["include", "Eigen/StdList", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:35", "build"], ["include", "Eigen/StdVector", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:36", "build"], ["include", "Eigen/SVD", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/eigen.hpp:37", "build"], ["include", "Eigen/Core", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/formatters.hpp:15", "build"], ["include", "Eigen/Geometry", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/formatters.hpp:16", "build"], ["include", "ecl/exceptions.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/formatters.hpp:17", "build"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/formatters.hpp:18", "build"], ["include", "sophus/se3.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/formatters.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:15", "build"], ["include", "ecl/converters.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:16", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:17", "build"], ["include", "Eigen/Core", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:18", "build"], ["include", "Eigen/Geometry", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:19", "build"], ["include", "sophus/se3.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:25", "build"], ["include", "sophus/se2.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:26", "build"], ["include", "sophus/so2.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:27", "build"], ["include", "sophus/so3.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/helpers.hpp:28", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/interpolators.hpp:15", "build"], ["include", "sophus/se3.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/interpolators.hpp:18", "build"], ["include", "sophus/se2.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/interpolators.hpp:19", "build"], ["include", "sophus/so2.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/interpolators.hpp:20", "build"], ["include", "sophus/so3.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus/interpolators.hpp:21", "build"], ["include", "sophus/se3.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus.hpp:15", "build"], ["include", "sophus/se2.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus.hpp:16", "build"], ["include", "sophus/so2.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus.hpp:17", "build"], ["include", "sophus/so3.hpp", "ecl_core/ecl_linear_algebra/include/ecl/linear_algebra/sophus.hpp:18", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_linear_algebra/src/lib/sophus_helpers.cpp:9", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_linear_algebra/src/test/formatters.cpp:15", "test"], ["include", "ecl/formatters.hpp", "ecl_core/ecl_linear_algebra/src/test/formatters.cpp:17", "test"], ["include", "ecl/math.hpp", "ecl_core/ecl_linear_algebra/src/test/interpolators.cpp:8", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_linear_algebra/src/test/interpolators.cpp:9", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_linear_algebra/src/test/plugin.cpp:16", "test"]]
+  },
+  "ecl_manipulators": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["manipulators"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 14,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 24,
+     "export": 34,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 30,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_geometry",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_formatters",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ecl_geometry",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_formatters",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_manipulators",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_manipulators", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_manipulators",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_manipulators/CMakeLists.txt:19", "build"], ["find_package", "ecl_build", "ecl_core/ecl_manipulators/CMakeLists.txt:20", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_manipulators/CMakeLists.txt:21", "build"], ["find_package", "ecl_formatters", "ecl_core/ecl_manipulators/CMakeLists.txt:22", "build"], ["find_package", "ecl_geometry", "ecl_core/ecl_manipulators/CMakeLists.txt:23", "build"], ["include", "ecl/geometry/polynomial.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:26", "build"], ["include", "ecl/geometry/function_math.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:27", "build"], ["include", "ecl/geometry/smooth_linear_spline.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:28", "build"], ["include", "ecl/geometry/spline_function.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:29", "build"], ["include", "ecl/geometry/tension_spline.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:30", "build"], ["include", "ecl/concepts/streams.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:31", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:32", "build"], ["include", "ecl/exceptions/data_exception.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:33", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:34", "build"], ["include", "ecl/utilities/parameter.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/trajectory.hpp:35", "build"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/waypoint.hpp:23", "build"], ["include", "ecl/utilities/parameter.hpp", "ecl_core/ecl_manipulators/include/ecl/manipulators/waypoint.hpp:24", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_manipulators/src/lib/trajectory.cpp:13", "build"], ["include", "ecl/geometry/function_math.hpp", "ecl_core/ecl_manipulators/src/lib/trajectory.cpp:16", "build"], ["include", "ecl/geometry/polynomial.hpp", "ecl_core/ecl_manipulators/src/lib/trajectory.cpp:17", "build"], ["include", "ecl/math/simple.hpp", "ecl_core/ecl_manipulators/src/lib/trajectory.cpp:18", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_manipulators/src/test/trajectories.cpp:15", "test"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_manipulators/src/test/trajectories.cpp:16", "test"], ["include", "ecl/formatters/floats.hpp", "ecl_core/ecl_manipulators/src/test/trajectories.cpp:17", "test"], ["include", "ecl/formatters/strings.hpp", "ecl_core/ecl_manipulators/src/test/trajectories.cpp:18", "test"], ["include", "ecl/geometry/polynomial.hpp", "ecl_core/ecl_manipulators/src/test/trajectories.cpp:19", "test"], ["include", "ecl/geometry/spline_function.hpp", "ecl_core/ecl_manipulators/src/test/trajectories.cpp:20", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_manipulators/src/test/waypoints.cpp:13", "test"], ["include", "ecl/containers/array.hpp", "ecl_core/ecl_manipulators/src/test/waypoints.cpp:14", "test"]]
+  },
+  "ecl_math": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["math"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 14,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 22,
+     "export": 29,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 25,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_math",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_math", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_math",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_math/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_math/CMakeLists.txt:17", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_math/CMakeLists.txt:18", "build"], ["include", "ecl/type_traits/numeric_limits.hpp", "ecl_core/ecl_math/include/ecl/math/fuzzy.hpp:26", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_math/src/test/constants.cpp:14", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_math/src/test/fuzzy.cpp:12", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_math/src/test/norms.cpp:14", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_math/src/test/simple.cpp:11", "test"]]
+  },
+  "ecl_mobile_robot": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["mobile_robot"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 14,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 26,
+     "export": 38,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 34,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_geometry",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_math",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_formatters",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_geometry",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_math",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_formatters",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_mobile_robot",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_mobile_robot", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_mobile_robot",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_mobile_robot/CMakeLists.txt:19", "build"], ["find_package", "ecl_build", "ecl_core/ecl_mobile_robot/CMakeLists.txt:20", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_mobile_robot/CMakeLists.txt:21", "build"], ["find_package", "ecl_formatters", "ecl_core/ecl_mobile_robot/CMakeLists.txt:22", "build"], ["find_package", "ecl_geometry", "ecl_core/ecl_mobile_robot/CMakeLists.txt:23", "build"], ["find_package", "ecl_linear_algebra", "ecl_core/ecl_mobile_robot/CMakeLists.txt:24", "build"], ["find_package", "ecl_math", "ecl_core/ecl_mobile_robot/CMakeLists.txt:25", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_mobile_robot/include/ecl/mobile_robot/kinematics/differential_drive.hpp:19", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_mobile_robot/include/ecl/mobile_robot/kinematics/differential_drive.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_mobile_robot/include/ecl/mobile_robot/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_mobile_robot/include/ecl/mobile_robot/macros.hpp:20", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_mobile_robot/src/lib/differential_drive.cpp:13", "build"], ["include", "ecl/geometry/angle.hpp", "ecl_core/ecl_mobile_robot/src/lib/differential_drive.cpp:14", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_mobile_robot/src/test/partial_inverse.cpp:13", "test"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_mobile_robot/src/test/partial_inverse.cpp:14", "test"], ["include", "ecl/math.hpp", "ecl_core/ecl_mobile_robot/src/test/partial_inverse.cpp:15", "test"]]
+  },
+  "ecl_mpl": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["mpl"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 14,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 21,
+     "export": 27,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 23,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_mpl",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_mpl", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_mpl",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_mpl/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_mpl/CMakeLists.txt:17", "build"], ["include", "ecl/type_traits/fundamental_types.hpp", "ecl_core/ecl_mpl/include/ecl/mpl/enable_if.hpp:49", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_mpl/src/test/enable_if.cpp:13", "test"]]
+  },
+  "ecl_sigslots": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["sigslots"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 17,
+     "build_depend": 21,
+     "buildtool_depend": 19,
+     "description": 5,
+     "exec_depend": 26,
+     "export": 34,
+     "license": 13,
+     "maintainer": 12,
+     "name": 3,
+     "test_depend": 30,
+     "url": 14,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_threads",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_threads",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_sigslots",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_sigslots", 3]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15], ["bugtracker", 16]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_sigslots",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_sigslots/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_sigslots/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_sigslots/CMakeLists.txt:18", "build"], ["find_package", "ecl_threads", "ecl_core/ecl_sigslots/CMakeLists.txt:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/macros.hpp:20", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/manager.hpp:24", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/manager.hpp:25", "build"], ["include", "ecl/utilities/void.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/manager.hpp:26", "build"], ["include", "ecl/utilities/void.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/signal.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/signal.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/sigslot.hpp:24", "build"], ["include", "ecl/threads/mutex.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/sigslot.hpp:25", "build"], ["include", "ecl/utilities/function_objects.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/sigslot.hpp:26", "build"], ["include", "ecl/utilities/void.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/sigslot.hpp:27", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/slot.hpp:22", "build"], ["include", "ecl/utilities/void.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/slot.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_sigslots/include/ecl/sigslots/topic.hpp:21", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_sigslots/src/test/sigslots.cpp:15", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_sigslots/src/test/sigslots.cpp:16", "test"]]
+  },
+  "ecl_statistics": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["statistics"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "author": 13,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 24,
+     "export": 35,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "test_depend": 31,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_mpl",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_statistics",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_statistics", 3]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_statistics",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_statistics/CMakeLists.txt:19", "build"], ["find_package", "ecl_build", "ecl_core/ecl_statistics/CMakeLists.txt:20", "build"], ["find_package", "ecl_config", "ecl_core/ecl_statistics/CMakeLists.txt:21", "build"], ["find_package", "ecl_linear_algebra", "ecl_core/ecl_statistics/CMakeLists.txt:22", "build"], ["find_package", "ecl_mpl", "ecl_core/ecl_statistics/CMakeLists.txt:23", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_statistics/CMakeLists.txt:24", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_statistics/include/ecl/statistics/covariance_ellipsoid.hpp:28", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_statistics/include/ecl/statistics/covariance_ellipsoid.hpp:29", "build"], ["include", "ecl/mpl.hpp", "ecl_core/ecl_statistics/include/ecl/statistics/cumulative_statistics.hpp:15", "build"], ["include", "ecl/type_traits.hpp", "ecl_core/ecl_statistics/include/ecl/statistics/cumulative_statistics.hpp:16", "build"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_statistics/src/lib/covariance_ellipsoid.cpp:12", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_statistics/src/test/covariance_ellipsoids.cpp:13", "test"], ["include", "ecl/linear_algebra.hpp", "ecl_core/ecl_statistics/src/test/covariance_ellipsoids.cpp:14", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_statistics/src/test/cumulative_statistics.cpp:13", "test"]]
+  },
+  "ecl_streams": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["streams"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 14,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 27,
+     "export": 39,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 35,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_concepts",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_devices",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_time",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_converters",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "ecl_concepts",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_devices",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_time",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_converters",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_type_traits",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_streams",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_streams", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_streams",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_streams/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_streams/CMakeLists.txt:17", "build"], ["find_package", "ecl_concepts", "ecl_core/ecl_streams/CMakeLists.txt:18", "build"], ["find_package", "ecl_converters", "ecl_core/ecl_streams/CMakeLists.txt:19", "build"], ["find_package", "ecl_devices", "ecl_core/ecl_streams/CMakeLists.txt:20", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_streams/CMakeLists.txt:21", "build"], ["find_package", "ecl_threads", "ecl_core/ecl_streams/CMakeLists.txt:22", "build"], ["find_package", "ecl_time", "ecl_core/ecl_streams/CMakeLists.txt:23", "build"], ["find_package", "ecl_type_traits", "ecl_core/ecl_streams/CMakeLists.txt:24", "build"], ["include", "ecl/devices/console.hpp", "ecl_core/ecl_streams/include/ecl/streams/console_streams.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/file_streams.hpp:20", "build"], ["include", "ecl/devices/ofile.hpp", "ecl_core/ecl_streams/include/ecl/streams/file_streams.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/include/ecl/streams/file_streams.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/log_stream.hpp:21", "build"], ["include", "ecl/devices/shared_file.hpp", "ecl_core/ecl_streams/include/ecl/streams/log_stream.hpp:22", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/include/ecl/streams/log_stream.hpp:23", "build"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_streams/include/ecl/streams/log_stream.hpp:24", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_streams/include/ecl/streams/macros.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/manipulators/clear_screen.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/manipulators/end_of_line.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/manipulators/manipulator.hpp:19", "build"], ["include", "ecl/concepts/devices.hpp", "ecl_core/ecl_streams/include/ecl/streams/manipulators/manipulator.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/serial_stream.hpp:20", "build"], ["include", "ecl/devices/serial.hpp", "ecl_core/ecl_streams/include/ecl/streams/serial_stream.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/include/ecl/streams/serial_stream.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/shared_file_stream.hpp:20", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/include/ecl/streams/shared_file_stream.hpp:21", "build"], ["include", "ecl/devices/shared_file.hpp", "ecl_core/ecl_streams/include/ecl/streams/shared_file_stream.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/socket_streams.hpp:24", "build"], ["include", "ecl/devices/socket.hpp", "ecl_core/ecl_streams/include/ecl/streams/socket_streams.hpp:25", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/include/ecl/streams/socket_streams.hpp:26", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/string_stream.hpp:22", "build"], ["include", "ecl/devices/string.hpp", "ecl_core/ecl_streams/include/ecl/streams/string_stream.hpp:23", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_stream.hpp:21", "build"], ["include", "ecl/devices/traits.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_stream.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/base_text_stream.hpp:19", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/base_text_stream.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:25", "build"], ["include", "ecl/config/portable_types.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:26", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:27", "build"], ["include", "ecl/concepts/devices.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:28", "build"], ["include", "ecl/type_traits/numeric_limits.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/input_text_stream.hpp:29", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/output_text_stream.hpp:24", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/output_text_stream.hpp:25", "build"], ["include", "ecl/converters.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/output_text_stream.hpp:26", "build"], ["include", "ecl/concepts/devices.hpp", "ecl_core/ecl_streams/include/ecl/streams/text_streams/output_text_stream.hpp:27", "build"], ["include", "ecl/devices/console.hpp", "ecl_core/ecl_streams/src/examples/console_streams.cpp:15", "build"], ["include", "ecl/threads/thread.hpp", "ecl_core/ecl_streams/src/examples/log_streams.cpp:14", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_streams/src/test/file_streams.cpp:13", "test"], ["include", "ecl/devices/ofile.hpp", "ecl_core/ecl_streams/src/test/file_streams.cpp:14", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_streams/src/test/file_streams.cpp:15", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_streams/src/test/string_streams.cpp:14", "test"]]
+  },
+  "ecl_threads": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["threads"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "author": 16,
+     "build_depend": 20,
+     "buildtool_depend": 18,
+     "description": 5,
+     "exec_depend": 29,
+     "export": 42,
+     "license": 12,
+     "maintainer": 11,
+     "name": 3,
+     "test_depend": 38,
+     "url": 13,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_concepts",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "ecl_time",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "ecl_utilities",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_concepts",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "ecl_time",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "ecl_utilities",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_threads",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_threads", 3]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_threads",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_threads/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_threads/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_threads/CMakeLists.txt:18", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_threads/CMakeLists.txt:19", "build"], ["find_package", "ecl_concepts", "ecl_core/ecl_threads/CMakeLists.txt:20", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_threads/CMakeLists.txt:21", "build"], ["find_package", "ecl_time", "ecl_core/ecl_threads/CMakeLists.txt:22", "build"], ["find_package", "ecl_utilities", "ecl_core/ecl_threads/CMakeLists.txt:23", "build"], ["find_package", "Threads", "ecl_core/ecl_threads/CMakeLists.txt:37", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/macros.hpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex_pos.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex_pos.hpp:31", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex_pos.hpp:32", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex_pos.hpp:33", "build"], ["include", "ecl/time/duration.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex_pos.hpp:34", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex_w32.hpp:21", "build"], ["include", "ecl/time/duration.hpp", "ecl_core/ecl_threads/include/ecl/threads/mutex_w32.hpp:29", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_pos.hpp:19", "build"], ["include", "sys/resource.h", "ecl_core/ecl_threads/include/ecl/threads/priority_pos.hpp:30", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_pos.hpp:31", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_pos.hpp:32", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_pos.hpp:33", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_win.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_win.hpp:30", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_win.hpp:31", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/include/ecl/threads/priority_win.hpp:32", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread.hpp:22", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_exceptions_pos.hpp:19", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_exceptions_pos.hpp:28", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_exceptions_pos.hpp:62", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_exceptions_pos.hpp:70", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_pos.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_pos.hpp:28", "build"], ["include", "ecl/concepts/nullary_function.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_pos.hpp:29", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_pos.hpp:30", "build"], ["include", "ecl/utilities/void.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_pos.hpp:31", "build"], ["include", "ecl/utilities/function_objects.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_pos.hpp:32", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_win.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_win.hpp:28", "build"], ["include", "ecl/concepts/nullary_function.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_win.hpp:29", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_win.hpp:30", "build"], ["include", "ecl/utilities/void.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_win.hpp:31", "build"], ["include", "ecl/utilities/function_objects.hpp", "ecl_core/ecl_threads/include/ecl/threads/thread_win.hpp:32", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/include/ecl/threads/threadable.hpp:22", "build"], ["include", "ecl/utilities/parameter.hpp", "ecl_core/ecl_threads/include/ecl/threads/threadable.hpp:29", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_threads/include/ecl/threads/threadable.hpp:30", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_threads/src/examples/mutex.cpp:12", "build"], ["include", "ecl/time/sleep.hpp", "ecl_core/ecl_threads/src/examples/mutex.cpp:22", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_threads/src/examples/thread.cpp:12", "build"], ["include", "ecl/time/sleep.hpp", "ecl_core/ecl_threads/src/examples/thread.cpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/lib/mutex_pos.cpp:12", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/src/lib/mutex_pos.cpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/lib/mutex_w32.cpp:12", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/src/lib/mutex_w32.cpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/lib/priority_pos.cpp:12", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_threads/src/lib/priority_pos.cpp:21", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/lib/priority_win.cpp:12", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_core/ecl_threads/src/lib/priority_win.cpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/lib/thread_pos.cpp:12", "build"], ["include", "sys/resource.h", "ecl_core/ecl_threads/src/lib/thread_pos.cpp:21", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/lib/thread_win.cpp:12", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/test/mutex.cpp:15", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_threads/src/test/mutex.cpp:23", "test"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/test/mutex.cpp:24", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/src/test/mutex.cpp:25", "test"], ["include", "ecl/time/timestamp.hpp", "ecl_core/ecl_threads/src/test/mutex.cpp:26", "test"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/test/priorities.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_threads/src/test/priorities.cpp:20", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/src/test/priorities.cpp:22", "test"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/test/threadable.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_threads/src/test/threadable.cpp:21", "test"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/test/threadable.cpp:22", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/src/test/threadable.cpp:23", "test"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/test/threads.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_threads/src/test/threads.cpp:20", "test"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_threads/src/test/threads.cpp:21", "test"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_threads/src/test/threads.cpp:22", "test"], ["include", "ecl/utilities/function_objects.hpp", "ecl_core/ecl_threads/src/test/threads.cpp:23", "test"], ["include", "ecl/utilities/references.hpp", "ecl_core/ecl_threads/src/test/threads.cpp:24", "test"]]
+  },
+  "ecl_time": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["time"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "author": 18,
+     "build_depend": 22,
+     "buildtool_depend": 20,
+     "description": 5,
+     "exec_depend": 29,
+     "export": 40,
+     "license": 14,
+     "maintainer": 13,
+     "name": 3,
+     "test_depend": 36,
+     "url": 15,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "ecl_time_lite",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "ecl_exceptions",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ecl_time_lite",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_time",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_time", 3]],
+    "root": "package",
+    "url": [["website", 15], ["repository", 16], ["bugtracker", 17]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_time",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_time/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_time/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_time/CMakeLists.txt:18", "build"], ["find_package", "ecl_errors", "ecl_core/ecl_time/CMakeLists.txt:19", "build"], ["find_package", "ecl_exceptions", "ecl_core/ecl_time/CMakeLists.txt:20", "build"], ["find_package", "ecl_time_lite", "ecl_core/ecl_time/CMakeLists.txt:21", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/cpuwatch.hpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/cpuwatch_rt.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/cpuwatch_rt.hpp:32", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_time/include/ecl/time/duration.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_time/include/ecl/time/macros.hpp:20", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/random_number_generator.hpp:22", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/sleep.hpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_pos.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_pos.hpp:29", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_pos.hpp:30", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_pos.hpp:31", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_win.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_win.hpp:29", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_win.hpp:30", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_win.hpp:31", "build"], ["include", "ecl/time_lite.hpp", "ecl_core/ecl_time/include/ecl/time/sleep_win.hpp:32", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/snooze.hpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/snooze_pos.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/snooze_pos.hpp:27", "build"], ["include", "ecl/time_lite/types.hpp", "ecl_core/ecl_time/include/ecl/time/snooze_pos.hpp:28", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/snooze_win.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/snooze_win.hpp:27", "build"], ["include", "ecl/time_lite/types.hpp", "ecl_core/ecl_time/include/ecl/time/snooze_win.hpp:28", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/stopwatch.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/time_data.hpp:20", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp.hpp:19", "build"], ["include", "ecl/time_lite/functions.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp.hpp:26", "build"], ["include", "ecl/time_lite/types.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_base.hpp:20", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_base.hpp:21", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_base.hpp:22", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_pos.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_pos.hpp:28", "build"], ["include", "ecl/config/portable_types.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_pos.hpp:29", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_pos.hpp:30", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_pos.hpp:31", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_win.hpp:19", "build"], ["include", "ecl/config/windows.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_win.hpp:27", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_win.hpp:28", "build"], ["include", "ecl/config/portable_types.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_win.hpp:29", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_time/include/ecl/time/timestamp_win.hpp:30", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/examples/sleep.cpp:12", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/cpuwatch_rt.cpp:12", "build"], ["include", "ecl/time_lite/cpu_time.hpp", "ecl_core/ecl_time/src/lib/cpuwatch_rt.cpp:24", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/sleep_pos.cpp:12", "build"], ["include", "ecl/errors/macros.hpp", "ecl_core/ecl_time/src/lib/sleep_pos.cpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/sleep_win.cpp:12", "build"], ["include", "ecl/errors/macros.hpp", "ecl_core/ecl_time/src/lib/sleep_win.cpp:19", "build"], ["include", "ecl/time_lite/functions.hpp", "ecl_core/ecl_time/src/lib/sleep_win.cpp:24", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/snooze_pos.cpp:12", "build"], ["include", "ecl/time_lite/functions.hpp", "ecl_core/ecl_time/src/lib/snooze_pos.cpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/snooze_win.cpp:12", "build"], ["include", "ecl/time_lite/functions.hpp", "ecl_core/ecl_time/src/lib/snooze_win.cpp:19", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/timestamp_base.cpp:13", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_time/src/lib/timestamp_base.cpp:14", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/timestamp_pos.cpp:12", "build"], ["include", "sys/time.h", "ecl_core/ecl_time/src/lib/timestamp_pos.cpp:21", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_time/src/lib/timestamp_pos.cpp:22", "build"], ["include", "ecl/time_lite/functions.hpp", "ecl_core/ecl_time/src/lib/timestamp_pos.cpp:23", "build"], ["include", "ecl/exceptions/macros.hpp", "ecl_core/ecl_time/src/lib/timestamp_pos.cpp:25", "build"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/lib/timestamp_win.cpp:12", "build"], ["include", "ecl/config/windows.hpp", "ecl_core/ecl_time/src/lib/timestamp_win.cpp:20", "build"], ["include", "ecl/exceptions/standard_exception.hpp", "ecl_core/ecl_time/src/lib/timestamp_win.cpp:21", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_time/src/test/cpuwatch_rt.cpp:12", "test"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/test/cpuwatch_rt.cpp:19", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_time/src/test/frequency.cpp:11", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_time/src/test/sleep.cpp:13", "test"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/test/sleep.cpp:22", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_time/src/test/snooze.cpp:13", "test"], ["include", "ecl/config.hpp", "ecl_core/ecl_time/src/test/snooze.cpp:22", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_time/src/test/stopwatch.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_time/src/test/time_data.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_time/src/test/timestamp.cpp:13", "test"]]
+  },
+  "ecl_type_traits": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["type_traits"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 13,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 22,
+     "export": 30,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "test_depend": 26,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_mpl",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_type_traits",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_type_traits", 3]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_type_traits",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_type_traits/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_type_traits/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_core/ecl_type_traits/CMakeLists.txt:18", "build"], ["find_package", "ecl_mpl", "ecl_core/ecl_type_traits/CMakeLists.txt:19", "build"], ["include", "ecl/mpl/bool.hpp", "ecl_core/ecl_type_traits/include/ecl/type_traits/fundamental_types.hpp:20", "build"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_type_traits/include/ecl/type_traits/fundamental_types.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_core/ecl_type_traits/include/ecl/type_traits/macros.hpp:19", "build"], ["include", "ecl/config/portable_types.hpp", "ecl_core/ecl_type_traits/include/ecl/type_traits/numeric_limits.hpp:21", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_type_traits/src/test/fundamental_types.cpp:13", "test"], ["include", "ecl/config/ecl.hpp", "ecl_core/ecl_type_traits/src/test/fundamental_types.cpp:15", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_type_traits/src/test/numeric_limits.cpp:14", "test"], ["include", "ecl/config/portable_types.hpp", "ecl_core/ecl_type_traits/src/utils/detect_sizes.cpp:14", "build"]]
+  },
+  "ecl_utilities": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["utilities"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 13,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 22,
+     "export": 30,
+     "license": 9,
+     "maintainer": 8,
+     "name": 3,
+     "test_depend": 26,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_mpl",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_concepts",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_mpl",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_concepts",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_utilities",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_utilities", 3]],
+    "root": "package",
+    "url": [["website", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["1.2.1", null, 4]]
+   },
+   "path": "ecl_core/ecl_utilities",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_core/ecl_utilities/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_core/ecl_utilities/CMakeLists.txt:17", "build"], ["find_package", "ecl_concepts", "ecl_core/ecl_utilities/CMakeLists.txt:18", "build"], ["find_package", "ecl_mpl", "ecl_core/ecl_utilities/CMakeLists.txt:19", "build"], ["include", "ecl/concepts/blueprints.hpp", "ecl_core/ecl_utilities/include/ecl/utilities/blueprints.hpp:19", "build"], ["include", "ecl/concepts/nullary_function.hpp", "ecl_core/ecl_utilities/include/ecl/utilities/function_objects.hpp:19", "build"], ["include", "ecl/mpl/bool.hpp", "ecl_core/ecl_utilities/include/ecl/utilities/references.hpp:22", "build"], ["include", "gtest/gtest.h", "ecl_core/ecl_utilities/src/test/flags.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_utilities/src/test/function_objects.cpp:12", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_utilities/src/test/parameters.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_utilities/src/test/references.cpp:13", "test"], ["include", "gtest/gtest.h", "ecl_core/ecl_utilities/src/test/singleton.cpp:13", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "ecl_core",
+ "updated": "2026-12-16T02:51:34Z",
+ "url": "https://github.com/stonier/ecl_core.git",
+ "version": "release/1.2.x",
+ "warn": 46
+}

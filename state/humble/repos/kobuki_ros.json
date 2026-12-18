@@ -1,0 +1,1029 @@
+{
+ "commit": "971a005e4921b139f798934aca3b21bb0270cf46",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "kobuki_auto_docking": {
+   "deny": [],
+   "fingerprint": "8839ca52eeae38ad92f9",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kobuki_ros/kobuki_auto_docking/package.xml:1"], []],
+    ["transitive-only", "rcl_interfaces", "build", "find_package, include", ["kobuki_ros/kobuki_auto_docking/CMakeLists.txt:20", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:25", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:22"], ["message_filters", "rclcpp", "rclcpp_action", "rclcpp_components", "rclpy", "tf2_geometry_msgs"]],
+    ["transitive-only", "tf2_ros", "build", "find_package", ["kobuki_ros/kobuki_auto_docking/CMakeLists.txt:26"], ["tf2_geometry_msgs"]]
+   ]
+  },
+  "kobuki_bumper2pc": {
+   "deny": [],
+   "fingerprint": "fdd363e19ff39579b0fa",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kobuki_ros/kobuki_bumper2pc/package.xml:1"], []]
+   ]
+  },
+  "kobuki_description": {
+   "deny": [],
+   "fingerprint": "f5729c5f3a5aad6f9d99",
+   "unresolved": false,
+   "warn": []
+  },
+  "kobuki_keyop": {
+   "deny": [],
+   "fingerprint": "d6736872373d4d2af084",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kobuki_ros/kobuki_keyop/package.xml:1"], []]
+   ]
+  },
+  "kobuki_node": {
+   "deny": [],
+   "fingerprint": "ff97e61320a01ca6b97a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kobuki_ros/kobuki_node/package.xml:3"], []]
+   ]
+  },
+  "kobuki_random_walker": {
+   "deny": [],
+   "fingerprint": "6820dfcb705a1483fcfc",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kobuki_ros/kobuki_random_walker/package.xml:1"], []]
+   ]
+  },
+  "kobuki_ros": {
+   "deny": [],
+   "fingerprint": "22cfa57db44666604a9d",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kobuki_ros/kobuki_ros/package.xml:1"], []]
+   ]
+  },
+  "kobuki_safety_controller": {
+   "deny": [],
+   "fingerprint": "1a855b823967cc47982f",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["kobuki_ros/kobuki_safety_controller/package.xml:3"], []]
+   ]
+  }
+ },
+ "packages": {
+  "kobuki_auto_docking": {
+   "compiles": true,
+   "include": {
+    "kobuki_auto_docking": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 4,
+     "export": 35,
+     "license": 10,
+     "maintainer": 9,
+     "name": 2,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "actionlib_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "kobuki_core",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "kobuki_auto_docking",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Younghun Ju", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_auto_docking", 2]],
+    "root": "package",
+    "url": [["bugtracker", 11], ["repository", 12], ["website", 13]],
+    "version": [["1.2.0", null, 3]]
+   },
+   "path": "kobuki_ros/kobuki_auto_docking",
+   "refs": [["find_package", "ament_cmake_ros", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:13", "build"], ["find_package", "ecl_linear_algebra", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:14", "build"], ["find_package", "geometry_msgs", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:15", "build"], ["find_package", "kobuki_core", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:16", "build"], ["find_package", "kobuki_ros_interfaces", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:17", "build"], ["find_package", "message_filters", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:18", "build"], ["find_package", "nav_msgs", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:19", "build"], ["find_package", "rcl_interfaces", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:20", "build"], ["find_package", "rclcpp", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:21", "build"], ["find_package", "rclcpp_components", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:22", "build"], ["find_package", "rclcpp_action", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:23", "build"], ["find_package", "std_msgs", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:24", "build"], ["find_package", "tf2_geometry_msgs", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:25", "build"], ["find_package", "tf2_ros", "kobuki_ros/kobuki_auto_docking/CMakeLists.txt:26", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:23", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:24", "build"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:25", "build"], ["include", "message_filters/subscriber.h", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:27", "build"], ["include", "message_filters/time_synchronizer.h", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:28", "build"], ["include", "message_filters/synchronizer.h", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:29", "build"], ["include", "message_filters/sync_policies/approximate_time.h", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:30", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:32", "build"], ["include", "std_msgs/msg/string.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:33", "build"], ["include", "nav_msgs/msg/odometry.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:34", "build"], ["include", "kobuki_ros_interfaces/action/auto_docking.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:36", "build"], ["include", "kobuki_ros_interfaces/msg/sensor_state.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:37", "build"], ["include", "kobuki_ros_interfaces/msg/dock_infra_red.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:38", "build"], ["include", "kobuki_core/dock_drive.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:40", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "kobuki_ros/kobuki_auto_docking/include/kobuki_auto_docking/auto_docking_ros.hpp:42", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:18", "build"], ["include", "message_filters/subscriber.h", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:19", "build"], ["include", "message_filters/synchronizer.h", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:20", "build"], ["include", "nav_msgs/msg/odometry.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:21", "build"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:22", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:24", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:25", "build"], ["include", "std_msgs/msg/string.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:26", "build"], ["include", "ecl/linear_algebra.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:28", "build"], ["include", "kobuki_ros_interfaces/msg/dock_infra_red.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:30", "build"], ["include", "kobuki_ros_interfaces/msg/sensor_state.hpp", "kobuki_ros/kobuki_auto_docking/src/auto_docking_ros.cpp:31", "build"]]
+  },
+  "kobuki_bumper2pc": {
+   "compiles": true,
+   "include": {
+    "kobuki_bumper2pc": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 4,
+     "export": 25,
+     "license": 11,
+     "maintainer": 10,
+     "name": 2,
+     "url": 12,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "kobuki_bumper2pc",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 1,
+    "maintainer": [["Jorge Santos Simon", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_bumper2pc", 2]],
+    "root": "package",
+    "url": [["bugtracker", 12], ["repository", 13], ["website", 14]],
+    "version": [["1.2.0", null, 3]]
+   },
+   "path": "kobuki_ros/kobuki_bumper2pc",
+   "refs": [["find_package", "ament_cmake_ros", "kobuki_ros/kobuki_bumper2pc/CMakeLists.txt:14", "build"], ["find_package", "kobuki_ros_interfaces", "kobuki_ros/kobuki_bumper2pc/CMakeLists.txt:15", "build"], ["find_package", "rcl_interfaces", "kobuki_ros/kobuki_bumper2pc/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "kobuki_ros/kobuki_bumper2pc/CMakeLists.txt:17", "build"], ["find_package", "rclcpp_components", "kobuki_ros/kobuki_bumper2pc/CMakeLists.txt:18", "build"], ["find_package", "sensor_msgs", "kobuki_ros/kobuki_bumper2pc/CMakeLists.txt:19", "build"], ["include", "rcl_interfaces/msg/parameter_event.hpp", "kobuki_ros/kobuki_bumper2pc/include/kobuki_bumper2pc/kobuki_bumper2pc.hpp:51", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_bumper2pc/include/kobuki_bumper2pc/kobuki_bumper2pc.hpp:52", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "kobuki_ros/kobuki_bumper2pc/include/kobuki_bumper2pc/kobuki_bumper2pc.hpp:53", "build"], ["include", "kobuki_ros_interfaces/msg/sensor_state.hpp", "kobuki_ros/kobuki_bumper2pc/include/kobuki_bumper2pc/kobuki_bumper2pc.hpp:55", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "kobuki_ros/kobuki_bumper2pc/src/kobuki_bumper2pc.cpp:19", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "kobuki_ros/kobuki_bumper2pc/src/kobuki_bumper2pc.cpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_bumper2pc/src/kobuki_bumper2pc.cpp:21", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "kobuki_ros/kobuki_bumper2pc/src/kobuki_bumper2pc.cpp:22", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "kobuki_ros/kobuki_bumper2pc/src/kobuki_bumper2pc.cpp:23", "build"], ["include", "sensor_msgs/msg/point_field.hpp", "kobuki_ros/kobuki_bumper2pc/src/kobuki_bumper2pc.cpp:24", "build"], ["include", "kobuki_ros_interfaces/msg/sensor_state.hpp", "kobuki_ros/kobuki_bumper2pc/src/kobuki_bumper2pc.cpp:26", "build"]]
+  },
+  "kobuki_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 17,
+     "build_depend": 23,
+     "buildtool_depend": 21,
+     "description": 6,
+     "exec_depend": 26,
+     "export": 34,
+     "license": 13,
+     "maintainer": 12,
+     "name": 4,
+     "test_depend": 31,
+     "url": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "urdf",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "xacro",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "urdf",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kobuki_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Younghun Ju", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_description", 4]],
+    "root": "package",
+    "url": [["bugtracker", 14], ["repository", 15], ["website", 16]],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kobuki_ros/kobuki_description",
+   "refs": [["find_package", "ament_cmake", "kobuki_ros/kobuki_description/CMakeLists.txt:4", "build"], ["find_package", "ament_lint_auto", "kobuki_ros/kobuki_description/CMakeLists.txt:16", "test"]]
+  },
+  "kobuki_keyop": {
+   "compiles": true,
+   "include": {
+    "kobuki_keyop": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 7,
+     "build_depend": 17,
+     "buildtool_depend": 14,
+     "description": 4,
+     "exec_depend": 29,
+     "export": 38,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 10,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "geometry_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "cmd_vel_mux",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "kobuki_velocity_smoother",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "kobuki_keyop",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Daniel Stonier", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_keyop", 2]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11], ["website", 12]],
+    "version": [["1.2.0", null, 3]]
+   },
+   "path": "kobuki_ros/kobuki_keyop",
+   "refs": [["find_package", "ament_cmake_ros", "kobuki_ros/kobuki_keyop/CMakeLists.txt:4", "build"], ["find_package", "ecl_build", "kobuki_ros/kobuki_keyop/CMakeLists.txt:5", "build"], ["find_package", "geometry_msgs", "kobuki_ros/kobuki_keyop/CMakeLists.txt:6", "build"], ["find_package", "kobuki_ros_interfaces", "kobuki_ros/kobuki_keyop/CMakeLists.txt:7", "build"], ["find_package", "rclcpp", "kobuki_ros/kobuki_keyop/CMakeLists.txt:8", "build"], ["find_package", "rclcpp_components", "kobuki_ros/kobuki_keyop/CMakeLists.txt:9", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_keyop/include/kobuki_keyop/keyop.hpp:54", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_keyop/include/kobuki_keyop/keyop.hpp:55", "build"], ["include", "kobuki_ros_interfaces/msg/keyboard_input.hpp", "kobuki_ros/kobuki_keyop/include/kobuki_keyop/keyop.hpp:57", "build"], ["include", "kobuki_ros_interfaces/msg/motor_power.hpp", "kobuki_ros/kobuki_keyop/include/kobuki_keyop/keyop.hpp:58", "build"], ["include", "sys/select.h", "kobuki_ros/kobuki_keyop/src/keyop.cpp:41", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_keyop/src/keyop.cpp:53", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_keyop/src/keyop.cpp:54", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "kobuki_ros/kobuki_keyop/src/keyop.cpp:55", "build"], ["include", "kobuki_ros_interfaces/msg/keyboard_input.hpp", "kobuki_ros/kobuki_keyop/src/keyop.cpp:57", "build"], ["include", "kobuki_ros_interfaces/msg/motor_power.hpp", "kobuki_ros/kobuki_keyop/src/keyop.cpp:58", "build"]]
+  },
+  "kobuki_node": {
+   "compiles": true,
+   "include": {
+    "kobuki_node": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 49]],
+    "children": {
+     "author": 9,
+     "build_depend": 46,
+     "buildtool_depend": 19,
+     "depend": 22,
+     "description": 6,
+     "export": 48,
+     "license": 14,
+     "maintainer": 13,
+     "name": 4,
+     "url": 15,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "angles",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "kobuki_core",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "ecl_errors",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "ecl_exceptions",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "ecl_geometry",
+      null,
+      {},
+      41
+     ],
+     [
+      "depend",
+      "ecl_linear_algebra",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "ecl_sigslots",
+      null,
+      {},
+      43
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      46
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kobuki_node",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 3,
+    "maintainer": [["Daniel Stonier", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_node", 4]],
+    "root": "package",
+    "url": [["bugtracker", 15], ["repository", 16], ["website", 17]],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kobuki_ros/kobuki_node",
+   "refs": [["find_package", "ament_cmake_ros", "kobuki_ros/kobuki_node/CMakeLists.txt:4", "build"], ["find_package", "angles", "kobuki_ros/kobuki_node/CMakeLists.txt:5", "build"], ["find_package", "diagnostic_msgs", "kobuki_ros/kobuki_node/CMakeLists.txt:6", "build"], ["find_package", "diagnostic_updater", "kobuki_ros/kobuki_node/CMakeLists.txt:7", "build"], ["find_package", "ecl_build", "kobuki_ros/kobuki_node/CMakeLists.txt:8", "build"], ["find_package", "ecl_errors", "kobuki_ros/kobuki_node/CMakeLists.txt:9", "build"], ["find_package", "ecl_exceptions", "kobuki_ros/kobuki_node/CMakeLists.txt:10", "build"], ["find_package", "ecl_geometry", "kobuki_ros/kobuki_node/CMakeLists.txt:11", "build"], ["find_package", "ecl_linear_algebra", "kobuki_ros/kobuki_node/CMakeLists.txt:12", "build"], ["find_package", "ecl_sigslots", "kobuki_ros/kobuki_node/CMakeLists.txt:13", "build"], ["find_package", "geometry_msgs", "kobuki_ros/kobuki_node/CMakeLists.txt:14", "build"], ["find_package", "kobuki_core", "kobuki_ros/kobuki_node/CMakeLists.txt:15", "build"], ["find_package", "kobuki_ros_interfaces", "kobuki_ros/kobuki_node/CMakeLists.txt:16", "build"], ["find_package", "nav_msgs", "kobuki_ros/kobuki_node/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "kobuki_ros/kobuki_node/CMakeLists.txt:18", "build"], ["find_package", "rclcpp_components", "kobuki_ros/kobuki_node/CMakeLists.txt:19", "build"], ["find_package", "sensor_msgs", "kobuki_ros/kobuki_node/CMakeLists.txt:20", "build"], ["find_package", "std_msgs", "kobuki_ros/kobuki_node/CMakeLists.txt:21", "build"], ["find_package", "tf2", "kobuki_ros/kobuki_node/CMakeLists.txt:22", "build"], ["find_package", "tf2_ros", "kobuki_ros/kobuki_node/CMakeLists.txt:23", "build"], ["include", "kobuki_core/packets/cliff.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/diagnostics.hpp:22", "build"], ["include", "kobuki_core/modules/battery.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/diagnostics.hpp:23", "build"], ["include", "kobuki_core/packets/core_sensors.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/diagnostics.hpp:24", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/diagnostics.hpp:25", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:51", "build"], ["include", "nav_msgs/msg/odometry.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:52", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:53", "build"], ["include", "sensor_msgs/msg/battery_state.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:54", "build"], ["include", "sensor_msgs/msg/imu.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:55", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:56", "build"], ["include", "std_msgs/msg/empty.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:57", "build"], ["include", "std_msgs/msg/int16_multi_array.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:58", "build"], ["include", "std_msgs/msg/string.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:59", "build"], ["include", "tf2_ros/transform_broadcaster.h", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:60", "build"], ["include", "ecl/sigslots.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:62", "build"], ["include", "kobuki_ros_interfaces/msg/button_event.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:64", "build"], ["include", "kobuki_ros_interfaces/msg/bumper_event.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:65", "build"], ["include", "kobuki_ros_interfaces/msg/cliff_event.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:66", "build"], ["include", "kobuki_ros_interfaces/msg/controller_info.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:67", "build"], ["include", "kobuki_ros_interfaces/msg/digital_output.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:68", "build"], ["include", "kobuki_ros_interfaces/msg/digital_input_event.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:69", "build"], ["include", "kobuki_ros_interfaces/msg/external_power.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:70", "build"], ["include", "kobuki_ros_interfaces/msg/dock_infra_red.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:71", "build"], ["include", "kobuki_ros_interfaces/msg/led.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:72", "build"], ["include", "kobuki_ros_interfaces/msg/motor_power.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:73", "build"], ["include", "kobuki_ros_interfaces/msg/power_system_event.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:74", "build"], ["include", "kobuki_ros_interfaces/msg/robot_state_event.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:75", "build"], ["include", "kobuki_ros_interfaces/msg/sensor_state.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:76", "build"], ["include", "kobuki_ros_interfaces/msg/sound.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:77", "build"], ["include", "kobuki_ros_interfaces/msg/version_info.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:78", "build"], ["include", "kobuki_ros_interfaces/msg/wheel_drop_event.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:79", "build"], ["include", "kobuki_core/kobuki.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/kobuki_ros.hpp:81", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/odometry.hpp:23", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/odometry.hpp:24", "build"], ["include", "nav_msgs/msg/odometry.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/odometry.hpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/odometry.hpp:26", "build"], ["include", "ecl/geometry.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/odometry.hpp:28", "build"], ["include", "ecl/linear_algebra.hpp", "kobuki_ros/kobuki_node/include/kobuki_node/odometry.hpp:29", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "kobuki_ros/kobuki_node/src/diagnostics.cpp:15", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "kobuki_ros/kobuki_node/src/diagnostics.cpp:16", "build"], ["include", "kobuki_core/modules/battery.hpp", "kobuki_ros/kobuki_node/src/diagnostics.cpp:18", "build"], ["include", "kobuki_core/packets/core_sensors.hpp", "kobuki_ros/kobuki_node/src/diagnostics.cpp:19", "build"], ["include", "angles/angles.h", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:49", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:50", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:51", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:52", "build"], ["include", "nav_msgs/msg/odometry.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:53", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:54", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:55", "build"], ["include", "sensor_msgs/msg/imu.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:56", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:57", "build"], ["include", "std_msgs/msg/empty.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:58", "build"], ["include", "std_msgs/msg/int16_multi_array.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:59", "build"], ["include", "std_msgs/msg/string.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:60", "build"], ["include", "tf2/LinearMath/Quaternion.h", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:61", "build"], ["include", "tf2_ros/transform_broadcaster.h", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:62", "build"], ["include", "ecl/errors.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:64", "build"], ["include", "ecl/exceptions.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:65", "build"], ["include", "ecl/geometry.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:66", "build"], ["include", "kobuki_ros_interfaces/msg/button_event.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:68", "build"], ["include", "kobuki_ros_interfaces/msg/bumper_event.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:69", "build"], ["include", "kobuki_ros_interfaces/msg/cliff_event.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:70", "build"], ["include", "kobuki_ros_interfaces/msg/controller_info.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:71", "build"], ["include", "kobuki_ros_interfaces/msg/digital_output.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:72", "build"], ["include", "kobuki_ros_interfaces/msg/digital_input_event.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:73", "build"], ["include", "kobuki_ros_interfaces/msg/external_power.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:74", "build"], ["include", "kobuki_ros_interfaces/msg/dock_infra_red.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:75", "build"], ["include", "kobuki_ros_interfaces/msg/led.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:76", "build"], ["include", "kobuki_ros_interfaces/msg/motor_power.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:77", "build"], ["include", "kobuki_ros_interfaces/msg/power_system_event.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:78", "build"], ["include", "kobuki_ros_interfaces/msg/robot_state_event.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:79", "build"], ["include", "kobuki_ros_interfaces/msg/sensor_state.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:80", "build"], ["include", "kobuki_ros_interfaces/msg/sound.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:81", "build"], ["include", "kobuki_ros_interfaces/msg/version_info.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:82", "build"], ["include", "kobuki_ros_interfaces/msg/wheel_drop_event.hpp", "kobuki_ros/kobuki_node/src/kobuki_ros.cpp:83", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "kobuki_ros/kobuki_node/src/odometry.cpp:17", "build"], ["include", "nav_msgs/msg/odometry.hpp", "kobuki_ros/kobuki_node/src/odometry.cpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_node/src/odometry.cpp:19", "build"], ["include", "tf2/LinearMath/Quaternion.h", "kobuki_ros/kobuki_node/src/odometry.cpp:20", "build"], ["include", "ecl/geometry.hpp", "kobuki_ros/kobuki_node/src/odometry.cpp:22", "build"], ["include", "ecl/linear_algebra.hpp", "kobuki_ros/kobuki_node/src/odometry.cpp:23", "build"]]
+  },
+  "kobuki_random_walker": {
+   "compiles": true,
+   "include": {
+    "kobuki_random_walker": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 4,
+     "export": 23,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "url": 10,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "kobuki_random_walker",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Marcus Liebhardt", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_random_walker", 2]],
+    "root": "package",
+    "url": [["bugtracker", 10], ["repository", 11], ["website", 12]],
+    "version": [["1.2.0", null, 3]]
+   },
+   "path": "kobuki_ros/kobuki_random_walker",
+   "refs": [["find_package", "ament_cmake_ros", "kobuki_ros/kobuki_random_walker/CMakeLists.txt:5", "build"], ["find_package", "geometry_msgs", "kobuki_ros/kobuki_random_walker/CMakeLists.txt:6", "build"], ["find_package", "kobuki_ros_interfaces", "kobuki_ros/kobuki_random_walker/CMakeLists.txt:7", "build"], ["find_package", "rclcpp", "kobuki_ros/kobuki_random_walker/CMakeLists.txt:8", "build"], ["find_package", "rclcpp_components", "kobuki_ros/kobuki_random_walker/CMakeLists.txt:9", "build"], ["find_package", "std_msgs", "kobuki_ros/kobuki_random_walker/CMakeLists.txt:10", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_random_walker/include/kobuki_random_walker/random_walker.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_random_walker/include/kobuki_random_walker/random_walker.hpp:24", "build"], ["include", "std_msgs/msg/empty.hpp", "kobuki_ros/kobuki_random_walker/include/kobuki_random_walker/random_walker.hpp:25", "build"], ["include", "kobuki_ros_interfaces/msg/bumper_event.hpp", "kobuki_ros/kobuki_random_walker/include/kobuki_random_walker/random_walker.hpp:27", "build"], ["include", "kobuki_ros_interfaces/msg/cliff_event.hpp", "kobuki_ros/kobuki_random_walker/include/kobuki_random_walker/random_walker.hpp:28", "build"], ["include", "kobuki_ros_interfaces/msg/led.hpp", "kobuki_ros/kobuki_random_walker/include/kobuki_random_walker/random_walker.hpp:29", "build"], ["include", "kobuki_ros_interfaces/msg/wheel_drop_event.hpp", "kobuki_ros/kobuki_random_walker/include/kobuki_random_walker/random_walker.hpp:30", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:16", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:17", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:18", "build"], ["include", "std_msgs/msg/empty.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:19", "build"], ["include", "kobuki_ros_interfaces/msg/bumper_event.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:21", "build"], ["include", "kobuki_ros_interfaces/msg/cliff_event.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:22", "build"], ["include", "kobuki_ros_interfaces/msg/led.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:23", "build"], ["include", "kobuki_ros_interfaces/msg/wheel_drop_event.hpp", "kobuki_ros/kobuki_random_walker/src/random_walker.cpp:24", "build"]]
+  },
+  "kobuki_ros": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 17,
+     "description": 4,
+     "exec_depend": 19,
+     "export": 29,
+     "license": 12,
+     "maintainer": 11,
+     "name": 2,
+     "url": 13,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "kobuki_auto_docking",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "kobuki_bumper2pc",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "kobuki_keyop",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "kobuki_node",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "kobuki_random_walker",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "kobuki_safety_controller",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "kobuki_ros",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 1,
+    "maintainer": [["Daniel Stonier", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_ros", 2]],
+    "root": "package",
+    "url": [["bugtracker", 13], ["repository", 14], ["website", 15]],
+    "version": [["1.2.0", null, 3]]
+   },
+   "path": "kobuki_ros/kobuki_ros",
+   "refs": [["find_package", "ament_cmake", "kobuki_ros/kobuki_ros/CMakeLists.txt:3", "build"]]
+  },
+  "kobuki_safety_controller": {
+   "compiles": true,
+   "include": {
+    "kobuki_safety_controller": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 38]],
+    "children": {
+     "author": 15,
+     "build_depend": 24,
+     "buildtool_depend": 22,
+     "description": 6,
+     "exec_depend": 31,
+     "export": 37,
+     "license": 17,
+     "maintainer": 16,
+     "name": 4,
+     "url": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      24
+     ],
+     [
+      "build_depend",
+      "geometry_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "build_depend",
+      "rclcpp_components",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "kobuki_ros_interfaces",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "rclcpp",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "rclcpp_components",
+      null,
+      {},
+      34
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kobuki_safety_controller",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 17]],
+    "line": 3,
+    "maintainer": [["Marcus Liebhardt", true, 16]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kobuki_safety_controller", 4]],
+    "root": "package",
+    "url": [["bugtracker", 18], ["repository", 19], ["website", 20]],
+    "version": [["1.2.0", null, 5]]
+   },
+   "path": "kobuki_ros/kobuki_safety_controller",
+   "refs": [["find_package", "ament_cmake_ros", "kobuki_ros/kobuki_safety_controller/CMakeLists.txt:4", "build"], ["find_package", "ecl_build", "kobuki_ros/kobuki_safety_controller/CMakeLists.txt:5", "build"], ["find_package", "geometry_msgs", "kobuki_ros/kobuki_safety_controller/CMakeLists.txt:6", "build"], ["find_package", "kobuki_ros_interfaces", "kobuki_ros/kobuki_safety_controller/CMakeLists.txt:7", "build"], ["find_package", "rclcpp", "kobuki_ros/kobuki_safety_controller/CMakeLists.txt:8", "build"], ["find_package", "rclcpp_components", "kobuki_ros/kobuki_safety_controller/CMakeLists.txt:9", "build"], ["find_package", "std_msgs", "kobuki_ros/kobuki_safety_controller/CMakeLists.txt:10", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_safety_controller/include/kobuki_safety_controller/safety_controller.hpp:54", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_safety_controller/include/kobuki_safety_controller/safety_controller.hpp:55", "build"], ["include", "std_msgs/msg/empty.hpp", "kobuki_ros/kobuki_safety_controller/include/kobuki_safety_controller/safety_controller.hpp:56", "build"], ["include", "kobuki_ros_interfaces/msg/bumper_event.hpp", "kobuki_ros/kobuki_safety_controller/include/kobuki_safety_controller/safety_controller.hpp:58", "build"], ["include", "kobuki_ros_interfaces/msg/cliff_event.hpp", "kobuki_ros/kobuki_safety_controller/include/kobuki_safety_controller/safety_controller.hpp:59", "build"], ["include", "kobuki_ros_interfaces/msg/wheel_drop_event.hpp", "kobuki_ros/kobuki_safety_controller/include/kobuki_safety_controller/safety_controller.hpp:60", "build"], ["include", "geometry_msgs/msg/twist.hpp", "kobuki_ros/kobuki_safety_controller/src/safety_controller.cpp:47", "build"], ["include", "rclcpp/rclcpp.hpp", "kobuki_ros/kobuki_safety_controller/src/safety_controller.cpp:48", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "kobuki_ros/kobuki_safety_controller/src/safety_controller.cpp:49", "build"], ["include", "std_msgs/msg/empty.hpp", "kobuki_ros/kobuki_safety_controller/src/safety_controller.cpp:50", "build"], ["include", "kobuki_ros_interfaces/msg/bumper_event.hpp", "kobuki_ros/kobuki_safety_controller/src/safety_controller.cpp:52", "build"], ["include", "kobuki_ros_interfaces/msg/cliff_event.hpp", "kobuki_ros/kobuki_safety_controller/src/safety_controller.cpp:53", "build"], ["include", "kobuki_ros_interfaces/msg/wheel_drop_event.hpp", "kobuki_ros/kobuki_safety_controller/src/safety_controller.cpp:54", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "kobuki_ros",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/kobuki-base/kobuki_ros.git",
+ "version": "release/1.2.x",
+ "warn": 9
+}

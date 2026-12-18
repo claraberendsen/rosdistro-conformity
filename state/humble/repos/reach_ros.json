@@ -1,0 +1,172 @@
+{
+ "commit": "cd048ffcb69c5a0ba2b74124f15afa1ad63c27b5",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "reach_ros": {
+   "deny": [],
+   "fingerprint": "c7506a4b3481af760401",
+   "unresolved": true,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["reach_ros/package.xml:2"], []],
+    ["transitive-only", "boost_plugin_loader", "build", "find_package, include", ["reach_ros/CMakeLists.txt:19", "reach_ros/src/python/python_bindings.cpp:18"], ["reach"]],
+    ["transitive-only", "geometric_shapes", "build", "include", ["reach_ros/src/utils.cpp:18", "reach_ros/src/utils.cpp:19", "reach_ros/src/utils.cpp:20"], ["moveit_core", "moveit_ros_planning_interface"]],
+    ["transitive-only", "rclcpp", "build", "include", ["reach_ros/include/reach_ros/display/ros_display.h:21", "reach_ros/include/reach_ros/ik/moveit_ik_solver.h:20", "reach_ros/include/reach_ros/utils.h:21", "reach_ros/src/python/python_bindings.cpp:23", "reach_ros/src/python/python_bindings.cpp:26"], ["interactive_markers", "moveit_core", "moveit_ros_planning_interface", "robot_state_publisher", "rviz2", "tf2_eigen"]],
+    ["transitive-only", "ros_industrial_cmake_boilerplate", "build", "find_package", ["reach_ros/CMakeLists.txt:4"], ["reach"]],
+    ["transitive-only", "tf2", "build", "include", ["reach_ros/include/reach_ros/utils.h:25"], ["interactive_markers", "moveit_core", "moveit_ros_planning_interface", "robot_state_publisher", "rviz2", "tf2_eigen"]],
+    ["transitive-only", "tf2_ros", "build", "include", ["reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:10", "reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:11"], ["interactive_markers", "moveit_core", "moveit_ros_planning_interface", "robot_state_publisher", "rviz2", "tf2_eigen"]]
+   ]
+  }
+ },
+ "packages": {
+  "reach_ros": {
+   "compiles": true,
+   "include": {
+    "reach_ros": {
+     "dirs": ["display", "evaluation", "ik", "target_pose_generator"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 5,
+     "exec_depend": 23,
+     "export": 28,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "tf2_eigen",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "interactive_markers",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "moveit_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "moveit_ros_planning_interface",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "reach",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "reach_ros",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 10]],
+    "line": 2,
+    "maintainer": [["mripperger", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["reach_ros", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["1.4.0", null, 4]]
+   },
+   "path": "reach_ros",
+   "refs": [["find_package", "ros_industrial_cmake_boilerplate", "reach_ros/CMakeLists.txt:4", "build"], ["find_package", "Python", "reach_ros/CMakeLists.txt:12", "build"], ["find_package", "PythonLibs", "reach_ros/CMakeLists.txt:13", "build"], ["find_package", "Boost", "reach_ros/CMakeLists.txt:14", "build"], ["find_package", "ament_cmake_python", "reach_ros/CMakeLists.txt:15", "build"], ["find_package", "reach", "reach_ros/CMakeLists.txt:18", "build"], ["find_package", "boost_plugin_loader", "reach_ros/CMakeLists.txt:19", "build"], ["find_package", "yaml-cpp", "reach_ros/CMakeLists.txt:20", "build"], ["find_package", "ament_cmake", "reach_ros/CMakeLists.txt:32", "build"], ["find_package", "${dep}", "reach_ros/CMakeLists.txt:34", "build"], ["include", "reach/interfaces/display.h", "reach_ros/include/reach_ros/display/ros_display.h:19", "build"], ["include", "rclcpp/publisher.hpp", "reach_ros/include/reach_ros/display/ros_display.h:21", "build"], ["include", "interactive_markers/interactive_marker_server.hpp", "reach_ros/include/reach_ros/display/ros_display.h:22", "build"], ["include", "visualization_msgs/msg/interactive_marker_feedback.hpp", "reach_ros/include/reach_ros/display/ros_display.h:23", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "reach_ros/include/reach_ros/display/ros_display.h:24", "build"], ["include", "reach/interfaces/evaluator.h", "reach_ros/include/reach_ros/evaluation/distance_penalty_moveit.h:19", "build"], ["include", "moveit_msgs/msg/planning_scene.hpp", "reach_ros/include/reach_ros/evaluation/distance_penalty_moveit.h:20", "build"], ["include", "reach/interfaces/evaluator.h", "reach_ros/include/reach_ros/evaluation/joint_penalty_moveit.h:19", "build"], ["include", "Eigen/Dense", "reach_ros/include/reach_ros/evaluation/manipulability_moveit.h:19", "build"], ["include", "reach/interfaces/evaluator.h", "reach_ros/include/reach_ros/evaluation/manipulability_moveit.h:21", "build"], ["include", "reach/interfaces/ik_solver.h", "reach_ros/include/reach_ros/ik/moveit_ik_solver.h:19", "build"], ["include", "rclcpp/publisher.hpp", "reach_ros/include/reach_ros/ik/moveit_ik_solver.h:20", "build"], ["include", "moveit_msgs/msg/planning_scene.hpp", "reach_ros/include/reach_ros/ik/moveit_ik_solver.h:22", "build"], ["include", "reach/plugins/point_cloud_target_pose_generator.h", "reach_ros/include/reach_ros/target_pose_generator/transformed_point_cloud_target_pose_generator.h:19", "build"], ["include", "Eigen/Dense", "reach_ros/include/reach_ros/utils.h:19", "build"], ["include", "rclcpp/rclcpp.hpp", "reach_ros/include/reach_ros/utils.h:21", "build"], ["include", "moveit_msgs/msg/collision_object.hpp", "reach_ros/include/reach_ros/utils.h:22", "build"], ["include", "visualization_msgs/msg/marker.hpp", "reach_ros/include/reach_ros/utils.h:23", "build"], ["include", "visualization_msgs/msg/interactive_marker.hpp", "reach_ros/include/reach_ros/utils.h:24", "build"], ["include", "tf2/convert.h", "reach_ros/include/reach_ros/utils.h:25", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "reach_ros/include/reach_ros/utils.h:27", "build"], ["include", "tf2_eigen/tf2_eigen.h", "reach_ros/include/reach_ros/utils.h:29", "build"], ["include", "reach/plugin_utils.h", "reach_ros/src/display/ros_display.cpp:19", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "reach_ros/src/display/ros_display.cpp:21", "build"], ["include", "tf2_eigen/tf2_eigen.h", "reach_ros/src/display/ros_display.cpp:23", "build"], ["include", "yaml-cpp/yaml.h", "reach_ros/src/display/ros_display.cpp:25", "build"], ["include", "moveit/common_planning_interface_objects/common_objects.h", "reach_ros/src/evaluation/distance_penalty_moveit.cpp:19", "build"], ["include", "moveit/planning_scene/planning_scene.h", "reach_ros/src/evaluation/distance_penalty_moveit.cpp:20", "build"], ["include", "reach/plugin_utils.h", "reach_ros/src/evaluation/distance_penalty_moveit.cpp:21", "build"], ["include", "reach/utils.h", "reach_ros/src/evaluation/distance_penalty_moveit.cpp:22", "build"], ["include", "yaml-cpp/yaml.h", "reach_ros/src/evaluation/distance_penalty_moveit.cpp:23", "build"], ["include", "moveit/robot_model/joint_model_group.h", "reach_ros/src/evaluation/joint_penalty_moveit.cpp:19", "build"], ["include", "moveit/common_planning_interface_objects/common_objects.h", "reach_ros/src/evaluation/joint_penalty_moveit.cpp:20", "build"], ["include", "reach/plugin_utils.h", "reach_ros/src/evaluation/joint_penalty_moveit.cpp:21", "build"], ["include", "reach/utils.h", "reach_ros/src/evaluation/joint_penalty_moveit.cpp:22", "build"], ["include", "yaml-cpp/yaml.h", "reach_ros/src/evaluation/joint_penalty_moveit.cpp:23", "build"], ["include", "moveit/common_planning_interface_objects/common_objects.h", "reach_ros/src/evaluation/manipulability_moveit.cpp:19", "build"], ["include", "moveit/robot_model/joint_model_group.h", "reach_ros/src/evaluation/manipulability_moveit.cpp:20", "build"], ["include", "reach/plugin_utils.h", "reach_ros/src/evaluation/manipulability_moveit.cpp:22", "build"], ["include", "reach/utils.h", "reach_ros/src/evaluation/manipulability_moveit.cpp:23", "build"], ["include", "yaml-cpp/yaml.h", "reach_ros/src/evaluation/manipulability_moveit.cpp:24", "build"], ["include", "moveit/common_planning_interface_objects/common_objects.h", "reach_ros/src/ik/moveit_ik_solver.cpp:19", "build"], ["include", "moveit/planning_scene/planning_scene.h", "reach_ros/src/ik/moveit_ik_solver.cpp:20", "build"], ["include", "reach/plugin_utils.h", "reach_ros/src/ik/moveit_ik_solver.cpp:21", "build"], ["include", "reach/utils.h", "reach_ros/src/ik/moveit_ik_solver.cpp:22", "build"], ["include", "yaml-cpp/yaml.h", "reach_ros/src/ik/moveit_ik_solver.cpp:23", "build"], ["include", "reach/plugin_utils.h", "reach_ros/src/plugins.cpp:8", "build"], ["include", "boost_plugin_loader/plugin_loader.hpp", "reach_ros/src/python/python_bindings.cpp:18", "build"], ["include", "boost/python.hpp", "reach_ros/src/python/python_bindings.cpp:19", "build"], ["include", "boost/python/converter/builtin_converters.hpp", "reach_ros/src/python/python_bindings.cpp:20", "build"], ["include", "reach/utils.h", "reach_ros/src/python/python_bindings.cpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "reach_ros/src/python/python_bindings.cpp:23", "build"], ["include", "rclcpp/version.h", "reach_ros/src/python/python_bindings.cpp:26", "build"], ["include", "reach/reach_study.h", "reach_ros/src/reach_study_node.cpp:16", "build"], ["include", "yaml-cpp/yaml.h", "reach_ros/src/reach_study_node.cpp:21", "build"], ["include", "reach/plugin_utils.h", "reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:4", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:6", "build"], ["include", "tf2_eigen/tf2_eigen.h", "reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:8", "build"], ["include", "tf2_ros/buffer.h", "reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:10", "build"], ["include", "tf2_ros/transform_listener.h", "reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:11", "build"], ["include", "yaml-cpp/yaml.h", "reach_ros/src/target_pose_generator/transformed_point_cloud_target_pose_generator.cpp:12", "build"], ["include", "geometric_shapes/mesh_operations.h", "reach_ros/src/utils.cpp:18", "build"], ["include", "geometric_shapes/shape_operations.h", "reach_ros/src/utils.cpp:19", "build"], ["include", "geometric_shapes/shapes.h", "reach_ros/src/utils.cpp:20", "build"], ["include", "reach/types.h", "reach_ros/src/utils.cpp:21", "build"], ["include", "reach/utils.h", "reach_ros/src/utils.cpp:22", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "reach_ros",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/ros-industrial/reach_ros2.git",
+ "version": "master",
+ "warn": 7
+}

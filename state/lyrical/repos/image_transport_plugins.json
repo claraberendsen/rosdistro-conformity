@@ -1,0 +1,586 @@
+{
+ "commit": "fd3ce11e437c7f702ffc8d1c6a6aa11d2d9279bf",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "compressed_depth_image_transport": {
+   "deny": [],
+   "fingerprint": "ea6c51a85595ff4d73a8",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["image_transport_plugins/compressed_depth_image_transport/package.xml:1"], []]
+   ]
+  },
+  "compressed_image_transport": {
+   "deny": [],
+   "fingerprint": "b30a67a3103a15cc95cb",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["image_transport_plugins/compressed_image_transport/package.xml:1"], []],
+    ["transitive-only", "pluginlib", "build", "find_package, include", ["image_transport_plugins/compressed_image_transport/CMakeLists.txt:17", "image_transport_plugins/compressed_image_transport/src/manifest.cpp:30"], ["cv_bridge", "image_transport"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compression_common.hpp:35"], ["cv_bridge", "image_transport"]],
+    ["transitive-only", "rclcpp", "build", "find_package, include", ["image_transport_plugins/compressed_image_transport/CMakeLists.txt:18", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:42", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:36", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:37", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compression_common.hpp:34", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:39", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:40", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:41", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:40", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:41", "image_transport_plugins/compressed_image_transport/test/test_compressed_publisher_parameters.cpp:35"], ["cv_bridge", "image_transport"]],
+    ["transitive-only", "sensor_msgs", "build", "find_package, include", ["image_transport_plugins/compressed_image_transport/CMakeLists.txt:19", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:37", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:38", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:39", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:40", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:36", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:36"], ["cv_bridge", "image_transport"]]
+   ]
+  },
+  "image_transport_plugins": {
+   "deny": [],
+   "fingerprint": "4b9ecd9e43ebb6c497b0",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["image_transport_plugins/image_transport_plugins/package.xml:3"], []]
+   ]
+  },
+  "theora_image_transport": {
+   "deny": [],
+   "fingerprint": "731efb19567e719d1d4a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["image_transport_plugins/theora_image_transport/include/theora_image_transport/compression_common.hpp:34"], ["cv_bridge", "image_transport", "rclcpp"]]
+   ]
+  },
+  "zstd_image_transport": {
+   "deny": [],
+   "fingerprint": "832a7bcdcf962bc151b3",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["image_transport_plugins/zstd_image_transport/package.xml:1"], []],
+    ["transitive-only", "pluginlib", "build", "find_package, include", ["image_transport_plugins/zstd_image_transport/CMakeLists.txt:16", "image_transport_plugins/zstd_image_transport/src/manifest.cpp:30"], ["image_transport"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_common.hpp:34"], ["image_transport"]],
+    ["transitive-only", "rclcpp", "build", "find_package, include", ["image_transport_plugins/zstd_image_transport/CMakeLists.txt:17", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_common.hpp:33", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:43", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:37", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:38", "image_transport_plugins/zstd_image_transport/src/zstd_publisher.cpp:32", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:39", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:40", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:41"], ["image_transport"]],
+    ["transitive-only", "sensor_msgs", "build", "find_package, include", ["image_transport_plugins/zstd_image_transport/CMakeLists.txt:18", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:38", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:39", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:40", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:41", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:37"], ["image_transport"]]
+   ]
+  }
+ },
+ "packages": {
+  "compressed_depth_image_transport": {
+   "compiles": true,
+   "include": {
+    "compressed_depth_image_transport": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 4,
+     "export": 30,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "test_depend": 26,
+     "url": 12,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "libopencv-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "compressed_depth_image_transport",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9], ["MIT", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Kenji Brameld", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["compressed_depth_image_transport", 2]],
+    "root": "package",
+    "url": [["website", 12]],
+    "version": [["6.2.6", null, 3]]
+   },
+   "path": "image_transport_plugins/compressed_depth_image_transport",
+   "refs": [["find_package", "ament_cmake", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:12", "build"], ["find_package", "image_transport", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:13", "build"], ["find_package", "cv_bridge", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:15", "build"], ["find_package", "rcl_interfaces", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:18", "build"], ["find_package", "OpenCV", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:102", "test"], ["find_package", "ament_cmake_gtest", "image_transport_plugins/compressed_depth_image_transport/CMakeLists.txt:106", "test"], ["include", "opencv2/core/core.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/codec.hpp:36", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/codec.hpp:38", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/codec.hpp:39", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/codec.hpp:40", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_publisher.hpp:37", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_publisher.hpp:38", "build"], ["include", "image_transport/node_interfaces.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_publisher.hpp:39", "build"], ["include", "image_transport/simple_publisher_plugin.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_publisher.hpp:40", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_publisher.hpp:42", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_subscriber.hpp:35", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_subscriber.hpp:36", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_subscriber.hpp:37", "build"], ["include", "image_transport/simple_subscriber_plugin.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compressed_depth_subscriber.hpp:38", "build"], ["include", "rclcpp/parameter_value.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compression_common.hpp:33", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "image_transport_plugins/compressed_depth_image_transport/include/compressed_depth_image_transport/compression_common.hpp:34", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_transport_plugins/compressed_depth_image_transport/src/codec.cpp:35", "build"], ["include", "opencv2/imgcodecs.hpp", "image_transport_plugins/compressed_depth_image_transport/src/codec.cpp:36", "build"], ["include", "rclcpp/clock.hpp", "image_transport_plugins/compressed_depth_image_transport/src/codec.cpp:37", "build"], ["include", "rclcpp/logging.hpp", "image_transport_plugins/compressed_depth_image_transport/src/codec.cpp:38", "build"], ["include", "rclcpp/parameter_client.hpp", "image_transport_plugins/compressed_depth_image_transport/src/compressed_depth_publisher.cpp:35", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "image_transport_plugins/compressed_depth_image_transport/src/compressed_depth_publisher.cpp:36", "build"], ["include", "pluginlib/class_list_macros.hpp", "image_transport_plugins/compressed_depth_image_transport/src/manifest.cpp:30", "build"], ["include", "gtest/gtest.h", "image_transport_plugins/compressed_depth_image_transport/test/rvl_codec_test.cpp:31", "test"]]
+  },
+  "compressed_image_transport": {
+   "compiles": true,
+   "include": {
+    "compressed_image_transport": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 16,
+     "depend": 18,
+     "description": 4,
+     "export": 25,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "test_depend": 21,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "compressed_image_transport",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Kenji Brameld", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["compressed_image_transport", 2]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["6.2.6", null, 3]]
+   },
+   "path": "image_transport_plugins/compressed_image_transport",
+   "refs": [["find_package", "ament_cmake", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:14", "build"], ["find_package", "image_transport", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:15", "build"], ["find_package", "cv_bridge", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:16", "build"], ["find_package", "pluginlib", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:18", "build"], ["find_package", "sensor_msgs", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:19", "build"], ["find_package", "OpenCV", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:21", "build"], ["find_package", "ament_lint_auto", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:55", "test"], ["find_package", "ament_cmake_gtest", "image_transport_plugins/compressed_image_transport/CMakeLists.txt:58", "test"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:37", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:38", "build"], ["include", "image_transport/node_interfaces.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:39", "build"], ["include", "image_transport/simple_publisher_plugin.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:40", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_publisher.hpp:42", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:36", "build"], ["include", "rclcpp/subscription_options.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:37", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:39", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:40", "build"], ["include", "image_transport/node_interfaces.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:41", "build"], ["include", "image_transport/simple_subscriber_plugin.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compressed_subscriber.hpp:42", "build"], ["include", "rclcpp/parameter_value.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compression_common.hpp:34", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "image_transport_plugins/compressed_image_transport/include/compressed_image_transport/compression_common.hpp:35", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:35", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:36", "build"], ["include", "opencv2/imgcodecs.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:37", "build"], ["include", "rclcpp/exceptions/exceptions.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:39", "build"], ["include", "rclcpp/parameter_client.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:40", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_publisher.cpp:41", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:35", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:36", "build"], ["include", "opencv2/highgui/highgui.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:37", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:38", "build"], ["include", "rclcpp/parameter_client.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:40", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "image_transport_plugins/compressed_image_transport/src/compressed_subscriber.cpp:41", "build"], ["include", "pluginlib/class_list_macros.hpp", "image_transport_plugins/compressed_image_transport/src/manifest.cpp:30", "build"], ["include", "gtest/gtest.h", "image_transport_plugins/compressed_image_transport/test/test_compressed_publisher_parameters.cpp:30", "test"], ["include", "rclcpp/rclcpp.hpp", "image_transport_plugins/compressed_image_transport/test/test_compressed_publisher_parameters.cpp:35", "test"]]
+  },
+  "image_transport_plugins": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 19,
+     "buildtool_depend": 24,
+     "description": 8,
+     "exec_depend": 26,
+     "export": 31,
+     "license": 16,
+     "maintainer": 15,
+     "name": 6,
+     "url": 18,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "compressed_depth_image_transport",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "compressed_image_transport",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "theora_image_transport",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "zstd_image_transport",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "image_transport_plugins",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 16]],
+    "line": 3,
+    "maintainer": [["Kenji Brameld", true, 15]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["image_transport_plugins", 6]],
+    "root": "package",
+    "url": [["website", 18]],
+    "version": [["6.2.6", null, 7]]
+   },
+   "path": "image_transport_plugins/image_transport_plugins",
+   "refs": [["find_package", "ament_cmake", "image_transport_plugins/image_transport_plugins/CMakeLists.txt:3", "build"]]
+  },
+  "theora_image_transport": {
+   "compiles": true,
+   "include": {
+    "theora_image_transport": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 18,
+     "depend": 24,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 40,
+     "license": 11,
+     "maintainer": 10,
+     "member_of_group": 38,
+     "name": 4,
+     "test_depend": 35,
+     "url": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "pkg-config",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "libogg",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "libopencv-imgproc-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "libtheora",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "theora_image_transport",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Kenji Brameld", true, 10]],
+    "member_of_group": [["rosidl_interface_packages", null, 38]],
+    "metapackage": null,
+    "name": [["theora_image_transport", 4]],
+    "root": "package",
+    "url": [["website", 13]],
+    "version": [["6.2.6", null, 5]]
+   },
+   "path": "image_transport_plugins/theora_image_transport",
+   "refs": [["find_package", "ament_cmake", "image_transport_plugins/theora_image_transport/CMakeLists.txt:14", "build"], ["find_package", "image_transport", "image_transport_plugins/theora_image_transport/CMakeLists.txt:15", "build"], ["find_package", "cv_bridge", "image_transport_plugins/theora_image_transport/CMakeLists.txt:16", "build"], ["find_package", "pluginlib", "image_transport_plugins/theora_image_transport/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "image_transport_plugins/theora_image_transport/CMakeLists.txt:18", "build"], ["find_package", "rcutils", "image_transport_plugins/theora_image_transport/CMakeLists.txt:19", "build"], ["find_package", "rosidl_default_generators", "image_transport_plugins/theora_image_transport/CMakeLists.txt:20", "build"], ["find_package", "sensor_msgs", "image_transport_plugins/theora_image_transport/CMakeLists.txt:21", "build"], ["find_package", "std_msgs", "image_transport_plugins/theora_image_transport/CMakeLists.txt:22", "build"], ["find_package", "OpenCV", "image_transport_plugins/theora_image_transport/CMakeLists.txt:24", "build"], ["find_package", "PkgConfig", "image_transport_plugins/theora_image_transport/CMakeLists.txt:25", "build"], ["find_package", "ament_lint_auto", "image_transport_plugins/theora_image_transport/CMakeLists.txt:120", "test"], ["include", "rclcpp/parameter_value.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/compression_common.hpp:33", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/compression_common.hpp:34", "build"], ["include", "theora/codec.h", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:33", "build"], ["include", "theora/theoraenc.h", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:34", "build"], ["include", "theora/theoradec.h", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:35", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:42", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:44", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:45", "build"], ["include", "image_transport/node_interfaces.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:47", "build"], ["include", "image_transport/simple_publisher_plugin.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:48", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:49", "build"], ["include", "std_msgs/msg/header.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:50", "build"], ["include", "theora_image_transport/msg/packet.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_publisher.hpp:51", "build"], ["include", "theora/codec.h", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_subscriber.hpp:33", "build"], ["include", "theora/theoraenc.h", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_subscriber.hpp:34", "build"], ["include", "theora/theoradec.h", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_subscriber.hpp:35", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_subscriber.hpp:40", "build"], ["include", "image_transport/node_interfaces.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_subscriber.hpp:42", "build"], ["include", "image_transport/simple_subscriber_plugin.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_subscriber.hpp:43", "build"], ["include", "theora_image_transport/msg/packet.hpp", "image_transport_plugins/theora_image_transport/include/theora_image_transport/theora_subscriber.hpp:44", "build"], ["include", "pluginlib/class_list_macros.hpp", "image_transport_plugins/theora_image_transport/src/manifest.cpp:30", "build"], ["include", "rcutils/logging_macros.h", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:30", "build"], ["include", "theora/codec.h", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:31", "build"], ["include", "theora/theoraenc.h", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:32", "build"], ["include", "theora/theoradec.h", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:33", "build"], ["include", "ogg/ogg.h", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:34", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:39", "build"], ["include", "rclcpp/executors.hpp", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:40", "build"], ["include", "theora_image_transport/msg/packet.hpp", "image_transport_plugins/theora_image_transport/src/ogg_saver.cpp:41", "build"], ["include", "rclcpp/logging.hpp", "image_transport_plugins/theora_image_transport/src/theora_publisher.cpp:36", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_transport_plugins/theora_image_transport/src/theora_publisher.cpp:37", "build"], ["include", "std_msgs/msg/header.hpp", "image_transport_plugins/theora_image_transport/src/theora_publisher.cpp:38", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_transport_plugins/theora_image_transport/src/theora_publisher.cpp:40", "build"], ["include", "cv_bridge/cv_bridge.hpp", "image_transport_plugins/theora_image_transport/src/theora_subscriber.cpp:35", "build"], ["include", "rclcpp/logging.hpp", "image_transport_plugins/theora_image_transport/src/theora_subscriber.cpp:36", "build"], ["include", "sensor_msgs/image_encodings.hpp", "image_transport_plugins/theora_image_transport/src/theora_subscriber.cpp:37", "build"], ["include", "rclcpp/parameter_client.hpp", "image_transport_plugins/theora_image_transport/src/theora_subscriber.cpp:39", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "image_transport_plugins/theora_image_transport/src/theora_subscriber.cpp:40", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "image_transport_plugins/theora_image_transport/src/theora_subscriber.cpp:42", "build"]]
+  },
+  "zstd_image_transport": {
+   "compiles": true,
+   "include": {
+    "zstd_image_transport": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 4,
+     "export": 22,
+     "license": 9,
+     "maintainer": 8,
+     "name": 2,
+     "test_depend": 19,
+     "url": 11,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "zlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "zstd_image_transport",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 1,
+    "maintainer": [["Alejandro Hernandez Cordero", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["zstd_image_transport", 2]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["6.2.6", null, 3]]
+   },
+   "path": "image_transport_plugins/zstd_image_transport",
+   "refs": [["find_package", "ament_cmake", "image_transport_plugins/zstd_image_transport/CMakeLists.txt:14", "build"], ["find_package", "image_transport", "image_transport_plugins/zstd_image_transport/CMakeLists.txt:15", "build"], ["find_package", "pluginlib", "image_transport_plugins/zstd_image_transport/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "image_transport_plugins/zstd_image_transport/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "image_transport_plugins/zstd_image_transport/CMakeLists.txt:18", "build"], ["find_package", "ZLIB", "image_transport_plugins/zstd_image_transport/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "image_transport_plugins/zstd_image_transport/CMakeLists.txt:52", "test"], ["include", "rclcpp/parameter_value.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_common.hpp:33", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_common.hpp:34", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:38", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:39", "build"], ["include", "image_transport/node_interfaces.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:40", "build"], ["include", "image_transport/simple_publisher_plugin.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:41", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_publisher.hpp:43", "build"], ["include", "rclcpp/node.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:37", "build"], ["include", "rclcpp/subscription_options.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:38", "build"], ["include", "sensor_msgs/msg/image.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:40", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:41", "build"], ["include", "image_transport/node_interfaces.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:42", "build"], ["include", "image_transport/simple_subscriber_plugin.hpp", "image_transport_plugins/zstd_image_transport/include/zstd_image_transport/zstd_subscriber.hpp:43", "build"], ["include", "pluginlib/class_list_macros.hpp", "image_transport_plugins/zstd_image_transport/src/manifest.cpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "image_transport_plugins/zstd_image_transport/src/zstd_publisher.cpp:32", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:39", "build"], ["include", "rclcpp/parameter_client.hpp", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:40", "build"], ["include", "rclcpp/parameter_events_filter.hpp", "image_transport_plugins/zstd_image_transport/src/zstd_subscriber.cpp:41", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "image_transport_plugins",
+ "updated": "2026-12-16T02:51:34Z",
+ "url": "https://github.com/ros-perception/image_transport_plugins.git",
+ "version": "lyrical",
+ "warn": 13
+}

@@ -1,0 +1,462 @@
+{
+ "commit": "d731855317bdff350ed857e82e20b9925fdf20b2",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "micro_ros_common_diagnostics": {
+   "deny": [],
+   "fingerprint": "3685beade763f110b7f0",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:43"], ["micro_ros_diagnostic_msgs", "micro_ros_diagnostic_updater", "rcl", "rclc", "rcutils"]]
+   ]
+  },
+  "micro_ros_diagnostic_bridge": {
+   "deny": [],
+   "fingerprint": "5e950ffe7c7f63776b46",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "build", "include", ["micro_ros_diagnostics/micro_ros_diagnostic_bridge/src/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.cpp:23"], ["rclcpp"]],
+    ["transitive-only", "rcl_yaml_param_parser", "build", "include", ["micro_ros_diagnostics/micro_ros_diagnostic_bridge/src/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.cpp:27"], ["rclcpp"]]
+   ]
+  },
+  "micro_ros_diagnostic_msgs": {
+   "deny": [],
+   "fingerprint": "7679134ce1f6c8bebc74",
+   "unresolved": false,
+   "warn": []
+  },
+  "micro_ros_diagnostic_updater": {
+   "deny": [],
+   "fingerprint": "89ff0ed50fa056748cd9",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "build", "include", ["micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:19", "micro_ros_diagnostics/micro_ros_diagnostic_updater/src/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.c:16"], ["rclc"]],
+    ["transitive-only", "rcutils", "build", "include", ["micro_ros_diagnostics/micro_ros_diagnostic_updater/src/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.c:17"], ["micro_ros_diagnostic_msgs", "rclc"]],
+    ["transitive-only", "std_msgs", "build", "include", ["micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:20"], ["micro_ros_diagnostic_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "micro_ros_common_diagnostics": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 11,
+     "build_depend": 15,
+     "buildtool_depend": 13,
+     "depend": 19,
+     "description": 6,
+     "export": 26,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "rcutils",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "rcl",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "rclc",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "micro_ros_diagnostic_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "micro_ros_diagnostic_updater",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "osrf_testing_tools_cpp",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "micro_ros_common_diagnostics",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Bartolome Jimenez Vera", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["micro_ros_common_diagnostics", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "micro_ros_diagnostics/micro_ros_common_diagnostics",
+   "refs": [["find_package", "ament_cmake", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:19", "build"], ["find_package", "rclc", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:20", "build"], ["find_package", "rcutils", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:21", "build"], ["find_package", "micro_ros_diagnostic_msgs", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:22", "build"], ["find_package", "micro_ros_diagnostic_updater", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:23", "build"], ["find_package", "ament_cmake_gtest", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:43", "test"], ["find_package", "ament_lint_auto", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:44", "test"], ["find_package", "osrf_testing_tools_cpp", "micro_ros_diagnostics/micro_ros_common_diagnostics/CMakeLists.txt:45", "test"], ["include", "rclc/executor.h", "micro_ros_diagnostics/micro_ros_common_diagnostics/src/hwmonitor.c:19", "build"], ["include", "micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h", "micro_ros_diagnostics/micro_ros_common_diagnostics/src/hwmonitor.c:21", "build"]]
+  },
+  "micro_ros_diagnostic_bridge": {
+   "compiles": true,
+   "include": {
+    "micro_ros_diagnostic_bridge": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 28,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "micro_ros_diagnostic_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "micro_ros_diagnostic_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "osrf_testing_tools_cpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ros_environment",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "micro_ros_diagnostic_bridge",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Bartolome Jimenez Vera", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["micro_ros_diagnostic_bridge", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "micro_ros_diagnostics/micro_ros_diagnostic_bridge",
+   "refs": [["find_package", "ament_cmake", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/CMakeLists.txt:22", "build"], ["find_package", "diagnostic_msgs", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/CMakeLists.txt:23", "build"], ["find_package", "micro_ros_diagnostic_msgs", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/CMakeLists.txt:24", "build"], ["find_package", "rclcpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/CMakeLists.txt:25", "build"], ["find_package", "ament_cmake_gtest", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/CMakeLists.txt:64", "test"], ["find_package", "ament_lint_auto", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/CMakeLists.txt:65", "test"], ["find_package", "osrf_testing_tools_cpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/CMakeLists.txt:66", "test"], ["include", "rclcpp/rclcpp.hpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/include/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.hpp:24", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/include/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.hpp:26", "build"], ["include", "micro_ros_diagnostic_msgs/msg/micro_ros_diagnostic_status.hpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/include/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.hpp:27", "build"], ["include", "rcl/error_handling.h", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/src/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.cpp:23", "build"], ["include", "rclcpp/parameter.hpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/src/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.cpp:25", "build"], ["include", "rclcpp/parameter_map.hpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/src/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.cpp:26", "build"], ["include", "rcl_yaml_param_parser/parser.h", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/src/micro_ros_diagnostic_bridge/micro_ros_diagnostic_bridge.cpp:27", "build"], ["include", "micro_ros_diagnostic_bridge/lookup_tables.h", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/test/test_diagnostic_bridge.cpp:16", "test"], ["include", "gtest/gtest.h", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/test/test_diagnostic_bridge.cpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "micro_ros_diagnostics/micro_ros_diagnostic_bridge/test/test_diagnostic_bridge.cpp:19", "test"]]
+  },
+  "micro_ros_diagnostic_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 16,
+     "description": 6,
+     "export": 24,
+     "license": 9,
+     "maintainer": 7,
+     "member_of_group": 22,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "micro_ros_diagnostic_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Bartolome Jimenez Vera", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 22]],
+    "metapackage": null,
+    "name": [["micro_ros_diagnostic_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "micro_ros_diagnostics/micro_ros_diagnostic_msgs",
+   "refs": [["find_package", "ament_cmake", "micro_ros_diagnostics/micro_ros_diagnostic_msgs/CMakeLists.txt:13", "build"], ["find_package", "rosidl_default_generators", "micro_ros_diagnostics/micro_ros_diagnostic_msgs/CMakeLists.txt:14", "build"], ["find_package", "std_msgs", "micro_ros_diagnostics/micro_ros_diagnostic_msgs/CMakeLists.txt:15", "build"]]
+  },
+  "micro_ros_diagnostic_updater": {
+   "compiles": true,
+   "include": {
+    "micro_ros_diagnostic_updater": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 26,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclc",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "micro_ros_diagnostic_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ros_environment",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "osrf_testing_tools_cpp",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "micro_ros_diagnostic_msgs",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "micro_ros_diagnostic_updater",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Bartolome Jimenez Vera", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["micro_ros_diagnostic_updater", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "micro_ros_diagnostics/micro_ros_diagnostic_updater",
+   "refs": [["find_package", "ament_cmake", "micro_ros_diagnostics/micro_ros_diagnostic_updater/CMakeLists.txt:10", "build"], ["find_package", "micro_ros_diagnostic_msgs", "micro_ros_diagnostics/micro_ros_diagnostic_updater/CMakeLists.txt:11", "build"], ["find_package", "rclc", "micro_ros_diagnostics/micro_ros_diagnostic_updater/CMakeLists.txt:12", "build"], ["find_package", "ament_cmake_gtest", "micro_ros_diagnostics/micro_ros_diagnostic_updater/CMakeLists.txt:112", "test"], ["find_package", "ament_lint_auto", "micro_ros_diagnostics/micro_ros_diagnostic_updater/CMakeLists.txt:113", "test"], ["find_package", "osrf_testing_tools_cpp", "micro_ros_diagnostics/micro_ros_diagnostic_updater/CMakeLists.txt:114", "test"], ["include", "rclc/executor.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/example/example_processor_updater.c:18", "build"], ["include", "rclc/executor.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/example/example_website_checker.c:18", "build"], ["include", "micro_ros_diagnostic_msgs/msg/micro_ros_diagnostic_status.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/example/example_website_checker.c:21", "build"], ["include", "rcl/types.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:19", "build"], ["include", "std_msgs/msg/empty.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:20", "build"], ["include", "rclc/publisher.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:21", "build"], ["include", "rclc/subscription.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:22", "build"], ["include", "rclc/executor.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:23", "build"], ["include", "micro_ros_diagnostic_msgs/msg/micro_ros_diagnostic_status.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:24", "build"], ["include", "micro_ros_diagnostic_updater/config.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/include/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.h:25", "build"], ["include", "rcl/error_handling.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/src/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.c:16", "build"], ["include", "rcutils/logging_macros.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/src/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.c:17", "build"], ["include", "micro_ros_diagnostic_msgs/msg/micro_ros_diagnostic_status.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/src/micro_ros_diagnostic_updater/micro_ros_diagnostic_updater.c:20", "build"], ["include", "gtest/gtest.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/test/test_diagnostic_updater.cpp:20", "test"], ["include", "rclc/rclc.h", "micro_ros_diagnostics/micro_ros_diagnostic_updater/test/test_diagnostic_updater.cpp:24", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "micro_ros_diagnostics",
+ "updated": "2026-12-18T12:23:07Z",
+ "url": "https://github.com/micro-ROS/micro_ros_diagnostics.git",
+ "version": "master",
+ "warn": 6
+}

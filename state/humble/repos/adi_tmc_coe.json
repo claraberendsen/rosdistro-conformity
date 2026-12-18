@@ -1,0 +1,297 @@
+{
+ "commit": "2bc4611da972319d90a67c142cb0f4e43d773e30",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "adi_tmc_coe": {
+   "deny": [],
+   "fingerprint": "8fd9273482c46a89091c",
+   "unresolved": false,
+   "warn": []
+  },
+  "adi_tmc_coe_core": {
+   "deny": [],
+   "fingerprint": "a84ccecb2ed7dad0fe01",
+   "unresolved": false,
+   "warn": []
+  },
+  "adi_tmc_coe_interfaces": {
+   "deny": [],
+   "fingerprint": "5492a8486f7ef4c5e993",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "adi_tmc_coe": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 18,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "adi_tmc_coe_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "adi_tmc_coe_interfaces",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "adi_tmc_coe",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Analog Devices", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["adi_tmc_coe", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 5]]
+   },
+   "path": "adi_tmc_coe/adi_tmc_coe",
+   "refs": [["find_package", "ament_cmake", "adi_tmc_coe/adi_tmc_coe/CMakeLists.txt:3", "build"]]
+  },
+  "adi_tmc_coe_core": {
+   "compiles": true,
+   "include": {
+    "adi_tmc_coe_core": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "build_depend": 12,
+     "buildtool_depend": 10,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 24,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "geometry_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "std_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "libcap-dev",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "adi_tmc_coe_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "libcap-dev",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "adi_tmc_coe_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Analog Devices", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["adi_tmc_coe_core", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 5]]
+   },
+   "path": "adi_tmc_coe/adi_tmc_coe_core",
+   "refs": [["find_package", "ament_cmake", "adi_tmc_coe/adi_tmc_coe_core/CMakeLists.txt:10", "build"], ["find_package", "rclcpp", "adi_tmc_coe/adi_tmc_coe_core/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "adi_tmc_coe/adi_tmc_coe_core/CMakeLists.txt:12", "build"], ["find_package", "std_msgs", "adi_tmc_coe/adi_tmc_coe_core/CMakeLists.txt:13", "build"], ["find_package", "adi_tmc_coe_interfaces", "adi_tmc_coe/adi_tmc_coe_core/CMakeLists.txt:14", "build"], ["find_package", "ament_lint_auto", "adi_tmc_coe/adi_tmc_coe_core/CMakeLists.txt:244", "test"], ["include", "sys/capability.h", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/adi_ethercat_grant.hpp:14", "build"], ["include", "sys/prctl.h", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/adi_ethercat_grant.hpp:15", "build"], ["include", "rclcpp/rclcpp.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_interpreter.hpp:13", "build"], ["include", "rclcpp/rclcpp.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_motor.hpp:12", "build"], ["include", "geometry_msgs/msg/twist.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_motor.hpp:13", "build"], ["include", "std_msgs/msg/int32.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_motor.hpp:14", "build"], ["include", "adi_tmc_coe_interfaces/msg/tmc_coe_info.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_motor.hpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_ros2.hpp:9", "build"], ["include", "adi_tmc_coe_interfaces/srv/read_write_sdo.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_ros2.hpp:14", "build"], ["include", "adi_tmc_coe_interfaces/srv/read_write_pdo.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_ros2.hpp:15", "build"], ["include", "adi_tmc_coe_interfaces/srv/change_nmt_state.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_ros2.hpp:16", "build"], ["include", "adi_tmc_coe_interfaces/srv/change_cia402_state.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_ros2.hpp:17", "build"], ["include", "adi_tmc_coe_interfaces/srv/cyclic_sync_mode.hpp", "adi_tmc_coe/adi_tmc_coe_core/include/adi_tmc_coe_core/tmc_coe_ros2.hpp:18", "build"], ["include", "rclcpp/rclcpp.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/adi_ethercat_grant_node.cpp:7", "build"], ["include", "rclcpp/logger.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/tmc_coe_bldc_motor.cpp:6", "build"], ["include", "rclcpp/logger.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/tmc_coe_interpreter.cpp:6", "build"], ["include", "rclcpp/logger.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/tmc_coe_motor.cpp:6", "build"], ["include", "rclcpp/logger.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/tmc_coe_ros2.cpp:7", "build"], ["include", "rclcpp/rclcpp.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/tmc_coe_ros2_node.cpp:6", "build"], ["include", "rclcpp/logger.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/tmc_coe_ros2_node.cpp:7", "build"], ["include", "rclcpp/logger.hpp", "adi_tmc_coe/adi_tmc_coe_core/src/tmc_coe_stepper_motor.cpp:6", "build"]]
+  },
+  "adi_tmc_coe_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 14,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 15,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "adi_tmc_coe_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Analog Devices", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 15]],
+    "metapackage": null,
+    "name": [["adi_tmc_coe_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.0.0", null, 5]]
+   },
+   "path": "adi_tmc_coe/adi_tmc_coe_interfaces",
+   "refs": [["find_package", "ament_cmake", "adi_tmc_coe/adi_tmc_coe_interfaces/CMakeLists.txt:9", "build"], ["find_package", "std_msgs", "adi_tmc_coe/adi_tmc_coe_interfaces/CMakeLists.txt:10", "build"], ["find_package", "rosidl_default_generators", "adi_tmc_coe/adi_tmc_coe_interfaces/CMakeLists.txt:11", "build"], ["find_package", "ament_lint_auto", "adi_tmc_coe/adi_tmc_coe_interfaces/CMakeLists.txt:34", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "adi_tmc_coe",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/analogdevicesinc/adi_tmc_coe_ros2.git",
+ "version": "humble",
+ "warn": 0
+}

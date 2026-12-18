@@ -1,0 +1,909 @@
+{
+ "commit": "8762faeab116c4807a097fb481faaf7960edb3ad",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "moveit_task_constructor_capabilities": {
+   "deny": [],
+   "fingerprint": "98e0f70d30604de32fef",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["moveit_task_constructor/capabilities/package.xml:1"], []],
+    ["name-folder", "capabilities", "manifest", "folder name", ["moveit_task_constructor/capabilities/package.xml:2"], []],
+    ["transitive-only", "moveit_common", "build", "find_package", ["moveit_task_constructor/capabilities/CMakeLists.txt:8"], ["moveit_core", "moveit_ros_move_group", "moveit_ros_planning", "moveit_task_constructor_core"]]
+   ]
+  },
+  "moveit_task_constructor_core": {
+   "deny": [],
+   "fingerprint": "5fa694d614c1cfade775",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "core", "manifest", "folder name", ["moveit_task_constructor/core/package.xml:2"], []],
+    ["transitive-only", "moveit_common", "build", "find_package", ["moveit_task_constructor/core/CMakeLists.txt:9"], ["moveit_core", "moveit_py", "moveit_ros_planning", "moveit_ros_planning_interface", "rviz_marker_tools"]],
+    ["transitive-only", "moveit_msgs", "build", "include", ["moveit_task_constructor/core/include/moveit/task_constructor/cost_terms.h:43", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/planner_interface.h:42", "moveit_task_constructor/core/include/moveit/task_constructor/stages/connect.h:44", "moveit_task_constructor/core/include/moveit/task_constructor/stages/modify_planning_scene.h:44", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_relative.h:43", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_to.h:43", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:50", "moveit_task_constructor/core/python/bindings/src/solvers.cpp:41", "moveit_task_constructor/core/python/bindings/src/stages.cpp:42", "moveit_task_constructor/core/src/solvers/pipeline_planner.cpp:43", "moveit_task_constructor/core/src/stages/current_state.cpp:43", "moveit_task_constructor/core/src/stages/current_state.cpp:44", "moveit_task_constructor/core/test/test_move_to.cpp:15"], ["moveit_core", "moveit_py", "moveit_ros_planning", "moveit_ros_planning_interface", "moveit_task_constructor_msgs"]],
+    ["transitive-only", "pluginlib", "build", "include", ["moveit_task_constructor/core/src/stages/plugins.cpp:3"], ["moveit_core", "moveit_py", "moveit_ros_planning", "moveit_ros_planning_interface", "py_binding_tools", "rclcpp", "rviz_marker_tools", "tf2_eigen"]],
+    ["transitive-only", "rclcpp_action", "build", "include", ["moveit_task_constructor/core/include/moveit/task_constructor/task.h:54"], ["moveit_core", "moveit_py", "moveit_ros_planning", "moveit_ros_planning_interface", "rviz_marker_tools", "tf2_eigen"]],
+    ["transitive-only", "rcutils", "build", "include", ["moveit_task_constructor/core/src/introspection.cpp:51"], ["geometry_msgs", "moveit_core", "moveit_py", "moveit_ros_planning", "moveit_ros_planning_interface", "moveit_task_constructor_msgs", "py_binding_tools", "rclcpp", "rviz_marker_tools", "tf2_eigen", "visualization_msgs"]],
+    ["transitive-only", "rosidl_runtime_cpp", "build", "include", ["moveit_task_constructor/core/include/moveit/task_constructor/properties.h:49"], ["geometry_msgs", "moveit_core", "moveit_py", "moveit_ros_planning", "moveit_ros_planning_interface", "moveit_task_constructor_msgs", "py_binding_tools", "rclcpp", "rviz_marker_tools", "tf2_eigen", "visualization_msgs"]]
+   ]
+  },
+  "moveit_task_constructor_demo": {
+   "deny": [],
+   "fingerprint": "d9ea4f2329c666d70da8",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["moveit_task_constructor/demo/package.xml:2"], []],
+    ["name-folder", "demo", "manifest", "folder name", ["moveit_task_constructor/demo/package.xml:3"], []],
+    ["transitive-only", "geometry_msgs", "build", "include", ["moveit_task_constructor/demo/src/pick_place_task.cpp:39"], ["controller_manager", "moveit_core", "moveit_resources_panda_moveit_config", "moveit_ros_planning_interface", "moveit_task_constructor_capabilities", "moveit_task_constructor_core", "moveit_task_constructor_visualization", "py_binding_tools"]],
+    ["transitive-only", "moveit_common", "build", "find_package", ["moveit_task_constructor/demo/CMakeLists.txt:7"], ["moveit_core", "moveit_ros_planning_interface", "moveit_task_constructor_capabilities", "moveit_task_constructor_core", "moveit_task_constructor_visualization"]],
+    ["transitive-only", "moveit_ros_planning", "build", "find_package", ["moveit_task_constructor/demo/CMakeLists.txt:10"], ["moveit_ros_planning_interface", "moveit_task_constructor_capabilities", "moveit_task_constructor_core", "moveit_task_constructor_visualization"]],
+    ["transitive-only", "moveit_task_constructor_msgs", "build", "find_package, include", ["moveit_task_constructor/demo/CMakeLists.txt:13", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:59"], ["moveit_task_constructor_capabilities", "moveit_task_constructor_core", "moveit_task_constructor_visualization"]],
+    ["transitive-only", "rclcpp", "build", "find_package, include", ["moveit_task_constructor/demo/CMakeLists.txt:14", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:38", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:1", "moveit_task_constructor/demo/src/cartesian.cpp:44", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:1", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:1", "moveit_task_constructor/demo/src/modular.cpp:45", "moveit_task_constructor/demo/src/pick_place_demo.cpp:38"], ["controller_manager", "generate_parameter_library", "moveit_core", "moveit_resources_panda_moveit_config", "moveit_ros_planning_interface", "moveit_task_constructor_capabilities", "moveit_task_constructor_core", "moveit_task_constructor_visualization", "py_binding_tools"]],
+    ["transitive-only", "tf2_eigen", "build", "find_package, include", ["moveit_task_constructor/demo/CMakeLists.txt:15", "moveit_task_constructor/demo/src/pick_place_task.cpp:40"], ["moveit_core", "moveit_ros_planning_interface", "moveit_task_constructor_capabilities", "moveit_task_constructor_core", "moveit_task_constructor_visualization"]]
+   ]
+  },
+  "moveit_task_constructor_msgs": {
+   "deny": [],
+   "fingerprint": "07cc369679a4efcf21d1",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "msgs", "manifest", "folder name", ["moveit_task_constructor/msgs/package.xml:2"], []]
+   ]
+  },
+  "moveit_task_constructor_visualization": {
+   "deny": [],
+   "fingerprint": "077a05cf4005418236ca",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["moveit_task_constructor/visualization/package.xml:1"], []],
+    ["name-folder", "visualization", "manifest", "folder name", ["moveit_task_constructor/visualization/package.xml:2"], []],
+    ["transitive-only", "moveit_common", "build", "find_package", ["moveit_task_constructor/visualization/CMakeLists.txt:7"], ["moveit_core", "moveit_ros_visualization", "moveit_task_constructor_core"]],
+    ["transitive-only", "pluginlib", "build", "include", ["moveit_task_constructor/visualization/motion_planning_tasks/src/plugin_init.cpp:37", "moveit_task_constructor/visualization/motion_planning_tasks/src/pluginlib_factory.h:48"], ["moveit_core", "moveit_ros_visualization", "moveit_task_constructor_core", "rclcpp", "rviz2"]],
+    ["transitive-only", "rclcpp_action", "build", "include", ["moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:60", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel_p.h:46"], ["moveit_core", "moveit_ros_visualization", "moveit_task_constructor_core", "rviz2"]],
+    ["transitive-only", "rosidl_runtime_cpp", "build", "include", ["moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:57"], ["moveit_core", "moveit_ros_visualization", "moveit_task_constructor_core", "moveit_task_constructor_msgs", "rclcpp", "rviz2"]],
+    ["transitive-only", "rviz_common", "build", "find_package, include", ["moveit_task_constructor/visualization/CMakeLists.txt:14", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:43", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:44", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:45", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_from_yaml.cpp:39", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_from_yaml.cpp:40", "moveit_task_constructor/visualization/motion_planning_tasks/src/factory_model.cpp:38", "moveit_task_constructor/visualization/motion_planning_tasks/src/factory_model.h:39", "moveit_task_constructor/visualization/motion_planning_tasks/src/local_task_model.cpp:40", "moveit_task_constructor/visualization/motion_planning_tasks/src/pluginlib_factory.h:49", "moveit_task_constructor/visualization/motion_planning_tasks/src/pluginlib_factory.h:54", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:44", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:45", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:52", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:53", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:54", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:55", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:56", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:43", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:44", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:51", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:52", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:53", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:54", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:55", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:56", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:57", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:58", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.h:41", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel_p.h:48", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel_p.h:49", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/marker_visualization.h:3", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/task_solution_panel.h:43", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:8", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:9", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:52", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:53", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:54", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:55", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:56", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:57", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:58", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:59", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:60", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:61", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:62", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:63", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:64"], ["moveit_ros_visualization", "rviz2"]],
+    ["transitive-only", "rviz_default_plugins", "build", "find_package, include", ["moveit_task_constructor/visualization/CMakeLists.txt:15", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:4", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:5", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:6", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:7", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:50", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:51"], ["moveit_ros_visualization", "rviz2"]],
+    ["transitive-only", "rviz_ogre_vendor", "build", "find_package", ["moveit_task_constructor/visualization/CMakeLists.txt:16"], ["moveit_ros_visualization", "rviz2"]],
+    ["transitive-only", "tf2_eigen", "build", "include", ["moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:14"], ["moveit_core", "moveit_ros_visualization", "moveit_task_constructor_core"]],
+    ["transitive-only", "tf2_msgs", "build", "include", ["moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:12"], ["moveit_core", "moveit_ros_visualization", "moveit_task_constructor_core", "rviz2"]],
+    ["transitive-only", "visualization_msgs", "build", "include", ["moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/marker_visualization.h:5"], ["moveit_core", "moveit_ros_visualization", "moveit_task_constructor_core", "moveit_task_constructor_msgs", "rviz2"]]
+   ]
+  },
+  "rviz_marker_tools": {
+   "deny": [],
+   "fingerprint": "2d2741e6664097ffa885",
+   "unresolved": true,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["moveit_task_constructor/rviz_marker_tools/package.xml:1"], []]
+   ]
+  }
+ },
+ "packages": {
+  "moveit_task_constructor_capabilities": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 4,
+     "export": 32,
+     "license": 11,
+     "maintainer": 8,
+     "name": 2,
+     "test_depend": 25,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "fmt",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "moveit_ros_move_group",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "moveit_ros_planning",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "moveit_task_constructor_core",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "moveit_task_constructor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "moveit_configs_utils",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "moveit_resources_panda_moveit_config",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "controller_manager",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "capabilities",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 1,
+    "maintainer": [["Michael v4hn Goerner", true, 8], ["Robert Haschke", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["moveit_task_constructor_capabilities", 2]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.1", null, 3]]
+   },
+   "path": "moveit_task_constructor/capabilities",
+   "refs": [["find_package", "ament_cmake", "moveit_task_constructor/capabilities/CMakeLists.txt:4", "build"], ["find_package", "fmt", "moveit_task_constructor/capabilities/CMakeLists.txt:6", "build"], ["find_package", "Boost", "moveit_task_constructor/capabilities/CMakeLists.txt:7", "build"], ["find_package", "moveit_common", "moveit_task_constructor/capabilities/CMakeLists.txt:8", "build"], ["find_package", "moveit_core", "moveit_task_constructor/capabilities/CMakeLists.txt:10", "build"], ["find_package", "moveit_ros_move_group", "moveit_task_constructor/capabilities/CMakeLists.txt:11", "build"], ["find_package", "moveit_ros_planning", "moveit_task_constructor/capabilities/CMakeLists.txt:12", "build"], ["find_package", "moveit_task_constructor_core", "moveit_task_constructor/capabilities/CMakeLists.txt:13", "build"], ["find_package", "moveit_task_constructor_msgs", "moveit_task_constructor/capabilities/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "moveit_task_constructor/capabilities/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_action", "moveit_task_constructor/capabilities/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "moveit_task_constructor/capabilities/CMakeLists.txt:17", "build"], ["include", "moveit/moveit_cpp/moveit_cpp.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:39", "build"], ["include", "moveit/plan_execution/plan_execution.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:40", "build"], ["include", "moveit/trajectory_processing/trajectory_tools.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:41", "build"], ["include", "moveit/kinematic_constraints/utils.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:42", "build"], ["include", "moveit/move_group/capability_names.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:43", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:44", "build"], ["include", "moveit/utils/message_checks.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:45", "build"], ["include", "fmt/format.h", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:46", "build"], ["include", "fmt/ranges.h", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:47", "build"], ["include", "pluginlib/class_list_macros.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.cpp:220", "build"], ["include", "moveit/move_group/move_group_capability.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.h:44", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.h:45", "build"], ["include", "moveit_task_constructor_msgs/action/execute_task_solution.hpp", "moveit_task_constructor/capabilities/src/execute_task_solution_capability.h:47", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/capabilities/test/test_task_execution.cpp:1", "test"], ["include", "moveit/task_constructor/stages/current_state.h", "moveit_task_constructor/capabilities/test/test_task_execution.cpp:2", "test"], ["include", "moveit/task_constructor/stages/move_to.h", "moveit_task_constructor/capabilities/test/test_task_execution.cpp:3", "test"], ["include", "moveit/task_constructor/solvers/joint_interpolation.h", "moveit_task_constructor/capabilities/test/test_task_execution.cpp:4", "test"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/capabilities/test/test_task_execution.cpp:5", "test"], ["include", "moveit/robot_model/robot_model.hpp", "moveit_task_constructor/capabilities/test/test_task_execution.cpp:6", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/capabilities/test/test_task_execution.cpp:8", "test"]]
+  },
+  "moveit_task_constructor_core": {
+   "compiles": true,
+   "include": {
+    "moveit": {
+     "dirs": ["python", "task_constructor"],
+     "files": false
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 17,
+     "description": 4,
+     "export": 42,
+     "license": 10,
+     "maintainer": 11,
+     "name": 2,
+     "test_depend": 30,
+     "url": 6,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "fmt",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "moveit_py",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "moveit_ros_planning",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "moveit_ros_planning_interface",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "moveit_task_constructor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "py_binding_tools",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rviz_marker_tools",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "tf2_eigen",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "moveit_configs_utils",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "moveit_resources_fanuc_moveit_config",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "moveit_planners_ompl",
+      null,
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 1,
+    "maintainer": [["Michael Goerner", true, 11], ["Robert Haschke", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["moveit_task_constructor_core", 2]],
+    "root": "package",
+    "url": [["website", 6], ["repository", 7], ["bugtracker", 8]],
+    "version": [["0.2.1", null, 3]]
+   },
+   "path": "moveit_task_constructor/core",
+   "refs": [["find_package", "ament_cmake", "moveit_task_constructor/core/CMakeLists.txt:4", "build"], ["find_package", "Boost", "moveit_task_constructor/core/CMakeLists.txt:6", "build"], ["find_package", "fmt", "moveit_task_constructor/core/CMakeLists.txt:7", "build"], ["find_package", "geometry_msgs", "moveit_task_constructor/core/CMakeLists.txt:8", "build"], ["find_package", "moveit_common", "moveit_task_constructor/core/CMakeLists.txt:9", "build"], ["find_package", "moveit_core", "moveit_task_constructor/core/CMakeLists.txt:11", "build"], ["find_package", "moveit_ros_planning", "moveit_task_constructor/core/CMakeLists.txt:12", "build"], ["find_package", "moveit_ros_planning_interface", "moveit_task_constructor/core/CMakeLists.txt:13", "build"], ["find_package", "moveit_task_constructor_msgs", "moveit_task_constructor/core/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "moveit_task_constructor/core/CMakeLists.txt:15", "build"], ["find_package", "rviz_marker_tools", "moveit_task_constructor/core/CMakeLists.txt:16", "build"], ["find_package", "tf2_eigen", "moveit_task_constructor/core/CMakeLists.txt:17", "build"], ["find_package", "visualization_msgs", "moveit_task_constructor/core/CMakeLists.txt:18", "build"], ["include", "py_binding_tools/ros_msg_typecasters.h", "moveit_task_constructor/core/include/moveit/python/task_constructor/properties.h:3", "build"], ["include", "boost/any.hpp", "moveit_task_constructor/core/include/moveit/python/task_constructor/properties.h:5", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/container_p.h:42", "build"], ["include", "boost/bimap.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/container_p.h:45", "build"], ["include", "boost/bimap/unordered_set_of.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/container_p.h:46", "build"], ["include", "boost/bimap/unordered_multiset_of.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/container_p.h:47", "build"], ["include", "moveit_msgs/msg/robot_state.h", "moveit_task_constructor/core/include/moveit/task_constructor/cost_terms.h:43", "build"], ["include", "Eigen/Core", "moveit_task_constructor/core/include/moveit/task_constructor/fmt_p.h:41", "build"], ["include", "fmt/core.h", "moveit_task_constructor/core/include/moveit/task_constructor/fmt_p.h:42", "build"], ["include", "fmt/ostream.h", "moveit_task_constructor/core/include/moveit/task_constructor/fmt_p.h:43", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/introspection.h:41", "build"], ["include", "moveit_task_constructor_msgs/msg/task_description.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/introspection.h:42", "build"], ["include", "moveit_task_constructor_msgs/msg/task_statistics.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/introspection.h:43", "build"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/introspection.h:44", "build"], ["include", "moveit_task_constructor_msgs/srv/get_solution.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/introspection.h:45", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/include/moveit/task_constructor/marker_tools.h:3", "build"], ["include", "visualization_msgs/msg/marker.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/marker_tools.h:4", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/marker_tools.h:5", "build"], ["include", "moveit/robot_model/robot_model.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/merge.h:40", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/merge.h:41", "build"], ["include", "moveit/trajectory_processing/time_parameterization.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/merge.h:42", "build"], ["include", "moveit/version.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/moveit_compat.h:41", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/moveit_compat.h:42", "build"], ["include", "boost/any.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/properties.h:41", "build"], ["include", "rclcpp/serialization.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/properties.h:48", "build"], ["include", "rosidl_runtime_cpp/traits.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/properties.h:49", "build"], ["include", "moveit/robot_state/cartesian_interpolator.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/cartesian_path.h:42", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/joint_interpolation.h:42", "build"], ["include", "moveit/planning_pipeline_interfaces/planning_pipeline_interfaces.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/pipeline_planner.h:42", "build"], ["include", "moveit/planning_pipeline_interfaces/solution_selection_functions.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/pipeline_planner.h:43", "build"], ["include", "moveit/planning_pipeline_interfaces/stopping_criterion_functions.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/pipeline_planner.h:44", "build"], ["include", "rclcpp/node.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/pipeline_planner.h:45", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/pipeline_planner.h:46", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/planner_interface.h:41", "build"], ["include", "moveit_msgs/msg/constraints.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/planner_interface.h:42", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/include/moveit/task_constructor/solvers/planner_interface.h:44", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stage.h:44", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stage_p.h:46", "build"], ["include", "fmt/format.h", "moveit_task_constructor/core/include/moveit/task_constructor/stage_p.h:47", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/compute_ik.h:41", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/include/moveit/task_constructor/stages/compute_ik.h:42", "build"], ["include", "moveit_msgs/msg/constraints.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/connect.h:44", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/fix_collision_objects.h:43", "build"], ["include", "moveit/collision_detection/collision_common.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/fix_collision_objects.h:44", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/fixed_cartesian_poses.h:43", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/generate_pose.h:43", "build"], ["include", "moveit_msgs/msg/collision_object.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/modify_planning_scene.h:44", "build"], ["include", "moveit_msgs/msg/constraints.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_relative.h:43", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_relative.h:44", "build"], ["include", "geometry_msgs/msg/vector3_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_relative.h:45", "build"], ["include", "moveit_msgs/msg/constraints.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_to.h:43", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_to.h:44", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/move_to.h:45", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/noop.h:39", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/pick.h:39", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/pick.h:41", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/simple_grasp.h:40", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/stages/simple_grasp.h:41", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/include/moveit/task_constructor/stages/simple_grasp.h:42", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/storage.h:42", "build"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/storage.h:45", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/storage.h:46", "build"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:45", "build"], ["include", "moveit_task_constructor_msgs/action/execute_task_solution.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:46", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:48", "build"], ["include", "moveit_msgs/msg/move_it_error_codes.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:50", "build"], ["include", "moveit/utils/moveit_error_code.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:51", "build"], ["include", "rclcpp/node.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:53", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/task.h:54", "build"], ["include", "moveit_task_constructor_msgs/msg/trajectory_execution_info.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/trajectory_execution_info.h:39", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/include/moveit/task_constructor/utils.h:45", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/utils.h:47", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/utils.h:48", "build"], ["include", "moveit/collision_detection/collision_common.hpp", "moveit_task_constructor/core/include/moveit/task_constructor/utils.h:49", "build"], ["include", "pybind11/stl.h", "moveit_task_constructor/core/python/bindings/src/core.cpp:37", "build"], ["include", "pybind11/functional.h", "moveit_task_constructor/core/python/bindings/src/core.cpp:38", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/python/bindings/src/core.cpp:43", "build"], ["include", "moveit/planning_scene_interface/planning_scene_interface.hpp", "moveit_task_constructor/core/python/bindings/src/core.cpp:44", "build"], ["include", "moveit/move_group_interface/move_group_interface.hpp", "moveit_task_constructor/core/python/bindings/src/core.cpp:45", "build"], ["include", "moveit/utils/moveit_error_code.hpp", "moveit_task_constructor/core/python/bindings/src/core.h:41", "build"], ["include", "pybind11/pybind11.h", "moveit_task_constructor/core/python/bindings/src/core.h:42", "build"], ["include", "pybind11/pybind11.h", "moveit_task_constructor/core/python/bindings/src/module.cpp:35", "build"], ["include", "boost/core/demangle.hpp", "moveit_task_constructor/core/python/bindings/src/properties.cpp:36", "build"], ["include", "moveit_msgs/msg/workspace_parameters.hpp", "moveit_task_constructor/core/python/bindings/src/solvers.cpp:41", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/python/bindings/src/stages.cpp:41", "build"], ["include", "moveit_msgs/msg/planning_scene.hpp", "moveit_task_constructor/core/python/bindings/src/stages.cpp:42", "build"], ["include", "pybind11/stl.h", "moveit_task_constructor/core/python/bindings/src/stages.cpp:43", "build"], ["include", "py_binding_tools/ros_msg_typecasters.h", "moveit_task_constructor/core/python/bindings/src/stages.cpp:44", "build"], ["include", "pybind11/pybind11.h", "moveit_task_constructor/core/python/bindings/src/utils.h:1", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/container.cpp:41", "build"], ["include", "moveit/trajectory_processing/time_optimal_trajectory_generation.hpp", "moveit_task_constructor/core/src/container.cpp:42", "build"], ["include", "rclcpp/logger.hpp", "moveit_task_constructor/core/src/container.cpp:44", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/core/src/container.cpp:45", "build"], ["include", "boost/range/adaptor/reversed.hpp", "moveit_task_constructor/core/src/container.cpp:50", "build"], ["include", "moveit/collision_detection/collision_common.hpp", "moveit_task_constructor/core/src/cost_terms.cpp:41", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/core/src/cost_terms.cpp:42", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/cost_terms.cpp:43", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/core/src/cost_terms.cpp:44", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/src/cost_terms.cpp:46", "build"], ["include", "moveit_task_constructor_msgs/msg/property.hpp", "moveit_task_constructor/core/src/introspection.cpp:42", "build"], ["include", "rclcpp/node.hpp", "moveit_task_constructor/core/src/introspection.cpp:44", "build"], ["include", "rclcpp/publisher.hpp", "moveit_task_constructor/core/src/introspection.cpp:45", "build"], ["include", "rclcpp/service.hpp", "moveit_task_constructor/core/src/introspection.cpp:46", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/introspection.cpp:47", "build"], ["include", "boost/bimap.hpp", "moveit_task_constructor/core/src/introspection.cpp:50", "build"], ["include", "rcutils/isalnum_no_locale.h", "moveit_task_constructor/core/src/introspection.cpp:51", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/marker_tools.cpp:2", "build"], ["include", "moveit/robot_state/robot_state.hpp", "moveit_task_constructor/core/src/marker_tools.cpp:3", "build"], ["include", "boost/range/adaptor/transformed.hpp", "moveit_task_constructor/core/src/merge.cpp:40", "build"], ["include", "boost/algorithm/string/join.hpp", "moveit_task_constructor/core/src/merge.cpp:41", "build"], ["include", "boost/core/demangle.hpp", "moveit_task_constructor/core/src/properties.cpp:42", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/core/src/properties.cpp:43", "build"], ["include", "rclcpp/clock.hpp", "moveit_task_constructor/core/src/properties.cpp:44", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/solvers/cartesian_path.cpp:41", "build"], ["include", "moveit/trajectory_processing/time_parameterization.hpp", "moveit_task_constructor/core/src/solvers/cartesian_path.cpp:42", "build"], ["include", "moveit/kinematics_base/kinematics_base.hpp", "moveit_task_constructor/core/src/solvers/cartesian_path.cpp:43", "build"], ["include", "moveit/robot_state/cartesian_interpolator.hpp", "moveit_task_constructor/core/src/solvers/cartesian_path.cpp:44", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/solvers/cartesian_path.cpp:45", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/solvers/joint_interpolation.cpp:40", "build"], ["include", "moveit/trajectory_processing/time_parameterization.hpp", "moveit_task_constructor/core/src/solvers/joint_interpolation.cpp:41", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/core/src/solvers/multi_planner.cpp:40", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/solvers/pipeline_planner.cpp:41", "build"], ["include", "moveit/planning_pipeline/planning_pipeline.hpp", "moveit_task_constructor/core/src/solvers/pipeline_planner.cpp:42", "build"], ["include", "moveit_msgs/msg/motion_plan_request.hpp", "moveit_task_constructor/core/src/solvers/pipeline_planner.cpp:43", "build"], ["include", "moveit/kinematic_constraints/utils.hpp", "moveit_task_constructor/core/src/solvers/pipeline_planner.cpp:44", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/solvers/pipeline_planner.cpp:46", "build"], ["include", "moveit/trajectory_processing/time_optimal_trajectory_generation.hpp", "moveit_task_constructor/core/src/solvers/planner_interface.cpp:40", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stage.cpp:43", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/core/src/stage.cpp:45", "build"], ["include", "fmt/core.h", "moveit_task_constructor/core/src/stage.cpp:47", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/compute_ik.cpp:42", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/core/src/stages/compute_ik.cpp:43", "build"], ["include", "moveit/robot_state/robot_state.hpp", "moveit_task_constructor/core/src/stages/compute_ik.cpp:44", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/src/stages/compute_ik.cpp:46", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/compute_ik.cpp:47", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/core/src/stages/compute_ik.cpp:51", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/connect.cpp:44", "build"], ["include", "moveit/trajectory_processing/time_optimal_trajectory_generation.hpp", "moveit_task_constructor/core/src/stages/connect.cpp:45", "build"], ["include", "fmt/format.h", "moveit_task_constructor/core/src/stages/current_state.cpp:39", "build"], ["include", "moveit_msgs/srv/get_planning_scene.hpp", "moveit_task_constructor/core/src/stages/current_state.cpp:43", "build"], ["include", "moveit_msgs/msg/planning_scene_components.hpp", "moveit_task_constructor/core/src/stages/current_state.cpp:44", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/current_state.cpp:45", "build"], ["include", "moveit/robot_model_loader/robot_model_loader.hpp", "moveit_task_constructor/core/src/stages/current_state.cpp:46", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/core/src/stages/current_state.cpp:47", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/fix_collision_objects.cpp:43", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/fix_collision_objects.cpp:46", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/fix_collision_objects.cpp:47", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/src/stages/fix_collision_objects.cpp:48", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/core/src/stages/fix_collision_objects.cpp:49", "build"], ["include", "fmt/format.h", "moveit_task_constructor/core/src/stages/fixed_cartesian_poses.cpp:37", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/fixed_cartesian_poses.cpp:44", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/fixed_cartesian_poses.cpp:45", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/fixed_state.cpp:40", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/generate_grasp_pose.cpp:40", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/generate_grasp_pose.cpp:42", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/core/src/stages/generate_grasp_pose.cpp:43", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/src/stages/generate_grasp_pose.cpp:45", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/generate_grasp_pose.cpp:46", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/generate_place_pose.cpp:41", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/generate_place_pose.cpp:43", "build"], ["include", "moveit/robot_state/robot_state.hpp", "moveit_task_constructor/core/src/stages/generate_place_pose.cpp:44", "build"], ["include", "moveit/robot_state/attached_body.hpp", "moveit_task_constructor/core/src/stages/generate_place_pose.cpp:45", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/src/stages/generate_place_pose.cpp:47", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/generate_place_pose.cpp:48", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/generate_pose.cpp:41", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/generate_pose.cpp:42", "build"], ["include", "fmt/format.h", "moveit_task_constructor/core/src/stages/generate_pose.cpp:43", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/generate_random_pose.cpp:40", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/generate_random_pose.cpp:41", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/src/stages/generate_random_pose.cpp:43", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/generate_random_pose.cpp:44", "build"], ["include", "fmt/format.h", "moveit_task_constructor/core/src/stages/generate_random_pose.cpp:46", "build"], ["include", "fmt/format.h", "moveit_task_constructor/core/src/stages/limit_solutions.cpp:38", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/modify_planning_scene.cpp:44", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/move_relative.cpp:42", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/move_relative.cpp:43", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/move_relative.cpp:44", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/move_to.cpp:39", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/core/src/stages/move_to.cpp:40", "build"], ["include", "rviz_marker_tools/marker_creation.h", "moveit_task_constructor/core/src/stages/move_to.cpp:46", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/move_to.cpp:47", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/core/src/stages/move_to.cpp:48", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/pick.cpp:8", "build"], ["include", "pluginlib/class_list_macros.hpp", "moveit_task_constructor/core/src/stages/plugins.cpp:3", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/predicate_filter.cpp:40", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/core/src/stages/predicate_filter.cpp:42", "build"], ["include", "moveit/robot_state/robot_state.hpp", "moveit_task_constructor/core/src/stages/predicate_filter.cpp:43", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/stages/simple_grasp.cpp:44", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/core/src/stages/simple_grasp.cpp:46", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/stages/simple_grasp.cpp:47", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/core/src/storage.cpp:41", "build"], ["include", "moveit/robot_state/conversions.hpp", "moveit_task_constructor/core/src/storage.cpp:42", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/storage.cpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/core/src/task.cpp:42", "build"], ["include", "moveit/robot_model_loader/robot_model_loader.hpp", "moveit_task_constructor/core/src/task.cpp:44", "build"], ["include", "moveit/planning_pipeline/planning_pipeline.hpp", "moveit_task_constructor/core/src/task.cpp:45", "build"], ["include", "scope_guard/scope_guard.hpp", "moveit_task_constructor/core/src/task.cpp:47", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/src/utils.cpp:38", "build"], ["include", "moveit/robot_state/robot_state.hpp", "moveit_task_constructor/core/src/utils.cpp:40", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/src/utils.cpp:41", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/core/src/utils.cpp:42", "build"], ["include", "moveit/utils/moveit_error_code.hpp", "moveit_task_constructor/core/src/utils.cpp:43", "build"], ["include", "moveit/utils/robot_model_test_utils.hpp", "moveit_task_constructor/core/test/models.cpp:2", "test"], ["include", "moveit/robot_model_loader/robot_model_loader.hpp", "moveit_task_constructor/core/test/models.cpp:3", "test"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/core/test/models.h:3", "test"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/core/test/models.h:4", "test"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/core/test/pick_pa10.cpp:16", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/pick_pa10.cpp:17", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/pick_pa10.cpp:18", "test"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/core/test/pick_pr2.cpp:10", "test"], ["include", "moveit/planning_scene_interface/planning_scene_interface.hpp", "moveit_task_constructor/core/test/pick_pr2.cpp:11", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/pick_pr2.cpp:12", "test"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/core/test/pick_ur5.cpp:10", "test"], ["include", "moveit/planning_scene_interface/planning_scene_interface.hpp", "moveit_task_constructor/core/test/pick_ur5.cpp:11", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/pick_ur5.cpp:12", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/stage_mockups.cpp:2", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/stage_mockups.h:6", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/stage_mockups.h:10", "test"], ["include", "gmock/gmock.h", "moveit_task_constructor/core/test/stage_mockups.h:11", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_container.cpp:5", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_container.cpp:11", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_cost_queue.cpp:5", "test"], ["include", "gmock/gmock-matchers.h", "moveit_task_constructor/core/test/test_cost_queue.cpp:6", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_cost_terms.cpp:8", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/test/test_cost_terms.cpp:10", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_cost_terms.cpp:12", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_fallback.cpp:6", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_fallback.cpp:12", "test"], ["include", "gmock/gmock.h", "moveit_task_constructor/core/test/test_fallback.cpp:13", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_interface_state.cpp:3", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_interface_state.cpp:10", "test"], ["include", "gmock/gmock-matchers.h", "moveit_task_constructor/core/test/test_interface_state.cpp:11", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_move_relative.cpp:10", "test"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/core/test/test_move_relative.cpp:11", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/test/test_move_relative.cpp:13", "test"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "moveit_task_constructor/core/test/test_move_relative.cpp:14", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_move_relative.cpp:16", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_move_to.cpp:11", "test"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/core/test/test_move_to.cpp:13", "test"], ["include", "moveit_msgs/msg/robot_state.hpp", "moveit_task_constructor/core/test/test_move_to.cpp:15", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/test/test_move_to.cpp:16", "test"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/core/test/test_move_to.cpp:18", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_move_to.cpp:19", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_pipeline_planner.cpp:3", "test"], ["include", "moveit/robot_model/robot_model.hpp", "moveit_task_constructor/core/test/test_pipeline_planner.cpp:4", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_properties.cpp:3", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_serial.cpp:5", "test"], ["include", "moveit/utils/robot_model_test_utils.hpp", "moveit_task_constructor/core/test/test_serial.cpp:6", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_stage.cpp:6", "test"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/core/test/test_stage.cpp:7", "test"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/core/test/test_stage.cpp:11", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_stage.cpp:13", "test"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/core/test/test_storage.cpp:6", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/core/test/test_storage.cpp:8", "test"]]
+  },
+  "moveit_task_constructor_demo": {
+   "compiles": true,
+   "include": {
+    "moveit_task_constructor_demo": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 14,
+     "depend": 15,
+     "description": 5,
+     "exec_depend": 20,
+     "export": 27,
+     "license": 12,
+     "maintainer": 10,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "moveit_ros_planning_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "moveit_task_constructor_core",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "moveit_configs_utils",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "moveit_resources_panda_moveit_config",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "moveit_task_constructor_visualization",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "moveit_task_constructor_capabilities",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "py_binding_tools",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "demo",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Robert Haschke", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["moveit_task_constructor_demo", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.1", null, 4]]
+   },
+   "path": "moveit_task_constructor/demo",
+   "refs": [["find_package", "ament_cmake", "moveit_task_constructor/demo/CMakeLists.txt:4", "build"], ["find_package", "generate_parameter_library", "moveit_task_constructor/demo/CMakeLists.txt:6", "build"], ["find_package", "moveit_common", "moveit_task_constructor/demo/CMakeLists.txt:7", "build"], ["find_package", "moveit_core", "moveit_task_constructor/demo/CMakeLists.txt:9", "build"], ["find_package", "moveit_ros_planning", "moveit_task_constructor/demo/CMakeLists.txt:10", "build"], ["find_package", "moveit_ros_planning_interface", "moveit_task_constructor/demo/CMakeLists.txt:11", "build"], ["find_package", "moveit_task_constructor_core", "moveit_task_constructor/demo/CMakeLists.txt:12", "build"], ["find_package", "moveit_task_constructor_msgs", "moveit_task_constructor/demo/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "moveit_task_constructor/demo/CMakeLists.txt:14", "build"], ["find_package", "tf2_eigen", "moveit_task_constructor/demo/CMakeLists.txt:15", "build"], ["include", "rclcpp/node.hpp", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:38", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:41", "build"], ["include", "moveit/robot_model/robot_model.hpp", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:42", "build"], ["include", "moveit/planning_scene_interface/planning_scene_interface.hpp", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:43", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:46", "build"], ["include", "moveit/task_constructor/stages/compute_ik.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:47", "build"], ["include", "moveit/task_constructor/stages/connect.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:48", "build"], ["include", "moveit/task_constructor/stages/current_state.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:49", "build"], ["include", "moveit/task_constructor/stages/generate_grasp_pose.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:50", "build"], ["include", "moveit/task_constructor/stages/generate_pose.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:51", "build"], ["include", "moveit/task_constructor/stages/generate_place_pose.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:52", "build"], ["include", "moveit/task_constructor/stages/modify_planning_scene.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:53", "build"], ["include", "moveit/task_constructor/stages/move_relative.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:54", "build"], ["include", "moveit/task_constructor/stages/move_to.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:55", "build"], ["include", "moveit/task_constructor/stages/predicate_filter.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:56", "build"], ["include", "moveit/task_constructor/solvers/cartesian_path.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:57", "build"], ["include", "moveit/task_constructor/solvers/pipeline_planner.h", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:58", "build"], ["include", "moveit_task_constructor_msgs/action/execute_task_solution.hpp", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:59", "build"], ["include", "moveit_task_constructor_demo/pick_place_demo_parameters.hpp", "moveit_task_constructor/demo/include/moveit_task_constructor_demo/pick_place_task.h:60", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:1", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:3", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:5", "build"], ["include", "moveit/task_constructor/container.h", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:6", "build"], ["include", "moveit/task_constructor/solvers/pipeline_planner.h", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:8", "build"], ["include", "moveit/task_constructor/stages/connect.h", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:10", "build"], ["include", "moveit/task_constructor/stages/fixed_state.h", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:11", "build"], ["include", "moveit/task_constructor/cost_terms.h", "moveit_task_constructor/demo/src/alternative_path_costs.cpp:13", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/demo/src/cartesian.cpp:35", "build"], ["include", "moveit/task_constructor/stages/fixed_state.h", "moveit_task_constructor/demo/src/cartesian.cpp:37", "build"], ["include", "moveit/task_constructor/solvers/cartesian_path.h", "moveit_task_constructor/demo/src/cartesian.cpp:38", "build"], ["include", "moveit/task_constructor/solvers/joint_interpolation.h", "moveit_task_constructor/demo/src/cartesian.cpp:39", "build"], ["include", "moveit/task_constructor/stages/move_to.h", "moveit_task_constructor/demo/src/cartesian.cpp:40", "build"], ["include", "moveit/task_constructor/stages/move_relative.h", "moveit_task_constructor/demo/src/cartesian.cpp:41", "build"], ["include", "moveit/task_constructor/stages/connect.h", "moveit_task_constructor/demo/src/cartesian.cpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/demo/src/cartesian.cpp:44", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/demo/src/cartesian.cpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:1", "build"], ["include", "moveit/robot_model/robot_model.hpp", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:3", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:4", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:6", "build"], ["include", "moveit/task_constructor/container.h", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:7", "build"], ["include", "moveit/task_constructor/solvers/cartesian_path.h", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:8", "build"], ["include", "moveit/task_constructor/solvers/pipeline_planner.h", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:9", "build"], ["include", "moveit/task_constructor/stages.h", "moveit_task_constructor/demo/src/fallbacks_move_to.cpp:10", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:1", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:3", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:5", "build"], ["include", "moveit/task_constructor/stages/fixed_state.h", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:7", "build"], ["include", "moveit/task_constructor/stages/compute_ik.h", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:8", "build"], ["include", "moveit/task_constructor/cost_terms.h", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:10", "build"], ["include", "moveit_task_constructor_demo/ik_clearance_cost_parameters.hpp", "moveit_task_constructor/demo/src/ik_clearance_cost.cpp:11", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/demo/src/modular.cpp:35", "build"], ["include", "moveit/task_constructor/stages/current_state.h", "moveit_task_constructor/demo/src/modular.cpp:37", "build"], ["include", "moveit/task_constructor/solvers/cartesian_path.h", "moveit_task_constructor/demo/src/modular.cpp:38", "build"], ["include", "moveit/task_constructor/solvers/joint_interpolation.h", "moveit_task_constructor/demo/src/modular.cpp:39", "build"], ["include", "moveit/task_constructor/stages/move_to.h", "moveit_task_constructor/demo/src/modular.cpp:40", "build"], ["include", "moveit/task_constructor/stages/move_relative.h", "moveit_task_constructor/demo/src/modular.cpp:41", "build"], ["include", "moveit/task_constructor/stages/connect.h", "moveit_task_constructor/demo/src/modular.cpp:42", "build"], ["include", "moveit/task_constructor/container.h", "moveit_task_constructor/demo/src/modular.cpp:43", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/demo/src/modular.cpp:45", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/demo/src/modular.cpp:46", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/demo/src/pick_place_demo.cpp:38", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/demo/src/pick_place_task.cpp:37", "build"], ["include", "geometry_msgs/msg/pose.hpp", "moveit_task_constructor/demo/src/pick_place_task.cpp:39", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/demo/src/pick_place_task.cpp:40", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:1", "test"], ["include", "moveit/task_constructor/stages/current_state.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:3", "test"], ["include", "moveit/task_constructor/stages/generate_grasp_pose.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:4", "test"], ["include", "moveit/task_constructor/stages/simple_grasp.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:5", "test"], ["include", "moveit/task_constructor/stages/pick.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:6", "test"], ["include", "moveit/task_constructor/stages/connect.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:7", "test"], ["include", "moveit/task_constructor/solvers/pipeline_planner.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:8", "test"], ["include", "ros/ros.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:10", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/demo/test/pick_place_test.cpp:14", "test"]]
+  },
+  "moveit_task_constructor_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "build_depend": 17,
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 4,
+     "exec_depend": 15,
+     "export": 21,
+     "license": 6,
+     "maintainer": 7,
+     "member_of_group": 19,
+     "name": 2,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "moveit_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 6]],
+    "line": 1,
+    "maintainer": [["Robert Haschke", true, 7], ["Michael Goerner", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 19]],
+    "metapackage": null,
+    "name": [["moveit_task_constructor_msgs", 2]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.1", null, 3]]
+   },
+   "path": "moveit_task_constructor/msgs",
+   "refs": [["find_package", "ament_cmake", "moveit_task_constructor/msgs/CMakeLists.txt:4", "build"], ["find_package", "builtin_interfaces", "moveit_task_constructor/msgs/CMakeLists.txt:5", "build"], ["find_package", "moveit_msgs", "moveit_task_constructor/msgs/CMakeLists.txt:6", "build"], ["find_package", "rosidl_default_generators", "moveit_task_constructor/msgs/CMakeLists.txt:7", "build"], ["find_package", "visualization_msgs", "moveit_task_constructor/msgs/CMakeLists.txt:8", "build"]]
+  },
+  "moveit_task_constructor_visualization": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 7,
+     "build_depend": 14,
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 4,
+     "export": 30,
+     "license": 6,
+     "maintainer": 8,
+     "name": 2,
+     "test_depend": 23,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "fmt",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "qt-base-dev",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "moveit_task_constructor_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "moveit_task_constructor_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "moveit_ros_visualization",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rviz2",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "libyaml_vendor",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "visualization",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 6]],
+    "line": 1,
+    "maintainer": [["Robert Haschke", true, 8], ["Michael Goerner", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["moveit_task_constructor_visualization", 2]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.1", null, 3]]
+   },
+   "path": "moveit_task_constructor/visualization",
+   "refs": [["find_package", "ament_cmake", "moveit_task_constructor/visualization/CMakeLists.txt:4", "build"], ["find_package", "fmt", "moveit_task_constructor/visualization/CMakeLists.txt:5", "build"], ["find_package", "Boost", "moveit_task_constructor/visualization/CMakeLists.txt:6", "build"], ["find_package", "moveit_common", "moveit_task_constructor/visualization/CMakeLists.txt:7", "build"], ["find_package", "moveit_core", "moveit_task_constructor/visualization/CMakeLists.txt:9", "build"], ["find_package", "moveit_ros_visualization", "moveit_task_constructor/visualization/CMakeLists.txt:10", "build"], ["find_package", "moveit_task_constructor_core", "moveit_task_constructor/visualization/CMakeLists.txt:11", "build"], ["find_package", "moveit_task_constructor_msgs", "moveit_task_constructor/visualization/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "moveit_task_constructor/visualization/CMakeLists.txt:13", "build"], ["find_package", "rviz_common", "moveit_task_constructor/visualization/CMakeLists.txt:14", "build"], ["find_package", "rviz_default_plugins", "moveit_task_constructor/visualization/CMakeLists.txt:15", "build"], ["find_package", "rviz_ogre_vendor", "moveit_task_constructor/visualization/CMakeLists.txt:16", "build"], ["include", "boost/functional/factory.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:39", "build"], ["include", "moveit/task_constructor/stage.h", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:40", "build"], ["include", "moveit/task_constructor/properties.h", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:41", "build"], ["include", "rviz_common/properties/property_tree_model.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:43", "build"], ["include", "rviz_common/properties/string_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:44", "build"], ["include", "rviz_common/properties/float_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.cpp:45", "build"], ["include", "moveit/task_constructor/properties.h", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_factory.h:45", "build"], ["include", "rviz_common/properties/string_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_from_yaml.cpp:39", "build"], ["include", "rviz_common/properties/float_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/properties/property_from_yaml.cpp:40", "build"], ["include", "rviz_common/load_resource.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/factory_model.cpp:38", "build"], ["include", "rviz_common/factory/factory.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/factory_model.h:39", "build"], ["include", "utils/icon.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/icons.h:3", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/job_queue.cpp:38", "build"], ["include", "boost/thread/mutex.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/job_queue.h:43", "build"], ["include", "boost/thread/condition_variable.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/job_queue.h:44", "build"], ["include", "properties/property_factory.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/local_task_model.cpp:39", "build"], ["include", "rviz_common/properties/property_tree_model.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/local_task_model.cpp:40", "build"], ["include", "moveit/task_constructor/task.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/local_task_model.h:40", "build"], ["include", "utils/tree_merge_proxy_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/meta_task_list_model.h:39", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/meta_task_list_model.h:40", "build"], ["include", "pluginlib/class_list_macros.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/plugin_init.cpp:37", "build"], ["include", "pluginlib/class_loader.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/pluginlib_factory.h:48", "build"], ["include", "rviz_common/load_resource.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/pluginlib_factory.h:49", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/pluginlib_factory.h:53", "build"], ["include", "rviz_common/factory/factory.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/pluginlib_factory.h:54", "build"], ["include", "properties/property_factory.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:40", "build"], ["include", "moveit/task_constructor/container.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:41", "build"], ["include", "moveit/task_constructor/properties.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:42", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:43", "build"], ["include", "rviz_common/properties/property_tree_model.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:44", "build"], ["include", "rviz_common/properties/string_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:45", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.cpp:46", "build"], ["include", "moveit_task_constructor_msgs/srv/get_solution.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.h:41", "build"], ["include", "rclcpp/client.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/remote_task_model.h:42", "build"], ["include", "moveit/task_constructor/introspection.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:43", "build"], ["include", "moveit_task_constructor_msgs/srv/get_solution.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:47", "build"], ["include", "moveit/rdf_loader/rdf_loader.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:49", "build"], ["include", "moveit/robot_model/robot_model.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:50", "build"], ["include", "rviz_common/display_context.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:52", "build"], ["include", "rviz_common/properties/string_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:53", "build"], ["include", "rviz_common/properties/ros_topic_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:54", "build"], ["include", "rviz_common/properties/status_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:55", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:56", "build"], ["include", "rosidl_runtime_cpp/traits.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.cpp:57", "build"], ["include", "rclcpp/version.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:42", "build"], ["include", "rviz_common/display.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:43", "build"], ["include", "rviz_common/ros_integration/ros_client_abstraction_iface.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:44", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:50", "build"], ["include", "rclcpp/subscription.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:51", "build"], ["include", "moveit_task_constructor_msgs/msg/task_description.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:52", "build"], ["include", "moveit_task_constructor_msgs/msg/task_statistics.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:53", "build"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_display.h:54", "build"], ["include", "moveit/task_constructor/stage.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_list_model.h:41", "build"], ["include", "utils/flat_merge_proxy_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_list_model.h:42", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_list_model.h:44", "build"], ["include", "rclcpp/node.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_list_model.h:45", "build"], ["include", "moveit_task_constructor_msgs/msg/task_description.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_list_model.h:46", "build"], ["include", "moveit_task_constructor_msgs/msg/task_statistics.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_list_model.h:47", "build"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_list_model.h:48", "build"], ["include", "moveit/task_constructor/stage.h", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:49", "build"], ["include", "rviz_common/properties/property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:51", "build"], ["include", "rviz_common/properties/enum_property.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:52", "build"], ["include", "rviz_common/properties/property_tree_model.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:53", "build"], ["include", "rviz_common/display_group.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:54", "build"], ["include", "rviz_common/visualization_manager.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:55", "build"], ["include", "rviz_common/window_manager_interface.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:56", "build"], ["include", "rviz_common/visualization_frame.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:57", "build"], ["include", "rviz_common/panel_dock_widget.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:58", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:59", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.cpp:60", "build"], ["include", "rviz_common/panel.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.h:41", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel.h:42", "build"], ["include", "moveit_task_constructor_msgs/action/execute_task_solution.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel_p.h:45", "build"], ["include", "rclcpp_action/client.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel_p.h:46", "build"], ["include", "rviz_common/panel.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel_p.h:48", "build"], ["include", "rviz_common/properties/property_tree_model.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/src/task_panel_p.h:49", "build"], ["include", "utils/flat_merge_proxy_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_merge_models.cpp:1", "test"], ["include", "utils/tree_merge_proxy_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_merge_models.cpp:2", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_merge_models.cpp:5", "test"], ["include", "src/remote_task_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_solution_models.cpp:1", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_solution_models.cpp:3", "test"], ["include", "gmock/gmock-matchers.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_solution_models.cpp:4", "test"], ["include", "src/task_list_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_task_model.cpp:37", "test"], ["include", "src/local_task_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_task_model.cpp:38", "test"], ["include", "src/remote_task_model.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_task_model.cpp:39", "test"], ["include", "moveit/task_constructor/container.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_task_model.cpp:40", "test"], ["include", "moveit/task_constructor/stages/current_state.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_task_model.cpp:41", "test"], ["include", "rclcpp/utilities.hpp", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_task_model.cpp:43", "test"], ["include", "gtest/gtest.h", "moveit_task_constructor/visualization/motion_planning_tasks/test/test_task_model.cpp:44", "test"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/display_solution.h:39", "build"], ["include", "moveit_task_constructor_msgs/msg/trajectory_execution_info.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/display_solution.h:40", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/display_solution.h:41", "build"], ["include", "rviz_common/properties/bool_property.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/marker_visualization.h:3", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/marker_visualization.h:4", "build"], ["include", "visualization_msgs/msg/marker.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/marker_visualization.h:5", "build"], ["include", "rclcpp/rclcpp.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/task_solution_panel.h:40", "build"], ["include", "rviz_common/panel.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/task_solution_panel.h:43", "build"], ["include", "moveit/macros/class_forward.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/task_solution_visualization.h:39", "build"], ["include", "moveit_task_constructor_msgs/msg/solution.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/task_solution_visualization.h:40", "build"], ["include", "boost/thread/mutex.hpp", "moveit_task_constructor/visualization/visualization_tools/include/moveit/visualization_tools/task_solution_visualization.h:42", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/visualization/visualization_tools/src/display_solution.cpp:39", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/visualization/visualization_tools/src/display_solution.cpp:40", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/visualization/visualization_tools/src/display_solution.cpp:41", "build"], ["include", "fmt/format.h", "moveit_task_constructor/visualization/visualization_tools/src/display_solution.cpp:42", "build"], ["include", "moveit/planning_scene/planning_scene.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:2", "build"], ["include", "rviz_default_plugins/displays/marker/markers/marker_base.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:4", "build"], ["include", "rviz_default_plugins/displays/marker/markers/marker_factory.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:5", "build"], ["include", "rviz_default_plugins/displays/marker/marker_common.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:6", "build"], ["include", "rviz_default_plugins/transformation/tf_wrapper.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:7", "build"], ["include", "rviz_common/display_context.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:8", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:9", "build"], ["include", "tf2_msgs/msg/tf2_error.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:12", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:13", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/visualization/visualization_tools/src/marker_visualization.cpp:14", "build"], ["include", "moveit/rviz_plugin_render_tools/planning_scene_render.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:42", "build"], ["include", "moveit/rviz_plugin_render_tools/robot_state_visualization.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:43", "build"], ["include", "moveit/rviz_plugin_render_tools/planning_link_updater.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:44", "build"], ["include", "moveit/robot_model/robot_model.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:46", "build"], ["include", "moveit/robot_trajectory/robot_trajectory.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:47", "build"], ["include", "moveit/trajectory_processing/trajectory_tools.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:48", "build"], ["include", "rviz_default_plugins/robot/robot.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:50", "build"], ["include", "rviz_default_plugins/robot/robot_link.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:51", "build"], ["include", "rviz_common/properties/property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:52", "build"], ["include", "rviz_common/properties/int_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:53", "build"], ["include", "rviz_common/properties/string_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:54", "build"], ["include", "rviz_common/properties/bool_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:55", "build"], ["include", "rviz_common/properties/float_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:56", "build"], ["include", "rviz_common/properties/ros_topic_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:57", "build"], ["include", "rviz_common/properties/enum_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:58", "build"], ["include", "rviz_common/properties/editable_enum_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:59", "build"], ["include", "rviz_common/properties/color_property.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:60", "build"], ["include", "rviz_common/display.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:61", "build"], ["include", "rviz_common/display_context.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:62", "build"], ["include", "rviz_common/window_manager_interface.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:63", "build"], ["include", "rviz_common/panel_dock_widget.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:64", "build"], ["include", "boost/algorithm/string/replace.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:69", "build"], ["include", "boost/algorithm/string/trim.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:70", "build"], ["include", "boost/lexical_cast.hpp", "moveit_task_constructor/visualization/visualization_tools/src/task_solution_visualization.cpp:71", "build"]]
+  },
+  "rviz_marker_tools": {
+   "compiles": true,
+   "include": {
+    "rviz_marker_tools": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 7,
+     "build_depend": 13,
+     "build_export_depend": 14,
+     "buildtool_depend": 10,
+     "buildtool_export_depend": 12,
+     "depend": 18,
+     "description": 4,
+     "export": 25,
+     "license": 6,
+     "maintainer": 8,
+     "name": 2,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_export_depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_export_depend",
+      "eigen",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "liburdfdom-headers-dev",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "moveit_common",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tf2_eigen",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "rviz_marker_tools",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 6]],
+    "line": 1,
+    "maintainer": [["Robert Haschke", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["rviz_marker_tools", 2]],
+    "root": "package",
+    "url": [],
+    "version": [["0.2.1", null, 3]]
+   },
+   "path": "moveit_task_constructor/rviz_marker_tools",
+   "refs": [["find_package", "ament_cmake", "moveit_task_constructor/rviz_marker_tools/CMakeLists.txt:4", "build"], ["find_package", "moveit_common", "moveit_task_constructor/rviz_marker_tools/CMakeLists.txt:5", "build"], ["find_package", "${dependency}", "moveit_task_constructor/rviz_marker_tools/CMakeLists.txt:18", "build"], ["include", "Eigen/Geometry", "moveit_task_constructor/rviz_marker_tools/include/rviz_marker_tools/marker_creation.h:3", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "moveit_task_constructor/rviz_marker_tools/include/rviz_marker_tools/marker_creation.h:4", "build"], ["include", "std_msgs/msg/color_rgba.hpp", "moveit_task_constructor/rviz_marker_tools/include/rviz_marker_tools/marker_creation.h:5", "build"], ["include", "visualization_msgs/msg/marker.hpp", "moveit_task_constructor/rviz_marker_tools/include/rviz_marker_tools/marker_creation.h:6", "build"], ["include", "urdf_model/link.h", "moveit_task_constructor/rviz_marker_tools/src/marker_creation.cpp:2", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "moveit_task_constructor/rviz_marker_tools/src/marker_creation.cpp:3", "build"], ["include", "rclcpp/logging.hpp", "moveit_task_constructor/rviz_marker_tools/src/marker_creation.cpp:4", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "moveit_task_constructor",
+ "updated": "2026-12-16T02:51:34Z",
+ "url": "https://github.com/moveit/moveit_task_constructor.git",
+ "version": "ros2",
+ "warn": 32
+}

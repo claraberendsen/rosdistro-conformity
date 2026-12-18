@@ -1,0 +1,214 @@
+{
+ "commit": "9a48529d2fe86f08bd2e20729040599f06b79414",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "camera_ros": {
+   "deny": [],
+   "fingerprint": "acb2817b41dbeed19ae5",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "rcl", "build", "include", ["camera_ros/src/CameraNode.cpp:40"], ["camera_info_manager", "cv_bridge", "image_view", "rclcpp", "rclcpp_components", "ros2launch"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["camera_ros/src/CameraNode.cpp:41", "camera_ros/src/CameraNode.cpp:42", "camera_ros/src/CameraNode.cpp:43", "camera_ros/src/CameraNode.cpp:44", "camera_ros/src/CameraNode.cpp:45", "camera_ros/src/ParameterHandler.cpp:11", "camera_ros/src/ParameterHandler.cpp:12", "camera_ros/src/ParameterHandler.cpp:13"], ["camera_info_manager", "cv_bridge", "image_view", "rclcpp", "rclcpp_components", "ros2launch"]],
+    ["transitive-only", "std_msgs", "build", "include", ["camera_ros/src/CameraNode.cpp:59"], ["camera_info_manager", "cv_bridge", "diagnostic_msgs", "image_view", "sensor_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "camera_ros": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 35,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "libcamera",
+      null,
+      {
+       "version_gte": "0.1"
+      },
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "camera_info_manager",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "image_view",
+      "$ROS_DISTRO != 'humble'",
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "clang-format",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_cppcheck",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_flake8",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_mypy",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pyflakes",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "camera_ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christian Rauch", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["camera_ros", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.8.1", null, 5]]
+   },
+   "path": "camera_ros",
+   "refs": [["find_package", "ament_cmake", "camera_ros/CMakeLists.txt:11", "build"], ["find_package", "PkgConfig", "camera_ros/CMakeLists.txt:12", "build"], ["find_package", "${PKGDEP}", "camera_ros/CMakeLists.txt:24", "build"], ["find_package", "ament_lint_auto", "camera_ros/CMakeLists.txt:109", "test"], ["include", "camera_info_manager/camera_info_manager.hpp", "camera_ros/src/CameraNode.cpp:6", "build"], ["include", "cv_bridge/cv_bridge.hpp", "camera_ros/src/CameraNode.cpp:16", "build"], ["include", "cv_bridge/cv_bridge.h", "camera_ros/src/CameraNode.cpp:18", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "camera_ros/src/CameraNode.cpp:21", "build"], ["include", "libcamera/base/shared_fd.h", "camera_ros/src/CameraNode.cpp:23", "build"], ["include", "libcamera/base/signal.h", "camera_ros/src/CameraNode.cpp:24", "build"], ["include", "libcamera/camera.h", "camera_ros/src/CameraNode.cpp:25", "build"], ["include", "libcamera/camera_manager.h", "camera_ros/src/CameraNode.cpp:26", "build"], ["include", "libcamera/control_ids.h", "camera_ros/src/CameraNode.cpp:27", "build"], ["include", "libcamera/formats.h", "camera_ros/src/CameraNode.cpp:28", "build"], ["include", "libcamera/framebuffer.h", "camera_ros/src/CameraNode.cpp:29", "build"], ["include", "libcamera/framebuffer_allocator.h", "camera_ros/src/CameraNode.cpp:30", "build"], ["include", "libcamera/geometry.h", "camera_ros/src/CameraNode.cpp:31", "build"], ["include", "libcamera/pixel_format.h", "camera_ros/src/CameraNode.cpp:32", "build"], ["include", "libcamera/property_ids.h", "camera_ros/src/CameraNode.cpp:33", "build"], ["include", "libcamera/request.h", "camera_ros/src/CameraNode.cpp:34", "build"], ["include", "libcamera/stream.h", "camera_ros/src/CameraNode.cpp:35", "build"], ["include", "opencv2/core/mat.hpp", "camera_ros/src/CameraNode.cpp:37", "build"], ["include", "opencv2/imgcodecs.hpp", "camera_ros/src/CameraNode.cpp:38", "build"], ["include", "rcl/context.h", "camera_ros/src/CameraNode.cpp:40", "build"], ["include", "rcl_interfaces/msg/floating_point_range.hpp", "camera_ros/src/CameraNode.cpp:41", "build"], ["include", "rcl_interfaces/msg/integer_range.hpp", "camera_ros/src/CameraNode.cpp:42", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "camera_ros/src/CameraNode.cpp:43", "build"], ["include", "rcl_interfaces/msg/parameter_type.hpp", "camera_ros/src/CameraNode.cpp:44", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "camera_ros/src/CameraNode.cpp:45", "build"], ["include", "rclcpp/logging.hpp", "camera_ros/src/CameraNode.cpp:46", "build"], ["include", "rclcpp/node.hpp", "camera_ros/src/CameraNode.cpp:47", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "camera_ros/src/CameraNode.cpp:48", "build"], ["include", "rclcpp/parameter.hpp", "camera_ros/src/CameraNode.cpp:49", "build"], ["include", "rclcpp/parameter_value.hpp", "camera_ros/src/CameraNode.cpp:50", "build"], ["include", "rclcpp/publisher.hpp", "camera_ros/src/CameraNode.cpp:51", "build"], ["include", "rclcpp/time.hpp", "camera_ros/src/CameraNode.cpp:52", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "camera_ros/src/CameraNode.cpp:53", "build"], ["include", "sensor_msgs/image_encodings.hpp", "camera_ros/src/CameraNode.cpp:55", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "camera_ros/src/CameraNode.cpp:56", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "camera_ros/src/CameraNode.cpp:57", "build"], ["include", "sensor_msgs/msg/image.hpp", "camera_ros/src/CameraNode.cpp:58", "build"], ["include", "std_msgs/msg/header.hpp", "camera_ros/src/CameraNode.cpp:59", "build"], ["include", "sys/mman.h", "camera_ros/src/CameraNode.cpp:62", "build"], ["include", "libcamera/control_ids.h", "camera_ros/src/ParameterConflictHandler.cpp:3", "build"], ["include", "rclcpp/parameter.hpp", "camera_ros/src/ParameterConflictHandler.hpp:2", "build"], ["include", "rclcpp/parameter_value.hpp", "camera_ros/src/ParameterConflictHandler.hpp:3", "build"], ["include", "libcamera/control_ids.h", "camera_ros/src/ParameterHandler.cpp:9", "build"], ["include", "libcamera/controls.h", "camera_ros/src/ParameterHandler.cpp:10", "build"], ["include", "rcl_interfaces/msg/floating_point_range.hpp", "camera_ros/src/ParameterHandler.cpp:11", "build"], ["include", "rcl_interfaces/msg/integer_range.hpp", "camera_ros/src/ParameterHandler.cpp:12", "build"], ["include", "rcl_interfaces/msg/parameter_descriptor.hpp", "camera_ros/src/ParameterHandler.cpp:13", "build"], ["include", "rclcpp/logging.hpp", "camera_ros/src/ParameterHandler.cpp:14", "build"], ["include", "rclcpp/node.hpp", "camera_ros/src/ParameterHandler.cpp:15", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "camera_ros/src/ParameterHandler.cpp:16", "build"], ["include", "rclcpp/parameter.hpp", "camera_ros/src/ParameterHandler.cpp:17", "build"], ["include", "rclcpp/parameter_value.hpp", "camera_ros/src/ParameterHandler.cpp:18", "build"], ["include", "libcamera/controls.h", "camera_ros/src/ParameterHandler.hpp:4", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "camera_ros/src/ParameterHandler.hpp:6", "build"], ["include", "libcamera/controls.h", "camera_ros/src/clamp.cpp:8", "build"], ["include", "libcamera/geometry.h", "camera_ros/src/clamp.cpp:9", "build"], ["include", "libcamera/controls.h", "camera_ros/src/clamp.hpp:3", "build"], ["include", "libcamera/controls.h", "camera_ros/src/cv_to_pv.cpp:7", "build"], ["include", "libcamera/geometry.h", "camera_ros/src/cv_to_pv.cpp:8", "build"], ["include", "rclcpp/parameter_value.hpp", "camera_ros/src/cv_to_pv.cpp:9", "build"], ["include", "rclcpp/parameter_value.hpp", "camera_ros/src/cv_to_pv.hpp:3", "build"], ["include", "libcamera/controls.h", "camera_ros/src/exceptions.hpp:2", "build"], ["include", "libcamera/formats.h", "camera_ros/src/format_mapping.cpp:4", "build"], ["include", "libcamera/geometry.h", "camera_ros/src/format_mapping.cpp:5", "build"], ["include", "libcamera/pixel_format.h", "camera_ros/src/format_mapping.cpp:6", "build"], ["include", "libcamera/stream.h", "camera_ros/src/format_mapping.cpp:7", "build"], ["include", "sensor_msgs/image_encodings.hpp", "camera_ros/src/format_mapping.cpp:9", "build"], ["include", "libcamera/version.h", "camera_ros/src/libcamera_version_utils.hpp:2", "build"], ["include", "libcamera/camera.h", "camera_ros/src/pretty_print.cpp:3", "build"], ["include", "libcamera/camera_manager.h", "camera_ros/src/pretty_print.cpp:4", "build"], ["include", "libcamera/controls.h", "camera_ros/src/pretty_print.cpp:5", "build"], ["include", "libcamera/geometry.h", "camera_ros/src/pretty_print.cpp:6", "build"], ["include", "libcamera/pixel_format.h", "camera_ros/src/pretty_print.cpp:7", "build"], ["include", "libcamera/property_ids.h", "camera_ros/src/pretty_print.cpp:8", "build"], ["include", "libcamera/stream.h", "camera_ros/src/pretty_print.cpp:9", "build"], ["include", "libcamera/controls.h", "camera_ros/src/pv_to_cv.cpp:7", "build"], ["include", "libcamera/geometry.h", "camera_ros/src/pv_to_cv.cpp:8", "build"], ["include", "rclcpp/parameter.hpp", "camera_ros/src/pv_to_cv.cpp:9", "build"], ["include", "rclcpp/parameter_value.hpp", "camera_ros/src/pv_to_cv.cpp:10", "build"], ["include", "libcamera/controls.h", "camera_ros/src/pv_to_cv.hpp:2", "build"], ["include", "libcamera/base/span.h", "camera_ros/src/span.hpp:17", "build"], ["include", "libcamera/control_ids.h", "camera_ros/src/type_extent.cpp:3", "build"], ["include", "libcamera/controls.h", "camera_ros/src/type_extent.cpp:15", "build"], ["include", "libcamera/controls.h", "camera_ros/src/types.cpp:2", "build"], ["include", "libcamera/controls.h", "camera_ros/src/types.hpp:4", "build"], ["include", "libcamera/geometry.h", "camera_ros/src/types.hpp:5", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "camera_ros",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/christianrauch/camera_ros.git",
+ "version": "main",
+ "warn": 3
+}

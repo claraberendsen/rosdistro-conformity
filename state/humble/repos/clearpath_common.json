@@ -1,0 +1,944 @@
+{
+ "commit": "4fd8748f1ebf871c58ad32fe7a70bf8c32e12b61",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "clearpath_common": {
+   "deny": [],
+   "fingerprint": "8335e117c4499ce50523",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_control": {
+   "deny": [],
+   "fingerprint": "d72ef74b618d039a2fa4",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_customization": {
+   "deny": [],
+   "fingerprint": "9d3af8779b618f32b964",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_description": {
+   "deny": [],
+   "fingerprint": "e8e9f1d0219a45c7c557",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_generator_common": {
+   "deny": [],
+   "fingerprint": "52dea03e7458c553bbca",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "moveit_setup_framework", "build", "find_package, include", ["clearpath_common/clearpath_generator_common/CMakeLists.txt:11", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:23", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:24", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:25"], ["moveit_setup_srdf_plugins"]],
+    ["transitive-only", "rclcpp", "build", "include", ["clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:29", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:30", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:31"], ["clearpath_control", "clearpath_description", "clearpath_manipulators", "moveit_setup_srdf_plugins"]]
+   ]
+  },
+  "clearpath_manipulators": {
+   "deny": [],
+   "fingerprint": "e9cc04b46d6d09115c77",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_manipulators_description": {
+   "deny": [],
+   "fingerprint": "cf68400d4019d88020da",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_mounts_description": {
+   "deny": [],
+   "fingerprint": "032a1507f71ea521d2cb",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_platform_description": {
+   "deny": [],
+   "fingerprint": "07fb3d2bf16d58889964",
+   "unresolved": false,
+   "warn": []
+  },
+  "clearpath_sensors_description": {
+   "deny": [],
+   "fingerprint": "60cf6e3beec65a5a71cc",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "clearpath_common": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 14,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 20,
+     "license": 12,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "clearpath_control",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      16
+     ],
+     [
+      "exec_depend",
+      "clearpath_description",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      17
+     ],
+     [
+      "exec_depend",
+      "clearpath_generator_common",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_common",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 8], ["Roni Kreinin", true, 9], ["Tony Baltovski", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_common", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_common",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_common/CMakeLists.txt:4", "build"]]
+  },
+  "clearpath_control": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 35]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 19,
+     "description": 6,
+     "exec_depend": 21,
+     "export": 34,
+     "license": 8,
+     "maintainer": 15,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "clearpath_mecanum_drive_controller",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "diff_drive_controller",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "imu_filter_madgwick",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "interactive_marker_twist_server",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "joy_linux",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "robot_localization",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "teleop_twist_joy",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "twist_mux",
+      null,
+      {},
+      32
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 15], ["Roni Kreinin", true, 16], ["Tony Baltovski", true, 17]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_control", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_control",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_control/CMakeLists.txt:5", "build"]]
+  },
+  "clearpath_customization": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "buildtool_depend": 12,
+     "description": 6,
+     "export": 17,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_customization",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_customization", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_customization",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_customization/CMakeLists.txt:8", "build"], ["find_package", "ament_lint_auto", "clearpath_common/clearpath_customization/CMakeLists.txt:23", "test"]]
+  },
+  "clearpath_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 18,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 25,
+     "license": 16,
+     "maintainer": 12,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "clearpath_mounts_description",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      20
+     ],
+     [
+      "exec_depend",
+      "clearpath_platform_description",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      21
+     ],
+     [
+      "exec_depend",
+      "clearpath_sensors_description",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      22
+     ],
+     [
+      "exec_depend",
+      "clearpath_manipulators_description",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 16]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 12], ["Roni Kreinin", true, 13], ["Tony Baltovski", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_description",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_description/CMakeLists.txt:5", "build"]]
+  },
+  "clearpath_generator_common": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 13,
+     "buildtool_depend": 15,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 29,
+     "license": 11,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "moveit_setup_srdf_plugins",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "clearpath_config",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      19
+     ],
+     [
+      "exec_depend",
+      "clearpath_control",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      20
+     ],
+     [
+      "exec_depend",
+      "clearpath_description",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      21
+     ],
+     [
+      "exec_depend",
+      "clearpath_manipulators",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_generator_common",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 7], ["Roni Kreinin", true, 8], ["Tony Baltovski", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_generator_common", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_generator_common",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_generator_common/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_python", "clearpath_common/clearpath_generator_common/CMakeLists.txt:10", "build"], ["find_package", "moveit_setup_framework", "clearpath_common/clearpath_generator_common/CMakeLists.txt:11", "build"], ["find_package", "moveit_setup_srdf_plugins", "clearpath_common/clearpath_generator_common/CMakeLists.txt:12", "build"], ["find_package", "ament_lint_auto", "clearpath_common/clearpath_generator_common/CMakeLists.txt:39", "test"], ["find_package", "ament_cmake_pytest", "clearpath_common/clearpath_generator_common/CMakeLists.txt:49", "test"], ["include", "moveit_setup_srdf_plugins/default_collisions.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:22", "build"], ["include", "moveit_setup_framework/data/package_settings_config.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:23", "build"], ["include", "moveit_setup_framework/data/srdf_config.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:24", "build"], ["include", "moveit_setup_framework/data/urdf_config.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:25", "build"], ["include", "moveit/rdf_loader/rdf_loader.h", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:26", "build"], ["include", "boost/program_options.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:27", "build"], ["include", "console_bridge/console.h", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:29", "build"], ["include", "rclcpp/logger.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:30", "build"], ["include", "rclcpp/logging.hpp", "clearpath_common/clearpath_generator_common/src/moveit_collision_updater.cpp:31", "build"]]
+  },
+  "clearpath_manipulators": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 14,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 29,
+     "license": 12,
+     "maintainer": 10,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "moveit_planners_chomp",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "clearpath_manipulators_description",
+      null,
+      {
+       "version_gte": "1.3.0"
+      },
+      17
+     ],
+     [
+      "exec_depend",
+      "gripper_controllers",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "moveit_configs_utils",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "moveit_kinematics",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "moveit_planners",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_move_group",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_warehouse",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "moveit_simple_controller_manager",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "position_controllers",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_manipulators",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_manipulators", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_manipulators",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_manipulators/CMakeLists.txt:4", "build"]]
+  },
+  "clearpath_manipulators_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 27,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 29,
+     "license": 16,
+     "maintainer": 12,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "exec_depend",
+      "franka_description",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "urdf",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "kortex_description",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "robotiq_description",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ur_description",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ewellix_description",
+      null,
+      {},
+      25
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_manipulators_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 16]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 12], ["Roni Kreinin", true, 13], ["Tony Baltovski", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_manipulators_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_manipulators_description",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_manipulators_description/CMakeLists.txt:4", "build"]]
+  },
+  "clearpath_mounts_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 19,
+     "description": 6,
+     "export": 21,
+     "license": 17,
+     "maintainer": 13,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_mounts_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 17]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 13], ["Roni Kreinin", true, 14], ["Tony Baltovski", true, 15]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_mounts_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_mounts_description",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_mounts_description/CMakeLists.txt:5", "build"]]
+  },
+  "clearpath_platform_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 22,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 28,
+     "license": 20,
+     "maintainer": 16,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "urdf",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_platform_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 20]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 16], ["Roni Kreinin", true, 17], ["Tony Baltovski", true, 18]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_platform_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_platform_description",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_platform_description/CMakeLists.txt:4", "build"]]
+  },
+  "clearpath_sensors_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 18,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 25,
+     "license": 16,
+     "maintainer": 12,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "microstrain_inertial_description",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "realsense2_description",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "velodyne_description",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "zed_description",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "clearpath_sensors_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 16]],
+    "line": 3,
+    "maintainer": [["Luis Camero", true, 12], ["Roni Kreinin", true, 13], ["Tony Baltovski", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["clearpath_sensors_description", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["1.3.13", null, 5]]
+   },
+   "path": "clearpath_common/clearpath_sensors_description",
+   "refs": [["find_package", "ament_cmake", "clearpath_common/clearpath_sensors_description/CMakeLists.txt:4", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "clearpath_common",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/clearpathrobotics/clearpath_common.git",
+ "version": "humble",
+ "warn": 2
+}

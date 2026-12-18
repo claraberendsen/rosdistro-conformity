@@ -1,0 +1,2136 @@
+{
+ "commit": "4c99880ebb473cbb9941c44446399c08085e5e2a",
+ "core": false,
+ "deny": 2,
+ "extractor": 3,
+ "findings": {
+  "mola": {
+   "deny": [],
+   "fingerprint": "28a966cb803cf660524e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_common", "build", "find_package", ["mola/mola/CMakeLists.txt:6"], ["mola_bridge_ros2", "mola_input_rawlog", "mola_input_rosbag2", "mola_input_video", "mola_kernel", "mola_launcher", "mola_metric_maps", "mola_pose_list", "mola_relocalization", "mola_traj_tools", "mola_viz", "mola_yaml"]]
+   ]
+  },
+  "mola_bridge_ros2": {
+   "deny": [],
+   "fingerprint": "3fc7da2c0af3ba2a4cd0",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_yaml", "build", "include", ["mola/mola_bridge_ros2/src/BridgeROS2.cpp:31"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_bridge_ros2/src/BridgeROS2.cpp:32"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_bridge_ros2/src/BridgeROS2.cpp:33"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_bridge_ros2/src/BridgeROS2.cpp:60"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_maps"]],
+    ["transitive-only", "mrpt_topography", "build", "include", ["mola/mola_bridge_ros2/src/BridgeROS2.cpp:61"], ["mola_kernel"]],
+    ["transitive-only", "std_msgs", "build", "include", ["mola/mola_bridge_ros2/src/BridgeROS2.cpp:78", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:79", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:80"], ["diagnostic_msgs", "geographic_msgs", "geometry_msgs", "gps_msgs", "mola_msgs", "mrpt_libros_bridge", "mrpt_nav_interfaces", "nav_msgs", "sensor_msgs", "tf2", "tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  },
+  "mola_demos": {
+   "deny": [],
+   "fingerprint": "24878bfa65c392322fcb",
+   "unresolved": false,
+   "warn": []
+  },
+  "mola_input_lidar_bin_dataset": {
+   "deny": [],
+   "fingerprint": "43a1a0041e90f38c3e96",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:20"], ["mola_kernel", "mola_yaml", "mrpt_maps", "mrpt_obs", "mrpt_system"]]
+   ]
+  },
+  "mola_input_rawlog": {
+   "deny": [],
+   "fingerprint": "7e4bfa120cb93fa69e5c",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_common", "build", "find_package", ["mola/mola_input_rawlog/CMakeLists.txt:17"], ["mola_kernel"]],
+    ["transitive-only", "mola_yaml", "build", "include", ["mola/mola_input_rawlog/src/RawlogDataset.cpp:26"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_input_rawlog/src/RawlogDataset.cpp:27"], ["mola_kernel", "mrpt_obs"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_input_rawlog/src/RawlogDataset.cpp:28", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:21", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:22"], ["mola_kernel", "mrpt_obs"]],
+    ["transitive-only", "mrpt_io", "build", "include", ["mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:28", "mola/mola_input_rawlog/src/RawlogDataset.cpp:29"], ["mola_kernel", "mrpt_obs"]],
+    ["transitive-only", "mrpt_serialization", "build", "include", ["mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:25"], ["mola_kernel", "mrpt_obs"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_input_rawlog/src/RawlogDataset.cpp:32", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:28"], ["mola_kernel", "mrpt_obs"]]
+   ]
+  },
+  "mola_input_rosbag2": {
+   "deny": [],
+   "fingerprint": "04e83cde0956b6c7b197",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "builtin_interfaces", "test", "include", ["mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:20"], ["gps_msgs", "mrpt_libros_bridge", "rclcpp", "rosbag2_cpp", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]],
+    ["transitive-only", "geometry_msgs", "build", "include", ["mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:66", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:67", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:25"], ["mrpt_libros_bridge", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]],
+    ["transitive-only", "mola_common", "build", "find_package", ["mola/mola_input_rosbag2/CMakeLists.txt:17"], ["mola_kernel"]],
+    ["transitive-only", "mola_yaml", "build", "include", ["mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:28"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:23", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:29"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_obs"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:24", "mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:25", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:15", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:16", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:30", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:31", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:32", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:15"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_obs"]],
+    ["transitive-only", "mrpt_img", "build", "include", ["mola/mola_input_rosbag2/src/RgbdAssembler.cpp:17", "mola/mola_input_rosbag2/src/RgbdAssembler.h:14"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_obs"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola/mola_input_rosbag2/src/RgbdAssembler.cpp:19", "mola/mola_input_rosbag2/src/RgbdAssembler.h:16", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:17"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_obs"]],
+    ["transitive-only", "mrpt_serialization", "build", "include", ["mola/mola_input_rosbag2/include/mola_input_rosbag2/Rosbag2Dataset.h:26"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_obs"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:58"], ["mola_kernel", "mrpt_libros_bridge", "mrpt_obs"]],
+    ["transitive-only", "nav_msgs", "build", "find_package, include", ["mola/mola_input_rosbag2/CMakeLists.txt:23", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:68"], ["mrpt_libros_bridge"]],
+    ["transitive-only", "rmw", "build", "include", ["mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:60"], ["gps_msgs", "mrpt_libros_bridge", "rclcpp", "rosbag2_cpp", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]],
+    ["transitive-only", "rosbag2_storage", "build", "include", ["mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:73"], ["mrpt_libros_bridge", "rosbag2_cpp"]],
+    ["transitive-only", "std_msgs", "build", "include", ["mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:82", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:83"], ["gps_msgs", "mrpt_libros_bridge", "sensor_msgs", "tf2_geometry_msgs", "tf2_msgs", "tf2_ros"]],
+    ["transitive-only", "tf2", "build", "include", ["mola/mola_input_rosbag2/src/RgbdAssembler.cpp:36", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:37", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:38", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:39", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:85", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:86", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:87", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:32"], ["mrpt_libros_bridge", "tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  },
+  "mola_input_video": {
+   "deny": [],
+   "fingerprint": "b91b27b1ee46cd43d65c",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_common", "build", "find_package", ["mola/mola_input_video/CMakeLists.txt:15"], ["mola_kernel"]],
+    ["transitive-only", "mola_yaml", "build", "include", ["mola/mola_input_video/src/VideoDataset.cpp:26"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_config", "build", "include", ["mola/mola_input_video/src/VideoDataset.cpp:27"], ["mola_kernel", "mrpt_hwdrivers", "mrpt_obs"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_input_video/src/VideoDataset.cpp:28", "mola/mola_input_video/src/VideoDataset.cpp:29", "mola/mola_input_video/src/VideoDataset.cpp:30", "mola/mola_input_video/src/VideoDataset.cpp:31"], ["mola_kernel", "mrpt_hwdrivers", "mrpt_obs"]],
+    ["transitive-only", "mrpt_typemeta", "build", "include", ["mola/mola_input_video/include/mola_input_video/VideoDataset.h:25"], ["mola_kernel", "mrpt_hwdrivers", "mrpt_obs"]]
+   ]
+  },
+  "mola_kernel": {
+   "deny": [],
+   "fingerprint": "3f9d06be2d2be0b4154e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_kernel/include/mola_kernel/Yaml.h:21", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:24", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:21", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:34", "mola/mola_kernel/include/mola_kernel/utils/LidarBeamCorrection.h:21", "mola/mola_kernel/src/interfaces/FrontEndBase.cpp:22", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:26"], ["mola_yaml", "mrpt_maps", "mrpt_obs", "mrpt_topography"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_kernel/include/mola_kernel/LogHub.h:21", "mola/mola_kernel/include/mola_kernel/interfaces/FilterBase.h:24", "mola/mola_kernel/include/mola_kernel/interfaces/ImuBiasSource.h:21", "mola/mola_kernel/include/mola_kernel/interfaces/LocalMapCorrectionSource.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:21", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:25", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:24", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:25", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:26", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/TransformTreeSource.h:21", "mola/mola_kernel/include/mola_kernel/utils/OfflineReplay.h:24", "mola/mola_kernel/include/mola_kernel/utils/RegexCache.h:23", "mola/mola_kernel/src/interfaces/ExecutableBase.cpp:21", "mola/mola_kernel/src/interfaces/ImuBiasSource.cpp:14", "mola/mola_kernel/src/interfaces/LocalMapCorrectionSource.cpp:21", "mola/mola_kernel/src/interfaces/MetricChannel.cpp:21", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:27", "mola/mola_kernel/src/pretty_print_exception.cpp:21", "mola/mola_kernel/src/register.cpp:20", "mola/mola_kernel/src/utils/LidarBeamCorrection.cpp:21", "mola/mola_kernel/src/utils/LidarBeamCorrection.cpp:22", "mola/mola_kernel/src/utils/LidarBeamCorrection.cpp:23", "mola/mola_kernel/src/utils/OfflineReplay.cpp:22", "mola/mola_kernel/src/utils/simplemap_attach_observations.cpp:21", "mola/mola_kernel/tests/test_diagnostics_provider.cpp:23", "mola/mola_kernel/tests/test_executable_base_diagnostics.cpp:21", "mola/mola_kernel/tests/test_georeferencing.cpp:21", "mola/mola_kernel/tests/test_imu_bias_source.cpp:23", "mola/mola_kernel/tests/test_imu_bias_source.cpp:24", "mola/mola_kernel/tests/test_imu_bias_source.cpp:25", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:26", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:27", "mola/mola_kernel/tests/test_local_map_correction_source.cpp:21", "mola/mola_kernel/tests/test_local_map_correction_source.cpp:22", "mola/mola_kernel/tests/test_log_hub.cpp:23", "mola/mola_kernel/tests/test_offline_replay.cpp:23", "mola/mola_kernel/tests/test_parallelism.cpp:21", "mola/mola_kernel/tests/test_shared_keyframe_map.cpp:21"], ["mola_yaml", "mrpt_maps", "mrpt_obs", "mrpt_topography"]],
+    ["transitive-only", "mrpt_io", "build", "include", ["mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:27"], ["mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola/mola_kernel/include/mola_kernel/interfaces/ImuBiasSource.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/ImuBiasSource.h:23", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:23", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:24", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:26", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:35", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:36", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:37", "mola/mola_kernel/src/interfaces/VizInterface.cpp:21"], ["mrpt_maps", "mrpt_obs", "mrpt_topography"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola/mola_kernel/include/mola_kernel/Georeferencing.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/LocalMapCorrectionSource.h:24", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:28", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:29", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:30", "mola/mola_kernel/include/mola_kernel/interfaces/OfflineDatasetSource.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/Relocalization.h:21", "mola/mola_kernel/include/mola_kernel/interfaces/Relocalization.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:24", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:25", "mola/mola_kernel/include/mola_kernel/interfaces/TransformTreeSource.h:22"], ["mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_rtti", "build", "include", ["mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:23", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:38", "mola/mola_kernel/include/mola_kernel/utils/OfflineReplay.h:26"], ["mrpt_maps", "mrpt_obs", "mrpt_topography"]],
+    ["transitive-only", "mrpt_serialization", "build", "include", ["mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:30"], ["mrpt_maps", "mrpt_obs", "mrpt_topography"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_kernel/include/mola_kernel/LogHub.h:22", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:24", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:25", "mola/mola_kernel/include/mola_kernel/interfaces/FilterBase.h:25", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:31", "mola/mola_kernel/src/pretty_print_exception.cpp:22", "mola/mola_kernel/src/pretty_print_exception.cpp:23", "mola/mola_kernel/src/utils/simplemap_attach_observations.cpp:25", "mola/mola_kernel/tests/test_imu_bias_source.cpp:26"], ["mola_yaml", "mrpt_maps", "mrpt_obs", "mrpt_topography"]]
+   ]
+  },
+  "mola_launcher": {
+   "deny": [],
+   "fingerprint": "74722ea82e860e2e8613",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_common", "build", "find_package", ["mola/mola_launcher/CMakeLists.txt:21"], ["mola_kernel"]],
+    ["transitive-only", "mola_yaml", "build", "include", ["mola/mola_launcher/apps/mola-cli.cpp:23", "mola/mola_launcher/apps/mola-yaml-parser.cpp:21", "mola/mola_launcher/src/MolaLauncherApp.cpp:31"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_launcher/apps/mola-yaml-parser.cpp:22", "mola/mola_launcher/include/mola_launcher/MolaLauncherApp.h:22"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_rtti", "build", "include", ["mola/mola_launcher/apps/mola-cli.cpp:25"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_launcher/apps/mola-cli.cpp:26", "mola/mola_launcher/apps/mola-yaml-parser.cpp:24", "mola/mola_launcher/include/mola_launcher/MolaLauncherApp.h:23", "mola/mola_launcher/include/mola_launcher/MolaLauncherApp.h:24", "mola/mola_launcher/src/MolaDLL_Loader.cpp:23", "mola/mola_launcher/src/MolaDLL_Loader.h:22", "mola/mola_launcher/src/MolaLauncherApp.cpp:34", "mola/mola_launcher/src/MolaLauncherApp.cpp:35", "mola/mola_launcher/src/MolaLauncherApp.cpp:36", "mola/mola_launcher/src/MolaLauncherApp.cpp:37", "mola/mola_launcher/src/MolaLauncherApp.cpp:38", "mola/mola_launcher/src/MolaLauncherApp.cpp:39", "mola/mola_launcher/src/MolaLauncherApp.cpp:40"], ["mola_kernel"]]
+   ]
+  },
+  "mola_metric_maps": {
+   "deny": [["undeclared-dependency", "mola_test_datasets", "build", "find_package", "mola/mola_metric_maps/CMakeLists.txt:44"]],
+   "fingerprint": "90ac247f7a321bb56bd4",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_config", "build", "include", ["mola/mola_metric_maps/apps/ini2mm/main.cpp:22", "mola/mola_metric_maps/apps/mm2ini/main.cpp:22", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:31", "mola/mola_metric_maps/include/mola_metric_maps/OptionsCapable.h:21", "mola/mola_metric_maps/include/mola_metric_maps/OptionsCapable.h:22", "mola/mola_metric_maps/include/mola_metric_maps/OptionsIniIO.h:21", "mola/mola_metric_maps/include/mola_metric_maps/OptionsIniIO.h:22", "mola/mola_metric_maps/python/src/py_common.h:23", "mola/mola_metric_maps/python/src/py_common.h:24", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:21", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:21", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:21", "mola/mola_metric_maps/src/NDT.cpp:27", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:21", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:21", "mola/mola_metric_maps/src/TSDF.cpp:30", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:21", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:39", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:21", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:21", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:26"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:27", "mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:21"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_metric_maps/include/mola_metric_maps/FixedDenseGrid3D.h:22", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:23", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:25", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:24", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:24", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:25", "mola/mola_metric_maps/python/src/py_common.cpp:22", "mola/mola_metric_maps/python/src/py_incremental_point_cloud.cpp:21", "mola/mola_metric_maps/python/src/py_keyframe_map.cpp:21", "mola/mola_metric_maps/python/src/py_occgrid.cpp:21", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:22", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:23", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:24", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:25", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:26", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:22", "mola/mola_metric_maps/src/TSDF.cpp:31", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:22", "mola/mola_metric_maps/src/register.cpp:36", "mola/mola_metric_maps/src/view_direction_test.h:22", "mola/mola_metric_maps/tests/test-covariance-shape.cpp:17", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:40", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:41", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:42", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:36", "mola/mola_metric_maps/tests/test-mola_metric_maps_index3d_hash.cpp:21", "mola/mola_metric_maps/tests/test-mola_metric_maps_ndt.cpp:21", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:27", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:25", "mola/mola_metric_maps/tests/test-voxelmaps-likelihood.cpp:22"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_img", "build", "include", ["mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:24", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:25", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:28", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:26", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:27", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:25", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:26", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:26", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:27", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:24", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:25", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:23", "mola/mola_metric_maps/src/TSDF.cpp:32"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_io", "build", "include", ["mola/mola_metric_maps/python/src/py_common.h:25", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:43", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:22", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:23", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:24", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:23", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:22", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxel_indexing.cpp:25", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:21", "mola/mola_metric_maps/tests/test-serialization.cpp:24", "mola/mola_metric_maps/tests/test-sparsevoxelpointcloud.cpp:21"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:29", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:30", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:34", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:35", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:33", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:31", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:32", "mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:23", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:30", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:31", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:31", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:32", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:27", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:28", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:28", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:29", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:30", "mola/mola_metric_maps/python/src/py_common.cpp:24", "mola/mola_metric_maps/python/src/py_common.cpp:25", "mola/mola_metric_maps/python/src/py_common.h:29", "mola/mola_metric_maps/python/src/py_keyframe_map.cpp:22", "mola/mola_metric_maps/python/src/py_occgrid.cpp:23", "mola/mola_metric_maps/python/src/py_occgrid.cpp:24", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:23", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:24", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:25", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:26", "mola/mola_metric_maps/src/NDT.cpp:29", "mola/mola_metric_maps/src/NDT.cpp:30", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:23", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:24", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:23", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:24", "mola/mola_metric_maps/src/TSDF.cpp:34", "mola/mola_metric_maps/src/closest_matches.h:29", "mola/mola_metric_maps/src/cov_diagnostics.h:27", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:24", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:27"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola/mola_metric_maps/python/src/py_common.h:30", "mola/mola_metric_maps/python/src/py_incremental_point_cloud.cpp:22", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:29", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:30", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:29", "mola/mola_metric_maps/tests/incrementalpointcloud_test_scans.h:22", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:46", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:39", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:27", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:28", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:26", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:26", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:24", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:35", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:36", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:30"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_random", "test", "include", ["mola/mola_metric_maps/tests/incrementalpointcloud_test_scans.h:23", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:47", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:40", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:29"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_rtti", "build", "include", ["mola/mola_metric_maps/src/register.cpp:37"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_serialization", "build", "include", ["mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:25", "mola/mola_metric_maps/python/src/py_common.h:31", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:29", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:31", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:30", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:31", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:32", "mola/mola_metric_maps/src/NDT.cpp:35", "mola/mola_metric_maps/src/OccGrid.cpp:21", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:29", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:29", "mola/mola_metric_maps/src/TSDF.cpp:39", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:24", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:48", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:30", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:27", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:27", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxel_indexing.cpp:26", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:25", "mola/mola_metric_maps/tests/test-serialization.cpp:25", "mola/mola_metric_maps/tests/test-sparsevoxelpointcloud.cpp:24"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_metric_maps/apps/ini2mm/main.cpp:23", "mola/mola_metric_maps/apps/ini2mm/main.cpp:24", "mola/mola_metric_maps/apps/kf_cli_utils.h:26", "mola/mola_metric_maps/apps/kf_cli_utils.h:27", "mola/mola_metric_maps/apps/mm2ini/main.cpp:23", "mola/mola_metric_maps/apps/mm2ini/main.cpp:24", "mola/mola_metric_maps/apps/mm_cli_utils.h:24", "mola/mola_metric_maps/apps/mm_cli_utils.h:25", "mola/mola_metric_maps/python/src/py_common.cpp:27", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:30", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:42", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:33", "mola/mola_metric_maps/src/NDT.cpp:36", "mola/mola_metric_maps/src/NDT.cpp:50", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:30", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:41", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:30", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:41", "mola/mola_metric_maps/src/TSDF.cpp:40", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:49", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:31"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]],
+    ["transitive-only", "mrpt_typemeta", "build", "include", ["mola/mola_metric_maps/include/mola_metric_maps/PointIndexType.h:21", "mola/mola_metric_maps/include/mola_metric_maps/ViewDirectionFilter.h:21"], ["mp2p_icp", "mrpt_maps", "mrpt_viz"]]
+   ]
+  },
+  "mola_msgs": {
+   "deny": [],
+   "fingerprint": "2c1c54ab74cdbcf292ec",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "find_package", ["mola/mola_msgs/CMakeLists.txt:25"], ["mrpt_msgs", "nav_msgs"]]
+   ]
+  },
+  "mola_pose_list": {
+   "deny": [],
+   "fingerprint": "2372b708dd3538a2052c",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_pose_list/include/mola_pose_list/HashedSetSE3.h:21", "mola/mola_pose_list/tests/test-hashed-set-se3.cpp:21"], ["mrpt_maps", "mrpt_poses"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola/mola_pose_list/include/mola_pose_list/HashedSetSE3.h:22", "mola/mola_pose_list/include/mola_pose_list/HashedSetSE3.h:23", "mola/mola_pose_list/tests/test-hashed-set-se3.cpp:22"], ["mrpt_maps", "mrpt_poses"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_pose_list/src/HashedSetSE3.cpp:21"], ["mrpt_maps", "mrpt_poses"]]
+   ]
+  },
+  "mola_relocalization": {
+   "deny": [["undeclared-dependency", "mola_test_datasets", "build", "find_package", "mola/mola_relocalization/CMakeLists.txt:25"]],
+   "fingerprint": "34f3d382e69ba683010a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_containers", "test", "include", ["mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:20"], ["mola_pose_list", "mp2p_icp", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_relocalization/src/RelocalizationICP_SE2.cpp:20", "mola/mola_relocalization/src/RelocalizationICP_SE2.cpp:21", "mola/mola_relocalization/src/RelocalizationLikelihood_SE2.cpp:20", "mola/mola_relocalization/src/RelocalizationLikelihood_SE2.cpp:21", "mola/mola_relocalization/src/find_best_poses_se2.cpp:20", "mola/mola_relocalization/src/find_best_poses_se2.cpp:21", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:21", "mola/mola_relocalization/tests/test-relocalization-se2-kitti.cpp:21"], ["mola_pose_list", "mp2p_icp", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola/mola_relocalization/include/mola_relocalization/relocalization.h:24", "mola/mola_relocalization/src/RelocalizationICP_SE2.cpp:22", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:23"], ["mola_pose_list", "mp2p_icp", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola/mola_relocalization/include/mola_relocalization/relocalization.h:26", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:24"], ["mola_pose_list", "mp2p_icp", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_random", "test", "include", ["mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:25"], ["mola_pose_list", "mp2p_icp", "mrpt_maps", "mrpt_obs"]],
+    ["transitive-only", "mrpt_system", "test", "include", ["mola/mola_relocalization/tests/test-relocalization-se2-kitti.cpp:24"], ["mola_pose_list", "mp2p_icp", "mrpt_maps", "mrpt_obs"]]
+   ]
+  },
+  "mola_traj_tools": {
+   "deny": [],
+   "fingerprint": "06e3610bc776cb90086f",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_traj_tools/src/traj_rebase.cpp:13", "mola/mola_traj_tools/src/traj_tf_left.cpp:13", "mola/mola_traj_tools/src/traj_tf_right.cpp:13", "mola/mola_traj_tools/src/traj_tum2ypr.cpp:13", "mola/mola_traj_tools/src/traj_ypr2tum.cpp:13"], ["mrpt_poses"]]
+   ]
+  },
+  "mola_viz": {
+   "deny": [],
+   "fingerprint": "8b1c37e9f541bc01f5a3",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_common", "build", "find_package", ["mola/mola_viz/CMakeLists.txt:17"], ["mola_kernel"]],
+    ["transitive-only", "mola_yaml", "build", "include", ["mola/mola_viz/src/MolaViz.cpp:25"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_viz/src/MolaViz.cpp:26"], ["mola_kernel", "mrpt_gui", "mrpt_maps", "mrpt_opengl", "mrpt_viz"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_viz/src/MolaViz.cpp:27", "mola/mola_viz/src/MolaViz.cpp:28"], ["mola_kernel", "mrpt_gui", "mrpt_maps", "mrpt_opengl", "mrpt_viz"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_viz/src/MolaViz.cpp:39"], ["mola_kernel", "mrpt_gui", "mrpt_maps", "mrpt_opengl", "mrpt_viz"]]
+   ]
+  },
+  "mola_viz_imgui": {
+   "deny": [],
+   "fingerprint": "e1a88b4649456f3b70e7",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_common", "build", "find_package", ["mola/mola_viz_imgui/CMakeLists.txt:14"], ["mola_kernel"]],
+    ["transitive-only", "mola_yaml", "build", "include", ["mola/mola_viz_imgui/src/MolaVizImGui.cpp:34"], ["mola_kernel"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGui.h:26", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:35", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:30"], ["mola_kernel", "mrpt_gui", "mrpt_imgui", "mrpt_maps", "mrpt_obs", "mrpt_opengl", "mrpt_viz"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_viz_imgui/src/MolaVizImGui.cpp:36", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:31", "mola/mola_viz_imgui/src/VideoRecorder.cpp:20"], ["mola_kernel", "mrpt_gui", "mrpt_imgui", "mrpt_maps", "mrpt_obs", "mrpt_opengl", "mrpt_viz"]],
+    ["transitive-only", "mrpt_imgui_vendor", "build", "find_package", ["mola/mola_viz_imgui/CMakeLists.txt:41"], ["mrpt_imgui"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGuiCore.h:24", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:37", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:38", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:32", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:33", "mola/mola_viz_imgui/src/VideoRecorder.h:19"], ["mola_kernel", "mrpt_gui", "mrpt_imgui", "mrpt_maps", "mrpt_obs", "mrpt_opengl", "mrpt_viz"]]
+   ]
+  },
+  "mola_yaml": {
+   "deny": [],
+   "fingerprint": "f883d8683845a583cba9",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_core", "build", "include", ["mola/mola_yaml/src/yaml_helpers.cpp:22", "mola/mola_yaml/src/yaml_helpers.cpp:23"], ["mrpt_containers", "mrpt_system"]]
+   ]
+  }
+ },
+ "packages": {
+  "mola": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 26,
+     "depend": 11,
+     "description": 6,
+     "export": 27,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_bridge_ros2",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "mola_demos",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "mola_input_rawlog",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "mola_input_video",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "mola_input_rosbag2",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "mola_launcher",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mola_metric_maps",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mola_pose_list",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mola_relocalization",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mola_traj_tools",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mola_viz",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mola_yaml",
+      null,
+      {},
+      23
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 9]],
+    "line": 3,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.8.0", null, 5]]
+   },
+   "path": "mola/mola",
+   "refs": [["find_package", "mola_common", "mola/mola/CMakeLists.txt:6", "build"]]
+  },
+  "mola_bridge_ros2": {
+   "compiles": true,
+   "include": {
+    "mola_bridge_ros2": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 50]],
+    "children": {
+     "build_depend": 19,
+     "buildtool_depend": 22,
+     "depend": 27,
+     "description": 9,
+     "doc_depend": 16,
+     "export": 49,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "test_depend": 45,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      24
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "mola_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "mrpt_libros_bridge",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "mrpt_nav_interfaces",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "depend",
+      "geographic_msgs",
+      null,
+      {},
+      36
+     ],
+     [
+      "depend",
+      "gps_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      38
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      39
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      40
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      41
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      42
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "ament_lint_cmake",
+      null,
+      {},
+      47
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_bridge_ros2",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_bridge_ros2", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_bridge_ros2",
+   "refs": [["find_package", "mrpt_maps", "mola/mola_bridge_ros2/CMakeLists.txt:17", "build"], ["find_package", "mrpt_libros_bridge", "mola/mola_bridge_ros2/CMakeLists.txt:19", "build"], ["find_package", "mola_common", "mola/mola_bridge_ros2/CMakeLists.txt:28", "build"], ["find_package", "gps_msgs", "mola/mola_bridge_ros2/CMakeLists.txt:44", "build"], ["find_package", "ament_lint_auto", "mola/mola_bridge_ros2/CMakeLists.txt:121", "test"], ["include", "mola_kernel/Georeferencing.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:22", "build"], ["include", "mola_kernel/LogHub.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:23", "build"], ["include", "mola_kernel/interfaces/ExecutableBase.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:24", "build"], ["include", "mola_kernel/interfaces/LocalizationSourceBase.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:25", "build"], ["include", "mola_kernel/interfaces/MapServer.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:26", "build"], ["include", "mola_kernel/interfaces/MapSourceBase.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:27", "build"], ["include", "mola_kernel/interfaces/RawDataConsumer.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:28", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:29", "build"], ["include", "mola_kernel/interfaces/Relocalization.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:30", "build"], ["include", "mola_kernel/interfaces/TransformTreeSource.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:31", "build"], ["include", "mrpt/maps/COccupancyGridMap2D.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:34", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:35", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:36", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:37", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:38", "build"], ["include", "nav_msgs/msg/odometry.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:44", "build"], ["include", "rcl_interfaces/msg/log.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:46", "build"], ["include", "rclcpp/node.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:47", "build"], ["include", "sensor_msgs/msg/image.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:48", "build"], ["include", "sensor_msgs/msg/imu.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:49", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:50", "build"], ["include", "sensor_msgs/msg/nav_sat_fix.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:51", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:52", "build"], ["include", "tf2_ros/buffer.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:53", "build"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:54", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:55", "build"], ["include", "tf2_ros/transform_listener.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:56", "build"], ["include", "gps_msgs/msg/gps_fix.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:59", "build"], ["include", "mola_msgs/srv/map_load.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:63", "build"], ["include", "mola_msgs/srv/map_save.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:64", "build"], ["include", "mola_msgs/srv/mola_runtime_param_get.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:65", "build"], ["include", "mola_msgs/srv/mola_runtime_param_set.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:66", "build"], ["include", "mola_msgs/srv/relocalize_from_state_estimator.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:67", "build"], ["include", "mola_msgs/srv/relocalize_near_pose.hpp", "mola/mola_bridge_ros2/include/mola_bridge_ros2/BridgeROS2.h:68", "build"], ["include", "mola_kernel/interfaces/DiagnosticsProvider.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:29", "build"], ["include", "mola_kernel/pretty_print_exception.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:30", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:31", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:32", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:33", "build"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:34", "build"], ["include", "mrpt/maps/COccupancyGridMap2D.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:35", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:36", "build"], ["include", "mrpt/maps/CVoxelMap.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:37", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:38", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:39", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:40", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:41", "build"], ["include", "mrpt/obs/CObservationOdometry.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:42", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:43", "build"], ["include", "mrpt/obs/CObservationRobotPose.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:44", "build"], ["include", "mrpt/ros2bridge/gps.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:45", "build"], ["include", "mrpt/ros2bridge/image.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:46", "build"], ["include", "mrpt/ros2bridge/imu.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:47", "build"], ["include", "mrpt/ros2bridge/laser_scan.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:48", "build"], ["include", "mrpt/ros2bridge/map.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:49", "build"], ["include", "mrpt/ros2bridge/point_cloud2.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:50", "build"], ["include", "mrpt/ros2bridge/pose.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:51", "build"], ["include", "mrpt/ros2bridge/time.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:52", "build"], ["include", "mrpt/ros2bridge/rgbd.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:54", "build"], ["include", "mrpt/ros2bridge/ros_to_mrpt_obs.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:59", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:60", "build"], ["include", "mrpt/topography/conversions.h", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:61", "build"], ["include", "mrpt_nav_interfaces/msg/georeferencing_metadata.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:64", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:69", "build"], ["include", "geographic_msgs/msg/geo_pose_stamped.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:70", "build"], ["include", "nav_msgs/msg/occupancy_grid.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:71", "build"], ["include", "nav_msgs/msg/odometry.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:72", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:73", "build"], ["include", "rclcpp/node.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:74", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:75", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:76", "build"], ["include", "std_msgs/msg/bool.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:78", "build"], ["include", "std_msgs/msg/float32.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:79", "build"], ["include", "std_msgs/msg/string.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:80", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "mola/mola_bridge_ros2/src/BridgeROS2.cpp:81", "build"]]
+  },
+  "mola_demos": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "build_depend": 21,
+     "buildtool_depend": 23,
+     "description": 9,
+     "doc_depend": 19,
+     "export": 32,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "test_depend": 27,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      23
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      24
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_demos",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_demos", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_demos",
+   "refs": [["find_package", "ament_cmake", "mola/mola_demos/CMakeLists.txt:43", "build"], ["find_package", "ament_lint_auto", "mola/mola_demos/CMakeLists.txt:46", "test"]]
+  },
+  "mola_input_lidar_bin_dataset": {
+   "compiles": true,
+   "include": {
+    "mola_input_lidar_bin_dataset": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 31]],
+    "children": {
+     "buildtool_depend": 29,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 26,
+     "export": 30,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mola_yaml",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mrpt_system",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "mrpt_core",
+      null,
+      {},
+      24
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      26
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_input_lidar_bin_dataset",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_input_lidar_bin_dataset", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_input_lidar_bin_dataset",
+   "refs": [["find_package", "mola_common", "mola/mola_input_lidar_bin_dataset/CMakeLists.txt:17", "build"], ["find_package", "mrpt_maps", "mola/mola_input_lidar_bin_dataset/CMakeLists.txt:20", "build"], ["find_package", "mrpt_obs", "mola/mola_input_lidar_bin_dataset/CMakeLists.txt:21", "build"], ["find_package", "mrpt_system", "mola/mola_input_lidar_bin_dataset/CMakeLists.txt:22", "build"], ["find_package", "mrpt_core", "mola/mola_input_lidar_bin_dataset/CMakeLists.txt:23", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola/mola_input_lidar_bin_dataset/include/mola_input_lidar_bin_dataset/BinFileDataset.h:19", "build"], ["include", "mola_kernel/interfaces/OfflineDatasetSource.h", "mola/mola_input_lidar_bin_dataset/include/mola_input_lidar_bin_dataset/BinFileDataset.h:20", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola/mola_input_lidar_bin_dataset/include/mola_input_lidar_bin_dataset/BinFileDataset.h:21", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_input_lidar_bin_dataset/include/mola_input_lidar_bin_dataset/BinFileDataset.h:22", "build"], ["include", "mrpt/obs/obs_frwds.h", "mola/mola_input_lidar_bin_dataset/include/mola_input_lidar_bin_dataset/BinFileDataset.h:23", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:19", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:20", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:21", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:22", "build"], ["include", "mrpt/system/CDirectoryExplorer.h", "mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:23", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:24", "build"], ["include", "mrpt/system/os.h", "mola/mola_input_lidar_bin_dataset/src/BinFileDataset.cpp:25", "build"]]
+  },
+  "mola_input_rawlog": {
+   "compiles": true,
+   "include": {
+    "mola_input_rawlog": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 26,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 23,
+     "export": 27,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "test_depend": 21,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "mrpt_maps",
+      null,
+      {},
+      21
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      23
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_input_rawlog",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_input_rawlog", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_input_rawlog",
+   "refs": [["find_package", "mola_common", "mola/mola_input_rawlog/CMakeLists.txt:17", "build"], ["find_package", "mrpt_obs", "mola/mola_input_rawlog/CMakeLists.txt:19", "build"], ["find_package", "mrpt_maps", "mola/mola_input_rawlog/CMakeLists.txt:42", "test"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:21", "build"], ["include", "mola_kernel/interfaces/OfflineDatasetSource.h", "mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:22", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:23", "build"], ["include", "mrpt/obs/CRawlog.h", "mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:24", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:25", "build"], ["include", "mrpt/io/CCompressedInputStream.h", "mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:28", "build"], ["include", "mrpt/version.h", "mola/mola_input_rawlog/include/mola_input_rawlog/RawlogDataset.h:29", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_input_rawlog/src/RawlogDataset.cpp:26", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_input_rawlog/src/RawlogDataset.cpp:27", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_input_rawlog/src/RawlogDataset.cpp:28", "build"], ["include", "mrpt/io/lazy_load_path.h", "mola/mola_input_rawlog/src/RawlogDataset.cpp:29", "build"], ["include", "mrpt/obs/CActionCollection.h", "mola/mola_input_rawlog/src/RawlogDataset.cpp:30", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_input_rawlog/src/RawlogDataset.cpp:31", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_input_rawlog/src/RawlogDataset.cpp:32", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:21", "test"], ["include", "mrpt/core/format.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:22", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:23", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:24", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:25", "test"], ["include", "mrpt/obs/CRawlog.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:26", "test"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:27", "test"], ["include", "mrpt/system/filesystem.h", "mola/mola_input_rawlog/tests/test_rawlog_unload.cpp:28", "test"]]
+  },
+  "mola_input_rosbag2": {
+   "compiles": true,
+   "include": {
+    "mola_input_rosbag2": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 33]],
+    "children": {
+     "buildtool_depend": 31,
+     "depend": 16,
+     "description": 9,
+     "doc_depend": 28,
+     "export": 32,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "cli11",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "gps_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {
+       "version_gte": "3.3.0"
+      },
+      19
+     ],
+     [
+      "depend",
+      "mrpt_libros_bridge",
+      null,
+      {
+       "version_gte": "4.1.0"
+      },
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      28
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_input_rosbag2",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_input_rosbag2", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_input_rosbag2",
+   "refs": [["find_package", "mola_common", "mola/mola_input_rosbag2/CMakeLists.txt:17", "build"], ["find_package", "mrpt_obs", "mola/mola_input_rosbag2/CMakeLists.txt:19", "build"], ["find_package", "mrpt_libros_bridge", "mola/mola_input_rosbag2/CMakeLists.txt:20", "build"], ["find_package", "tf2_ros", "mola/mola_input_rosbag2/CMakeLists.txt:22", "build"], ["find_package", "nav_msgs", "mola/mola_input_rosbag2/CMakeLists.txt:23", "build"], ["find_package", "sensor_msgs", "mola/mola_input_rosbag2/CMakeLists.txt:24", "build"], ["find_package", "rclcpp", "mola/mola_input_rosbag2/CMakeLists.txt:25", "build"], ["find_package", "rosbag2_cpp", "mola/mola_input_rosbag2/CMakeLists.txt:26", "build"], ["find_package", "tf2_msgs", "mola/mola_input_rosbag2/CMakeLists.txt:27", "build"], ["find_package", "tf2_geometry_msgs", "mola/mola_input_rosbag2/CMakeLists.txt:28", "build"], ["find_package", "gps_msgs", "mola/mola_input_rosbag2/CMakeLists.txt:29", "build"], ["find_package", "CLI11", "mola/mola_input_rosbag2/CMakeLists.txt:69", "build"], ["include", "mola_kernel/utils/simplemap_attach_observations.h", "mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:22", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:23", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:24", "build"], ["include", "mrpt/core/format.h", "mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:25", "build"], ["include", "CLI/CLI.hpp", "mola/mola_input_rosbag2/apps/mola-sm-attach-from-rosbag2.cpp:27", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola/mola_input_rosbag2/include/mola_input_rosbag2/Rosbag2Dataset.h:21", "build"], ["include", "mola_kernel/interfaces/OfflineDatasetSource.h", "mola/mola_input_rosbag2/include/mola_input_rosbag2/Rosbag2Dataset.h:22", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola/mola_input_rosbag2/include/mola_input_rosbag2/Rosbag2Dataset.h:23", "build"], ["include", "mola_kernel/interfaces/TransformTreeSource.h", "mola/mola_input_rosbag2/include/mola_input_rosbag2/Rosbag2Dataset.h:24", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_input_rosbag2/include/mola_input_rosbag2/Rosbag2Dataset.h:25", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_input_rosbag2/include/mola_input_rosbag2/Rosbag2Dataset.h:26", "build"], ["include", "mrpt/core/bits_math.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:15", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:16", "build"], ["include", "mrpt/img/TCamera.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:17", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:18", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:19", "build"], ["include", "mrpt/ros2bridge/image.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:20", "build"], ["include", "mrpt/ros2bridge/pose.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:21", "build"], ["include", "mrpt/ros2bridge/time.h", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:22", "build"], ["include", "sensor_msgs/distortion_models.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:31", "build"], ["include", "sensor_msgs/image_encodings.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:32", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:33", "build"], ["include", "sensor_msgs/msg/image.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:34", "build"], ["include", "tf2/LinearMath/Transform.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:36", "build"], ["include", "tf2/buffer_core.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:37", "build"], ["include", "tf2/exceptions.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:38", "build"], ["include", "tf2/time.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:39", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.cpp:40", "build"], ["include", "mrpt/img/TCamera.h", "mola/mola_input_rosbag2/src/RgbdAssembler.h:14", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_input_rosbag2/src/RgbdAssembler.h:15", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_input_rosbag2/src/RgbdAssembler.h:16", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.h:22", "build"], ["include", "sensor_msgs/msg/image.hpp", "mola/mola_input_rosbag2/src/RgbdAssembler.h:23", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:28", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:29", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:30", "build"], ["include", "mrpt/core/bits_math.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:31", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:32", "build"], ["include", "mrpt/obs/CActionRobotMovement3D.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:33", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:34", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:35", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:36", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:37", "build"], ["include", "mrpt/obs/CObservationOdometry.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:38", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:39", "build"], ["include", "mrpt/obs/CObservationRobotPose.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:40", "build"], ["include", "mrpt/obs/CObservationRotatingScan.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:41", "build"], ["include", "mrpt/ros2bridge/gps.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:42", "build"], ["include", "mrpt/ros2bridge/imu.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:43", "build"], ["include", "mrpt/ros2bridge/laser_scan.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:44", "build"], ["include", "mrpt/ros2bridge/point_cloud2.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:45", "build"], ["include", "mrpt/ros2bridge/pose.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:46", "build"], ["include", "mrpt/ros2bridge/rosbag2_to_mrpt.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:47", "build"], ["include", "mrpt/ros2bridge/time.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:48", "build"], ["include", "mrpt/ros2bridge/rgbd.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:50", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:58", "build"], ["include", "mrpt/version.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:59", "build"], ["include", "rmw/rmw.h", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:60", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:66", "build"], ["include", "geometry_msgs/msg/pose_with_covariance_stamped.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:67", "build"], ["include", "nav_msgs/msg/odometry.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:68", "build"], ["include", "rclcpp/rclcpp.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:69", "build"], ["include", "rclcpp/serialization.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:70", "build"], ["include", "rosbag2_cpp/converter_options.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:71", "build"], ["include", "rosbag2_cpp/readers/sequential_reader.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:72", "build"], ["include", "rosbag2_storage/storage_filter.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:73", "build"], ["include", "rosidl_typesupport_cpp/message_type_support.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:74", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:75", "build"], ["include", "sensor_msgs/msg/compressed_image.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:76", "build"], ["include", "sensor_msgs/msg/image.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:77", "build"], ["include", "sensor_msgs/msg/imu.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:78", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:79", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:80", "build"], ["include", "std_msgs/msg/header.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:82", "build"], ["include", "std_msgs/msg/int32.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:83", "build"], ["include", "tf2/buffer_core.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:85", "build"], ["include", "tf2/convert.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:86", "build"], ["include", "tf2/exceptions.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:87", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:88", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "mola/mola_input_rosbag2/src/Rosbag2Dataset.cpp:89", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:15", "test"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:16", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:17", "test"], ["include", "builtin_interfaces/msg/time.hpp", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:20", "test"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:25", "test"], ["include", "sensor_msgs/msg/camera_info.hpp", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:29", "test"], ["include", "sensor_msgs/msg/image.hpp", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:30", "test"], ["include", "tf2/buffer_core.hpp", "mola/mola_input_rosbag2/tests/test-rgbd-assembler.cpp:32", "test"]]
+  },
+  "mola_input_video": {
+   "compiles": true,
+   "include": {
+    "mola_input_video": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 24,
+     "depend": 16,
+     "description": 9,
+     "doc_depend": 21,
+     "export": 25,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mrpt_hwdrivers",
+      null,
+      {},
+      19
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_input_video",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_input_video", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_input_video",
+   "refs": [["find_package", "mola_common", "mola/mola_input_video/CMakeLists.txt:15", "build"], ["find_package", "mrpt_hwdrivers", "mola/mola_input_video/CMakeLists.txt:16", "build"], ["find_package", "mrpt_obs", "mola/mola_input_video/CMakeLists.txt:17", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola/mola_input_video/include/mola_input_video/VideoDataset.h:21", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola/mola_input_video/include/mola_input_video/VideoDataset.h:22", "build"], ["include", "mrpt/hwdrivers/CCameraSensor.h", "mola/mola_input_video/include/mola_input_video/VideoDataset.h:23", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola/mola_input_video/include/mola_input_video/VideoDataset.h:24", "build"], ["include", "mrpt/typemeta/TEnumType.h", "mola/mola_input_video/include/mola_input_video/VideoDataset.h:25", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_input_video/src/VideoDataset.cpp:26", "build"], ["include", "mrpt/config/CConfigFileMemory.h", "mola/mola_input_video/src/VideoDataset.cpp:27", "build"], ["include", "mrpt/system/CDirectoryExplorer.h", "mola/mola_input_video/src/VideoDataset.cpp:28", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola/mola_input_video/src/VideoDataset.cpp:29", "build"], ["include", "mrpt/system/datetime.h", "mola/mola_input_video/src/VideoDataset.cpp:30", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_input_video/src/VideoDataset.cpp:31", "build"]]
+  },
+  "mola_kernel": {
+   "compiles": true,
+   "include": {
+    "mola_kernel": {
+     "dirs": ["assets", "interfaces", "utils"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 30]],
+    "children": {
+     "build_depend": 23,
+     "buildtool_depend": 28,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 25,
+     "export": 29,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mola_yaml",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {
+       "version_gte": "3.1.0"
+      },
+      20
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_topography",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      23
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      25
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_kernel",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_kernel", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_kernel",
+   "refs": [["find_package", "mola_common", "mola/mola_kernel/CMakeLists.txt:17", "build"], ["find_package", "mola_yaml", "mola/mola_kernel/CMakeLists.txt:18", "build"], ["find_package", "mrpt_obs", "mola/mola_kernel/CMakeLists.txt:21", "build"], ["find_package", "mrpt_maps", "mola/mola_kernel/CMakeLists.txt:22", "build"], ["find_package", "mrpt_topography", "mola/mola_kernel/CMakeLists.txt:23", "build"], ["find_package", "Eigen3", "mola/mola_kernel/CMakeLists.txt:24", "build"], ["include", "tbb/tbb_allocator.h", "mola/mola_kernel/include/mola_kernel/FastAllocator.h:25", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola/mola_kernel/include/mola_kernel/Georeferencing.h:22", "build"], ["include", "mrpt/topography/data_types.h", "mola/mola_kernel/include/mola_kernel/Georeferencing.h:23", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/LogHub.h:21", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_kernel/include/mola_kernel/LogHub.h:22", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_kernel/include/mola_kernel/Yaml.h:21", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:22", "build"], ["include", "mrpt/rtti/CObject.h", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:23", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:24", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:25", "build"], ["include", "mrpt/version.h", "mola/mola_kernel/include/mola_kernel/interfaces/ExecutableBase.h:26", "build"], ["include", "mrpt/core/WorkerThreadsPool.h", "mola/mola_kernel/include/mola_kernel/interfaces/FilterBase.h:24", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_kernel/include/mola_kernel/interfaces/FilterBase.h:25", "build"], ["include", "mrpt/version.h", "mola/mola_kernel/include/mola_kernel/interfaces/FilterBase.h:26", "build"], ["include", "mrpt/version.h", "mola/mola_kernel/include/mola_kernel/interfaces/FrontEndBase.h:25", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/interfaces/ImuBiasSource.h:21", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola/mola_kernel/include/mola_kernel/interfaces/ImuBiasSource.h:22", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/ImuBiasSource.h:23", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/interfaces/LocalMapCorrectionSource.h:22", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_kernel/include/mola_kernel/interfaces/LocalMapCorrectionSource.h:23", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/LocalMapCorrectionSource.h:24", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:21", "build"], ["include", "mrpt/core/lock_helper.h", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:22", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:23", "build"], ["include", "mrpt/math/TPose3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/LocalizationSourceBase.h:24", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_kernel/include/mola_kernel/interfaces/MapSourceBase.h:22", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:24", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:25", "build"], ["include", "mrpt/math/TTwist3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:26", "build"], ["include", "mrpt/obs/obs_frwds.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:27", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:28", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:29", "build"], ["include", "mrpt/poses/CPose3DPDFGaussianInf.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:30", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:31", "build"], ["include", "mrpt/topography/data_types.h", "mola/mola_kernel/include/mola_kernel/interfaces/NavStateFilter.h:32", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_kernel/include/mola_kernel/interfaces/OfflineDatasetSource.h:21", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola/mola_kernel/include/mola_kernel/interfaces/OfflineDatasetSource.h:22", "build"], ["include", "mrpt/obs/CObservation.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataConsumer.h:21", "build"], ["include", "mrpt/core/WorkerThreadsPool.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:24", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:25", "build"], ["include", "mrpt/core/pimpl.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:26", "build"], ["include", "mrpt/io/CCompressedOutputStream.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:27", "build"], ["include", "mrpt/obs/CObservation.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:28", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:29", "build"], ["include", "mrpt/version.h", "mola/mola_kernel/include/mola_kernel/interfaces/RawDataSourceBase.h:30", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/Relocalization.h:21", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola/mola_kernel/include/mola_kernel/interfaces/Relocalization.h:22", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:21", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:22", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:23", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:24", "build"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola/mola_kernel/include/mola_kernel/interfaces/SharedKeyframeMap.h:25", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/interfaces/TransformTreeSource.h:21", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/TransformTreeSource.h:22", "build"], ["include", "mrpt/containers/yaml_frwd.h", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:34", "build"], ["include", "mrpt/math/TPoint2D.h", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:35", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:36", "build"], ["include", "mrpt/math/TPose3D.h", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:37", "build"], ["include", "mrpt/rtti/CObject.h", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:38", "build"], ["include", "mrpt/viz/viz_frwds.h", "mola/mola_kernel/include/mola_kernel/interfaces/VizInterface.h:39", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_kernel/include/mola_kernel/utils/LidarBeamCorrection.h:21", "build"], ["include", "mrpt/maps/CPointsMap.h", "mola/mola_kernel/include/mola_kernel/utils/LidarBeamCorrection.h:22", "build"], ["include", "mrpt/obs/CObservation.h", "mola/mola_kernel/include/mola_kernel/utils/LidarBeamCorrection.h:23", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/include/mola_kernel/utils/OfflineReplay.h:24", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_kernel/include/mola_kernel/utils/OfflineReplay.h:25", "build"], ["include", "mrpt/rtti/CObject.h", "mola/mola_kernel/include/mola_kernel/utils/OfflineReplay.h:26", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/include/mola_kernel/utils/RegexCache.h:23", "build"], ["include", "mrpt/obs/obs_frwds.h", "mola/mola_kernel/include/mola_kernel/utils/Synchronizer.h:21", "build"], ["include", "mrpt/topography/conversions.h", "mola/mola_kernel/src/Georeferencing.cpp:21", "build"], ["include", "mrpt/core/lock_helper.h", "mola/mola_kernel/src/interfaces/ExecutableBase.cpp:21", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_kernel/src/interfaces/FrontEndBase.cpp:22", "build"], ["include", "mrpt/core/lock_helper.h", "mola/mola_kernel/src/interfaces/ImuBiasSource.cpp:14", "build"], ["include", "mrpt/core/lock_helper.h", "mola/mola_kernel/src/interfaces/LocalMapCorrectionSource.cpp:21", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_kernel/src/interfaces/MetricChannel.cpp:21", "build"], ["include", "Eigen/Dense", "mola/mola_kernel/src/interfaces/NavStateFilter.cpp:22", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:25", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:26", "build"], ["include", "mrpt/core/get_env.h", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:27", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:28", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:29", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_kernel/src/interfaces/RawDataSourceBase.cpp:30", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_kernel/src/interfaces/VizInterface.cpp:21", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/src/pretty_print_exception.cpp:21", "build"], ["include", "mrpt/system/os.h", "mola/mola_kernel/src/pretty_print_exception.cpp:22", "build"], ["include", "mrpt/system/string_utils.h", "mola/mola_kernel/src/pretty_print_exception.cpp:23", "build"], ["include", "mrpt/version.h", "mola/mola_kernel/src/pretty_print_exception.cpp:24", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_kernel/src/register.cpp:20", "build"], ["include", "mrpt/core/bits_math.h", "mola/mola_kernel/src/utils/LidarBeamCorrection.cpp:21", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/src/utils/LidarBeamCorrection.cpp:22", "build"], ["include", "mrpt/core/format.h", "mola/mola_kernel/src/utils/LidarBeamCorrection.cpp:23", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_kernel/src/utils/LidarBeamCorrection.cpp:24", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/src/utils/OfflineReplay.cpp:22", "build"], ["include", "mrpt/obs/CObservation.h", "mola/mola_kernel/src/utils/Synchronizer.cpp:21", "build"], ["include", "mrpt/core/format.h", "mola/mola_kernel/src/utils/simplemap_attach_observations.cpp:21", "build"], ["include", "mrpt/maps/CSimpleMap.h", "mola/mola_kernel/src/utils/simplemap_attach_observations.cpp:22", "build"], ["include", "mrpt/obs/CObservationComment.h", "mola/mola_kernel/src/utils/simplemap_attach_observations.cpp:23", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola/mola_kernel/src/utils/simplemap_attach_observations.cpp:24", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_kernel/src/utils/simplemap_attach_observations.cpp:25", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_diagnostics_provider.cpp:23", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_executable_base_diagnostics.cpp:21", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_georeferencing.cpp:21", "test"], ["include", "mrpt/topography/conversions.h", "mola/mola_kernel/tests/test_georeferencing.cpp:22", "test"], ["include", "mrpt/core/bits_math.h", "mola/mola_kernel/tests/test_imu_bias_source.cpp:23", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_imu_bias_source.cpp:24", "test"], ["include", "mrpt/core/lock_helper.h", "mola/mola_kernel/tests/test_imu_bias_source.cpp:25", "test"], ["include", "mrpt/system/datetime.h", "mola/mola_kernel/tests/test_imu_bias_source.cpp:26", "test"], ["include", "mrpt/core/bits_math.h", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:26", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:27", "test"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:28", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:29", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:30", "test"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_kernel/tests/test_lidar_beam_correction.cpp:31", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_local_map_correction_source.cpp:21", "test"], ["include", "mrpt/core/lock_helper.h", "mola/mola_kernel/tests/test_local_map_correction_source.cpp:22", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_log_hub.cpp:23", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_offline_replay.cpp:23", "test"], ["include", "mrpt/obs/CObservationComment.h", "mola/mola_kernel/tests/test_offline_replay.cpp:24", "test"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_kernel/tests/test_offline_replay.cpp:25", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_kernel/tests/test_offline_replay.cpp:26", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_parallelism.cpp:21", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_kernel/tests/test_shared_keyframe_map.cpp:21", "test"], ["include", "mrpt/obs/CObservationComment.h", "mola/mola_kernel/tests/test_shared_keyframe_map.cpp:22", "test"]]
+  },
+  "mola_launcher": {
+   "compiles": true,
+   "include": {
+    "mola_launcher": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 37]],
+    "children": {
+     "build_depend": 25,
+     "buildtool_depend": 27,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 23,
+     "export": 36,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "test_depend": 31,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_core",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "cli11",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "tbb",
+      null,
+      {},
+      21
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      25
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      27
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      28
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      34
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_launcher",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_launcher", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_launcher",
+   "refs": [["find_package", "mola_common", "mola/mola_launcher/CMakeLists.txt:21", "build"], ["find_package", "mrpt_core", "mola/mola_launcher/CMakeLists.txt:24", "build"], ["find_package", "Filesystem", "mola/mola_launcher/CMakeLists.txt:35", "build"], ["find_package", "ament_cmake", "mola/mola_launcher/CMakeLists.txt:79", "build"], ["find_package", "ament_lint_auto", "mola/mola_launcher/CMakeLists.txt:82", "test"], ["include", "mola_kernel/pretty_print_exception.h", "mola/mola_launcher/apps/mola-cli.cpp:20", "build"], ["include", "mola_kernel/utils/parallelism.h", "mola/mola_launcher/apps/mola-cli.cpp:21", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_launcher/apps/mola-cli.cpp:23", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_launcher/apps/mola-cli.cpp:24", "build"], ["include", "mrpt/rtti/CObject.h", "mola/mola_launcher/apps/mola-cli.cpp:25", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_launcher/apps/mola-cli.cpp:26", "build"], ["include", "tbb/global_control.h", "mola/mola_launcher/apps/mola-cli.cpp:30", "build"], ["include", "CLI/CLI.hpp", "mola/mola_launcher/apps/mola-cli.cpp:33", "build"], ["include", "mola_kernel/pretty_print_exception.h", "mola/mola_launcher/apps/mola-dir.cpp:20", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_launcher/apps/mola-dir.cpp:22", "build"], ["include", "mola_kernel/pretty_print_exception.h", "mola/mola_launcher/apps/mola-yaml-parser.cpp:20", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_launcher/apps/mola-yaml-parser.cpp:21", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_launcher/apps/mola-yaml-parser.cpp:22", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_launcher/apps/mola-yaml-parser.cpp:23", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_launcher/apps/mola-yaml-parser.cpp:24", "build"], ["include", "CLI/CLI.hpp", "mola/mola_launcher/apps/mola-yaml-parser.cpp:26", "build"], ["include", "mola_kernel/interfaces/ExecutableBase.h", "mola/mola_launcher/include/mola_launcher/MolaLauncherApp.h:21", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_launcher/include/mola_launcher/MolaLauncherApp.h:22", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_launcher/include/mola_launcher/MolaLauncherApp.h:23", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola/mola_launcher/include/mola_launcher/MolaLauncherApp.h:24", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_launcher/src/MolaDLL_Loader.cpp:22", "build"], ["include", "mrpt/system/CDirectoryExplorer.h", "mola/mola_launcher/src/MolaDLL_Loader.cpp:23", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_launcher/src/MolaDLL_Loader.h:22", "build"], ["include", "mola_kernel/interfaces/BusyStatusProvider.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:24", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:25", "build"], ["include", "mola_kernel/interfaces/FilterBase.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:26", "build"], ["include", "mola_kernel/interfaces/OfflineDatasetSource.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:27", "build"], ["include", "mola_kernel/interfaces/RawDataSourceBase.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:28", "build"], ["include", "mola_kernel/utils/OfflineReplay.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:29", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:31", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:32", "build"], ["include", "mrpt/core/get_env.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:33", "build"], ["include", "mrpt/system/CDirectoryExplorer.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:34", "build"], ["include", "mrpt/system/CRateTimer.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:35", "build"], ["include", "mrpt/system/CTicTac.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:36", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:37", "build"], ["include", "mrpt/system/memory.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:38", "build"], ["include", "mrpt/system/string_utils.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:39", "build"], ["include", "mrpt/system/thread_name.h", "mola/mola_launcher/src/MolaLauncherApp.cpp:40", "build"], ["include", "experimental/filesystem", "mola/mola_launcher/src/MolaLauncherApp.cpp:50", "build"]]
+  },
+  "mola_metric_maps": {
+   "compiles": true,
+   "include": {
+    "mola_metric_maps": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 48]],
+    "children": {
+     "build_depend": 21,
+     "buildtool_depend": 38,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 34,
+     "exec_depend": 31,
+     "export": 47,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "test_depend": 32,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {
+       "version_gte": "3.6.0"
+      },
+      19
+     ],
+     [
+      "depend",
+      "mrpt_viz",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "cli11",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mp2p_icp",
+      null,
+      {
+       "version_gte": "3.4.0"
+      },
+      23
+     ],
+     [
+      "depend",
+      "tbb",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "nanoflann_vendor",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "pybind11-dev",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "python3-dev",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      32
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      34
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      36
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      38
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      39
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "mola_test_datasets",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      44
+     ],
+     [
+      "build_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      45
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_metric_maps",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_metric_maps", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_metric_maps",
+   "refs": [["find_package", "mola_common", "mola/mola_metric_maps/CMakeLists.txt:21", "build"], ["find_package", "mrpt_maps", "mola/mola_metric_maps/CMakeLists.txt:24", "build"], ["find_package", "mrpt_viz", "mola/mola_metric_maps/CMakeLists.txt:25", "build"], ["find_package", "mp2p_icp_map", "mola/mola_metric_maps/CMakeLists.txt:26", "build"], ["find_package", "Eigen3", "mola/mola_metric_maps/CMakeLists.txt:40", "build"], ["find_package", "TBB", "mola/mola_metric_maps/CMakeLists.txt:42", "build"], ["find_package", "mola_test_datasets", "mola/mola_metric_maps/CMakeLists.txt:44", "build"], ["find_package", "nanoflann", "mola/mola_metric_maps/CMakeLists.txt:52", "build"], ["find_package", "ament_cmake", "mola/mola_metric_maps/CMakeLists.txt:200", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_metric_maps/apps/ini2mm/main.cpp:21", "build"], ["include", "mrpt/config/CConfigFile.h", "mola/mola_metric_maps/apps/ini2mm/main.cpp:22", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_metric_maps/apps/ini2mm/main.cpp:23", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/apps/ini2mm/main.cpp:24", "build"], ["include", "CLI/CLI.hpp", "mola/mola_metric_maps/apps/ini2mm/main.cpp:26", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_metric_maps/apps/kf_cli_utils.h:24", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/apps/kf_cli_utils.h:25", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_metric_maps/apps/kf_cli_utils.h:26", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/apps/kf_cli_utils.h:27", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_metric_maps/apps/mm-ipc-bake-kdtree/main.cpp:23", "build"], ["include", "CLI/CLI.hpp", "mola/mola_metric_maps/apps/mm-ipc-bake-kdtree/main.cpp:25", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_metric_maps/apps/mm-kf-bake-kdtrees/main.cpp:23", "build"], ["include", "CLI/CLI.hpp", "mola/mola_metric_maps/apps/mm-kf-bake-kdtrees/main.cpp:25", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_metric_maps/apps/mm-kf-regroup/main.cpp:23", "build"], ["include", "CLI/CLI.hpp", "mola/mola_metric_maps/apps/mm-kf-regroup/main.cpp:25", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_metric_maps/apps/mm2ini/main.cpp:21", "build"], ["include", "mrpt/config/CConfigFile.h", "mola/mola_metric_maps/apps/mm2ini/main.cpp:22", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_metric_maps/apps/mm2ini/main.cpp:23", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/apps/mm2ini/main.cpp:24", "build"], ["include", "CLI/CLI.hpp", "mola/mola_metric_maps/apps/mm2ini/main.cpp:26", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_metric_maps/apps/mm_cli_utils.h:22", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/apps/mm_cli_utils.h:23", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_metric_maps/apps/mm_cli_utils.h:24", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/apps/mm_cli_utils.h:25", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/include/mola_metric_maps/FixedDenseGrid3D.h:22", "build"], ["include", "mrpt/core/round.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:23", "build"], ["include", "mrpt/img/TColor.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:24", "build"], ["include", "mrpt/img/color_maps.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:25", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:26", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:27", "build"], ["include", "mrpt/maps/NearestNeighborsCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:28", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:29", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:30", "build"], ["include", "tsl/robin_map.h", "mola/mola_metric_maps/include/mola_metric_maps/HashedVoxelPointCloud.h:31", "build"], ["include", "mp2p_icp/NearestPointWithCovCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:30", "build"], ["include", "mrpt/config/CLoadableOptions.h", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:31", "build"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:32", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:33", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:34", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/include/mola_metric_maps/IncrementalPointCloud.h:35", "build"], ["include", "mp2p_icp/IcpPrepareCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:24", "build"], ["include", "mp2p_icp/MetricMapMergeCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:25", "build"], ["include", "mp2p_icp/NearestPointWithCovCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:26", "build"], ["include", "mrpt/containers/NonCopiableData.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:27", "build"], ["include", "mrpt/img/color_maps.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:28", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:29", "build"], ["include", "mrpt/maps/CPointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:30", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:31", "build"], ["include", "mrpt/maps/NearestNeighborsCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:32", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:33", "build"], ["include", "mrpt/viz/viz_frwds.h", "mola/mola_metric_maps/include/mola_metric_maps/KeyframePointCloudMap.h:34", "build"], ["include", "mp2p_icp/MatchingDistanceProfile.h", "mola/mola_metric_maps/include/mola_metric_maps/MatchingDistanceProfileCompat.h:21", "build"], ["include", "mp2p_icp/NearestPlaneCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:23", "build"], ["include", "mp2p_icp/estimate_points_eigen.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:24", "build"], ["include", "mrpt/core/round.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:25", "build"], ["include", "mrpt/img/TColor.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:26", "build"], ["include", "mrpt/img/color_maps.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:27", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:28", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:29", "build"], ["include", "mrpt/maps/NearestNeighborsCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:30", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:31", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:32", "build"], ["include", "tsl/robin_map.h", "mola/mola_metric_maps/include/mola_metric_maps/NDT.h:33", "build"], ["include", "mrpt/containers/CDynamicGrid.h", "mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:21", "build"], ["include", "mrpt/maps/COccupancyGridMap2D.h", "mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:22", "build"], ["include", "mrpt/math/TPoint2D.h", "mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:23", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:24", "build"], ["include", "mrpt/serialization/CSerializable.h", "mola/mola_metric_maps/include/mola_metric_maps/OccGrid.h:25", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/include/mola_metric_maps/OptionsCapable.h:21", "build"], ["include", "mrpt/config/CLoadableOptions.h", "mola/mola_metric_maps/include/mola_metric_maps/OptionsCapable.h:22", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/include/mola_metric_maps/OptionsIniIO.h:21", "build"], ["include", "mrpt/config/CLoadableOptions.h", "mola/mola_metric_maps/include/mola_metric_maps/OptionsIniIO.h:22", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/OptionsIniIO.h:23", "build"], ["include", "mrpt/typemeta/TEnumType.h", "mola/mola_metric_maps/include/mola_metric_maps/PointIndexType.h:21", "build"], ["include", "mrpt/core/round.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:24", "build"], ["include", "mrpt/img/TColor.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:25", "build"], ["include", "mrpt/img/color_maps.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:26", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:27", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:28", "build"], ["include", "mrpt/maps/NearestNeighborsCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:29", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:30", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseTreesPointCloud.h:31", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:24", "build"], ["include", "mrpt/core/round.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:25", "build"], ["include", "mrpt/img/TColor.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:26", "build"], ["include", "mrpt/img/color_maps.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:27", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:28", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:29", "build"], ["include", "mrpt/maps/NearestNeighborsCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:30", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:31", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/include/mola_metric_maps/SparseVoxelPointCloud.h:32", "build"], ["include", "mp2p_icp/NearestPlaneCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:23", "build"], ["include", "mrpt/img/TColor.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:24", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:25", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:26", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:27", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:28", "build"], ["include", "mrpt/viz/CSetOfTriangles.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:29", "build"], ["include", "tsl/robin_map.h", "mola/mola_metric_maps/include/mola_metric_maps/TSDF.h:30", "build"], ["include", "mrpt/typemeta/TEnumType.h", "mola/mola_metric_maps/include/mola_metric_maps/ViewDirectionFilter.h:21", "build"], ["include", "mp2p_icp/MetricMapMergeCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:23", "build"], ["include", "mp2p_icp/NearestCellCapable.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:24", "build"], ["include", "mrpt/img/TColor.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:25", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:26", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:27", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:28", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:29", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:30", "build"], ["include", "tsl/robin_map.h", "mola/mola_metric_maps/include/mola_metric_maps/VoxelStatsMap.h:31", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_metric_maps/python/src/py_common.cpp:22", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/python/src/py_common.cpp:23", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola/mola_metric_maps/python/src/py_common.cpp:24", "build"], ["include", "mrpt/math/TPose3D.h", "mola/mola_metric_maps/python/src/py_common.cpp:25", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/python/src/py_common.cpp:26", "build"], ["include", "mrpt/system/string_utils.h", "mola/mola_metric_maps/python/src/py_common.cpp:27", "build"], ["include", "mp2p_icp/NearestPlaneCapable.h", "mola/mola_metric_maps/python/src/py_common.h:21", "build"], ["include", "mp2p_icp/plane_patch.h", "mola/mola_metric_maps/python/src/py_common.h:22", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/python/src/py_common.h:23", "build"], ["include", "mrpt/config/CLoadableOptions.h", "mola/mola_metric_maps/python/src/py_common.h:24", "build"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/python/src/py_common.h:25", "build"], ["include", "mrpt/maps/CMetricMap.h", "mola/mola_metric_maps/python/src/py_common.h:26", "build"], ["include", "mrpt/maps/CPointsMap.h", "mola/mola_metric_maps/python/src/py_common.h:27", "build"], ["include", "mrpt/maps/NearestNeighborsCapable.h", "mola/mola_metric_maps/python/src/py_common.h:28", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/python/src/py_common.h:29", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/python/src/py_common.h:30", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/python/src/py_common.h:31", "build"], ["include", "pybind11/numpy.h", "mola/mola_metric_maps/python/src/py_common.h:32", "build"], ["include", "pybind11/pybind11.h", "mola/mola_metric_maps/python/src/py_common.h:33", "build"], ["include", "pybind11/stl.h", "mola/mola_metric_maps/python/src/py_common.h:34", "build"], ["include", "mrpt/core/format.h", "mola/mola_metric_maps/python/src/py_incremental_point_cloud.cpp:21", "build"], ["include", "mrpt/poses/CPose2D.h", "mola/mola_metric_maps/python/src/py_incremental_point_cloud.cpp:22", "build"], ["include", "mrpt/core/format.h", "mola/mola_metric_maps/python/src/py_keyframe_map.cpp:21", "build"], ["include", "mrpt/math/TBoundingBox.h", "mola/mola_metric_maps/python/src/py_keyframe_map.cpp:22", "build"], ["include", "pybind11/functional.h", "mola/mola_metric_maps/python/src/py_keyframe_map.cpp:23", "build"], ["include", "mrpt/core/format.h", "mola/mola_metric_maps/python/src/py_occgrid.cpp:21", "build"], ["include", "mrpt/maps/COccupancyGridMap2D.h", "mola/mola_metric_maps/python/src/py_occgrid.cpp:22", "build"], ["include", "mrpt/math/TPoint2D.h", "mola/mola_metric_maps/python/src/py_occgrid.cpp:23", "build"], ["include", "mrpt/math/TPose2D.h", "mola/mola_metric_maps/python/src/py_occgrid.cpp:24", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/python/src/py_occgrid.cpp:25", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:21", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:22", "build"], ["include", "mrpt/math/CHistogram.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:23", "build"], ["include", "mrpt/math/distributions.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:24", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:25", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:26", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:27", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:28", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:29", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:30", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:31", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:32", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:33", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola/mola_metric_maps/src/HashedVoxelPointCloud.cpp:42", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:21", "build"], ["include", "mrpt/core/bits_math.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:22", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:23", "build"], ["include", "mrpt/core/format.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:24", "build"], ["include", "mrpt/core/get_env.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:25", "build"], ["include", "mrpt/core/lock_helper.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:26", "build"], ["include", "mrpt/obs/CObservation.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:27", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:28", "build"], ["include", "mrpt/poses/CPose2D.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:29", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:30", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:31", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:32", "build"], ["include", "Eigen/Dense", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:34", "build"], ["include", "tbb/blocked_range.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:48", "build"], ["include", "tbb/enumerable_thread_specific.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:49", "build"], ["include", "tbb/parallel_for.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:50", "build"], ["include", "tbb/task_arena.h", "mola/mola_metric_maps/src/IncrementalPointCloud.cpp:51", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:21", "build"], ["include", "mrpt/core/get_env.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:22", "build"], ["include", "mrpt/img/TColor.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:23", "build"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:24", "build"], ["include", "mrpt/math/TOrientedBox.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:25", "build"], ["include", "mrpt/math/matrix_serialization.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:26", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:27", "build"], ["include", "mrpt/obs/customizable_obs_viz.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:28", "build"], ["include", "mrpt/poses/Lie/SO.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:29", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:30", "build"], ["include", "mrpt/serialization/optional_serialization.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:31", "build"], ["include", "mrpt/serialization/stl_serialization.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:32", "build"], ["include", "mrpt/system/string_utils.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:33", "build"], ["include", "mrpt/viz/CEllipsoid3D.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:34", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:35", "build"], ["include", "mrpt/viz/Scene.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:36", "build"], ["include", "mrpt/viz/stock_objects.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:37", "build"], ["include", "Eigen/Eigenvalues", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:39", "build"], ["include", "tbb/enumerable_thread_specific.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:57", "build"], ["include", "tbb/parallel_for.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:58", "build"], ["include", "mrpt/viz/CAxis.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:95", "build"], ["include", "mrpt/viz/CEllipsoid3D.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:96", "build"], ["include", "mrpt/viz/CGridPlaneXY.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:97", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:98", "build"], ["include", "mrpt/viz/CSetOfLines.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:99", "build"], ["include", "mrpt/viz/Scene.h", "mola/mola_metric_maps/src/KeyframePointCloudMap.cpp:100", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/NDT.cpp:27", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/src/NDT.cpp:28", "build"], ["include", "mrpt/math/CHistogram.h", "mola/mola_metric_maps/src/NDT.cpp:29", "build"], ["include", "mrpt/math/distributions.h", "mola/mola_metric_maps/src/NDT.cpp:30", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/src/NDT.cpp:31", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_metric_maps/src/NDT.cpp:32", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/NDT.cpp:33", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_metric_maps/src/NDT.cpp:34", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/NDT.cpp:35", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/src/NDT.cpp:36", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola/mola_metric_maps/src/NDT.cpp:37", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/src/NDT.cpp:38", "build"], ["include", "mrpt/viz/CSetOfLines.h", "mola/mola_metric_maps/src/NDT.cpp:39", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/src/NDT.cpp:40", "build"], ["include", "mrpt/viz/CSetOfTriangles.h", "mola/mola_metric_maps/src/NDT.cpp:41", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola/mola_metric_maps/src/NDT.cpp:50", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/OccGrid.cpp:21", "build"], ["include", "mrpt/maps/COccupancyGridMap2D.h", "mola/mola_metric_maps/src/OptionsIniIO.cpp:22", "build"], ["include", "mrpt/maps/CPointsMap.h", "mola/mola_metric_maps/src/OptionsIniIO.cpp:23", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:21", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:22", "build"], ["include", "mrpt/math/CHistogram.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:23", "build"], ["include", "mrpt/math/distributions.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:24", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:25", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:26", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:27", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:28", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:29", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:30", "build"], ["include", "mrpt/viz/CBox.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:31", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:32", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:33", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:34", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola/mola_metric_maps/src/SparseTreesPointCloud.cpp:41", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:21", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:22", "build"], ["include", "mrpt/math/CHistogram.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:23", "build"], ["include", "mrpt/math/distributions.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:24", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:25", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:26", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:27", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:28", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:29", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:30", "build"], ["include", "mrpt/viz/CBox.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:31", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:32", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:33", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:34", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola/mola_metric_maps/src/SparseVoxelPointCloud.cpp:41", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/TSDF.cpp:30", "build"], ["include", "mrpt/core/bits_math.h", "mola/mola_metric_maps/src/TSDF.cpp:31", "build"], ["include", "mrpt/img/color_maps.h", "mola/mola_metric_maps/src/TSDF.cpp:32", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/src/TSDF.cpp:33", "build"], ["include", "mrpt/math/geometry.h", "mola/mola_metric_maps/src/TSDF.cpp:34", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/src/TSDF.cpp:35", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_metric_maps/src/TSDF.cpp:36", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/TSDF.cpp:37", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_metric_maps/src/TSDF.cpp:38", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/TSDF.cpp:39", "build"], ["include", "mrpt/system/os.h", "mola/mola_metric_maps/src/TSDF.cpp:40", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola/mola_metric_maps/src/TSDF.cpp:41", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/src/TSDF.cpp:42", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/src/TSDF.cpp:43", "build"], ["include", "mrpt/viz/CSetOfTriangles.h", "mola/mola_metric_maps/src/TSDF.cpp:44", "build"], ["include", "tsl/robin_map.h", "mola/mola_metric_maps/src/VoxelHashIndex.cpp:38", "build"], ["include", "mrpt/config/CConfigFileBase.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:21", "build"], ["include", "mrpt/core/bits_math.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:22", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:23", "build"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:24", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:25", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:26", "build"], ["include", "Eigen/Dense", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:28", "build"], ["include", "tbb/blocked_range.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:40", "build"], ["include", "tbb/parallel_for.h", "mola/mola_metric_maps/src/VoxelStatsMap.cpp:41", "build"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/src/closest_matches.h:29", "build"], ["include", "mp2p_icp/Pairings.h", "mola/mola_metric_maps/src/cov_diagnostics.h:26", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola/mola_metric_maps/src/cov_diagnostics.h:27", "build"], ["include", "Eigen/Eigenvalues", "mola/mola_metric_maps/src/cov_diagnostics.h:29", "build"], ["include", "Eigen/Dense", "mola/mola_metric_maps/src/covariance_shape.h:29", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_metric_maps/src/register.cpp:36", "build"], ["include", "mrpt/rtti/CObject.h", "mola/mola_metric_maps/src/register.cpp:37", "build"], ["include", "mrpt/core/bits_math.h", "mola/mola_metric_maps/src/view_direction_test.h:22", "build"], ["include", "Eigen/Dense", "mola/mola_metric_maps/src/view_direction_test.h:24", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/incrementalpointcloud_test_scans.h:21", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/incrementalpointcloud_test_scans.h:22", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola/mola_metric_maps/tests/incrementalpointcloud_test_scans.h:23", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/tests/test-covariance-shape.cpp:17", "test"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_hashedvoxels.cpp:21", "test"], ["include", "mrpt/obs/stock_observations.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_hashedvoxels.cpp:22", "test"], ["include", "mrpt/viz/Scene.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_hashedvoxels.cpp:23", "test"], ["include", "mrpt/config/CConfigFileMemory.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:39", "test"], ["include", "mrpt/core/bits_math.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:40", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:41", "test"], ["include", "mrpt/core/format.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:42", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:43", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:44", "test"], ["include", "mrpt/obs/CRawlog.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:45", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:46", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:47", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:48", "test"], ["include", "mrpt/system/filesystem.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:49", "test"], ["include", "Eigen/Dense", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-covcache.cpp:51", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:36", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:37", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:38", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:39", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud-stress.cpp:40", "test"], ["include", "mrpt/config/CConfigFileMemory.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:21", "test"], ["include", "mrpt/io/CFileInputStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:22", "test"], ["include", "mrpt/io/CFileOutputStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:23", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:24", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:25", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:26", "test"], ["include", "mrpt/poses/CPose2D.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:27", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:28", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:29", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:30", "test"], ["include", "mrpt/system/filesystem.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_incrementalpointcloud.cpp:31", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_index3d_hash.cpp:21", "test"], ["include", "mp2p_icp/NearestPointWithCovCapable.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:22", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:23", "test"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:24", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:26", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:27", "test"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:28", "test"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_keyframemap.cpp:29", "test"], ["include", "mrpt/core/get_env.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_ndt.cpp:21", "test"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_ndt.cpp:22", "test"], ["include", "mrpt/obs/stock_observations.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_ndt.cpp:23", "test"], ["include", "mrpt/viz/Scene.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_ndt.cpp:24", "test"], ["include", "mrpt/config/CConfigFileMemory.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:21", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:22", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:23", "test"], ["include", "mrpt/math/geometry.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:24", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:25", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:26", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:27", "test"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:28", "test"], ["include", "mrpt/viz/CSetOfTriangles.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_tsdf.cpp:29", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxel_indexing.cpp:25", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxel_indexing.cpp:26", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:21", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:22", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:23", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:24", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:25", "test"], ["include", "Eigen/Dense", "mola/mola_metric_maps/tests/test-mola_metric_maps_voxelstatsmap.cpp:27", "test"], ["include", "mrpt/config/CConfigFileMemory.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:26", "test"], ["include", "mrpt/core/Clock.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:27", "test"], ["include", "mrpt/maps/COccupancyGridMap2D.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:28", "test"], ["include", "mrpt/maps/CSimpleMap.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:29", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:30", "test"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:31", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:32", "test"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:33", "test"], ["include", "mrpt/obs/stock_observations.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:34", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:35", "test"], ["include", "mrpt/poses/CPose3DPDFGaussian.h", "mola/mola_metric_maps/tests/test-options-ini-io.cpp:36", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:25", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:26", "test"], ["include", "mrpt/math/TPoint3D.h", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:27", "test"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:28", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:29", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_metric_maps/tests/test-sensor-pose-insertion.cpp:30", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-serialization.cpp:24", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-serialization.cpp:25", "test"], ["include", "mrpt/io/CMemoryStream.h", "mola/mola_metric_maps/tests/test-sparsevoxelpointcloud.cpp:21", "test"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_metric_maps/tests/test-sparsevoxelpointcloud.cpp:22", "test"], ["include", "mrpt/obs/stock_observations.h", "mola/mola_metric_maps/tests/test-sparsevoxelpointcloud.cpp:23", "test"], ["include", "mrpt/serialization/CArchive.h", "mola/mola_metric_maps/tests/test-sparsevoxelpointcloud.cpp:24", "test"], ["include", "mrpt/viz/Scene.h", "mola/mola_metric_maps/tests/test-sparsevoxelpointcloud.cpp:25", "test"], ["include", "mrpt/core/exceptions.h", "mola/mola_metric_maps/tests/test-voxelmaps-likelihood.cpp:22", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_metric_maps/tests/test-voxelmaps-likelihood.cpp:23", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_metric_maps/tests/test-voxelmaps-likelihood.cpp:24", "test"]]
+  },
+  "mola_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 18,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 26,
+     "license": 9,
+     "maintainer": 8,
+     "member_of_group": 24,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mrpt_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 9]],
+    "line": 3,
+    "maintainer": [["Jose Luis Blanco-Claraco", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["mola_msgs", 4]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["3.8.0", null, 5]]
+   },
+   "path": "mola/mola_msgs",
+   "refs": [["find_package", "ament_cmake", "mola/mola_msgs/CMakeLists.txt:18", "build"], ["find_package", "rosidl_default_generators", "mola/mola_msgs/CMakeLists.txt:24", "build"], ["find_package", "geometry_msgs", "mola/mola_msgs/CMakeLists.txt:25", "build"]]
+  },
+  "mola_pose_list": {
+   "compiles": true,
+   "include": {
+    "mola_pose_list": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 25,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 22,
+     "export": 26,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mrpt_poses",
+      null,
+      {},
+      20
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_pose_list",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_pose_list", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_pose_list",
+   "refs": [["find_package", "mola_common", "mola/mola_pose_list/CMakeLists.txt:17", "build"], ["find_package", "mrpt_maps", "mola/mola_pose_list/CMakeLists.txt:20", "build"], ["find_package", "mrpt_poses", "mola/mola_pose_list/CMakeLists.txt:21", "build"], ["include", "mrpt/core/round.h", "mola/mola_pose_list/include/mola_pose_list/HashedSetSE3.h:21", "build"], ["include", "mrpt/math/TPose3D.h", "mola/mola_pose_list/include/mola_pose_list/HashedSetSE3.h:22", "build"], ["include", "mrpt/math/wrap2pi.h", "mola/mola_pose_list/include/mola_pose_list/HashedSetSE3.h:23", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_pose_list/include/mola_pose_list/SearchablePoseList.h:20", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_pose_list/include/mola_pose_list/SearchablePoseList.h:21", "build"], ["include", "mrpt/system/os.h", "mola/mola_pose_list/src/HashedSetSE3.cpp:21", "build"], ["include", "mrpt/poses/Lie/SO.h", "mola/mola_pose_list/src/SearchablePoseList.cpp:20", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_pose_list/tests/test-hashed-set-se3.cpp:21", "test"], ["include", "mrpt/math/wrap2pi.h", "mola/mola_pose_list/tests/test-hashed-set-se3.cpp:22", "test"], ["include", "mrpt/poses/Lie/SE.h", "mola/mola_pose_list/tests/test-searchable-pose-list.cpp:21", "test"]]
+  },
+  "mola_relocalization": {
+   "compiles": true,
+   "include": {
+    "mola_relocalization": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 31]],
+    "children": {
+     "buildtool_depend": 29,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 26,
+     "export": 30,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "test_depend": 24,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mp2p_icp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mola_pose_list",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "mola_test_datasets",
+      null,
+      {},
+      24
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      26
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_relocalization",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_relocalization", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_relocalization",
+   "refs": [["find_package", "mola_common", "mola/mola_relocalization/CMakeLists.txt:17", "build"], ["find_package", "mrpt_obs", "mola/mola_relocalization/CMakeLists.txt:20", "build"], ["find_package", "mrpt_maps", "mola/mola_relocalization/CMakeLists.txt:21", "build"], ["find_package", "mp2p_icp", "mola/mola_relocalization/CMakeLists.txt:22", "build"], ["find_package", "mola_pose_list", "mola/mola_relocalization/CMakeLists.txt:23", "build"], ["find_package", "mola_test_datasets", "mola/mola_relocalization/CMakeLists.txt:25", "build"], ["include", "mola_pose_list/HashedSetSE3.h", "mola/mola_relocalization/include/mola_relocalization/relocalization.h:20", "build"], ["include", "mp2p_icp/ICP.h", "mola/mola_relocalization/include/mola_relocalization/relocalization.h:21", "build"], ["include", "mp2p_icp/Parameters.h", "mola/mola_relocalization/include/mola_relocalization/relocalization.h:22", "build"], ["include", "mp2p_icp/metricmap.h", "mola/mola_relocalization/include/mola_relocalization/relocalization.h:23", "build"], ["include", "mrpt/math/TPose2D.h", "mola/mola_relocalization/include/mola_relocalization/relocalization.h:24", "build"], ["include", "mrpt/obs/CSensoryFrame.h", "mola/mola_relocalization/include/mola_relocalization/relocalization.h:25", "build"], ["include", "mrpt/poses/CPosePDFGrid.h", "mola/mola_relocalization/include/mola_relocalization/relocalization.h:26", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_relocalization/src/RelocalizationICP_SE2.cpp:20", "build"], ["include", "mrpt/core/WorkerThreadsPool.h", "mola/mola_relocalization/src/RelocalizationICP_SE2.cpp:21", "build"], ["include", "mrpt/math/wrap2pi.h", "mola/mola_relocalization/src/RelocalizationICP_SE2.cpp:22", "build"], ["include", "mrpt/version.h", "mola/mola_relocalization/src/RelocalizationICP_SE2.cpp:23", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_relocalization/src/RelocalizationLikelihood_SE2.cpp:20", "build"], ["include", "mrpt/core/WorkerThreadsPool.h", "mola/mola_relocalization/src/RelocalizationLikelihood_SE2.cpp:21", "build"], ["include", "mrpt/version.h", "mola/mola_relocalization/src/RelocalizationLikelihood_SE2.cpp:22", "build"], ["include", "mrpt/core/Clock.h", "mola/mola_relocalization/src/find_best_poses_se2.cpp:20", "build"], ["include", "mrpt/core/WorkerThreadsPool.h", "mola/mola_relocalization/src/find_best_poses_se2.cpp:21", "build"], ["include", "mrpt/version.h", "mola/mola_relocalization/src/find_best_poses_se2.cpp:22", "build"], ["include", "mp2p_icp/icp_pipeline_from_yaml.h", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:19", "test"], ["include", "mrpt/containers/yaml.h", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:20", "test"], ["include", "mrpt/core/get_env.h", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:21", "test"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:22", "test"], ["include", "mrpt/math/wrap2pi.h", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:23", "test"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:24", "test"], ["include", "mrpt/random/RandomGenerators.h", "mola/mola_relocalization/tests/test-relocalization-icp-se2-synthetic.cpp:25", "test"], ["include", "mrpt/core/bits_math.h", "mola/mola_relocalization/tests/test-relocalization-se2-kitti.cpp:21", "test"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_relocalization/tests/test-relocalization-se2-kitti.cpp:22", "test"], ["include", "mrpt/obs/CRawlog.h", "mola/mola_relocalization/tests/test-relocalization-se2-kitti.cpp:23", "test"], ["include", "mrpt/system/filesystem.h", "mola/mola_relocalization/tests/test-relocalization-se2-kitti.cpp:24", "test"]]
+  },
+  "mola_traj_tools": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 24,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 21,
+     "export": 25,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_poses",
+      null,
+      {},
+      19
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      21
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_traj_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_traj_tools", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_traj_tools",
+   "refs": [["find_package", "mola_common", "mola/mola_traj_tools/CMakeLists.txt:17", "build"], ["find_package", "mrpt_poses", "mola/mola_traj_tools/CMakeLists.txt:20", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_traj_tools/src/traj_rebase.cpp:13", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_traj_tools/src/traj_rebase.cpp:14", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola/mola_traj_tools/src/traj_rebase.cpp:15", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_traj_tools/src/traj_tf_left.cpp:13", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_traj_tools/src/traj_tf_left.cpp:14", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola/mola_traj_tools/src/traj_tf_left.cpp:15", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_traj_tools/src/traj_tf_right.cpp:13", "build"], ["include", "mrpt/poses/CPose3D.h", "mola/mola_traj_tools/src/traj_tf_right.cpp:14", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola/mola_traj_tools/src/traj_tf_right.cpp:15", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_traj_tools/src/traj_tum2ypr.cpp:13", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola/mola_traj_tools/src/traj_tum2ypr.cpp:14", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_traj_tools/src/traj_ypr2tum.cpp:13", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola/mola_traj_tools/src/traj_ypr2tum.cpp:14", "build"]]
+  },
+  "mola_viz": {
+   "compiles": true,
+   "include": {
+    "mola_viz": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 29]],
+    "children": {
+     "buildtool_depend": 27,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 24,
+     "export": 28,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mrpt_gui",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mrpt_opengl",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_viz",
+      null,
+      {},
+      22
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      24
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_viz",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_viz", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_viz",
+   "refs": [["find_package", "mola_common", "mola/mola_viz/CMakeLists.txt:17", "build"], ["find_package", "mrpt_gui", "mola/mola_viz/CMakeLists.txt:19", "build"], ["find_package", "mrpt_maps", "mola/mola_viz/CMakeLists.txt:20", "build"], ["find_package", "mrpt_opengl", "mola/mola_viz/CMakeLists.txt:21", "build"], ["find_package", "mrpt_viz", "mola/mola_viz/CMakeLists.txt:22", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola/mola_viz/include/mola_viz/MolaViz.h:20", "build"], ["include", "mola_kernel/interfaces/ExecutableBase.h", "mola/mola_viz/include/mola_viz/MolaViz.h:21", "build"], ["include", "mola_kernel/interfaces/VizInterface.h", "mola/mola_viz/include/mola_viz/MolaViz.h:22", "build"], ["include", "mrpt/gui/CDisplayWindowGUI.h", "mola/mola_viz/include/mola_viz/MolaViz.h:23", "build"], ["include", "mola_kernel/assets/mola_icon_64x64.h", "mola/mola_viz/src/MolaViz.cpp:23", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_viz/src/MolaViz.cpp:25", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_viz/src/MolaViz.cpp:26", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_viz/src/MolaViz.cpp:27", "build"], ["include", "mrpt/core/lock_helper.h", "mola/mola_viz/src/MolaViz.cpp:28", "build"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola/mola_viz/src/MolaViz.cpp:29", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_viz/src/MolaViz.cpp:30", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_viz/src/MolaViz.cpp:31", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_viz/src/MolaViz.cpp:32", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola/mola_viz/src/MolaViz.cpp:33", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_viz/src/MolaViz.cpp:34", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola/mola_viz/src/MolaViz.cpp:35", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_viz/src/MolaViz.cpp:36", "build"], ["include", "mrpt/obs/CObservationRotatingScan.h", "mola/mola_viz/src/MolaViz.cpp:37", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_viz/src/MolaViz.cpp:38", "build"], ["include", "mrpt/system/thread_name.h", "mola/mola_viz/src/MolaViz.cpp:39", "build"], ["include", "mrpt/version.h", "mola/mola_viz/src/MolaViz.cpp:40", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_viz/src/MolaViz.cpp:41", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_viz/src/MolaViz.cpp:42", "build"], ["include", "mrpt/viz/Scene.h", "mola/mola_viz/src/MolaViz.cpp:43", "build"], ["include", "mrpt/viz/opengl_fonts.h", "mola/mola_viz/src/MolaViz.cpp:44", "build"], ["include", "mrpt/viz/stock_objects.h", "mola/mola_viz/src/MolaViz.cpp:45", "build"]]
+  },
+  "mola_viz_imgui": {
+   "compiles": true,
+   "include": {
+    "mola_viz_imgui": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 30]],
+    "children": {
+     "buildtool_depend": 28,
+     "depend": 14,
+     "description": 6,
+     "doc_depend": 26,
+     "export": 29,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "mrpt_opengl",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_gui",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mrpt_viz",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mrpt_imgui",
+      null,
+      {
+       "version_gte": "3.5.0"
+      },
+      20
+     ],
+     [
+      "depend",
+      "libglfw3-dev",
+      null,
+      {},
+      22
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      26
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola_viz_imgui",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPLv3", "LICENSE", true, 9]],
+    "line": 3,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_viz_imgui", 4]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["3.8.0", null, 5]]
+   },
+   "path": "mola/mola_viz_imgui",
+   "refs": [["find_package", "mola_common", "mola/mola_viz_imgui/CMakeLists.txt:14", "build"], ["find_package", "mrpt_maps", "mola/mola_viz_imgui/CMakeLists.txt:17", "build"], ["find_package", "mrpt_opengl", "mola/mola_viz_imgui/CMakeLists.txt:18", "build"], ["find_package", "mrpt_obs", "mola/mola_viz_imgui/CMakeLists.txt:19", "build"], ["find_package", "mrpt_gui", "mola/mola_viz_imgui/CMakeLists.txt:20", "build"], ["find_package", "mrpt_viz", "mola/mola_viz_imgui/CMakeLists.txt:21", "build"], ["find_package", "mrpt_imgui", "mola/mola_viz_imgui/CMakeLists.txt:22", "build"], ["find_package", "glfw3", "mola/mola_viz_imgui/CMakeLists.txt:26", "build"], ["find_package", "OpenGL", "mola/mola_viz_imgui/CMakeLists.txt:29", "build"], ["find_package", "mrpt_imgui_vendor", "mola/mola_viz_imgui/CMakeLists.txt:41", "build"], ["include", "mola_kernel/LogHub.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGui.h:22", "build"], ["include", "mola_kernel/interfaces/Dataset_UI.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGui.h:23", "build"], ["include", "mola_kernel/interfaces/ExecutableBase.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGui.h:24", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGui.h:26", "build"], ["include", "mola_kernel/interfaces/VizInterface.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGuiCore.h:22", "build"], ["include", "mrpt/imgui/CImGuiSceneView.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGuiCore.h:23", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGuiCore.h:24", "build"], ["include", "mrpt/viz/Scene.h", "mola/mola_viz_imgui/include/mola_viz_imgui/MolaVizImGuiCore.h:25", "build"], ["include", "mola_kernel/interfaces/MetricChannel.h", "mola/mola_viz_imgui/src/MetricsRegistry.h:22", "build"], ["include", "GLFW/glfw3.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:27", "build"], ["include", "mola_kernel/assets/mola_icon_64x64.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:31", "build"], ["include", "mola_kernel/interfaces/OfflineDatasetSource.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:32", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:34", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:35", "build"], ["include", "mrpt/core/initializer.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:36", "build"], ["include", "mrpt/system/string_utils.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:37", "build"], ["include", "mrpt/system/thread_name.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:38", "build"], ["include", "mrpt/viz/CSetOfLines.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:39", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:40", "build"], ["include", "mrpt/viz/stock_objects.h", "mola/mola_viz_imgui/src/MolaVizImGui.cpp:41", "build"], ["include", "GLFW/glfw3.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:23", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:30", "build"], ["include", "mrpt/core/lock_helper.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:31", "build"], ["include", "mrpt/system/datetime.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:32", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:33", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:34", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:35", "build"], ["include", "mrpt/viz/Scene.h", "mola/mola_viz_imgui/src/MolaVizImGuiCore.cpp:36", "build"], ["include", "GLFW/glfw3.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:25", "build"], ["include", "mrpt/imgui/CImGuiSceneView.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:27", "build"], ["include", "mrpt/maps/CGenericPointsMap.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:28", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:29", "build"], ["include", "mrpt/obs/CObservation2DRangeScan.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:30", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:31", "build"], ["include", "mrpt/obs/CObservationGPS.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:32", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:33", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:34", "build"], ["include", "mrpt/obs/CObservationPointCloud.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:35", "build"], ["include", "mrpt/obs/CObservationRotatingScan.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:36", "build"], ["include", "mrpt/obs/CObservationVelodyneScan.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:37", "build"], ["include", "mrpt/obs/customizable_obs_viz.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:38", "build"], ["include", "mrpt/viz/CPointCloudColoured.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:39", "build"], ["include", "mrpt/viz/Scene.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:40", "build"], ["include", "mrpt/viz/stock_objects.h", "mola/mola_viz_imgui/src/MolaVizImGui_handlers.cpp:41", "build"], ["include", "mrpt/core/format.h", "mola/mola_viz_imgui/src/VideoRecorder.cpp:20", "build"], ["include", "mrpt/opengl/opengl_api.h", "mola/mola_viz_imgui/src/VideoRecorder.cpp:21", "build"], ["include", "sys/wait.h", "mola/mola_viz_imgui/src/VideoRecorder.cpp:23", "build"], ["include", "mrpt/system/COutputLogger.h", "mola/mola_viz_imgui/src/VideoRecorder.h:19", "build"]]
+  },
+  "mola_yaml": {
+   "compiles": true,
+   "include": {
+    "mola_yaml": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 25,
+     "depend": 17,
+     "description": 9,
+     "doc_depend": 22,
+     "export": 26,
+     "license": 12,
+     "maintainer": 11,
+     "name": 7,
+     "url": 14,
+     "version": 8
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_containers",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mrpt_system",
+      null,
+      {},
+      20
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 9]],
+    "folder": "mola_yaml",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", "LICENSE", true, 12]],
+    "line": 6,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_yaml", 7]],
+    "root": "package",
+    "url": [["website", 14]],
+    "version": [["3.8.0", null, 8]]
+   },
+   "path": "mola/mola_yaml",
+   "refs": [["find_package", "mola_common", "mola/mola_yaml/CMakeLists.txt:17", "build"], ["find_package", "mrpt_containers", "mola/mola_yaml/CMakeLists.txt:20", "build"], ["find_package", "mrpt_system", "mola/mola_yaml/CMakeLists.txt:21", "build"], ["find_package", "Filesystem", "mola/mola_yaml/CMakeLists.txt:29", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_yaml/include/mola_yaml/yaml_helpers.h:30", "build"], ["include", "mrpt/containers/yaml.h", "mola/mola_yaml/src/yaml_helpers.cpp:21", "build"], ["include", "mrpt/core/exceptions.h", "mola/mola_yaml/src/yaml_helpers.cpp:22", "build"], ["include", "mrpt/core/get_env.h", "mola/mola_yaml/src/yaml_helpers.cpp:23", "build"], ["include", "mrpt/system/filesystem.h", "mola/mola_yaml/src/yaml_helpers.cpp:24", "build"], ["include", "mrpt/system/os.h", "mola/mola_yaml/src/yaml_helpers.cpp:25", "build"], ["include", "mrpt/system/string_utils.h", "mola/mola_yaml/src/yaml_helpers.cpp:26", "build"], ["include", "experimental/filesystem", "mola/mola_yaml/src/yaml_helpers.cpp:36", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "mola",
+ "updated": "2026-12-18T12:25:34Z",
+ "url": "https://github.com/MOLAorg/mola.git",
+ "version": "develop",
+ "warn": 83
+}

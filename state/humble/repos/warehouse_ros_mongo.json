@@ -1,0 +1,170 @@
+{
+ "commit": "32f8fc5dd245077b9c09e93efc8625b9f599f271",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "warehouse_ros_mongo": {
+   "deny": [],
+   "fingerprint": "fb53eff7cf91212265ee",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["warehouse_ros_mongo/package.xml:1"], []],
+    ["transitive-only", "geometry_msgs", "test", "include", ["warehouse_ros_mongo/test/test_mongo_helpers.h:29"], ["warehouse_ros"]],
+    ["transitive-only", "pluginlib", "build", "include", ["warehouse_ros_mongo/src/database_connection.cpp:38"], ["warehouse_ros"]]
+   ]
+  }
+ },
+ "packages": {
+  "warehouse_ros_mongo": {
+   "compiles": true,
+   "include": {
+    "warehouse_ros_mongo": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 7,
+     "build_depend": 17,
+     "buildtool_depend": 14,
+     "depend": 19,
+     "description": 4,
+     "export": 33,
+     "license": 11,
+     "maintainer": 9,
+     "name": 2,
+     "test_depend": 25,
+     "url": 12,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "libmongoclient-dev",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "warehouse_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "class_loader",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_index_cpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "warehouse_ros_mongo",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 1,
+    "maintainer": [["MoveIt Release Team", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["warehouse_ros_mongo", 2]],
+    "root": "package",
+    "url": [[null, 12]],
+    "version": [["2.0.3", null, 3]]
+   },
+   "path": "warehouse_ros_mongo",
+   "refs": [["find_package", "ament_cmake", "warehouse_ros_mongo/CMakeLists.txt:19", "build"], ["find_package", "rclcpp", "warehouse_ros_mongo/CMakeLists.txt:20", "build"], ["find_package", "std_msgs", "warehouse_ros_mongo/CMakeLists.txt:21", "build"], ["find_package", "warehouse_ros", "warehouse_ros_mongo/CMakeLists.txt:22", "build"], ["find_package", "class_loader", "warehouse_ros_mongo/CMakeLists.txt:23", "build"], ["find_package", "MONGODB", "warehouse_ros_mongo/CMakeLists.txt:24", "build"], ["find_package", "ament_cmake_python", "warehouse_ros_mongo/CMakeLists.txt:25", "build"], ["find_package", "rclpy", "warehouse_ros_mongo/CMakeLists.txt:26", "build"], ["find_package", "launch_testing_ament_cmake", "warehouse_ros_mongo/CMakeLists.txt:76", "test"], ["find_package", "ament_cmake_gtest", "warehouse_ros_mongo/CMakeLists.txt:77", "test"], ["find_package", "ament_lint_auto", "warehouse_ros_mongo/CMakeLists.txt:85", "test"], ["find_package", "ament_lint_auto", "warehouse_ros_mongo/CMakeLists.txt:127", "test"], ["include", "warehouse_ros/database_connection.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/database_connection.h:40", "build"], ["include", "warehouse_ros/message_collection.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/message_collection.h:40", "build"], ["include", "malloc/malloc.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/metadata.h:43", "build"], ["include", "warehouse_ros/metadata.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/metadata.h:47", "build"], ["include", "warehouse_ros_mongo/config.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/metadata.h:48", "build"], ["include", "mongo/db/json.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/metadata.h:50", "build"], ["include", "mongo/client/dbclientcursor.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/query_results.h:41", "build"], ["include", "warehouse_ros/query_results.h", "warehouse_ros_mongo/include/warehouse_ros_mongo/query_results.h:42", "build"], ["include", "boost/optional.hpp", "warehouse_ros_mongo/include/warehouse_ros_mongo/query_results.h:43", "build"], ["include", "mongo/client/init.h", "warehouse_ros_mongo/src/database_connection.cpp:37", "build"], ["include", "pluginlib/class_list_macros.hpp", "warehouse_ros_mongo/src/database_connection.cpp:38", "build"], ["include", "std_msgs/msg/string.hpp", "warehouse_ros_mongo/src/message_collection.cpp:37", "build"], ["include", "boost/foreach.hpp", "warehouse_ros_mongo/src/message_collection.cpp:39", "build"], ["include", "mongo/version.h", "warehouse_ros_mongo/src/message_collection.cpp:41", "build"], ["include", "geometry_msgs/msg/pose.hpp", "warehouse_ros_mongo/test/test_mongo_helpers.h:29", "test"], ["include", "warehouse_ros/message_with_metadata.h", "warehouse_ros_mongo/test/test_mongo_helpers.h:30", "test"], ["include", "gtest/gtest.h", "warehouse_ros_mongo/test/test_warehouse_ros_mongo.cpp:39", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "warehouse_ros_mongo",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/ros-planning/warehouse_ros_mongo.git",
+ "version": "ros2",
+ "warn": 3
+}

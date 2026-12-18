@@ -1,0 +1,366 @@
+{
+ "commit": "73cf03684ae3576b40a263ae31bb64a617268aca",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ouster_ros": {
+   "deny": [],
+   "fingerprint": "a6fa07822f2a62b742f6",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "ouster-ros", "manifest", "folder name", ["ouster-ros/ouster-ros/package.xml:4"], []],
+    ["transitive-only", "lifecycle_msgs", "build", "include", ["ouster-ros/ouster-ros/include/ouster_ros/os_sensor_node_base.h:17", "ouster-ros/ouster-ros/src/os_pcap_node.cpp:21", "ouster-ros/ouster-ros/src/os_pcap_node.cpp:22", "ouster-ros/ouster-ros/src/os_sensor_node_base.cpp:12"], ["launch_ros", "rclcpp_lifecycle", "tf2_eigen", "tf2_ros"]],
+    ["transitive-only", "tf2", "build", "include", ["ouster-ros/ouster-ros/src/os_ros.cpp:16", "ouster-ros/ouster-ros/src/os_ros.cpp:18"], ["tf2_eigen", "tf2_ros"]]
+   ]
+  },
+  "ouster_sensor_msgs": {
+   "deny": [],
+   "fingerprint": "ed019dc2f2f79d9f7b87",
+   "unresolved": false,
+   "warn": [
+    ["name-folder", "ouster-sensor-msgs", "manifest", "folder name", ["ouster-ros/ouster-sensor-msgs/package.xml:4"], []]
+   ]
+  }
+ },
+ "packages": {
+  "ouster_ros": {
+   "compiles": true,
+   "include": {
+    "ouster_ros": {
+     "dirs": ["impl"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 47]],
+    "children": {
+     "build_depend": 28,
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 35,
+     "export": 46,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 44,
+     "name": 4,
+     "test_depend": 40,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "class_loader",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "ouster_sensor_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "curl",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "spdlog",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "libjsoncpp-dev",
+      null,
+      {},
+      28
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      29
+     ],
+     [
+      "build_depend",
+      "tf2_eigen",
+      null,
+      {},
+      30
+     ],
+     [
+      "build_depend",
+      "libpcl-all-dev",
+      null,
+      {},
+      31
+     ],
+     [
+      "build_depend",
+      "libtins-dev",
+      null,
+      {},
+      32
+     ],
+     [
+      "build_depend",
+      "libzip-dev",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      35
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "libjsoncpp",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "gtest",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      42
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ouster-ros",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", "LICENSE", true, 8]],
+    "line": 3,
+    "maintainer": [["ouster developers", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 44]],
+    "metapackage": null,
+    "name": [["ouster_ros", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.1", null, 5]]
+   },
+   "path": "ouster-ros/ouster-ros",
+   "refs": [["find_package", "ament_cmake", "ouster-ros/ouster-ros/CMakeLists.txt:10", "build"], ["find_package", "rclcpp", "ouster-ros/ouster-ros/CMakeLists.txt:11", "build"], ["find_package", "rclcpp_components", "ouster-ros/ouster-ros/CMakeLists.txt:12", "build"], ["find_package", "class_loader", "ouster-ros/ouster-ros/CMakeLists.txt:13", "build"], ["find_package", "rclcpp_lifecycle", "ouster-ros/ouster-ros/CMakeLists.txt:14", "build"], ["find_package", "std_msgs", "ouster-ros/ouster-ros/CMakeLists.txt:15", "build"], ["find_package", "sensor_msgs", "ouster-ros/ouster-ros/CMakeLists.txt:16", "build"], ["find_package", "geometry_msgs", "ouster-ros/ouster-ros/CMakeLists.txt:17", "build"], ["find_package", "ouster_sensor_msgs", "ouster-ros/ouster-ros/CMakeLists.txt:18", "build"], ["find_package", "std_srvs", "ouster-ros/ouster-ros/CMakeLists.txt:19", "build"], ["find_package", "rosidl_default_generators", "ouster-ros/ouster-ros/CMakeLists.txt:20", "build"], ["find_package", "Eigen3", "ouster-ros/ouster-ros/CMakeLists.txt:21", "build"], ["find_package", "PCL", "ouster-ros/ouster-ros/CMakeLists.txt:22", "build"], ["find_package", "pcl_conversions", "ouster-ros/ouster-ros/CMakeLists.txt:23", "build"], ["find_package", "tf2_eigen", "ouster-ros/ouster-ros/CMakeLists.txt:24", "build"], ["find_package", "tf2_ros", "ouster-ros/ouster-ros/CMakeLists.txt:25", "build"], ["find_package", "OpenCV", "ouster-ros/ouster-ros/CMakeLists.txt:26", "build"], ["find_package", "OusterSDK", "ouster-ros/ouster-ros/CMakeLists.txt:68", "build"], ["find_package", "ament_cmake_gtest", "ouster-ros/ouster-ros/CMakeLists.txt:211", "test"], ["include", "pcl/point_types.h", "ouster-ros/ouster-ros/include/ouster_ros/color_point.h:11", "build"], ["include", "pcl/point_types.h", "ouster-ros/ouster-ros/include/ouster_ros/common_point_types.h:11", "build"], ["include", "pcl/point_types.h", "ouster-ros/ouster-ros/include/ouster_ros/os_point.h:11", "build"], ["include", "rclcpp/rclcpp.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_processing_node_base.h:13", "build"], ["include", "std_msgs/msg/string.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_processing_node_base.h:14", "build"], ["include", "rclcpp/rclcpp.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:13", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:14", "build"], ["include", "pcl/point_cloud.h", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:17", "build"], ["include", "pcl/point_types.h", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:18", "build"], ["include", "opencv2/opencv.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:19", "build"], ["include", "opencv2/core/eigen.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:20", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:21", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:22", "build"], ["include", "ouster_sensor_msgs/msg/packet_msg.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:28", "build"], ["include", "ouster_sensor_msgs/msg/telemetry.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_ros.h:29", "build"], ["include", "rclcpp/rclcpp.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_sensor_node_base.h:15", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_sensor_node_base.h:16", "build"], ["include", "lifecycle_msgs/srv/change_state.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_sensor_node_base.h:17", "build"], ["include", "std_msgs/msg/string.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_sensor_node_base.h:18", "build"], ["include", "ouster_sensor_msgs/srv/get_metadata.hpp", "ouster-ros/ouster-ros/include/ouster_ros/os_sensor_node_base.h:20", "build"], ["include", "pcl/point_types.h", "ouster-ros/ouster-ros/include/ouster_ros/sensor_point_types.h:20", "build"], ["include", "nonstd/optional.tweak.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/optional-lite/nonstd/optional.hpp:33", "build"], ["include", "tr1/type_traits", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/optional-lite/nonstd/optional.hpp:427", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/cloud_io.h:3", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/compat_ops.h:13", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/eigen.h:13", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/eigen.h:14", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/image_processing.h:11", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/downsample_impl.h:3", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/json_tools.h:17", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/json_tools.h:18", "build"], ["include", "jsoncons_ext/jsonpath/json_query.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/json_tools.h:19", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/json_tools.h:27", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/lidar_scan_impl.h:8", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/threadsafe_queue.h:13", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/impl/transform_typedefs.h:3", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/io_type.h:10", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/lidar_scan.h:8", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/metadata.h:14", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/normals.h:11", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/open_source.h:11", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/pose_conversion.h:1", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/pose_util.h:3", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/pose_util.h:7", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/scan_source.h:13", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/typedefs.h:2", "build"], ["include", "unsupported/Eigen/CXX11/Tensor", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/typedefs.h:3", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/types.h:11", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/types.h:22", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/zone.h:10", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/include/ouster/zrb.h:7", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/compat_ops.cpp:14", "build"], ["include", "sys/socket.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/compat_ops.cpp:26", "build"], ["include", "sys/stat.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/compat_ops.cpp:27", "build"], ["include", "sys/types.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/compat_ops.cpp:28", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/image_processing.cpp:8", "build"], ["include", "Eigen/LU", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/image_processing.cpp:9", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/io_type.cpp:10", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/json_tools.cpp:11", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/json_tools.cpp:12", "build"], ["include", "jsoncons_ext/jsonpath/json_query.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/json_tools.cpp:13", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/lidar_scan.cpp:8", "build"], ["include", "spdlog/fmt/bundled/args.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/logging.cpp:3", "build"], ["include", "spdlog/sinks/basic_file_sink.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/logging.cpp:4", "build"], ["include", "spdlog/sinks/ringbuffer_sink.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/logging.cpp:5", "build"], ["include", "spdlog/sinks/rotating_file_sink.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/logging.cpp:6", "build"], ["include", "spdlog/sinks/stdout_sinks.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/logging.cpp:7", "build"], ["include", "spdlog/spdlog.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/logging.cpp:8", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/metadata.cpp:25", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/metadata.cpp:26", "build"], ["include", "jsoncons_ext/jsonpath/json_query.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/metadata.cpp:27", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/metadata.cpp:29", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/normals.cpp:3", "build"], ["include", "Eigen/Geometry", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/normals.cpp:4", "build"], ["include", "Eigen/Geometry", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/open_source.cpp:8", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/open_source.cpp:15", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/open_source.cpp:16", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/open_source.cpp:19", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/sensor_info.cpp:10", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/sensor_info.cpp:11", "build"], ["include", "jsoncons_ext/jsonpath/json_query.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/sensor_info.cpp:12", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/sensor_info.cpp:14", "build"], ["include", "ouster/impl/build.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/sensor_info.cpp:22", "build"], ["include", "openssl/evp.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/sha256.cpp:3", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/types.cpp:16", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/types.cpp:17", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/types.cpp:18", "build"], ["include", "ouster/impl/build.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/types.cpp:27", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/zone_monitor.cpp:13", "build"], ["include", "jsoncons_ext/jsonschema/jsonschema.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/zone_monitor.cpp:14", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/zone_render_mini.cpp:5", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_client/src/zone_render_mini.cpp:6", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/deskew_method.h:9", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/deskew_method.h:12", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/absolute_point_constraint_impl.h:3", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/absolute_point_constraint_impl.h:4", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/absolute_point_constraint_impl.h:6", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/absolute_pose_constraint_impl.h:3", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/absolute_pose_constraint_impl.h:4", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/absolute_pose_constraint_impl.h:6", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/constraint_impl.h:3", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/constraint_impl.h:5", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/point_to_point_constraint_impl.h:3", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/point_to_point_constraint_impl.h:4", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/point_to_point_constraint_impl.h:6", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/pose_to_pose_constraint_impl.h:3", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/pose_to_pose_constraint_impl.h:4", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/pose_to_pose_constraint_impl.h:6", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/impl/utils.h:3", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/pose_optimizer.h:3", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/include/ouster/pose_optimizer_constraint.h:3", "build"], ["include", "ceres/ceres.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_point_constraint_impl.cpp:3", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_point_constraint_impl.cpp:4", "build"], ["include", "ceres/loss_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_point_constraint_impl.cpp:5", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_point_constraint_impl.cpp:6", "build"], ["include", "ceres/ceres.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_pose_constraint_impl.cpp:3", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_pose_constraint_impl.cpp:4", "build"], ["include", "ceres/loss_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_pose_constraint_impl.cpp:5", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/absolute_pose_constraint_impl.cpp:6", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/active_time_correction.h:9", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/constraint_config.cpp:3", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/constraint_config.cpp:5", "build"], ["include", "jsoncons_ext/jsonpath/json_query.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/constraint_config.cpp:6", "build"], ["include", "kiss_icp/core/Registration.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_icp.h:5", "build"], ["include", "kiss_icp/core/Threshold.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_icp.h:6", "build"], ["include", "kiss_icp/core/VoxelHashMap.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_icp.h:7", "build"], ["include", "kiss_icp/core/VoxelUtils.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_icp.h:8", "build"], ["include", "kiss_icp/pipeline/KissICP.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_icp.h:9", "build"], ["include", "sophus/se3.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_icp.h:10", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_localization.h:3", "build"], ["include", "Eigen/Dense", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/kiss_slam.h:3", "build"], ["include", "ceres/ceres.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/point_to_point_constraint_impl.cpp:3", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/point_to_point_constraint_impl.cpp:4", "build"], ["include", "ceres/loss_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/point_to_point_constraint_impl.cpp:5", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/point_to_point_constraint_impl.cpp:6", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:16", "build"], ["include", "ceres/ceres.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:34", "build"], ["include", "ceres/loss_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:35", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:36", "build"], ["include", "ceres/solver.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:37", "build"], ["include", "ceres/version.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:38", "build"], ["include", "ceres/local_parameterization.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:42", "build"], ["include", "ceres/manifold.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_optimizer.cpp:44", "build"], ["include", "ceres/ceres.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_to_pose_constraint_impl.cpp:3", "build"], ["include", "ceres/cost_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_to_pose_constraint_impl.cpp:4", "build"], ["include", "ceres/loss_function.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_to_pose_constraint_impl.cpp:5", "build"], ["include", "ceres/problem.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/pose_to_pose_constraint_impl.cpp:6", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/slam_util.cpp:9", "build"], ["include", "Eigen/Core", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/slam_util.h:7", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/slam_util.h:8", "build"], ["include", "sophus/se3.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/slam_util.h:9", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/trajectory.cpp:11", "build"], ["include", "kiss_icp/core/Registration.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/utils.cpp:10", "build"], ["include", "kiss_icp/core/VoxelHashMap.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_mapping/src/utils.cpp:11", "build"], ["include", "os_sensor/common_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/basics.h:9", "build"], ["include", "os_sensor/collation_stream_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/basics.h:10", "build"], ["include", "os_sensor/lidar_scan_stream_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/basics.h:11", "build"], ["include", "os_sensor/lidar_sensor_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/basics.h:12", "build"], ["include", "flatbuffers/flatbuffers.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/fb_utils.h:13", "build"], ["include", "os_sensor/lidar_scan_stream_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/fb_utils.h:21", "build"], ["include", "os_sensor/lidar_sensor_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/fb_utils.h:22", "build"], ["include", "os_sensor/common_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/png_tools.h:14", "build"], ["include", "os_sensor/lidar_scan_stream_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/impl/png_tools.h:15", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/osf_scan_source.h:12", "build"], ["include", "ouster/impl/build.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/osf_scan_source.h:16", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/reader.h:15", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/include/ouster/osf/stream_lidar_scan.h:13", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/async_writer.cpp:8", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/basics.cpp:20", "build"], ["include", "sys/mman.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/compat_ops.cpp:29", "build"], ["include", "sys/stat.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/compat_ops.cpp:30", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/fb_common.h:7", "build"], ["include", "os_sensor/common_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/fb_common.h:10", "build"], ["include", "os_sensor/lidar_scan_stream_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/fb_common.h:11", "build"], ["include", "flatbuffers/flatbuffers.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/meta_extrinsics.cpp:14", "build"], ["include", "os_sensor/extrinsics_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/meta_extrinsics.cpp:15", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/meta_lidar_sensor.cpp:9", "build"], ["include", "jsoncons/json_parser.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/meta_lidar_sensor.cpp:10", "build"], ["include", "flatbuffers/flatbuffers.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/meta_lidar_sensor.cpp:17", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/meta_streaming_info.cpp:12", "build"], ["include", "streaming/streaming_info_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/meta_streaming_info.cpp:25", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/operations.cpp:12", "build"], ["include", "jsoncons/json_parser.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/operations.cpp:13", "build"], ["include", "Eigen/Eigen", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/png_tools.cpp:11", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/reader.cpp:13", "build"], ["include", "os_sensor/sensor_info_stream_generated.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/sensor_info_stream.cpp:12", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_osf/src/stream_lidar_scan.cpp:16", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/include/ouster/indexed_pcap_reader.h:10", "build"], ["include", "ouster/impl/build.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/include/ouster/pcap_scan_source.h:16", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/indexed_pcap_reader.cpp:7", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/indexed_pcap_reader.cpp:13", "build"], ["include", "tins/arp.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:32", "build"], ["include", "tins/constants.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:33", "build"], ["include", "tins/detail/pdu_helpers.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:34", "build"], ["include", "tins/dot11/dot11_base.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:35", "build"], ["include", "tins/dot1q.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:36", "build"], ["include", "tins/eapol.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:37", "build"], ["include", "tins/ethernetII.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:38", "build"], ["include", "tins/icmp.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:39", "build"], ["include", "tins/icmpv6.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:40", "build"], ["include", "tins/ieee802_3.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:41", "build"], ["include", "tins/ip.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:42", "build"], ["include", "tins/ipsec.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:43", "build"], ["include", "tins/ipv6.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:44", "build"], ["include", "tins/loopback.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:45", "build"], ["include", "tins/mpls.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:46", "build"], ["include", "tins/pdu_allocator.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:47", "build"], ["include", "tins/ppi.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:48", "build"], ["include", "tins/pppoe.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:49", "build"], ["include", "tins/radiotap.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:50", "build"], ["include", "tins/rawpdu.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:51", "build"], ["include", "tins/sll.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:52", "build"], ["include", "tins/tcp.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:53", "build"], ["include", "tins/udp.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.cpp:54", "build"], ["include", "tins/ip.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.h:33", "build"], ["include", "tins/ip_address.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.h:34", "build"], ["include", "tins/macros.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.h:35", "build"], ["include", "tins/pdu.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/ip_reassembler.h:36", "build"], ["include", "arpa/inet.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/pcap.cpp:35", "build"], ["include", "sys/time.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/pcap.cpp:36", "build"], ["include", "pcap/bpf.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/pcap.cpp:43", "build"], ["include", "pcap/dlt.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/pcap.cpp:45", "build"], ["include", "pcap/pcap.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/pcap.cpp:47", "build"], ["include", "tins/tins.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_pcap/src/pcap.cpp:48", "build"], ["include", "arpa/inet.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/include/ouster/impl/netcompat.h:34", "build"], ["include", "netinet/in.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/include/ouster/impl/netcompat.h:36", "build"], ["include", "sys/select.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/include/ouster/impl/netcompat.h:37", "build"], ["include", "sys/socket.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/include/ouster/impl/netcompat.h:38", "build"], ["include", "sys/time.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/include/ouster/impl/netcompat.h:39", "build"], ["include", "sys/types.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/include/ouster/impl/netcompat.h:40", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/include/ouster/sensor_http.h:18", "build"], ["include", "jsoncons/basic_json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/client.cpp:32", "build"], ["include", "curl/curl.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/curl_client.h:1", "build"], ["include", "curl/easy.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/curl_client.h:2", "build"], ["include", "sys/socket.h", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/netcompat.cpp:31", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/sensor_http.cpp:3", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/sensor_http_imp.cpp:4", "build"], ["include", "jsoncons/json_type.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/sensor_http_imp.cpp:5", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/sensor_http_imp.cpp:7", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/sensor_http_imp.h:14", "build"], ["include", "jsoncons/json.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/sensor_packet_source.cpp:17", "build"], ["include", "nonstd/optional.hpp", "ouster-ros/ouster-ros/ouster-sdk/ouster_sensor/src/sensor_packet_source.cpp:21", "build"], ["include", "sensor_msgs/image_encodings.hpp", "ouster-ros/ouster-ros/src/image_processor.h:17", "build"], ["include", "pcl_conversions/pcl_conversions.h", "ouster-ros/ouster-ros/src/lidar_packet_handler.h:17", "build"], ["include", "rclcpp/rclcpp.hpp", "ouster-ros/ouster-ros/src/lidar_packet_handler.h:18", "build"], ["include", "sensor_msgs/msg/imu.hpp", "ouster-ros/ouster-ros/src/os_cloud_node.cpp:15", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "ouster-ros/ouster-ros/src/os_cloud_node.cpp:16", "build"], ["include", "ouster_sensor_msgs/msg/packet_msg.hpp", "ouster-ros/ouster-ros/src/os_cloud_node.cpp:18", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ouster-ros/ouster-ros/src/os_cloud_node.cpp:279", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ouster-ros/ouster-ros/src/os_driver_node.cpp:299", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ouster-ros/ouster-ros/src/os_image_node.cpp:152", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "ouster-ros/ouster-ros/src/os_pcap_node.cpp:21", "build"], ["include", "lifecycle_msgs/srv/change_state.hpp", "ouster-ros/ouster-ros/src/os_pcap_node.cpp:22", "build"], ["include", "ouster_sensor_msgs/msg/packet_msg.h", "ouster-ros/ouster-ros/src/os_pcap_node.cpp:23", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ouster-ros/ouster-ros/src/os_pcap_node.cpp:311", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ouster-ros/ouster-ros/src/os_replay_node.cpp:141", "build"], ["include", "tf2/LinearMath/Transform.hpp", "ouster-ros/ouster-ros/src/os_ros.cpp:16", "build"], ["include", "tf2/LinearMath/Transform.h", "ouster-ros/ouster-ros/src/os_ros.cpp:18", "build"], ["include", "tf2_eigen/tf2_eigen.hpp", "ouster-ros/ouster-ros/src/os_ros.cpp:22", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ouster-ros/ouster-ros/src/os_sensor_node.cpp:1195", "build"], ["include", "std_srvs/srv/empty.hpp", "ouster-ros/ouster-ros/src/os_sensor_node.h:24", "build"], ["include", "ouster_sensor_msgs/msg/packet_msg.hpp", "ouster-ros/ouster-ros/src/os_sensor_node.h:25", "build"], ["include", "ouster_sensor_msgs/srv/get_config.hpp", "ouster-ros/ouster-ros/src/os_sensor_node.h:26", "build"], ["include", "ouster_sensor_msgs/srv/set_config.hpp", "ouster-ros/ouster-ros/src/os_sensor_node.h:27", "build"], ["include", "ouster/impl/build.h", "ouster-ros/ouster-ros/src/os_sensor_node_base.cpp:10", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "ouster-ros/ouster-ros/src/os_sensor_node_base.cpp:12", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "ouster-ros/ouster-ros/src/os_static_transforms_broadcaster.h:11", "build"], ["include", "pcl_conversions/pcl_conversions.h", "ouster-ros/ouster-ros/src/point_cloud_compose.h:3", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "ouster-ros/ouster-ros/src/point_cloud_compose.h:4", "build"], ["include", "pcl_conversions/pcl_conversions.h", "ouster-ros/ouster-ros/src/point_meta_helpers.h:14", "build"], ["include", "gtest/gtest.h", "ouster-ros/ouster-ros/test/lock_free_ring_buffer_test.cpp:4", "test"], ["include", "gtest/gtest.h", "ouster-ros/ouster-ros/test/point_accessor_test.cpp:1", "test"], ["include", "gtest/gtest.h", "ouster-ros/ouster-ros/test/point_cloud_compose_test.cpp:1", "test"], ["include", "gtest/gtest.h", "ouster-ros/ouster-ros/test/point_transform_test.cpp:1", "test"], ["include", "gtest/gtest.h", "ouster-ros/ouster-ros/test/test_main.cpp:1", "test"]]
+  },
+  "ouster_sensor_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 14,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 24,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 19,
+     "name": 4,
+     "test_depend": 21,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ouster-sensor-msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 3,
+    "maintainer": [["ouster developers", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 19]],
+    "metapackage": null,
+    "name": [["ouster_sensor_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.15.1", null, 5]]
+   },
+   "path": "ouster-ros/ouster-sensor-msgs",
+   "refs": [["find_package", "ament_cmake", "ouster-ros/ouster-sensor-msgs/CMakeLists.txt:5", "build"], ["find_package", "std_msgs", "ouster-ros/ouster-sensor-msgs/CMakeLists.txt:6", "build"], ["find_package", "rosidl_default_generators", "ouster-ros/ouster-sensor-msgs/CMakeLists.txt:7", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ouster-ros",
+ "updated": "2026-12-16T02:52:17Z",
+ "url": "https://github.com/ouster-lidar/ouster-ros.git",
+ "version": "rolling-devel",
+ "warn": 4
+}

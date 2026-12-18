@@ -1,0 +1,562 @@
+{
+ "commit": "92f5fc5a81536c2142ba9324fbea689bee9b3b86",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "vizanti": {
+   "deny": [],
+   "fingerprint": "66beb6172aa01525cb32",
+   "unresolved": false,
+   "warn": []
+  },
+  "vizanti_cpp": {
+   "deny": [],
+   "fingerprint": "c0c6c5974721ca17c448",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "find_package, include", ["vizanti/vizanti_cpp/CMakeLists.txt:12", "vizanti/vizanti_cpp/src/tf_consolidator.cpp:10"], ["tf2_msgs"]]
+   ]
+  },
+  "vizanti_demos": {
+   "deny": [],
+   "fingerprint": "91bcee06234711af34e2",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "tf2_msgs", "build", "find_package", ["vizanti/vizanti_demos/CMakeLists.txt:20"], ["tf2_ros"]]
+   ]
+  },
+  "vizanti_msgs": {
+   "deny": [],
+   "fingerprint": "8ac5f2495bacbb609cc3",
+   "unresolved": false,
+   "warn": []
+  },
+  "vizanti_server": {
+   "deny": [],
+   "fingerprint": "56ed05cd1e5e6188f004",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "vizanti": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 12,
+     "description": 4,
+     "exec_depend": 14,
+     "export": 17,
+     "license": 7,
+     "maintainer": 5,
+     "name": 2,
+     "url": 9,
+     "version": 3
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_core",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "vizanti_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "vizanti_server",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "vizanti",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 7]],
+    "line": 1,
+    "maintainer": [["MoffKalast", true, 5], ["Alastair Bradford", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vizanti", 2]],
+    "root": "package",
+    "url": [["bugtracker", 9], ["repository", 10]],
+    "version": [["0.1.0", null, 3]]
+   },
+   "path": "vizanti/vizanti",
+   "refs": [["find_package", "ament_cmake_core", "vizanti/vizanti/CMakeLists.txt:3", "build"]]
+  },
+  "vizanti_cpp": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "buildtool_depend": 15,
+     "depend": 12,
+     "description": 6,
+     "export": 17,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vizanti_cpp",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 3,
+    "maintainer": [["MoffKalast", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vizanti_cpp", 4]],
+    "root": "package",
+    "url": [["bugtracker", 9], ["repository", 10]],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "vizanti/vizanti_cpp",
+   "refs": [["find_package", "ament_cmake", "vizanti/vizanti_cpp/CMakeLists.txt:8", "build"], ["find_package", "rclcpp", "vizanti/vizanti_cpp/CMakeLists.txt:9", "build"], ["find_package", "std_msgs", "vizanti/vizanti_cpp/CMakeLists.txt:10", "build"], ["find_package", "tf2_msgs", "vizanti/vizanti_cpp/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "vizanti/vizanti_cpp/CMakeLists.txt:12", "build"], ["include", "rclcpp/rclcpp.hpp", "vizanti/vizanti_cpp/src/tf_consolidator.cpp:7", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "vizanti/vizanti_cpp/src/tf_consolidator.cpp:8", "build"], ["include", "std_msgs/msg/int32.hpp", "vizanti/vizanti_cpp/src/tf_consolidator.cpp:9", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "vizanti/vizanti_cpp/src/tf_consolidator.cpp:10", "build"]]
+  },
+  "vizanti_demos": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 10,
+     "buildtool_depend": 26,
+     "depend": 14,
+     "description": 6,
+     "export": 29,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "vizanti_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "nav2_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "python3-numpy",
+      null,
+      {},
+      24
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      26
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "vizanti_demos",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 9]],
+    "line": 3,
+    "maintainer": [["MoffKalast", true, 7], ["Alastair Bradford", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vizanti_demos", 4]],
+    "root": "package",
+    "url": [["bugtracker", 11], ["repository", 12]],
+    "version": [["0.0.2", null, 5]]
+   },
+   "path": "vizanti/vizanti_demos",
+   "refs": [["find_package", "ament_cmake", "vizanti/vizanti_demos/CMakeLists.txt:12", "build"], ["find_package", "ament_cmake_python", "vizanti/vizanti_demos/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "vizanti/vizanti_demos/CMakeLists.txt:15", "build"], ["find_package", "rclpy", "vizanti/vizanti_demos/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "vizanti/vizanti_demos/CMakeLists.txt:18", "build"], ["find_package", "std_srvs", "vizanti/vizanti_demos/CMakeLists.txt:19", "build"], ["find_package", "tf2_msgs", "vizanti/vizanti_demos/CMakeLists.txt:20", "build"], ["find_package", "geometry_msgs", "vizanti/vizanti_demos/CMakeLists.txt:21", "build"], ["find_package", "vizanti_msgs", "vizanti/vizanti_demos/CMakeLists.txt:22", "build"], ["find_package", "nav_msgs", "vizanti/vizanti_demos/CMakeLists.txt:23", "build"], ["find_package", "visualization_msgs", "vizanti/vizanti_demos/CMakeLists.txt:24", "build"]]
+  },
+  "vizanti_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 17,
+     "depend": 12,
+     "description": 4,
+     "exec_depend": 20,
+     "export": 23,
+     "license": 7,
+     "maintainer": 5,
+     "member_of_group": 21,
+     "name": 2,
+     "url": 9,
+     "version": 3
+    },
+    "deps": [
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "vizanti_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 7]],
+    "line": 1,
+    "maintainer": [["MoffKalast", true, 5], ["Alastair Bradford", true, 6]],
+    "member_of_group": [["rosidl_interface_packages", null, 21]],
+    "metapackage": null,
+    "name": [["vizanti_msgs", 2]],
+    "root": "package",
+    "url": [["bugtracker", 9], ["repository", 10]],
+    "version": [["0.1.0", null, 3]]
+   },
+   "path": "vizanti/vizanti_msgs",
+   "refs": [["find_package", "ament_cmake", "vizanti/vizanti_msgs/CMakeLists.txt:6", "build"], ["find_package", "rosidl_default_generators", "vizanti/vizanti_msgs/CMakeLists.txt:7", "build"], ["find_package", "std_msgs", "vizanti/vizanti_msgs/CMakeLists.txt:8", "build"], ["find_package", "nav_msgs", "vizanti/vizanti_msgs/CMakeLists.txt:9", "build"]]
+  },
+  "vizanti_server": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 28,
+     "depend": 12,
+     "description": 4,
+     "exec_depend": 31,
+     "export": 33,
+     "license": 7,
+     "maintainer": 5,
+     "name": 2,
+     "url": 9,
+     "version": 3
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "ros2pkg",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcl_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "vizanti_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "python3-flask",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "python3-waitress",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "python3-numpy",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "python3-opencv",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rosbridge_suite",
+      null,
+      {},
+      26
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      28
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 4]],
+    "folder": "vizanti_server",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 7]],
+    "line": 1,
+    "maintainer": [["MoffKalast", true, 5], ["Alastair Bradford", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["vizanti_server", 2]],
+    "root": "package",
+    "url": [["bugtracker", 9], ["repository", 10]],
+    "version": [["0.1.1", null, 3]]
+   },
+   "path": "vizanti/vizanti_server",
+   "refs": [["find_package", "ament_cmake", "vizanti/vizanti_server/CMakeLists.txt:12", "build"], ["find_package", "ament_cmake_python", "vizanti/vizanti_server/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "vizanti/vizanti_server/CMakeLists.txt:15", "build"], ["find_package", "rclpy", "vizanti/vizanti_server/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "vizanti/vizanti_server/CMakeLists.txt:18", "build"], ["find_package", "std_srvs", "vizanti/vizanti_server/CMakeLists.txt:19", "build"], ["find_package", "tf2_msgs", "vizanti/vizanti_server/CMakeLists.txt:20", "build"], ["find_package", "geometry_msgs", "vizanti/vizanti_server/CMakeLists.txt:21", "build"], ["find_package", "vizanti_msgs", "vizanti/vizanti_server/CMakeLists.txt:22", "build"], ["find_package", "rosbridge_suite", "vizanti/vizanti_server/CMakeLists.txt:23", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "vizanti",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/MoffKalast/vizanti.git",
+ "version": "ros2",
+ "warn": 2
+}

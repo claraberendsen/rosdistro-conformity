@@ -1,0 +1,1205 @@
+{
+ "commit": "cb741ddbecddf1a26198cc46dfe438227aeb03b5",
+ "core": false,
+ "deny": 2,
+ "extractor": 3,
+ "findings": {
+  "robotiq_controllers": {
+   "deny": [["undeclared-dependency", "gripper_controllers", "build", "find_package", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:81"], ["undeclared-dependency", "gripper_controllers", "build", "include", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_command_controller.hpp:36"]],
+   "fingerprint": "63cc416ddbc5937af1fa",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "control_msgs", "test", "include", ["robotiq-ros/grippers/robotiq_controllers/test/test_gripper_action_controller.cpp:34", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_command_controller.cpp:33"], ["controller_interface", "hardware_interface", "parallel_gripper_controller", "robotiq_driver"]],
+    ["transitive-only", "lifecycle_msgs", "test", "include", ["robotiq-ros/grippers/robotiq_controllers/test/object_status_controller_test.hpp:48", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_status_broadcaster.cpp:39", "robotiq-ros/grippers/robotiq_controllers/test/test_normalized_position_broadcaster.cpp:39"], ["controller_interface", "hardware_interface", "parallel_gripper_controller", "robotiq_driver"]],
+    ["transitive-only", "pluginlib", "build", "include", ["robotiq-ros/grippers/robotiq_controllers/src/gripper_action_controller.cpp:31", "robotiq-ros/grippers/robotiq_controllers/src/gripper_command_controller.cpp:33", "robotiq-ros/grippers/robotiq_controllers/src/gripper_status_broadcaster.cpp:149", "robotiq-ros/grippers/robotiq_controllers/src/normalized_position_broadcaster.cpp:119", "robotiq-ros/grippers/robotiq_controllers/src/robotiq_activation_controller.cpp:167"], ["controller_interface", "hardware_interface", "parallel_gripper_controller", "robotiq_driver"]],
+    ["transitive-only", "rclcpp", "build", "include", ["robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_status.hpp:41", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:45", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:46", "robotiq-ros/grippers/robotiq_controllers/src/object_status_goal.cpp:39", "robotiq-ros/grippers/robotiq_controllers/test/object_status_controller_test.hpp:49", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_status_broadcaster.cpp:40", "robotiq-ros/grippers/robotiq_controllers/test/test_normalized_position_broadcaster.cpp:40", "robotiq-ros/grippers/robotiq_controllers/test/test_object_status_goal.cpp:42", "robotiq-ros/grippers/robotiq_controllers/test/test_robotiq_activation_controller.cpp:35"], ["controller_interface", "hardware_interface", "parallel_gripper_controller", "rclcpp_action", "realtime_tools", "robotiq_driver"]]
+   ]
+  },
+  "robotiq_description": {
+   "deny": [],
+   "fingerprint": "833043522299b7615d67",
+   "unresolved": false,
+   "warn": []
+  },
+  "robotiq_driver": {
+   "deny": [],
+   "fingerprint": "253e7b7bf067f42178dc",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcutils", "test", "include", ["robotiq-ros/grippers/robotiq_driver/tests/test_rclcpp_logger.cpp:31"], ["hardware_interface", "lifecycle_msgs", "pluginlib", "rclcpp", "rclcpp_lifecycle", "robotiq_test_support"]]
+   ]
+  },
+  "robotiq_grippers_sdk_vendor": {
+   "deny": [],
+   "fingerprint": "9f1df1bda0de7c2a27a5",
+   "unresolved": false,
+   "warn": []
+  },
+  "robotiq_hardware_tests": {
+   "deny": [],
+   "fingerprint": "22c7a2796549189c613c",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "hardware_interface", "build", "find_package", ["robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:14"], ["robotiq_driver"]],
+    ["transitive-only", "pluginlib", "build", "find_package", ["robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:15"], ["robotiq_driver"]],
+    ["transitive-only", "rclcpp", "build", "find_package", ["robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:16"], ["robotiq_driver"]]
+   ]
+  },
+  "robotiq_msgs": {
+   "deny": [],
+   "fingerprint": "ffc92e6a60cdc6858020",
+   "unresolved": false,
+   "warn": []
+  },
+  "robotiq_tactile_sdk_vendor": {
+   "deny": [],
+   "fingerprint": "1fe4ee9f6f59575ac062",
+   "unresolved": false,
+   "warn": []
+  },
+  "robotiq_test_support": {
+   "deny": [],
+   "fingerprint": "f363cd2b030c46c94db1",
+   "unresolved": false,
+   "warn": []
+  },
+  "robotiq_tsf": {
+   "deny": [],
+   "fingerprint": "d3bd47f3455061cd2f8e",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "robotiq_controllers": {
+   "compiles": true,
+   "include": {
+    "robotiq_controllers": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 11,
+     "build_depend": 16,
+     "buildtool_depend": 13,
+     "depend": 18,
+     "description": 6,
+     "export": 39,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 34,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "parallel_gripper_controller",
+      "$ROS_DISTRO != humble",
+      {},
+      24
+     ],
+     [
+      "depend",
+      "gripper_controllers",
+      "$ROS_DISTRO == humble",
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "robotiq_driver",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "robotiq_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "tinyxml2_vendor",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "robotiq_test_support",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_controllers",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robotiq_controllers", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/grippers/robotiq_controllers",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:9", "build"], ["find_package", "controller_interface", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:10", "build"], ["find_package", "hardware_interface", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:11", "build"], ["find_package", "rclcpp_action", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:12", "build"], ["find_package", "realtime_tools", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:13", "build"], ["find_package", "robotiq_driver", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:14", "build"], ["find_package", "sensor_msgs", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:15", "build"], ["find_package", "std_srvs", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:16", "build"], ["find_package", "tinyxml2_vendor", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:17", "build"], ["find_package", "TinyXML2", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:18", "build"], ["find_package", "robotiq_msgs", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:25", "build"], ["find_package", "gripper_controllers", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:81", "build"], ["find_package", "parallel_gripper_controller", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:89", "build"], ["find_package", "ament_lint_auto", "robotiq-ros/grippers/robotiq_controllers/CMakeLists.txt:112", "test"], ["include", "parallel_gripper_controller/parallel_gripper_action_controller.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_action_controller.hpp:34", "build"], ["include", "gripper_controllers/gripper_action_controller.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_command_controller.hpp:36", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_command_controller.hpp:37", "build"], ["include", "Robotiq/gripper/status.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_status.hpp:39", "build"], ["include", "rclcpp/time.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_status.hpp:41", "build"], ["include", "robotiq_msgs/msg/gripper_status.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_status.hpp:42", "build"], ["include", "controller_interface/controller_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_status_broadcaster.hpp:36", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_status_broadcaster.hpp:37", "build"], ["include", "robotiq_msgs/msg/gripper_status.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/gripper_status_broadcaster.hpp:39", "build"], ["include", "Robotiq/gripper/device_profile.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/joint_scale.hpp:39", "build"], ["include", "robotiq_driver/gripper_scaling.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/joint_scale.hpp:43", "build"], ["include", "controller_interface/controller_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/normalized_position_broadcaster.hpp:38", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/normalized_position_broadcaster.hpp:39", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/normalized_position_broadcaster.hpp:40", "build"], ["include", "Robotiq/gripper/device_profile.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/normalized_position_broadcaster.hpp:42", "build"], ["include", "controller_interface/controller_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_controller.hpp:49", "build"], ["include", "hardware_interface/loaned_state_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_controller.hpp:50", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_controller.hpp:51", "build"], ["include", "robotiq_driver/gripper_scaling.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_controller.hpp:56", "build"], ["include", "robotiq_driver/rclcpp_logger.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_controller.hpp:57", "build"], ["include", "Robotiq/gripper/device_profile.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:41", "build"], ["include", "Robotiq/gripper/status.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:42", "build"], ["include", "hardware_interface/loaned_state_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:44", "build"], ["include", "rclcpp/logger.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:45", "build"], ["include", "rclcpp/time.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:46", "build"], ["include", "robotiq_driver/hardware_parameters.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/object_status_goal.hpp:47", "build"], ["include", "controller_interface/controller_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/robotiq_activation_controller.hpp:33", "build"], ["include", "std_srvs/srv/trigger.hpp", "robotiq-ros/grippers/robotiq_controllers/include/robotiq_controllers/robotiq_activation_controller.hpp:34", "build"], ["include", "pluginlib/class_list_macros.hpp", "robotiq-ros/grippers/robotiq_controllers/src/gripper_action_controller.cpp:31", "build"], ["include", "pluginlib/class_list_macros.hpp", "robotiq-ros/grippers/robotiq_controllers/src/gripper_command_controller.cpp:33", "build"], ["include", "pluginlib/class_list_macros.hpp", "robotiq-ros/grippers/robotiq_controllers/src/gripper_status_broadcaster.cpp:149", "build"], ["include", "robotiq_driver/gripper_scaling.hpp", "robotiq-ros/grippers/robotiq_controllers/src/normalized_position_broadcaster.cpp:35", "build"], ["include", "pluginlib/class_list_macros.hpp", "robotiq-ros/grippers/robotiq_controllers/src/normalized_position_broadcaster.cpp:119", "build"], ["include", "rclcpp/logging.hpp", "robotiq-ros/grippers/robotiq_controllers/src/object_status_goal.cpp:39", "build"], ["include", "robotiq_driver/gripper_scaling.hpp", "robotiq-ros/grippers/robotiq_controllers/src/object_status_goal.cpp:41", "build"], ["include", "robotiq_driver/hardware_parameters.hpp", "robotiq-ros/grippers/robotiq_controllers/src/object_status_goal.cpp:42", "build"], ["include", "pluginlib/class_list_macros.hpp", "robotiq-ros/grippers/robotiq_controllers/src/robotiq_activation_controller.cpp:167", "build"], ["include", "controller_interface/controller_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/test/controller_test_compat.hpp:41", "test"], ["include", "hardware_interface/handle.hpp", "robotiq-ros/grippers/robotiq_controllers/test/controller_test_compat.hpp:42", "test"], ["include", "hardware_interface/loaned_command_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/test/controller_test_compat.hpp:43", "test"], ["include", "hardware_interface/loaned_state_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/test/controller_test_compat.hpp:44", "test"], ["include", "controller_interface/controller_interface_params.hpp", "robotiq-ros/grippers/robotiq_controllers/test/controller_test_compat.hpp:47", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/object_status_controller_test.hpp:37", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "robotiq-ros/grippers/robotiq_controllers/test/object_status_controller_test.hpp:48", "test"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/grippers/robotiq_controllers/test/object_status_controller_test.hpp:49", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "robotiq-ros/grippers/robotiq_controllers/test/object_status_controller_test.hpp:50", "test"], ["include", "robotiq_driver/gripper_scaling.hpp", "robotiq-ros/grippers/robotiq_controllers/test/object_status_controller_test.hpp:53", "test"], ["include", "control_msgs/action/parallel_gripper_command.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_action_controller.cpp:34", "test"], ["include", "Robotiq/gripper/units.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_action_controller.cpp:36", "test"], ["include", "robotiq_driver/hardware_parameters.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_action_controller.cpp:39", "test"], ["include", "control_msgs/action/gripper_command.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_command_controller.cpp:33", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_status.cpp:29", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_status_broadcaster.cpp:29", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_status_broadcaster.cpp:39", "test"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_gripper_status_broadcaster.cpp:40", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/test_normalized_position_broadcaster.cpp:29", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_normalized_position_broadcaster.cpp:39", "test"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_normalized_position_broadcaster.cpp:40", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_normalized_position_broadcaster.cpp:41", "test"], ["include", "robotiq_driver/gripper_scaling.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_normalized_position_broadcaster.cpp:44", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/test_object_status_goal.cpp:29", "test"], ["include", "Robotiq/gripper/units.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_object_status_goal.cpp:39", "test"], ["include", "hardware_interface/component_parser.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_object_status_goal.cpp:40", "test"], ["include", "hardware_interface/loaned_state_interface.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_object_status_goal.cpp:41", "test"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_object_status_goal.cpp:42", "test"], ["include", "robotiq_driver/hardware_parameters.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_object_status_goal.cpp:45", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/test_reactivation_handshake.cpp:29", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/test_robotiq_activation_controller.cpp:29", "test"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/grippers/robotiq_controllers/test/test_robotiq_activation_controller.cpp:35", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_controllers/test/test_ros2_control_compat.cpp:36", "test"]]
+  },
+  "robotiq_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 52]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 51,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 40,
+     "url": 10,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "urdf",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ros2_control",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "robotiq_controllers",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "parallel_gripper_controller",
+      "$ROS_DISTRO != humble",
+      {},
+      37
+     ],
+     [
+      "exec_depend",
+      "gripper_controllers",
+      "$ROS_DISTRO == humble",
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "python3-numpy",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "python3-scipy",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "python3-yaml",
+      null,
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "xacro",
+      null,
+      {},
+      49
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robotiq_description", 4]],
+    "root": "package",
+    "url": [["repository", 10], ["bugtracker", 11]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/grippers/robotiq_description",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/grippers/robotiq_description/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_python", "robotiq-ros/grippers/robotiq_description/CMakeLists.txt:10", "build"], ["find_package", "ament_cmake_pytest", "robotiq-ros/grippers/robotiq_description/CMakeLists.txt:45", "test"]]
+  },
+  "robotiq_driver": {
+   "compiles": true,
+   "include": {
+    "robotiq_driver": {
+     "dirs": ["fake"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 39,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "robotiq_grippers_sdk_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_clang_format",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_clang_tidy",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "robotiq_test_support",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robotiq_driver", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/grippers/robotiq_driver",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/grippers/robotiq_driver/CMakeLists.txt:13", "build"], ["find_package", "hardware_interface", "robotiq-ros/grippers/robotiq_driver/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "robotiq-ros/grippers/robotiq_driver/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "robotiq-ros/grippers/robotiq_driver/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_lifecycle", "robotiq-ros/grippers/robotiq_driver/CMakeLists.txt:17", "build"], ["find_package", "robotiq_grippers_sdk_vendor", "robotiq-ros/grippers/robotiq_driver/CMakeLists.txt:20", "build"], ["find_package", "grippers", "robotiq-ros/grippers/robotiq_driver/CMakeLists.txt:21", "build"], ["include", "Robotiq/gripper/driver_exception.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/driver_exception.hpp:41", "build"], ["include", "Robotiq/gripper/connection_state.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/gripper_scaling.hpp:46", "build"], ["include", "Robotiq/gripper/device_profile.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/gripper_scaling.hpp:47", "build"], ["include", "Robotiq/gripper/fault_status.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/gripper_scaling.hpp:48", "build"], ["include", "Robotiq/gripper/logger.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/gripper_scaling.hpp:49", "build"], ["include", "Robotiq/gripper/status.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/gripper_scaling.hpp:50", "build"], ["include", "Robotiq/gripper/units.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/gripper_scaling.hpp:51", "build"], ["include", "Robotiq/gripper.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:55", "build"], ["include", "hardware_interface/handle.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:57", "build"], ["include", "hardware_interface/hardware_info.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:58", "build"], ["include", "hardware_interface/system_interface.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:59", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:60", "build"], ["include", "rclcpp/macros.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:62", "build"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:63", "build"], ["include", "Robotiq/gripper/connection_config.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_parameters.hpp:43", "build"], ["include", "Robotiq/gripper/device_profile.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_parameters.hpp:44", "build"], ["include", "hardware_interface/hardware_info.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_parameters.hpp:46", "build"], ["include", "rclcpp/logger.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/hardware_parameters.hpp:48", "build"], ["include", "Robotiq/gripper/logger.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/rclcpp_logger.hpp:39", "build"], ["include", "rclcpp/logger.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/rclcpp_logger.hpp:41", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/ros2_control_compat.hpp:51", "build"], ["include", "hardware_interface/hardware_info.hpp", "robotiq-ros/grippers/robotiq_driver/include/robotiq_driver/ros2_control_compat.hpp:54", "build"], ["include", "Robotiq/gripper/fake/gripper_factory.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:50", "build"], ["include", "Robotiq/gripper/to_string.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:51", "build"], ["include", "Robotiq/gripper/units.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:52", "build"], ["include", "Robotiq/gripper/wait.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:53", "build"], ["include", "hardware_interface/actuator_interface.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:55", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:56", "build"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:58", "build"], ["include", "pluginlib/class_list_macros.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_interface.cpp:880", "build"], ["include", "rclcpp/logging.hpp", "robotiq-ros/grippers/robotiq_driver/src/hardware_parameters.cpp:41", "build"], ["include", "rclcpp/logging.hpp", "robotiq-ros/grippers/robotiq_driver/src/rclcpp_logger.cpp:33", "build"], ["include", "hardware_interface/hardware_info.hpp", "robotiq-ros/grippers/robotiq_driver/tests/ros2_control_compat.hpp:35", "test"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "robotiq-ros/grippers/robotiq_driver/tests/ros2_control_compat.hpp:36", "test"], ["include", "gmock/gmock.h", "robotiq-ros/grippers/robotiq_driver/tests/test_gripper_scaling.cpp:29", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_driver/tests/test_gripper_scaling.cpp:30", "test"], ["include", "Robotiq/gripper/to_string.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_gripper_scaling.cpp:40", "test"], ["include", "gmock/gmock.h", "robotiq-ros/grippers/robotiq_driver/tests/test_hardware_parameters.cpp:29", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_driver/tests/test_hardware_parameters.cpp:30", "test"], ["include", "rclcpp/logger.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_hardware_parameters.cpp:41", "test"], ["include", "gmock/gmock.h", "robotiq-ros/grippers/robotiq_driver/tests/test_rclcpp_logger.cpp:29", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_driver/tests/test_rclcpp_logger.cpp:30", "test"], ["include", "rcutils/logging.h", "robotiq-ros/grippers/robotiq_driver/tests/test_rclcpp_logger.cpp:31", "test"], ["include", "rclcpp/logger.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_rclcpp_logger.cpp:41", "test"], ["include", "rclcpp/logging.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_rclcpp_logger.cpp:42", "test"], ["include", "gmock/gmock.h", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:29", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:30", "test"], ["include", "hardware_interface/component_parser.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:45", "test"], ["include", "hardware_interface/resource_manager.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:46", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:47", "test"], ["include", "hardware_interface/types/lifecycle_state_names.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:48", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:49", "test"], ["include", "rclcpp_lifecycle/state.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:50", "test"], ["include", "hardware_interface/hardware_interface/version.h", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:52", "test"], ["include", "hardware_interface/version.h", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:54", "test"], ["include", "rclcpp/node.hpp", "robotiq-ros/grippers/robotiq_driver/tests/test_robotiq_gripper_hardware_interface.cpp:57", "test"]]
+  },
+  "robotiq_grippers_sdk_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 15,
+     "description": 6,
+     "export": 18,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 11,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_vendor_package",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_grippers_sdk_vendor",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8], ["MIT", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robotiq_grippers_sdk_vendor", 4]],
+    "root": "package",
+    "url": [["repository", 11], ["bugtracker", 12], ["website", 13]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/grippers/robotiq_grippers_sdk_vendor",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/grippers/robotiq_grippers_sdk_vendor/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_vendor_package", "robotiq-ros/grippers/robotiq_grippers_sdk_vendor/CMakeLists.txt:5", "build"]]
+  },
+  "robotiq_hardware_tests": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "author": 11,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 32,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "launch",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "launch_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "robotiq_driver",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_clang_format",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_clang_tidy",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_hardware_tests",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robotiq_hardware_tests", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/grippers/robotiq_hardware_tests",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:13", "build"], ["find_package", "hardware_interface", "robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:14", "build"], ["find_package", "pluginlib", "robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:16", "build"], ["find_package", "robotiq_driver", "robotiq-ros/grippers/robotiq_hardware_tests/CMakeLists.txt:20", "build"], ["include", "Robotiq/gripper.hpp", "robotiq-ros/grippers/robotiq_hardware_tests/src/gripper_interface_test.cpp:40", "build"], ["include", "Robotiq/gripper/command.hpp", "robotiq-ros/grippers/robotiq_hardware_tests/src/gripper_interface_test.cpp:41", "build"], ["include", "Robotiq/gripper/connection_config.hpp", "robotiq-ros/grippers/robotiq_hardware_tests/src/gripper_interface_test.cpp:42", "build"], ["include", "Robotiq/gripper/status.hpp", "robotiq-ros/grippers/robotiq_hardware_tests/src/gripper_interface_test.cpp:43", "build"], ["include", "Robotiq/gripper/to_string.hpp", "robotiq-ros/grippers/robotiq_hardware_tests/src/gripper_interface_test.cpp:44", "build"], ["include", "Robotiq/gripper/wait.hpp", "robotiq-ros/grippers/robotiq_hardware_tests/src/gripper_interface_test.cpp:45", "build"]]
+  },
+  "robotiq_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 24,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 22,
+     "name": 4,
+     "test_depend": 19,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 22]],
+    "metapackage": null,
+    "name": [["robotiq_msgs", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/grippers/robotiq_msgs",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/grippers/robotiq_msgs/CMakeLists.txt:4", "build"], ["find_package", "rosidl_default_generators", "robotiq-ros/grippers/robotiq_msgs/CMakeLists.txt:5", "build"], ["find_package", "std_msgs", "robotiq-ros/grippers/robotiq_msgs/CMakeLists.txt:6", "build"], ["find_package", "ament_lint_auto", "robotiq-ros/grippers/robotiq_msgs/CMakeLists.txt:14", "test"]]
+  },
+  "robotiq_tactile_sdk_vendor": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 17]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 6,
+     "export": 16,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_vendor_package",
+      null,
+      {},
+      14
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_tactile_sdk_vendor",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robotiq_tactile_sdk_vendor", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10], ["website", 11]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/robotiq_tactile_sdk_vendor",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/robotiq_tactile_sdk_vendor/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_vendor_package", "robotiq-ros/robotiq_tactile_sdk_vendor/CMakeLists.txt:5", "build"]]
+  },
+  "robotiq_test_support": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 12,
+     "buildtool_export_depend": 14,
+     "depend": 16,
+     "description": 6,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_export_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rcpputils",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_test_support",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Robotiq", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robotiq_test_support", 4]],
+    "root": "package",
+    "url": [["repository", 9], ["bugtracker", 10]],
+    "version": [["1.4.1", null, 5]]
+   },
+   "path": "robotiq-ros/grippers/robotiq_test_support",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/grippers/robotiq_test_support/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_gtest", "robotiq-ros/grippers/robotiq_test_support/CMakeLists.txt:5", "build"], ["find_package", "rclcpp", "robotiq-ros/grippers/robotiq_test_support/CMakeLists.txt:6", "build"], ["find_package", "rcpputils", "robotiq-ros/grippers/robotiq_test_support/CMakeLists.txt:7", "build"], ["find_package", "ament_lint_auto", "robotiq-ros/grippers/robotiq_test_support/CMakeLists.txt:30", "test"], ["include", "gtest/gtest.h", "robotiq-ros/grippers/robotiq_test_support/src/rclcpp_gtest_main.cpp:33", "build"], ["include", "rclcpp/utilities.hpp", "robotiq-ros/grippers/robotiq_test_support/src/rclcpp_gtest_main.cpp:35", "build"]]
+  },
+  "robotiq_tsf": {
+   "compiles": true,
+   "include": {
+    "robotiq_tsf": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 61]],
+    "children": {
+     "author": 10,
+     "build_depend": 21,
+     "build_export_depend": 23,
+     "buildtool_depend": 19,
+     "depend": 25,
+     "description": 6,
+     "exec_depend": 30,
+     "export": 60,
+     "license": 13,
+     "maintainer": 8,
+     "member_of_group": 57,
+     "name": 3,
+     "test_depend": 50,
+     "url": 17,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_export_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "robotiq_tactile_sdk_vendor",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      39
+     ],
+     [
+      "exec_depend",
+      "geometry_msgs",
+      null,
+      {},
+      40
+     ],
+     [
+      "exec_depend",
+      "visualization_msgs",
+      null,
+      {},
+      41
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      42
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      43
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      44
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      45
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      46
+     ],
+     [
+      "exec_depend",
+      "robotiq_description",
+      null,
+      {},
+      48
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      50
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      51
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      52
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      53
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      54
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      55
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robotiq_tsf",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 13], ["MIT", "third_party/fusion/LICENSE.md", true, 15]],
+    "line": 2,
+    "maintainer": [["Robotiq", true, 8]],
+    "member_of_group": [["rosidl_interface_packages", null, 57]],
+    "metapackage": null,
+    "name": [["robotiq_tsf", 3]],
+    "root": "package",
+    "url": [["website", 17]],
+    "version": [["1.4.1", null, 4]]
+   },
+   "path": "robotiq-ros/robotiq_tsf",
+   "refs": [["find_package", "ament_cmake", "robotiq-ros/robotiq_tsf/CMakeLists.txt:8", "build"], ["find_package", "ament_index_cpp", "robotiq-ros/robotiq_tsf/CMakeLists.txt:9", "build"], ["find_package", "Eigen3", "robotiq-ros/robotiq_tsf/CMakeLists.txt:10", "build"], ["find_package", "rclcpp", "robotiq-ros/robotiq_tsf/CMakeLists.txt:11", "build"], ["find_package", "sensor_msgs", "robotiq-ros/robotiq_tsf/CMakeLists.txt:12", "build"], ["find_package", "std_msgs", "robotiq-ros/robotiq_tsf/CMakeLists.txt:13", "build"], ["find_package", "rosidl_default_generators", "robotiq-ros/robotiq_tsf/CMakeLists.txt:14", "build"], ["find_package", "Threads", "robotiq-ros/robotiq_tsf/CMakeLists.txt:15", "build"], ["find_package", "robotiq_tactile_sdk_vendor", "robotiq-ros/robotiq_tsf/CMakeLists.txt:16", "build"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/MadgwickAHRS.h:35", "build"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/euler_angles.hpp:31", "build"], ["include", "Eigen/Core", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/fusion.hpp:31", "build"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/orientation_filter.hpp:31", "build"], ["include", "Eigen/Core", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/poll_data_sdk_node.hpp:38", "build"], ["include", "rclcpp/node.hpp", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/poll_data_sdk_node.hpp:47", "build"], ["include", "robotiq_tsf/msg/sensor.hpp", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/poll_data_sdk_node.hpp:53", "build"], ["include", "robotiq_tsf/srv/tactile_sensors.hpp", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/poll_data_sdk_node.hpp:55", "build"], ["include", "robotiq_tsf/msg/sensor.hpp", "robotiq-ros/robotiq_tsf/include/robotiq_tsf/sdk_bridge.hpp:32", "build"], ["include", "Eigen/Core", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:36", "build"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:44", "build"], ["include", "robotiq_tsf/msg/accelerometer.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:48", "build"], ["include", "robotiq_tsf/msg/dynamic.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:49", "build"], ["include", "robotiq_tsf/msg/euler_angle.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:50", "build"], ["include", "robotiq_tsf/msg/gyroscope.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:51", "build"], ["include", "robotiq_tsf/msg/quaternion.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:52", "build"], ["include", "robotiq_tsf/msg/static_data.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:53", "build"], ["include", "robotiq_tsf/msg/timestamp.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk.cpp:54", "build"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/robotiq_tsf/src/poll_data_sdk_main.cpp:34", "build"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/robotiq_tsf/src/tactile_total_sum.cpp:35", "build"], ["include", "robotiq_tsf/msg/static_data.hpp", "robotiq-ros/robotiq_tsf/src/tactile_total_sum.cpp:36", "build"], ["include", "std_msgs/msg/float64.hpp", "robotiq-ros/robotiq_tsf/src/tactile_total_sum.cpp:37", "build"], ["include", "Eigen/Core", "robotiq-ros/robotiq_tsf/test/eigen_test_utils.hpp:39", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/eigen_test_utils.hpp:40", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/orientation_test_utils.hpp:35", "test"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/test/orientation_test_utils.hpp:37", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/test_device_autodetect.cpp:32", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/test_fusion.cpp:34", "test"], ["include", "Eigen/Core", "robotiq-ros/robotiq_tsf/test/test_fusion.cpp:36", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/test_orientation_filter.cpp:41", "test"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/test/test_orientation_filter.cpp:43", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/test_poll_data_sdk_node.cpp:37", "test"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/test/test_poll_data_sdk_node.cpp:39", "test"], ["include", "rclcpp/rclcpp.hpp", "robotiq-ros/robotiq_tsf/test/test_poll_data_sdk_node.cpp:49", "test"], ["include", "robotiq_tsf/msg/euler_angle.hpp", "robotiq-ros/robotiq_tsf/test/test_poll_data_sdk_node.cpp:50", "test"], ["include", "robotiq_tsf/msg/quaternion.hpp", "robotiq-ros/robotiq_tsf/test/test_poll_data_sdk_node.cpp:51", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/test_quat_helpers.cpp:33", "test"], ["include", "Eigen/Geometry", "robotiq-ros/robotiq_tsf/test/test_quat_helpers.cpp:35", "test"], ["include", "gtest/gtest.h", "robotiq-ros/robotiq_tsf/test/test_sdk_bridge.cpp:32", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "robotiq-ros",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/robotiq/robotiq-ros.git",
+ "version": "main",
+ "warn": 8
+}

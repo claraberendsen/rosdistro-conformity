@@ -1,0 +1,1493 @@
+{
+ "commit": "beb760130b082a180f1df35a78953955d044e246",
+ "core": false,
+ "deny": 2,
+ "extractor": 3,
+ "findings": {
+  "canopen": {
+   "deny": [],
+   "fingerprint": "434398c41315ff3b6db6",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_402_driver": {
+   "deny": [],
+   "fingerprint": "9656987f14dd31459cdf",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_base_driver": {
+   "deny": [],
+   "fingerprint": "4acffa1d9d0f0b92e064",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "diagnostic_msgs", "build", "include", ["ros2_canopen/canopen_base_driver/include/canopen_base_driver/diagnostic_collector.hpp:22"], ["diagnostic_updater"]]
+   ]
+  },
+  "canopen_core": {
+   "deny": [],
+   "fingerprint": "6f817e54a97d36e74b96",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_gmock", "test", "find_package", ["ros2_canopen/canopen_core/CMakeLists.txt:143"], ["rclcpp", "rclcpp_components", "rclcpp_lifecycle"]],
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["ros2_canopen/canopen_core/CMakeLists.txt:142"], ["rclcpp", "rclcpp_components", "rclcpp_lifecycle"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["ros2_canopen/canopen_core/include/canopen_core/device_container.hpp:29"], ["rclcpp", "rclcpp_components", "rclcpp_lifecycle"]]
+   ]
+  },
+  "canopen_fake_slaves": {
+   "deny": [],
+   "fingerprint": "1c542e6a16c3e5b19099",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_interfaces": {
+   "deny": [],
+   "fingerprint": "5968c4ee6f8c335a9e05",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_master_driver": {
+   "deny": [],
+   "fingerprint": "de305757a9f44a947fd6",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_proxy_driver": {
+   "deny": [],
+   "fingerprint": "432ef19f3235b6decc3a",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_ros2_control": {
+   "deny": [["undeclared-dependency", "ros2_control_test_assets", "build", "find_package", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:17"]],
+   "fingerprint": "c7d0a80fbb76614fe0ea",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_ros2_controllers": {
+   "deny": [],
+   "fingerprint": "72b9361a2537cc94396f",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_tests": {
+   "deny": [["undeclared-dependency", "launch_testing_ament_cmake", "test", "find_package", "ros2_canopen/canopen_tests/CMakeLists.txt:33"]],
+   "fingerprint": "b4dacca57737d6030b2d",
+   "unresolved": false,
+   "warn": []
+  },
+  "canopen_utils": {
+   "deny": [],
+   "fingerprint": "d3d24ce05cb25b435bd4",
+   "unresolved": false,
+   "warn": []
+  },
+  "lely_core_libraries": {
+   "deny": [],
+   "fingerprint": "69d202dd8ca61a6f44d3",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "canopen": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 11,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 20,
+     "license": 9,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "exec_depend",
+      "canopen_interfaces",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "canopen_core",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "canopen_base_driver",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "lely_core_libraries",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "canopen_proxy_driver",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "canopen_base_driver",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "canopen_402_driver",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7], ["Vishnuprasad Prachandabhanu", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen/CMakeLists.txt:3", "build"]]
+  },
+  "canopen_402_driver": {
+   "compiles": true,
+   "include": {
+    "canopen_402_driver": {
+     "dirs": ["node_interfaces"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "build_depend": 12,
+     "build_export_depend": 14,
+     "buildtool_depend": 10,
+     "depend": 16,
+     "description": 6,
+     "export": 27,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 25,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "boost",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_export_depend",
+      "boost",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "canopen_base_driver",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "canopen_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "canopen_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "canopen_proxy_driver",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_402_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["LGPL-v3", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_402_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_402_driver",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_402_driver/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros", "ros2_canopen/canopen_402_driver/CMakeLists.txt:10", "build"], ["find_package", "canopen_base_driver", "ros2_canopen/canopen_402_driver/CMakeLists.txt:11", "build"], ["find_package", "canopen_core", "ros2_canopen/canopen_402_driver/CMakeLists.txt:12", "build"], ["find_package", "canopen_interfaces", "ros2_canopen/canopen_402_driver/CMakeLists.txt:13", "build"], ["find_package", "canopen_proxy_driver", "ros2_canopen/canopen_402_driver/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_402_driver/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_components", "ros2_canopen/canopen_402_driver/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_402_driver/CMakeLists.txt:17", "build"], ["find_package", "sensor_msgs", "ros2_canopen/canopen_402_driver/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake_gtest", "ros2_canopen/canopen_402_driver/CMakeLists.txt:113", "test"], ["include", "lely/coapp/driver.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/base.hpp:21", "build"], ["include", "lely/coapp/master.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/base.hpp:22", "build"], ["include", "canopen_core/driver_node.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/cia402_driver.hpp:21", "build"], ["include", "boost/container/flat_map.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/command.hpp:21", "build"], ["include", "canopen_base_driver/lely_driver_bridge.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/default_homing_mode.hpp:21", "build"], ["include", "canopen_core/driver_node.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/lifecycle_cia402_driver.hpp:21", "build"], ["include", "canopen_base_driver/lely_driver_bridge.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/mode_forward_helper.hpp:23", "build"], ["include", "boost/numeric/conversion/cast.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/mode_target_helper.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/motor.hpp:30", "build"], ["include", "canopen_base_driver/diagnostic_collector.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/motor.hpp:35", "build"], ["include", "canopen_base_driver/lely_driver_bridge.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/motor.hpp:36", "build"], ["include", "canopen_base_driver/lely_driver_bridge.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/node_interfaces/node_canopen_402_driver.hpp:29", "build"], ["include", "canopen_interfaces/srv/co_target_double.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/node_interfaces/node_canopen_402_driver.hpp:30", "build"], ["include", "canopen_proxy_driver/node_interfaces/node_canopen_proxy_driver.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/node_interfaces/node_canopen_402_driver.hpp:31", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/node_interfaces/node_canopen_402_driver.hpp:32", "build"], ["include", "sys/types.h", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/node_interfaces/node_canopen_402_driver_impl.hpp:22", "build"], ["include", "canopen_core/driver_error.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/node_interfaces/node_canopen_402_driver_impl.hpp:24", "build"], ["include", "canopen_base_driver/lely_driver_bridge.hpp", "ros2_canopen/canopen_402_driver/include/canopen_402_driver/profiled_position_mode.hpp:23", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_402_driver/src/cia402_driver.cpp:29", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_402_driver/src/lifecycle_cia402_driver.cpp:30", "build"], ["include", "canopen_core/driver_error.hpp", "ros2_canopen/canopen_402_driver/src/node_interfaces/node_canopen_402_driver.cpp:19", "build"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_402_driver/test/test_driver_component.cpp:16", "test"], ["include", "rclcpp_components/component_manager.hpp", "ros2_canopen/canopen_402_driver/test/test_driver_component.cpp:17", "test"], ["include", "rclcpp_components/node_factory.hpp", "ros2_canopen/canopen_402_driver/test/test_driver_component.cpp:18", "test"], ["include", "rclcpp_components/node_instance_wrapper.hpp", "ros2_canopen/canopen_402_driver/test/test_driver_component.cpp:19", "test"], ["include", "canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp", "ros2_canopen/canopen_402_driver/test/test_driver_component.cpp:21", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_402_driver/test/test_driver_component.cpp:22", "test"]]
+  },
+  "canopen_base_driver": {
+   "compiles": true,
+   "include": {
+    "canopen_base_driver": {
+     "dirs": ["node_interfaces"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 24,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "canopen_core",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "canopen_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "lely_core_libraries",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_base_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_base_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_base_driver",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_base_driver/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros", "ros2_canopen/canopen_base_driver/CMakeLists.txt:10", "build"], ["find_package", "Boost", "ros2_canopen/canopen_base_driver/CMakeLists.txt:11", "build"], ["find_package", "canopen_core", "ros2_canopen/canopen_base_driver/CMakeLists.txt:12", "build"], ["find_package", "canopen_interfaces", "ros2_canopen/canopen_base_driver/CMakeLists.txt:13", "build"], ["find_package", "diagnostic_updater", "ros2_canopen/canopen_base_driver/CMakeLists.txt:14", "build"], ["find_package", "lely_core_libraries", "ros2_canopen/canopen_base_driver/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_base_driver/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_components", "ros2_canopen/canopen_base_driver/CMakeLists.txt:17", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_base_driver/CMakeLists.txt:18", "build"], ["find_package", "std_msgs", "ros2_canopen/canopen_base_driver/CMakeLists.txt:19", "build"], ["find_package", "std_srvs", "ros2_canopen/canopen_base_driver/CMakeLists.txt:20", "build"], ["find_package", "ament_cmake_gtest", "ros2_canopen/canopen_base_driver/CMakeLists.txt:117", "test"], ["include", "canopen_core/driver_node.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/base_driver.hpp:18", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/diagnostic_collector.hpp:22", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/diagnostic_collector.hpp:23", "build"], ["include", "diagnostic_updater/publisher.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/diagnostic_collector.hpp:24", "build"], ["include", "sys/stat.h", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:18", "build"], ["include", "lely/co/dcf.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:20", "build"], ["include", "lely/co/dev.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:21", "build"], ["include", "lely/co/obj.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:22", "build"], ["include", "lely/coapp/fiber_driver.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:23", "build"], ["include", "lely/coapp/master.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:24", "build"], ["include", "lely/coapp/sdo_error.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:25", "build"], ["include", "lely/ev/co_task.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:26", "build"], ["include", "lely/ev/future.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:34", "build"], ["include", "canopen_core/exchange.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lely_driver_bridge.hpp:40", "build"], ["include", "canopen_core/driver_node.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/lifecycle_base_driver.hpp:18", "build"], ["include", "canopen_core/node_interfaces/node_canopen_driver.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp:20", "build"], ["include", "std_msgs/msg/string.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp:21", "build"], ["include", "std_srvs/srv/trigger.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp:22", "build"], ["include", "canopen_interfaces/msg/co_data.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp:24", "build"], ["include", "canopen_interfaces/srv/co_read.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp:25", "build"], ["include", "canopen_interfaces/srv/co_write.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp:26", "build"], ["include", "canopen_core/driver_error.hpp", "ros2_canopen/canopen_base_driver/include/canopen_base_driver/node_interfaces/node_canopen_base_driver_impl.hpp:18", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_base_driver/src/base_driver.cpp:27", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_base_driver/src/lifecycle_base_driver.cpp:27", "build"], ["include", "canopen_core/driver_error.hpp", "ros2_canopen/canopen_base_driver/src/node_interfaces/node_canopen_base_driver.cpp:17", "build"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_base_driver/test/test_base_driver_component.cpp:15", "test"], ["include", "rclcpp_components/component_manager.hpp", "ros2_canopen/canopen_base_driver/test/test_base_driver_component.cpp:16", "test"], ["include", "rclcpp_components/node_factory.hpp", "ros2_canopen/canopen_base_driver/test/test_base_driver_component.cpp:17", "test"], ["include", "rclcpp_components/node_instance_wrapper.hpp", "ros2_canopen/canopen_base_driver/test/test_base_driver_component.cpp:18", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_base_driver/test/test_base_driver_component.cpp:21", "test"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_base_driver/test/test_node_canopen_base_driver_ros.cpp:15", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_base_driver/test/test_node_canopen_base_driver_ros.cpp:18", "test"]]
+  },
+  "canopen_core": {
+   "compiles": true,
+   "include": {
+    "canopen_core": {
+     "dirs": ["detail", "node_interfaces"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "build_depend": 12,
+     "build_export_depend": 14,
+     "buildtool_depend": 10,
+     "depend": 16,
+     "description": 6,
+     "export": 27,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 25,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "boost",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_export_depend",
+      "boost",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "canopen_interfaces",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "lely_core_libraries",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "libboost-thread",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_core", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_core",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_core/CMakeLists.txt:21", "build"], ["find_package", "canopen_interfaces", "ros2_canopen/canopen_core/CMakeLists.txt:22", "build"], ["find_package", "lely_core_libraries", "ros2_canopen/canopen_core/CMakeLists.txt:23", "build"], ["find_package", "lifecycle_msgs", "ros2_canopen/canopen_core/CMakeLists.txt:24", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_core/CMakeLists.txt:25", "build"], ["find_package", "rclcpp_components", "ros2_canopen/canopen_core/CMakeLists.txt:26", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_core/CMakeLists.txt:27", "build"], ["find_package", "yaml-cpp", "ros2_canopen/canopen_core/CMakeLists.txt:28", "build"], ["find_package", "ament_cmake_gtest", "ros2_canopen/canopen_core/CMakeLists.txt:142", "test"], ["find_package", "ament_cmake_gmock", "ros2_canopen/canopen_core/CMakeLists.txt:143", "test"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_core/include/canopen_core/configuration_manager.hpp:22", "build"], ["include", "yaml-cpp/yaml.h", "ros2_canopen/canopen_core/include/canopen_core/configuration_manager.hpp:25", "build"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_core/include/canopen_core/device_container.hpp:21", "build"], ["include", "rclcpp_components/component_manager.hpp", "ros2_canopen/canopen_core/include/canopen_core/device_container.hpp:22", "build"], ["include", "canopen_interfaces/srv/co_node.hpp", "ros2_canopen/canopen_core/include/canopen_core/device_container.hpp:28", "build"], ["include", "rcl_interfaces/srv/set_parameters.hpp", "ros2_canopen/canopen_core/include/canopen_core/device_container.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_core/include/canopen_core/driver_node.hpp:18", "build"], ["include", "boost/lockfree/queue.hpp", "ros2_canopen/canopen_core/include/canopen_core/exchange.hpp:18", "build"], ["include", "boost/optional.hpp", "ros2_canopen/canopen_core/include/canopen_core/exchange.hpp:19", "build"], ["include", "boost/thread.hpp", "ros2_canopen/canopen_core/include/canopen_core/exchange.hpp:20", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_canopen/canopen_core/include/canopen_core/lifecycle_manager.hpp:23", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "ros2_canopen/canopen_core/include/canopen_core/lifecycle_manager.hpp:24", "build"], ["include", "lifecycle_msgs/srv/change_state.hpp", "ros2_canopen/canopen_core/include/canopen_core/lifecycle_manager.hpp:25", "build"], ["include", "lifecycle_msgs/srv/get_state.hpp", "ros2_canopen/canopen_core/include/canopen_core/lifecycle_manager.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_core/include/canopen_core/lifecycle_manager.hpp:29", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_canopen/canopen_core/include/canopen_core/lifecycle_manager.hpp:30", "build"], ["include", "canopen_interfaces/srv/co_node.hpp", "ros2_canopen/canopen_core/include/canopen_core/lifecycle_manager.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_core/include/canopen_core/master_node.hpp:17", "build"], ["include", "yaml-cpp/yaml.h", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:18", "build"], ["include", "lely/coapp/driver.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:20", "build"], ["include", "rclcpp/node_interfaces/node_base_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:23", "build"], ["include", "rclcpp/node_interfaces/node_clock_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:24", "build"], ["include", "rclcpp/node_interfaces/node_graph_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:25", "build"], ["include", "rclcpp/node_interfaces/node_logging_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:26", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:27", "build"], ["include", "rclcpp/node_interfaces/node_services_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:28", "build"], ["include", "rclcpp/node_interfaces/node_time_source_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:29", "build"], ["include", "rclcpp/node_interfaces/node_timers_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:30", "build"], ["include", "rclcpp/node_interfaces/node_topics_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:31", "build"], ["include", "rclcpp/node_interfaces/node_waitables_interface.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:33", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:34", "build"], ["include", "canopen_interfaces/srv/co_node.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver.hpp:40", "build"], ["include", "lely/coapp/master.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver_interface.hpp:18", "build"], ["include", "lely/ev/exec.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_driver_interface.hpp:19", "build"], ["include", "yaml-cpp/yaml.h", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:18", "build"], ["include", "lely/coapp/master.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:20", "build"], ["include", "lely/coapp/slave.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:21", "build"], ["include", "lely/ev/exec.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:22", "build"], ["include", "lely/ev/loop.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:23", "build"], ["include", "lely/io2/linux/can.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:24", "build"], ["include", "lely/io2/posix/poll.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:25", "build"], ["include", "lely/io2/sys/io.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:26", "build"], ["include", "lely/io2/sys/sigset.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:27", "build"], ["include", "lely/io2/sys/timer.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:28", "build"], ["include", "rclcpp/logging.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:29", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:30", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master.hpp:31", "build"], ["include", "lely/coapp/master.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master_interface.hpp:18", "build"], ["include", "lely/ev/exec.hpp", "ros2_canopen/canopen_core/include/canopen_core/node_interfaces/node_canopen_master_interface.hpp:19", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_core/src/lifecycle_manager.cpp:330", "build"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_canopen_driver.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_canopen_driver.cpp:18", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_canopen_master.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_canopen_master.cpp:18", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_device_container.cpp:18", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_device_container.cpp:19", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_errors.cpp:19", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_errors.cpp:20", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_lifecycle_canopen_driver.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_lifecycle_canopen_driver.cpp:18", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_lifecycle_canopen_master.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_lifecycle_canopen_master.cpp:18", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_lifecycle_manager.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_lifecycle_manager.cpp:18", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_node_canopen_driver.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_node_canopen_driver.cpp:18", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_core/test/test_node_canopen_master.cpp:17", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_core/test/test_node_canopen_master.cpp:18", "test"]]
+  },
+  "canopen_fake_slaves": {
+   "compiles": true,
+   "include": {
+    "canopen_fake_slaves": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "lely_core_libraries",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_fake_slaves",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_fake_slaves", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_fake_slaves",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_fake_slaves/CMakeLists.txt:9", "build"], ["find_package", "lely_core_libraries", "ros2_canopen/canopen_fake_slaves/CMakeLists.txt:10", "build"], ["find_package", "lifecycle_msgs", "ros2_canopen/canopen_fake_slaves/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_fake_slaves/CMakeLists.txt:12", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_fake_slaves/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "ros2_canopen/canopen_fake_slaves/CMakeLists.txt:88", "test"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/base_slave.hpp:18", "build"], ["include", "lely/coapp/sdo_error.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:17", "build"], ["include", "lely/coapp/slave.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:18", "build"], ["include", "lely/ev/co_task.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:19", "build"], ["include", "lely/ev/loop.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:20", "build"], ["include", "lely/io2/linux/can.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:21", "build"], ["include", "lely/io2/posix/poll.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:22", "build"], ["include", "lely/io2/sys/io.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:23", "build"], ["include", "lely/io2/sys/sigset.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:24", "build"], ["include", "lely/io2/sys/timer.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:25", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/basic_slave.hpp:34", "build"], ["include", "lely/coapp/slave.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:17", "build"], ["include", "lely/ev/co_task.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:18", "build"], ["include", "lely/ev/loop.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:19", "build"], ["include", "lely/io2/linux/can.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:20", "build"], ["include", "lely/io2/posix/poll.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:21", "build"], ["include", "lely/io2/sys/io.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:22", "build"], ["include", "lely/io2/sys/sigset.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:23", "build"], ["include", "lely/io2/sys/timer.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:24", "build"], ["include", "lifecycle_msgs/msg/state.hpp", "ros2_canopen/canopen_fake_slaves/include/canopen_fake_slaves/cia402_slave.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_fake_slaves/src/basic_slave.cpp:16", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_fake_slaves/src/cia402_slave.cpp:16", "build"]]
+  },
+  "canopen_interfaces": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 18]],
+    "children": {
+     "build_depend": 14,
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 17,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 16,
+     "name": 4,
+     "test_depend": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      15
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_interfaces",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 16]],
+    "metapackage": null,
+    "name": [["canopen_interfaces", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_interfaces",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_interfaces/CMakeLists.txt:9", "build"], ["find_package", "rosidl_default_generators", "ros2_canopen/canopen_interfaces/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "ros2_canopen/canopen_interfaces/CMakeLists.txt:29", "test"]]
+  },
+  "canopen_master_driver": {
+   "compiles": true,
+   "include": {
+    "canopen_master_driver": {
+     "dirs": ["node_interfaces"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 22,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "canopen_core",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "canopen_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "lely_core_libraries",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_master_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_master_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_master_driver",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_master_driver/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros", "ros2_canopen/canopen_master_driver/CMakeLists.txt:10", "build"], ["find_package", "canopen_core", "ros2_canopen/canopen_master_driver/CMakeLists.txt:11", "build"], ["find_package", "canopen_interfaces", "ros2_canopen/canopen_master_driver/CMakeLists.txt:12", "build"], ["find_package", "lely_core_libraries", "ros2_canopen/canopen_master_driver/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_master_driver/CMakeLists.txt:14", "build"], ["find_package", "rclcpp_components", "ros2_canopen/canopen_master_driver/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_master_driver/CMakeLists.txt:16", "build"], ["find_package", "ament_cmake_gtest", "ros2_canopen/canopen_master_driver/CMakeLists.txt:110", "test"], ["include", "lely/ev/loop.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/lely_master_bridge.hpp:19", "build"], ["include", "lely/io2/posix/poll.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/lely_master_bridge.hpp:20", "build"], ["include", "lely/coapp/master.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/lely_master_bridge.hpp:21", "build"], ["include", "canopen_core/exchange.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/lely_master_bridge.hpp:28", "build"], ["include", "canopen_core/master_node.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/lifecycle_master_driver.hpp:22", "build"], ["include", "canopen_core/master_node.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/master_driver.hpp:18", "build"], ["include", "canopen_core/node_interfaces/node_canopen_master.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/node_interfaces/node_canopen_basic_master.hpp:19", "build"], ["include", "canopen_interfaces/srv/co_read_id.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/node_interfaces/node_canopen_basic_master.hpp:20", "build"], ["include", "canopen_interfaces/srv/co_write_id.hpp", "ros2_canopen/canopen_master_driver/include/canopen_master_driver/node_interfaces/node_canopen_basic_master.hpp:21", "build"], ["include", "lely/co/dcf.hpp", "ros2_canopen/canopen_master_driver/src/lely_master_bridge.cpp:17", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_master_driver/src/lifecycle_master_driver.cpp:31", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_master_driver/src/master_driver.cpp:32", "build"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_master_driver/test/test_master_driver_component.cpp:15", "test"], ["include", "rclcpp_components/component_manager.hpp", "ros2_canopen/canopen_master_driver/test/test_master_driver_component.cpp:16", "test"], ["include", "rclcpp_components/node_factory.hpp", "ros2_canopen/canopen_master_driver/test/test_master_driver_component.cpp:17", "test"], ["include", "rclcpp_components/node_instance_wrapper.hpp", "ros2_canopen/canopen_master_driver/test/test_master_driver_component.cpp:18", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_master_driver/test/test_master_driver_component.cpp:21", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_master_driver/test/test_node_canopen_basic_master.cpp:16", "test"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_master_driver/test/test_node_canopen_basic_master_ros.cpp:16", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_master_driver/test/test_node_canopen_basic_master_ros.cpp:19", "test"]]
+  },
+  "canopen_proxy_driver": {
+   "compiles": true,
+   "include": {
+    "canopen_proxy_driver": {
+     "dirs": ["node_interfaces"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "canopen_base_driver",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "canopen_core",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "canopen_interfaces",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_proxy_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_proxy_driver", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_proxy_driver",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_ros", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:10", "build"], ["find_package", "canopen_base_driver", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:11", "build"], ["find_package", "canopen_core", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:12", "build"], ["find_package", "canopen_interfaces", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:14", "build"], ["find_package", "rclcpp_components", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:16", "build"], ["find_package", "ament_cmake_gtest", "ros2_canopen/canopen_proxy_driver/CMakeLists.txt:91", "test"], ["include", "canopen_core/driver_node.hpp", "ros2_canopen/canopen_proxy_driver/include/canopen_proxy_driver/lifecycle_proxy_driver.hpp:18", "build"], ["include", "canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp", "ros2_canopen/canopen_proxy_driver/include/canopen_proxy_driver/node_interfaces/node_canopen_proxy_driver.hpp:18", "build"], ["include", "canopen_core/driver_error.hpp", "ros2_canopen/canopen_proxy_driver/include/canopen_proxy_driver/node_interfaces/node_canopen_proxy_driver_impl.hpp:18", "build"], ["include", "canopen_core/driver_node.hpp", "ros2_canopen/canopen_proxy_driver/include/canopen_proxy_driver/proxy_driver.hpp:17", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_proxy_driver/src/lifecycle_proxy_driver.cpp:28", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "ros2_canopen/canopen_proxy_driver/src/proxy_driver.cpp:26", "build"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_proxy_driver/test/test_driver_component.cpp:15", "test"], ["include", "rclcpp_components/component_manager.hpp", "ros2_canopen/canopen_proxy_driver/test/test_driver_component.cpp:16", "test"], ["include", "rclcpp_components/node_factory.hpp", "ros2_canopen/canopen_proxy_driver/test/test_driver_component.cpp:17", "test"], ["include", "rclcpp_components/node_instance_wrapper.hpp", "ros2_canopen/canopen_proxy_driver/test/test_driver_component.cpp:18", "test"], ["include", "canopen_base_driver/node_interfaces/node_canopen_base_driver.hpp", "ros2_canopen/canopen_proxy_driver/test/test_driver_component.cpp:20", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_proxy_driver/test/test_driver_component.cpp:21", "test"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_proxy_driver/test/test_node_interface.cpp:15", "test"], ["include", "gtest/gtest.h", "ros2_canopen/canopen_proxy_driver/test/test_node_interface.cpp:18", "test"]]
+  },
+  "canopen_ros2_control": {
+   "compiles": true,
+   "include": {
+    "canopen_ros2_control": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 25,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "canopen_402_driver",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "canopen_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "canopen_proxy_driver",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_ros2_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Lovro Ivanov", true, 7], ["Denis Stogl", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_ros2_control", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_ros2_control",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:8", "build"], ["find_package", "canopen_402_driver", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:9", "build"], ["find_package", "canopen_core", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:10", "build"], ["find_package", "canopen_proxy_driver", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:11", "build"], ["find_package", "hardware_interface", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:12", "build"], ["find_package", "pluginlib", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:13", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:14", "build"], ["find_package", "rclcpp_components", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:15", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:16", "build"], ["find_package", "ros2_control_test_assets", "ros2_canopen/canopen_ros2_control/CMakeLists.txt:17", "build"], ["include", "canopen_core/device_container.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:34", "build"], ["include", "canopen_proxy_driver/proxy_driver.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:35", "build"], ["include", "hardware_interface/handle.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:37", "build"], ["include", "hardware_interface/hardware_info.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:38", "build"], ["include", "hardware_interface/system_interface.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:39", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:40", "build"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:41", "build"], ["include", "rclcpp/macros.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:42", "build"], ["include", "rclcpp_lifecycle/state.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/canopen_system.hpp:43", "build"], ["include", "yaml-cpp/yaml.h", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/cia402_data.hpp:19", "build"], ["include", "canopen_402_driver/base.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/cia402_data.hpp:23", "build"], ["include", "canopen_402_driver/cia402_driver.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/cia402_data.hpp:24", "build"], ["include", "hardware_interface/handle.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/cia402_data.hpp:26", "build"], ["include", "hardware_interface/hardware_info.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/cia402_data.hpp:27", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/cia402_data.hpp:28", "build"], ["include", "canopen_402_driver/cia402_driver.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/cia402_system.hpp:28", "build"], ["include", "canopen_402_driver/cia402_driver.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:19", "build"], ["include", "canopen_core/configuration_manager.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:20", "build"], ["include", "canopen_core/device_container.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:21", "build"], ["include", "hardware_interface/handle.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:24", "build"], ["include", "hardware_interface/hardware_info.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:25", "build"], ["include", "hardware_interface/system_interface.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:26", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:27", "build"], ["include", "rclcpp/executors.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:28", "build"], ["include", "rclcpp/macros.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:29", "build"], ["include", "rclcpp_lifecycle/state.hpp", "ros2_canopen/canopen_ros2_control/include/canopen_ros2_control/robot_system.hpp:30", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "ros2_canopen/canopen_ros2_control/src/canopen_system.cpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "ros2_canopen/canopen_ros2_control/src/canopen_system.cpp:29", "build"], ["include", "pluginlib/class_list_macros.hpp", "ros2_canopen/canopen_ros2_control/src/canopen_system.cpp:350", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "ros2_canopen/canopen_ros2_control/src/cia402_system.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "ros2_canopen/canopen_ros2_control/src/cia402_system.cpp:442", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "ros2_canopen/canopen_ros2_control/src/robot_system.cpp:18", "build"], ["include", "pluginlib/class_list_macros.hpp", "ros2_canopen/canopen_ros2_control/src/robot_system.cpp:333", "build"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_ros2_control/test/test_canopen_system.cpp:25", "test"], ["include", "hardware_interface/resource_manager.hpp", "ros2_canopen/canopen_ros2_control/test/test_canopen_system.cpp:29", "test"], ["include", "ros2_control_test_assets/components_urdfs.hpp", "ros2_canopen/canopen_ros2_control/test/test_canopen_system.cpp:30", "test"], ["include", "ros2_control_test_assets/descriptions.hpp", "ros2_canopen/canopen_ros2_control/test/test_canopen_system.cpp:31", "test"]]
+  },
+  "canopen_ros2_controllers": {
+   "compiles": true,
+   "include": {
+    "canopen_ros2_controllers": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 27,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "canopen_402_driver",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "canopen_interfaces",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "canopen_proxy_driver",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "controller_manager",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_ros2_controllers",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Denis Stogl", true, 7], ["Lovro Ivanov", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_ros2_controllers", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_ros2_controllers",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:4", "build"], ["find_package", "canopen_402_driver", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:5", "build"], ["find_package", "canopen_interfaces", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:6", "build"], ["find_package", "canopen_proxy_driver", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:7", "build"], ["find_package", "controller_interface", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:8", "build"], ["find_package", "controller_manager", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:9", "build"], ["find_package", "hardware_interface", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:10", "build"], ["find_package", "pluginlib", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:12", "build"], ["find_package", "rclcpp_lifecycle", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:13", "build"], ["find_package", "realtime_tools", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:14", "build"], ["find_package", "std_msgs", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:15", "build"], ["find_package", "std_srvs", "ros2_canopen/canopen_ros2_controllers/CMakeLists.txt:16", "build"], ["include", "canopen_interfaces/msg/co_data.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:22", "build"], ["include", "canopen_interfaces/srv/co_read.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:23", "build"], ["include", "canopen_interfaces/srv/co_write.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:24", "build"], ["include", "controller_interface/controller_interface.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:26", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:27", "build"], ["include", "rclcpp_lifecycle/state.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:28", "build"], ["include", "realtime_tools/realtime_buffer.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:29", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:30", "build"], ["include", "std_msgs/msg/string.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:31", "build"], ["include", "std_srvs/srv/set_bool.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:32", "build"], ["include", "std_srvs/srv/trigger.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/canopen_proxy_controller.hpp:33", "build"], ["include", "canopen_interfaces/srv/co_target_double.hpp", "ros2_canopen/canopen_ros2_controllers/include/canopen_ros2_controllers/cia402_device_controller.hpp:18", "build"], ["include", "controller_interface/helpers.hpp", "ros2_canopen/canopen_ros2_controllers/src/canopen_proxy_controller.cpp:25", "build"], ["include", "canopen_proxy_driver/node_interfaces/node_canopen_proxy_driver.hpp", "ros2_canopen/canopen_ros2_controllers/src/canopen_proxy_controller.cpp:27", "build"], ["include", "pluginlib/class_list_macros.hpp", "ros2_canopen/canopen_ros2_controllers/src/canopen_proxy_controller.cpp:455", "build"], ["include", "canopen_402_driver/node_interfaces/node_canopen_402_driver.hpp", "ros2_canopen/canopen_ros2_controllers/src/cia402_device_controller.cpp:22", "build"], ["include", "controller_interface/helpers.hpp", "ros2_canopen/canopen_ros2_controllers/src/cia402_device_controller.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "ros2_canopen/canopen_ros2_controllers/src/cia402_device_controller.cpp:162", "build"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:27", "test"], ["include", "hardware_interface/loaned_command_interface.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:28", "test"], ["include", "hardware_interface/loaned_state_interface.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:29", "test"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:30", "test"], ["include", "rclcpp/parameter_value.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:31", "test"], ["include", "rclcpp/time.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:32", "test"], ["include", "rclcpp/utilities.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:33", "test"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_canopen_proxy_controller.hpp:34", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_ros2_controllers/test/test_load_canopen_proxy_controller.cpp:15", "test"], ["include", "controller_manager/controller_manager.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_canopen_proxy_controller.cpp:18", "test"], ["include", "hardware_interface/resource_manager.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_canopen_proxy_controller.cpp:19", "test"], ["include", "rclcpp/executor.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_canopen_proxy_controller.cpp:20", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_canopen_proxy_controller.cpp:21", "test"], ["include", "rclcpp/utilities.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_canopen_proxy_controller.cpp:22", "test"], ["include", "gmock/gmock.h", "ros2_canopen/canopen_ros2_controllers/test/test_load_cia402_device_controller.cpp:15", "test"], ["include", "controller_manager/controller_manager.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_cia402_device_controller.cpp:18", "test"], ["include", "hardware_interface/resource_manager.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_cia402_device_controller.cpp:19", "test"], ["include", "rclcpp/executor.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_cia402_device_controller.cpp:20", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_cia402_device_controller.cpp:21", "test"], ["include", "rclcpp/utilities.hpp", "ros2_canopen/canopen_ros2_controllers/test/test_load_cia402_device_controller.cpp:22", "test"]]
+  },
+  "canopen_tests": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "build_depend": 12,
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 14,
+     "export": 31,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 29,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "lely_core_libraries",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "canopen_402_driver",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "canopen_core",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "canopen_proxy_driver",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "forward_command_controller",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "canopen_fake_slaves",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "canopen_ros2_controllers",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_tests",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_tests", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_tests",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/canopen_tests/CMakeLists.txt:9", "build"], ["find_package", "lely_core_libraries", "ros2_canopen/canopen_tests/CMakeLists.txt:10", "build"], ["find_package", "launch_testing_ament_cmake", "ros2_canopen/canopen_tests/CMakeLists.txt:33", "test"]]
+  },
+  "canopen_utils": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 15]],
+    "children": {
+     "depend": 9,
+     "description": 6,
+     "export": 14,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      9
+     ],
+     [
+      "depend",
+      "canopen_interfaces",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      13
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "canopen_utils",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["canopen_utils", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/canopen_utils",
+   "refs": []
+  },
+  "lely_core_libraries": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "build_depend": 13,
+     "build_export_depend": 22,
+     "buildtool_depend": 12,
+     "depend": 19,
+     "description": 6,
+     "export": 24,
+     "license": 10,
+     "maintainer": 9,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "build_depend",
+      "autoconf",
+      null,
+      {},
+      13
+     ],
+     [
+      "build_depend",
+      "automake",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "git",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "libtool",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "yaml-cpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "python3-empy",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "python3-yaml",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_export_depend",
+      "yaml-cpp",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "lely_core_libraries",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Christoph Hellmann Santos", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["lely_core_libraries", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.3.4", null, 5]]
+   },
+   "path": "ros2_canopen/lely_core_libraries",
+   "refs": [["find_package", "ament_cmake", "ros2_canopen/lely_core_libraries/CMakeLists.txt:3", "build"], ["find_package", "ament_cmake_python", "ros2_canopen/lely_core_libraries/CMakeLists.txt:4", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ros2_canopen",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ros-industrial/ros2_canopen.git",
+ "version": "master",
+ "warn": 4
+}

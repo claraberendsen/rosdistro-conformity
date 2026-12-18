@@ -1,0 +1,523 @@
+{
+ "commit": "b7012b306f6989b5ffba93df1e675cb4fe9b6f26",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "franka_inria_inverse_dynamics_solver": {
+   "deny": [],
+   "fingerprint": "7af8197287697d81a578",
+   "unresolved": true,
+   "warn": []
+  },
+  "inverse_dynamics_solver": {
+   "deny": [],
+   "fingerprint": "1e2d04ea0d01850a2b24",
+   "unresolved": true,
+   "warn": []
+  },
+  "kdl_inverse_dynamics_solver": {
+   "deny": [],
+   "fingerprint": "cf843b85d8a700a1bb76",
+   "unresolved": true,
+   "warn": []
+  },
+  "ur10_inverse_dynamics_solver": {
+   "deny": [],
+   "fingerprint": "b454ede05833043c7631",
+   "unresolved": true,
+   "warn": []
+  }
+ },
+ "packages": {
+  "franka_inria_inverse_dynamics_solver": {
+   "compiles": true,
+   "include": {
+    "franka_inria_inverse_dynamics_solver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "export": 18,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "url": 7,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "inverse_dynamics_solver",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_inria_inverse_dynamics_solver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Enrico Ferrentino", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_inria_inverse_dynamics_solver", 4]],
+    "root": "package",
+    "url": [[null, 7]],
+    "version": [["2.0.3", null, 5]]
+   },
+   "path": "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver",
+   "refs": [["find_package", "ament_cmake", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/CMakeLists.txt:27", "build"], ["find_package", "${dependency}", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/CMakeLists.txt:31", "build"], ["include", "inverse_dynamics_solver/inverse_dynamics_solver.hpp", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/include/franka_inria_inverse_dynamics_solver/franka_inria_inverse_dynamics_solver.hpp:28", "build"], ["include", "eigen3/Eigen/Core", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/include/franka_inria_inverse_dynamics_solver/get_CoriolisMatrix.hpp:8", "build"], ["include", "eigen3/Eigen/Core", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/include/franka_inria_inverse_dynamics_solver/get_FrictionTorque.hpp:7", "build"], ["include", "eigen3/Eigen/Core", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/include/franka_inria_inverse_dynamics_solver/get_GravityVector.hpp:8", "build"], ["include", "eigen3/Eigen/Core", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/include/franka_inria_inverse_dynamics_solver/get_MassMatrix.hpp:8", "build"], ["include", "pluginlib/class_list_macros.hpp", "inverse_dynamics_solver/franka_inria_inverse_dynamics_solver/src/franka_inria_inverse_dynamics_solver.cpp:59", "build"]]
+  },
+  "inverse_dynamics_solver": {
+   "compiles": true,
+   "include": {
+    "inverse_dynamics_solver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 23,
+     "export": 28,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "url": 7,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rosbag2_storage",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "python-argparse",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "python3-matplotlib",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "python3-tabulate",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "inverse_dynamics_solver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Enrico Ferrentino", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["inverse_dynamics_solver", 4]],
+    "root": "package",
+    "url": [[null, 7]],
+    "version": [["2.0.3", null, 5]]
+   },
+   "path": "inverse_dynamics_solver/inverse_dynamics_solver",
+   "refs": [["find_package", "ament_cmake", "inverse_dynamics_solver/inverse_dynamics_solver/CMakeLists.txt:27", "build"], ["find_package", "${dependency}", "inverse_dynamics_solver/inverse_dynamics_solver/CMakeLists.txt:31", "build"], ["find_package", "Eigen3", "inverse_dynamics_solver/inverse_dynamics_solver/CMakeLists.txt:33", "build"], ["include", "rclcpp/rclcpp.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:23", "build"], ["include", "rclcpp/serialization.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:24", "build"], ["include", "rosbag2_cpp/reader.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:25", "build"], ["include", "rosbag2_cpp/writer.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:26", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:27", "build"], ["include", "pluginlib/class_loader.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:28", "build"], ["include", "eigen3/Eigen/Core", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:29", "build"], ["include", "urdf/model.h", "inverse_dynamics_solver/inverse_dynamics_solver/demo/evaluate_solver.cpp:30", "build"], ["include", "rclcpp/exceptions/exceptions.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/include/inverse_dynamics_solver/exceptions.hpp:18", "build"], ["include", "eigen3/Eigen/Core", "inverse_dynamics_solver/inverse_dynamics_solver/include/inverse_dynamics_solver/inverse_dynamics_solver.hpp:23", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "inverse_dynamics_solver/inverse_dynamics_solver/include/inverse_dynamics_solver/inverse_dynamics_solver.hpp:24", "build"]]
+  },
+  "kdl_inverse_dynamics_solver": {
+   "compiles": true,
+   "include": {
+    "kdl_inverse_dynamics_solver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 9,
+     "build_depend": 18,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 29,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 23,
+     "url": 7,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "inverse_dynamics_solver",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "kdl_parser",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "liborocos-kdl-dev",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "liborocos-kdl",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ur_description",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ros_testing",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "kdl_inverse_dynamics_solver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Enrico Ferrentino", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["kdl_inverse_dynamics_solver", 4]],
+    "root": "package",
+    "url": [[null, 7]],
+    "version": [["2.0.3", null, 5]]
+   },
+   "path": "inverse_dynamics_solver/kdl_inverse_dynamics_solver",
+   "refs": [["find_package", "ament_cmake", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/CMakeLists.txt:25", "build"], ["find_package", "${dependency}", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/CMakeLists.txt:29", "build"], ["find_package", "ament_cmake_gtest", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/CMakeLists.txt:56", "test"], ["find_package", "ros_testing", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/CMakeLists.txt:57", "test"], ["find_package", "rclcpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/CMakeLists.txt:58", "test"], ["include", "kdl/chain.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/include/kdl_inverse_dynamics_solver/kdl_inverse_dynamics_solver.hpp:24", "build"], ["include", "kdl/chaindynparam.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/include/kdl_inverse_dynamics_solver/kdl_inverse_dynamics_solver.hpp:25", "build"], ["include", "kdl/jntarray.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/include/kdl_inverse_dynamics_solver/kdl_inverse_dynamics_solver.hpp:26", "build"], ["include", "kdl/jntspaceinertiamatrix.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/include/kdl_inverse_dynamics_solver/kdl_inverse_dynamics_solver.hpp:27", "build"], ["include", "rclcpp/node_interfaces/node_parameters_interface.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/include/kdl_inverse_dynamics_solver/kdl_inverse_dynamics_solver.hpp:30", "build"], ["include", "inverse_dynamics_solver/inverse_dynamics_solver.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/include/kdl_inverse_dynamics_solver/kdl_inverse_dynamics_solver.hpp:33", "build"], ["include", "rclcpp/logger.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/src/kdl_inverse_dynamics_solver.cpp:20", "build"], ["include", "rclcpp/logging.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/src/kdl_inverse_dynamics_solver.cpp:21", "build"], ["include", "rclcpp/parameter.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/src/kdl_inverse_dynamics_solver.cpp:22", "build"], ["include", "kdl/tree.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/src/kdl_inverse_dynamics_solver.cpp:25", "build"], ["include", "kdl_parser/kdl_parser.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/src/kdl_inverse_dynamics_solver.cpp:26", "build"], ["include", "inverse_dynamics_solver/exceptions.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/src/kdl_inverse_dynamics_solver.cpp:29", "build"], ["include", "pluginlib/class_list_macros.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/src/kdl_inverse_dynamics_solver.cpp:183", "build"], ["include", "rclcpp/rclcpp.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/test/test_kdl_inverse_dynamics_solver.cpp:17", "test"], ["include", "pluginlib/class_loader.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/test/test_kdl_inverse_dynamics_solver.cpp:20", "test"], ["include", "gtest/gtest.h", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/test/test_kdl_inverse_dynamics_solver.cpp:23", "test"], ["include", "inverse_dynamics_solver/inverse_dynamics_solver.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/test/test_kdl_inverse_dynamics_solver.cpp:26", "test"], ["include", "inverse_dynamics_solver/exceptions.hpp", "inverse_dynamics_solver/kdl_inverse_dynamics_solver/test/test_kdl_inverse_dynamics_solver.cpp:27", "test"]]
+  },
+  "ur10_inverse_dynamics_solver": {
+   "compiles": true,
+   "include": {
+    "ur10_inverse_dynamics_solver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 12,
+     "depend": 14,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 29,
+     "license": 10,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 19,
+     "url": 7,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "inverse_dynamics_solver",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "ur_description",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ros_testing",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "trajectory_msgs",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "ur10_inverse_dynamics_solver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Enrico Ferrentino", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ur10_inverse_dynamics_solver", 4]],
+    "root": "package",
+    "url": [[null, 7]],
+    "version": [["2.0.3", null, 5]]
+   },
+   "path": "inverse_dynamics_solver/ur10_inverse_dynamics_solver",
+   "refs": [["find_package", "ament_cmake", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/CMakeLists.txt:27", "build"], ["find_package", "${dependency}", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/CMakeLists.txt:31", "build"], ["find_package", "ament_cmake_gtest", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/CMakeLists.txt:59", "test"], ["find_package", "ros_testing", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/CMakeLists.txt:60", "test"], ["find_package", "${dependency}", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/CMakeLists.txt:69", "test"], ["include", "inverse_dynamics_solver/inverse_dynamics_solver.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/include/ur10_inverse_dynamics_solver/ur10_inverse_dynamics_solver.hpp:20", "build"], ["include", "pluginlib/class_list_macros.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/src/ur10_inverse_dynamics_solver.cpp:108", "build"], ["include", "rclcpp/rclcpp.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/test/test_ur10_inverse_dynamics_solver.cpp:17", "test"], ["include", "rclcpp/serialization.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/test/test_ur10_inverse_dynamics_solver.cpp:18", "test"], ["include", "rosbag2_cpp/reader.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/test/test_ur10_inverse_dynamics_solver.cpp:19", "test"], ["include", "trajectory_msgs/msg/joint_trajectory.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/test/test_ur10_inverse_dynamics_solver.cpp:20", "test"], ["include", "pluginlib/class_loader.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/test/test_ur10_inverse_dynamics_solver.cpp:23", "test"], ["include", "gtest/gtest.h", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/test/test_ur10_inverse_dynamics_solver.cpp:26", "test"], ["include", "inverse_dynamics_solver/inverse_dynamics_solver.hpp", "inverse_dynamics_solver/ur10_inverse_dynamics_solver/test/test_ur10_inverse_dynamics_solver.cpp:29", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "inverse_dynamics_solver",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/unisa-acg/inverse-dynamics-solver.git",
+ "version": "jazzy",
+ "warn": 0
+}

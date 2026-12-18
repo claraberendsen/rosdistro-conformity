@@ -1,0 +1,180 @@
+{
+ "commit": "8e42ecdfdeb42675e27b7f07b9d992635f0af8a2",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "apex_test_tools": {
+   "deny": [],
+   "fingerprint": "28834503e6018b8b8c8f",
+   "unresolved": false,
+   "warn": []
+  },
+  "test_apex_test_tools": {
+   "deny": [],
+   "fingerprint": "85ff6611af9fe86cc944",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "osrf_testing_tools_cpp", "test", "include", ["apex_test_tools/test_apex_test_tools/test/src/test_memory.cpp:15"], ["apex_test_tools"]]
+   ]
+  }
+ },
+ "packages": {
+  "apex_test_tools": {
+   "compiles": false,
+   "include": {
+    "apex_test_tools": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 15,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "osrf_testing_tools_cpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pclint",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "apex_test_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Apex.AI, Inc.", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["apex_test_tools", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.2", null, 5]]
+   },
+   "path": "apex_test_tools/apex_test_tools",
+   "refs": [["find_package", "ament_cmake_auto", "apex_test_tools/apex_test_tools/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "apex_test_tools/apex_test_tools/CMakeLists.txt:23", "test"], ["include", "gtest/gtest.h", "apex_test_tools/apex_test_tools/include/apex_test_tools/apex_test_tools.hpp:17", "build"], ["include", "gtest/gtest-spi.h", "apex_test_tools/apex_test_tools/include/apex_test_tools/apex_test_tools.hpp:18", "build"], ["include", "osrf_testing_tools_cpp/memory_tools/testing_helpers.hpp", "apex_test_tools/apex_test_tools/include/apex_test_tools/apex_test_tools.hpp:19", "build"], ["include", "osrf_testing_tools_cpp/memory_tools/memory_tools.hpp", "apex_test_tools/apex_test_tools/include/apex_test_tools/apex_test_tools.hpp:20", "build"], ["include", "osrf_testing_tools_cpp/scope_exit.hpp", "apex_test_tools/apex_test_tools/include/apex_test_tools/apex_test_tools.hpp:21", "build"]]
+  },
+  "test_apex_test_tools": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 16]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "export": 15,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_auto",
+      null,
+      {},
+      10
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "apex_test_tools",
+      null,
+      {},
+      13
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "test_apex_test_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Apex.AI, Inc.", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["test_apex_test_tools", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.2", null, 5]]
+   },
+   "path": "apex_test_tools/test_apex_test_tools",
+   "refs": [["find_package", "ament_cmake_auto", "apex_test_tools/test_apex_test_tools/CMakeLists.txt:18", "build"], ["find_package", "ament_lint_auto", "apex_test_tools/test_apex_test_tools/CMakeLists.txt:23", "test"], ["find_package", "ament_cmake_gtest", "apex_test_tools/test_apex_test_tools/CMakeLists.txt:29", "test"], ["find_package", "apex_test_tools", "apex_test_tools/test_apex_test_tools/CMakeLists.txt:30", "test"], ["include", "osrf_testing_tools_cpp/memory_tools/memory_tools.hpp", "apex_test_tools/test_apex_test_tools/test/src/test_memory.cpp:15", "test"], ["include", "apex_test_tools/apex_test_tools.hpp", "apex_test_tools/test_apex_test_tools/test/src/test_memory.cpp:16", "test"], ["include", "gtest/gtest.h", "apex_test_tools/test_apex_test_tools/test/src/test_memory.cpp:17", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "apex_test_tools",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://gitlab.com/ApexAI/apex_test_tools.git",
+ "version": "rolling",
+ "warn": 1
+}

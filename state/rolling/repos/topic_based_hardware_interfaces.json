@@ -1,0 +1,463 @@
+{
+ "commit": "5809b66ba4fb7bab56909118cb9036a66ebdae94",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "cm_topic_hardware_component": {
+   "deny": [],
+   "fingerprint": "fa3cb92e302d9286b040",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "pluginlib", "build", "include", ["topic_based_hardware_interfaces/cm_topic_hardware_component/src/cm_topic_hardware_component.cpp:101"], ["hardware_interface", "rclcpp"]],
+    ["transitive-only", "rclcpp_lifecycle", "test", "include", ["topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:34"], ["hardware_interface"]]
+   ]
+  },
+  "joint_command_topic_hardware_interface": {
+   "deny": [],
+   "fingerprint": "8e4dc0d688354cc175a2",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "pluginlib", "build", "include", ["topic_based_hardware_interfaces/joint_command_topic_hardware_interface/src/joint_command_topic_hardware_interface.cpp:254"], ["hardware_interface", "rclcpp", "realtime_tools"]],
+    ["transitive-only", "rclcpp_lifecycle", "test", "include", ["topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:33"], ["hardware_interface"]]
+   ]
+  },
+  "joint_state_topic_hardware_interface": {
+   "deny": [],
+   "fingerprint": "73b5e843d1827d72157d",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "pluginlib", "build", "include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/src/joint_state_topic_hardware_interface.cpp:239"], ["hardware_interface", "rclcpp"]],
+    ["transitive-only", "rclcpp_action", "test", "find_package, include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:75", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/rrr/jtc_client_position.cpp:22"], ["controller_manager", "forward_command_controller", "hardware_interface", "joint_state_broadcaster", "joint_trajectory_controller", "robot_state_publisher"]],
+    ["transitive-only", "rclcpp_lifecycle", "test", "include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:31"], ["controller_manager", "forward_command_controller", "hardware_interface", "joint_state_broadcaster", "joint_trajectory_controller"]],
+    ["transitive-only", "std_msgs", "test", "include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/gripper/test_gripper.cpp:23"], ["control_msgs", "controller_manager", "forward_command_controller", "hardware_interface", "joint_state_broadcaster", "joint_trajectory_controller", "robot_state_publisher", "sensor_msgs"]]
+   ]
+  }
+ },
+ "packages": {
+  "cm_topic_hardware_component": {
+   "compiles": true,
+   "include": {
+    "cm_topic_hardware_component": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 33]],
+    "children": {
+     "author": 12,
+     "build_depend": 22,
+     "buildtool_depend": 21,
+     "depend": 24,
+     "description": 5,
+     "export": 32,
+     "license": 14,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 28,
+     "url": 16,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ros2_control_cmake",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "pal_statistics_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "hardware_interface",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "cm_topic_hardware_component",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 14]],
+    "line": 2,
+    "maintainer": [["Marq Rasmussen", true, 7], ["Jafar Uruc", true, 8], ["Bence Magyar", true, 9], ["Christoph Froehlich", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["cm_topic_hardware_component", 3]],
+    "root": "package",
+    "url": [["website", 16], ["bugtracker", 17], ["repository", 19]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "topic_based_hardware_interfaces/cm_topic_hardware_component",
+   "refs": [["find_package", "ros2_control_cmake", "topic_based_hardware_interfaces/cm_topic_hardware_component/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake", "topic_based_hardware_interfaces/cm_topic_hardware_component/CMakeLists.txt:19", "build"], ["find_package", "${Dependency}", "topic_based_hardware_interfaces/cm_topic_hardware_component/CMakeLists.txt:21", "build"], ["find_package", "ament_cmake_gmock", "topic_based_hardware_interfaces/cm_topic_hardware_component/CMakeLists.txt:58", "test"], ["find_package", "ros2_control_test_assets", "topic_based_hardware_interfaces/cm_topic_hardware_component/CMakeLists.txt:59", "test"], ["include", "hardware_interface/system_interface.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/include/cm_topic_hardware_component/cm_topic_hardware_component.hpp:24", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/include/cm_topic_hardware_component/cm_topic_hardware_component.hpp:25", "build"], ["include", "pal_statistics_msgs/msg/statistics_names.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/include/cm_topic_hardware_component/cm_topic_hardware_component.hpp:26", "build"], ["include", "pal_statistics_msgs/msg/statistics_values.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/include/cm_topic_hardware_component/cm_topic_hardware_component.hpp:27", "build"], ["include", "rclcpp/subscription.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/include/cm_topic_hardware_component/cm_topic_hardware_component.hpp:28", "build"], ["include", "pluginlib/class_list_macros.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/src/cm_topic_hardware_component.cpp:101", "build"], ["include", "gmock/gmock.h", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:21", "test"], ["include", "hardware_interface/hardware_interface/version.h", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:24", "test"], ["include", "hardware_interface/version.h", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:26", "test"], ["include", "hardware_interface/resource_manager.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:28", "test"], ["include", "pal_statistics_msgs/msg/statistics_names.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:29", "test"], ["include", "pal_statistics_msgs/msg/statistics_values.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:30", "test"], ["include", "rclcpp/executor.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:31", "test"], ["include", "rclcpp/node.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:32", "test"], ["include", "rclcpp/utilities.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:33", "test"], ["include", "rclcpp_lifecycle/state.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:34", "test"], ["include", "ros2_control_test_assets/descriptions.hpp", "topic_based_hardware_interfaces/cm_topic_hardware_component/test/cm_topic_hardware_component_test.cpp:35", "test"]]
+  },
+  "joint_command_topic_hardware_interface": {
+   "compiles": true,
+   "include": {
+    "joint_command_topic_hardware_interface": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "author": 11,
+     "build_depend": 21,
+     "buildtool_depend": 20,
+     "depend": 23,
+     "description": 5,
+     "export": 33,
+     "license": 13,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 30,
+     "url": 15,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ros2_control_cmake",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "angles",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "control_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "joint_command_topic_hardware_interface",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Marq Rasmussen", true, 7], ["Bence Magyar", true, 8], ["Christoph Froehlich", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["joint_command_topic_hardware_interface", 3]],
+    "root": "package",
+    "url": [["website", 15], ["bugtracker", 16], ["repository", 18]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "topic_based_hardware_interfaces/joint_command_topic_hardware_interface",
+   "refs": [["find_package", "ros2_control_cmake", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/CMakeLists.txt:22", "build"], ["find_package", "${Dependency}", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/CMakeLists.txt:24", "build"], ["find_package", "ament_cmake_gmock", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/CMakeLists.txt:64", "test"], ["find_package", "ros2_control_test_assets", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/CMakeLists.txt:65", "test"], ["include", "hardware_interface/system_interface.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:26", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:27", "build"], ["include", "rclcpp/node.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:28", "build"], ["include", "rclcpp/publisher.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:29", "build"], ["include", "rclcpp/subscription.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:30", "build"], ["include", "realtime_tools/realtime_thread_safe_box.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:31", "build"], ["include", "control_msgs/msg/joint_command.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:33", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/include/joint_command_topic_hardware_interface/joint_command_topic_hardware_interface.hpp:34", "build"], ["include", "angles/angles.h", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/src/joint_command_topic_hardware_interface.cpp:23", "build"], ["include", "rclcpp/executors.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/src/joint_command_topic_hardware_interface.cpp:25", "build"], ["include", "pluginlib/class_list_macros.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/src/joint_command_topic_hardware_interface.cpp:254", "build"], ["include", "gmock/gmock.h", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:20", "test"], ["include", "control_msgs/msg/joint_command.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:22", "test"], ["include", "hardware_interface/hardware_interface/version.h", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:25", "test"], ["include", "hardware_interface/version.h", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:27", "test"], ["include", "hardware_interface/resource_manager.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:29", "test"], ["include", "rclcpp/executor.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:30", "test"], ["include", "rclcpp/node.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:31", "test"], ["include", "rclcpp/utilities.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:32", "test"], ["include", "rclcpp_lifecycle/state.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:33", "test"], ["include", "ros2_control_test_assets/descriptions.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:34", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "topic_based_hardware_interfaces/joint_command_topic_hardware_interface/test/joint_command_topic_hardware_interface_test.cpp:35", "test"]]
+  },
+  "joint_state_topic_hardware_interface": {
+   "compiles": true,
+   "include": {
+    "joint_state_topic_hardware_interface": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 49]],
+    "children": {
+     "author": 14,
+     "build_depend": 24,
+     "buildtool_depend": 23,
+     "depend": 26,
+     "description": 5,
+     "export": 48,
+     "license": 17,
+     "maintainer": 9,
+     "name": 3,
+     "test_depend": 31,
+     "url": 19,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      23
+     ],
+     [
+      "build_depend",
+      "ros2_control_cmake",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "angles",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "control_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "controller_manager",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "forward_command_controller",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "topic_tools",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "xacro",
+      null,
+      {},
+      46
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "joint_state_topic_hardware_interface",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 17]],
+    "line": 2,
+    "maintainer": [["Marq Rasmussen", true, 9], ["Jafar Uruc", true, 10], ["Bence Magyar", true, 11], ["Christoph Froehlich", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["joint_state_topic_hardware_interface", 3]],
+    "root": "package",
+    "url": [["website", 19], ["bugtracker", 20], ["repository", 21]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "topic_based_hardware_interfaces/joint_state_topic_hardware_interface",
+   "refs": [["find_package", "ros2_control_cmake", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:20", "build"], ["find_package", "${Dependency}", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:22", "build"], ["find_package", "ament_cmake_gmock", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:60", "test"], ["find_package", "ros2_control_test_assets", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:61", "test"], ["find_package", "ament_cmake_ros", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:73", "test"], ["find_package", "launch_testing_ament_cmake", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:74", "test"], ["find_package", "rclcpp_action", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:75", "test"], ["find_package", "control_msgs", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:76", "test"], ["include", "hardware_interface/system_interface.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/include/joint_state_topic_hardware_interface/joint_state_topic_hardware_interface.hpp:24", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/include/joint_state_topic_hardware_interface/joint_state_topic_hardware_interface.hpp:25", "build"], ["include", "rclcpp/node.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/include/joint_state_topic_hardware_interface/joint_state_topic_hardware_interface.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/include/joint_state_topic_hardware_interface/joint_state_topic_hardware_interface.hpp:27", "build"], ["include", "rclcpp/subscription.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/include/joint_state_topic_hardware_interface/joint_state_topic_hardware_interface.hpp:28", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/include/joint_state_topic_hardware_interface/joint_state_topic_hardware_interface.hpp:30", "build"], ["include", "angles/angles.h", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/src/joint_state_topic_hardware_interface.cpp:24", "build"], ["include", "rclcpp/executors.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/src/joint_state_topic_hardware_interface.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/src/joint_state_topic_hardware_interface.cpp:239", "build"], ["include", "rclcpp/rclcpp.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/gripper/test_gripper.cpp:22", "test"], ["include", "std_msgs/msg/float64_multi_array.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/gripper/test_gripper.cpp:23", "test"], ["include", "gmock/gmock.h", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:20", "test"], ["include", "hardware_interface/hardware_interface/version.h", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:23", "test"], ["include", "hardware_interface/version.h", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:25", "test"], ["include", "hardware_interface/resource_manager.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:27", "test"], ["include", "rclcpp/executor.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:28", "test"], ["include", "rclcpp/node.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:29", "test"], ["include", "rclcpp/utilities.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:30", "test"], ["include", "rclcpp_lifecycle/state.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:31", "test"], ["include", "ros2_control_test_assets/descriptions.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:32", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:33", "test"], ["include", "rclcpp/rclcpp.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/rrr/jtc_client_position.cpp:21", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/rrr/jtc_client_position.cpp:22", "test"], ["include", "control_msgs/action/follow_joint_trajectory.hpp", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/rrr/jtc_client_position.cpp:24", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "topic_based_hardware_interfaces",
+ "updated": "2026-12-16T02:19:35Z",
+ "url": "https://github.com/ros-controls/topic_based_hardware_interfaces.git",
+ "version": "main",
+ "warn": 8
+}

@@ -1,0 +1,560 @@
+{
+ "commit": "03abc2cc392e92b75b0c11fe37521a7c8bbfa703",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "microstrain_inertial_description": {
+   "deny": [],
+   "fingerprint": "5431f40a66c46410d0b1",
+   "unresolved": false,
+   "warn": []
+  },
+  "microstrain_inertial_driver": {
+   "deny": [],
+   "fingerprint": "8992a34565a4912b68a5",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp", "build", "find_package", ["microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:96"], ["diagnostic_aggregator", "diagnostic_updater", "rclcpp_lifecycle", "tf2_geometry_msgs", "tf2_ros"]],
+    ["transitive-only", "rclcpp_components", "build", "find_package", ["microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:97"], ["tf2_geometry_msgs", "tf2_ros"]]
+   ]
+  },
+  "microstrain_inertial_examples": {
+   "deny": [],
+   "fingerprint": "0de5e65a253a7e0afebe",
+   "unresolved": false,
+   "warn": []
+  },
+  "microstrain_inertial_msgs": {
+   "deny": [],
+   "fingerprint": "54c3501299be279d4179",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "rosidl_default_runtime", "build", "find_package", ["microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:20"], ["geometry_msgs", "std_msgs"]]
+   ]
+  },
+  "microstrain_inertial_rqt": {
+   "deny": [],
+   "fingerprint": "4472f317b5b7a373beeb",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "microstrain_inertial_description": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 19]],
+    "children": {
+     "buildtool_depend": 12,
+     "description": 5,
+     "exec_depend": 14,
+     "export": 17,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      14
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "microstrain_inertial_description",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Rob Fisher", true, 6], ["Melissa Gill", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["microstrain_inertial_description", 3]],
+    "root": "package",
+    "url": [["website", 10]],
+    "version": [["4.10.1", null, 4]]
+   },
+   "path": "microstrain_inertial/microstrain_inertial_description",
+   "refs": [["find_package", "ament_cmake", "microstrain_inertial/microstrain_inertial_description/CMakeLists.txt:4", "build"]]
+  },
+  "microstrain_inertial_driver": {
+   "compiles": true,
+   "include": {
+    "microstrain_inertial_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 54]],
+    "children": {
+     "author": 6,
+     "build_depend": 17,
+     "buildtool_depend": 13,
+     "depend": 23,
+     "description": 5,
+     "exec_depend": 19,
+     "export": 52,
+     "license": 10,
+     "maintainer": 8,
+     "member_of_group": 42,
+     "name": 3,
+     "test_depend": 49,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "git",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "diagnostic_aggregator",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "nmea_msgs",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "rtcm_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "microstrain_inertial_msgs",
+      null,
+      {},
+      33
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      34
+     ],
+     [
+      "depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      35
+     ],
+     [
+      "build_depend",
+      "eigen",
+      null,
+      {},
+      38
+     ],
+     [
+      "build_depend",
+      "geographiclib",
+      null,
+      {},
+      39
+     ],
+     [
+      "build_depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      41
+     ],
+     [
+      "build_depend",
+      "ament_cmake",
+      null,
+      {},
+      45
+     ],
+     [
+      "build_depend",
+      "ament_cmake_target_dependencies",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "ament_cpplint",
+      null,
+      {},
+      49
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      50
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "microstrain_inertial_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Rob Fisher", true, 8], ["Melissa Gill", true, 9]],
+    "member_of_group": [["rosidl_interface_packages", null, 42]],
+    "metapackage": null,
+    "name": [["microstrain_inertial_driver", 3]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["4.10.1", null, 4]]
+   },
+   "path": "microstrain_inertial/microstrain_inertial_driver",
+   "refs": [["find_package", "Git", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:35", "build"], ["find_package", "ament_cmake", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:88", "build"], ["find_package", "rclcpp_lifecycle", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:89", "build"], ["find_package", "lifecycle_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:90", "build"], ["find_package", "rosidl_default_generators", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:91", "build"], ["find_package", "geometry_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:92", "build"], ["find_package", "nav_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:93", "build"], ["find_package", "nmea_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:94", "build"], ["find_package", "rtcm_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:95", "build"], ["find_package", "rclcpp", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:96", "build"], ["find_package", "rclcpp_components", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:97", "build"], ["find_package", "sensor_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:98", "build"], ["find_package", "std_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:99", "build"], ["find_package", "std_srvs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:100", "build"], ["find_package", "tf2", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:101", "build"], ["find_package", "tf2_ros", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:102", "build"], ["find_package", "tf2_geometry_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:103", "build"], ["find_package", "microstrain_inertial_msgs", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:104", "build"], ["find_package", "Eigen3", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:137", "build"], ["find_package", "GeographicLib", "microstrain_inertial/microstrain_inertial_driver/CMakeLists.txt:138", "build"], ["include", "microstrain_inertial_driver_common/node_common.h", "microstrain_inertial/microstrain_inertial_driver/include/microstrain_inertial_driver/microstrain_inertial_driver.h:23", "build"], ["include", "microstrain_inertial_driver_common/node_common.h", "microstrain_inertial/microstrain_inertial_driver/include/microstrain_inertial_driver/microstrain_inertial_driver_lifecycle.h:23", "build"], ["include", "tf2/LinearMath/Transform.hpp", "microstrain_inertial/microstrain_inertial_driver/src/microstrain_inertial_driver.cpp:21", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "microstrain_inertial/microstrain_inertial_driver/src/microstrain_inertial_driver.cpp:23", "build"], ["include", "tf2/LinearMath/Transform.hpp", "microstrain_inertial/microstrain_inertial_driver/src/microstrain_inertial_driver_lifecycle.cpp:21", "build"], ["include", "lifecycle_msgs/msg/transition.hpp", "microstrain_inertial/microstrain_inertial_driver/src/microstrain_inertial_driver_lifecycle.cpp:23", "build"]]
+  },
+  "microstrain_inertial_examples": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 23]],
+    "children": {
+     "buildtool_depend": 12,
+     "description": 5,
+     "exec_depend": 14,
+     "export": 21,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "microstrain_inertial_driver",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rviz_imu_plugin",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "microstrain_inertial_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Rob Fisher", true, 6], ["Melissa Gill", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["microstrain_inertial_examples", 3]],
+    "root": "package",
+    "url": [["website", 10]],
+    "version": [["4.10.1", null, 4]]
+   },
+   "path": "microstrain_inertial/microstrain_inertial_examples",
+   "refs": [["find_package", "ament_cmake", "microstrain_inertial/microstrain_inertial_examples/CMakeLists.txt:4", "build"]]
+  },
+  "microstrain_inertial_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "author": 7,
+     "buildtool_depend": 22,
+     "depend": 23,
+     "description": 5,
+     "export": 27,
+     "license": 18,
+     "maintainer": 11,
+     "member_of_group": 25,
+     "name": 3,
+     "url": 20,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "microstrain_inertial_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 18]],
+    "line": 2,
+    "maintainer": [["Rob Fisher", true, 11], ["Melissa Gill", true, 12]],
+    "member_of_group": [["rosidl_interface_packages", null, 25]],
+    "metapackage": null,
+    "name": [["microstrain_inertial_msgs", 3]],
+    "root": "package",
+    "url": [["website", 20]],
+    "version": [["4.10.1", null, 4]]
+   },
+   "path": "microstrain_inertial/microstrain_inertial_msgs",
+   "refs": [["find_package", "ament_cmake", "microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:19", "build"], ["find_package", "rosidl_default_runtime", "microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:20", "build"], ["find_package", "rosidl_default_generators", "microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:21", "build"], ["find_package", "std_msgs", "microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:22", "build"], ["find_package", "geometry_msgs", "microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:23", "build"], ["find_package", "${EXTRA_DEP}", "microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:25", "build"], ["find_package", "Git", "microstrain_inertial/microstrain_inertial_msgs/CMakeLists.txt:37", "build"]]
+  },
+  "microstrain_inertial_rqt": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 21]],
+    "children": {
+     "depend": 12,
+     "description": 5,
+     "export": 20,
+     "license": 8,
+     "maintainer": 6,
+     "name": 3,
+     "url": 10,
+     "version": 4
+    },
+    "deps": [
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rqt_gui",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rqt_gui_py",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "microstrain_inertial_msgs",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "microstrain_inertial_rqt",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 2,
+    "maintainer": [["Rob Fisher", true, 6], ["Melissa Gill", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["microstrain_inertial_rqt", 3]],
+    "root": "package",
+    "url": [["website", 10]],
+    "version": [["4.10.1", null, 4]]
+   },
+   "path": "microstrain_inertial/microstrain_inertial_rqt",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "microstrain_inertial",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/LORD-MicroStrain/microstrain_inertial.git",
+ "version": "ros2",
+ "warn": 3
+}

@@ -1,0 +1,186 @@
+{
+ "commit": "936abce8cd1282eb866c20676e0f34fd031386b9",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "urg_node": {
+   "deny": [],
+   "fingerprint": "73bd7c17019e23eef518",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["urg_node/package.xml:2"], []],
+    ["transitive-only", "diagnostic_msgs", "build", "include", ["urg_node/include/urg_node/urg_node.hpp:47"], ["diagnostic_updater"]],
+    ["transitive-only", "rcl_interfaces", "build", "include", ["urg_node/include/urg_node/urg_node.hpp:51", "urg_node/include/urg_node/urg_node.hpp:52"], ["diagnostic_updater", "laser_proc", "rclcpp", "rclcpp_components"]]
+   ]
+  }
+ },
+ "packages": {
+  "urg_node": {
+   "compiles": true,
+   "include": {
+    "urg_node": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "author": 16,
+     "build_depend": 21,
+     "build_export_depend": 22,
+     "buildtool_depend": 19,
+     "depend": 23,
+     "description": 5,
+     "exec_depend": 34,
+     "export": 39,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 36,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "libboost-dev",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_export_depend",
+      "libboost-dev",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "diagnostic_updater",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "laser_proc",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      29
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      30
+     ],
+     [
+      "depend",
+      "urg_c",
+      null,
+      {},
+      31
+     ],
+     [
+      "depend",
+      "urg_node_msgs",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "urdf",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "urg_node",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Michael Ferguson", true, 7], ["Tony Baltovski", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["urg_node", 3]],
+    "root": "package",
+    "url": [["website", 12], ["bugtracker", 13], ["repository", 14]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "urg_node",
+   "refs": [["find_package", "ament_cmake", "urg_node/CMakeLists.txt:4", "build"], ["find_package", "Boost", "urg_node/CMakeLists.txt:21", "build"], ["find_package", "diagnostic_updater", "urg_node/CMakeLists.txt:22", "build"], ["find_package", "laser_proc", "urg_node/CMakeLists.txt:23", "build"], ["find_package", "rclcpp", "urg_node/CMakeLists.txt:24", "build"], ["find_package", "rclcpp_components", "urg_node/CMakeLists.txt:25", "build"], ["find_package", "sensor_msgs", "urg_node/CMakeLists.txt:26", "build"], ["find_package", "std_srvs", "urg_node/CMakeLists.txt:27", "build"], ["find_package", "urg_c", "urg_node/CMakeLists.txt:28", "build"], ["find_package", "urg_node_msgs", "urg_node/CMakeLists.txt:29", "build"], ["find_package", "ament_lint_auto", "urg_node/CMakeLists.txt:78", "test"], ["include", "rclcpp/rclcpp.hpp", "urg_node/include/urg_node/urg_c_wrapper.hpp:44", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "urg_node/include/urg_node/urg_c_wrapper.hpp:46", "build"], ["include", "sensor_msgs/msg/multi_echo_laser_scan.hpp", "urg_node/include/urg_node/urg_c_wrapper.hpp:47", "build"], ["include", "urg_c/urg_sensor.h", "urg_node/include/urg_node/urg_c_wrapper.hpp:49", "build"], ["include", "urg_c/urg_utils.h", "urg_node/include/urg_node/urg_c_wrapper.hpp:50", "build"], ["include", "diagnostic_updater/diagnostic_updater.hpp", "urg_node/include/urg_node/urg_node.hpp:45", "build"], ["include", "diagnostic_updater/publisher.hpp", "urg_node/include/urg_node/urg_node.hpp:46", "build"], ["include", "diagnostic_msgs/msg/diagnostic_status.hpp", "urg_node/include/urg_node/urg_node.hpp:47", "build"], ["include", "laser_proc/laser_publisher.hpp", "urg_node/include/urg_node/urg_node.hpp:49", "build"], ["include", "rcl_interfaces/msg/parameter.hpp", "urg_node/include/urg_node/urg_node.hpp:51", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "urg_node/include/urg_node/urg_node.hpp:52", "build"], ["include", "rclcpp/rclcpp.hpp", "urg_node/include/urg_node/urg_node.hpp:54", "build"], ["include", "std_srvs/srv/trigger.hpp", "urg_node/include/urg_node/urg_node.hpp:56", "build"], ["include", "urg_node_msgs/msg/status.hpp", "urg_node/include/urg_node/urg_node.hpp:58", "build"], ["include", "rclcpp/rclcpp.hpp", "urg_node/src/get_id.cpp:46", "build"], ["include", "boost/crc.hpp", "urg_node/src/urg_c_wrapper.cpp:43", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "urg_node/src/urg_node.cpp:623", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "urg_node",
+ "updated": "2026-12-16T02:51:34Z",
+ "url": "https://github.com/ros-drivers/urg_node.git",
+ "version": "ros2-devel",
+ "warn": 3
+}

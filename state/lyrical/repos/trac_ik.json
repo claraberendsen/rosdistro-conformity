@@ -1,0 +1,316 @@
+{
+ "commit": "8bb7afd440e4635601aa99a5920c0816ee5b595d",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "trac_ik": {
+   "deny": [],
+   "fingerprint": "63987fd997f09e1fbe58",
+   "unresolved": false,
+   "warn": []
+  },
+  "trac_ik_kinematics_plugin": {
+   "deny": [],
+   "fingerprint": "12a51805042905cd9604",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "kdl_parser", "build", "include", ["trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:40"], ["moveit_core", "trac_ik_lib"]]
+   ]
+  },
+  "trac_ik_lib": {
+   "deny": [],
+   "fingerprint": "4c163b75966c6357d037",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "trac_ik": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 12,
+     "buildtool_depend": 19,
+     "description": 5,
+     "exec_depend": 22,
+     "export": 26,
+     "license": 14,
+     "maintainer": 11,
+     "name": 3,
+     "url": 16,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "trac_ik_kinematics_plugin",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "trac_ik_lib",
+      null,
+      {},
+      23
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "trac_ik",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 14]],
+    "line": 2,
+    "maintainer": [["TRACLabs Robotics", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["trac_ik", 3]],
+    "root": "package",
+    "url": [["website", 16], ["repository", 17]],
+    "version": [["2.2.0", null, 4]]
+   },
+   "path": "trac_ik/trac_ik",
+   "refs": [["find_package", "ament_cmake", "trac_ik/trac_ik/CMakeLists.txt:3", "build"]]
+  },
+  "trac_ik_kinematics_plugin": {
+   "compiles": true,
+   "include": {
+    "trac_ik": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "author": 6,
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 5,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "moveit_core",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "class_loader",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "tf2_kdl",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "trac_ik_lib",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "trac_ik_kinematics_plugin",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 8]],
+    "line": 2,
+    "maintainer": [["TRACLabs Robotics", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["trac_ik_kinematics_plugin", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["2.2.0", null, 4]]
+   },
+   "path": "trac_ik/trac_ik_kinematics_plugin",
+   "refs": [["find_package", "ament_cmake", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:8", "build"], ["find_package", "rclcpp", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:9", "build"], ["find_package", "moveit_core", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:10", "build"], ["find_package", "pluginlib", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:11", "build"], ["find_package", "class_loader", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:12", "build"], ["find_package", "urdf", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:13", "build"], ["find_package", "tf2_kdl", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:14", "build"], ["find_package", "generate_parameter_library", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:15", "build"], ["find_package", "trac_ik_lib", "trac_ik/trac_ik_kinematics_plugin/CMakeLists.txt:16", "build"], ["include", "moveit/kinematics_base/kinematics_base.hpp", "trac_ik/trac_ik_kinematics_plugin/include/trac_ik/trac_ik_kinematics_plugin.hpp:34", "build"], ["include", "moveit/robot_model/robot_model.hpp", "trac_ik/trac_ik_kinematics_plugin/include/trac_ik/trac_ik_kinematics_plugin.hpp:35", "build"], ["include", "kdl/chain.hpp", "trac_ik/trac_ik_kinematics_plugin/include/trac_ik/trac_ik_kinematics_plugin.hpp:36", "build"], ["include", "kdl/jntarray.hpp", "trac_ik/trac_ik_kinematics_plugin/include/trac_ik/trac_ik_kinematics_plugin.hpp:37", "build"], ["include", "urdf/model.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:33", "build"], ["include", "urdf/model.h", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:35", "build"], ["include", "tf2_kdl/tf2_kdl.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:37", "build"], ["include", "kdl/tree.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:39", "build"], ["include", "kdl_parser/kdl_parser.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:40", "build"], ["include", "trac_ik/trac_ik.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:41", "build"], ["include", "moveit/robot_state/robot_state.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:44", "build"], ["include", "trac_ik_kinematics_plugin/trac_ik_kinematics_plugin_parameters.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:45", "build"], ["include", "class_loader/class_loader.hpp", "trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin.cpp:431", "build"]]
+  },
+  "trac_ik_lib": {
+   "compiles": true,
+   "include": {
+    "trac_ik": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "author": 14,
+     "buildtool_depend": 19,
+     "buildtool_export_depend": 21,
+     "depend": 23,
+     "description": 5,
+     "export": 31,
+     "license": 18,
+     "maintainer": 16,
+     "name": 3,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      19
+     ],
+     [
+      "buildtool_depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_export_depend",
+      "eigen3_cmake_module",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "kdl_parser",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "libnlopt-cxx-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "pkg-config",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      28
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "trac_ik_lib",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 18]],
+    "line": 2,
+    "maintainer": [["TRACLabs Robotics", true, 16]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["trac_ik_lib", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["2.2.0", null, 4]]
+   },
+   "path": "trac_ik/trac_ik_lib",
+   "refs": [["find_package", "ament_cmake", "trac_ik/trac_ik_lib/CMakeLists.txt:9", "build"], ["find_package", "Eigen3", "trac_ik/trac_ik_lib/CMakeLists.txt:10", "build"], ["find_package", "eigen3_cmake_module", "trac_ik/trac_ik_lib/CMakeLists.txt:11", "build"], ["find_package", "geometry_msgs", "trac_ik/trac_ik_lib/CMakeLists.txt:12", "build"], ["find_package", "kdl_parser", "trac_ik/trac_ik_lib/CMakeLists.txt:13", "build"], ["find_package", "NLopt", "trac_ik/trac_ik_lib/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "trac_ik/trac_ik_lib/CMakeLists.txt:15", "build"], ["find_package", "urdf", "trac_ik/trac_ik_lib/CMakeLists.txt:16", "build"], ["include", "kdl/chainfksolverpos_recursive.hpp", "trac_ik/trac_ik_lib/include/trac_ik/kdl_tl.hpp:35", "build"], ["include", "kdl/chainiksolvervel_pinv.hpp", "trac_ik/trac_ik_lib/include/trac_ik/kdl_tl.hpp:36", "build"], ["include", "rclcpp/clock.hpp", "trac_ik/trac_ik_lib/include/trac_ik/kdl_tl.hpp:37", "build"], ["include", "rclcpp/rclcpp.hpp", "trac_ik/trac_ik_lib/include/trac_ik/nlopt_ik.hpp:34", "build"], ["include", "kdl/chainjnttojacsolver.hpp", "trac_ik/trac_ik_lib/include/trac_ik/trac_ik.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "trac_ik/trac_ik_lib/include/trac_ik/trac_ik.hpp:37", "build"], ["include", "Eigen/Geometry", "trac_ik/trac_ik_lib/src/trac_ik.cpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "trac_ik/trac_ik_lib/src/trac_ik.cpp:34", "build"], ["include", "kdl_parser/kdl_parser.hpp", "trac_ik/trac_ik_lib/src/trac_ik.cpp:36", "build"], ["include", "urdf/model.hpp", "trac_ik/trac_ik_lib/src/trac_ik.cpp:38", "build"], ["include", "urdf/model.h", "trac_ik/trac_ik_lib/src/trac_ik.cpp:40", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "trac_ik",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/traclabs/trac_ik.git",
+ "version": "rolling",
+ "warn": 1
+}

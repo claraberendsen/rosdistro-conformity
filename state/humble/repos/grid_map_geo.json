@@ -1,0 +1,221 @@
+{
+ "commit": "9d9979e9c2300601a6c9c9b477f3cef369e70ffe",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "grid_map_geo": {
+   "deny": [],
+   "fingerprint": "fb8c66d2db3496169afb",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "geometry_msgs", "build", "include", ["grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:43"], ["grid_map_ros", "grid_map_rviz_plugin", "rviz2", "tf2_ros"]],
+    ["transitive-only", "grid_map_msgs", "build", "find_package, include", ["grid_map_geo/grid_map_geo/CMakeLists.txt:19", "grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:40"], ["grid_map_ros", "grid_map_rviz_plugin"]],
+    ["transitive-only", "std_msgs", "build", "include", ["grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:46"], ["grid_map_ros", "grid_map_rviz_plugin", "rclcpp", "rviz2", "tf2_ros"]]
+   ]
+  },
+  "grid_map_geo_msgs": {
+   "deny": [],
+   "fingerprint": "cc0845a0314c51eacbf5",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "grid_map_geo": {
+   "compiles": true,
+   "include": {
+    "grid_map_geo": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "author": 9,
+     "buildtool_depend": 15,
+     "depend": 16,
+     "description": 6,
+     "exec_depend": 24,
+     "export": 30,
+     "license": 10,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 28,
+     "url": 12,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "grid_map_core",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "grid_map_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "libgdal-dev",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "yaml_cpp_vendor",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "grid_map_rviz_plugin",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ros2launch",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "clang-format",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "grid_map_geo",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3", null, false, 10]],
+    "line": 3,
+    "maintainer": [["Jaeyoung Lim", true, 7], ["Ryan Friedman", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["grid_map_geo", 4]],
+    "root": "package",
+    "url": [["website", 12], ["bugtracker", 13]],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "grid_map_geo/grid_map_geo",
+   "refs": [["find_package", "ament_cmake", "grid_map_geo/grid_map_geo/CMakeLists.txt:18", "build"], ["find_package", "grid_map_msgs", "grid_map_geo/grid_map_geo/CMakeLists.txt:19", "build"], ["find_package", "grid_map_ros", "grid_map_geo/grid_map_geo/CMakeLists.txt:20", "build"], ["find_package", "grid_map_core", "grid_map_geo/grid_map_geo/CMakeLists.txt:21", "build"], ["find_package", "tf2_ros", "grid_map_geo/grid_map_geo/CMakeLists.txt:22", "build"], ["find_package", "rclcpp", "grid_map_geo/grid_map_geo/CMakeLists.txt:23", "build"], ["find_package", "Eigen3", "grid_map_geo/grid_map_geo/CMakeLists.txt:25", "build"], ["find_package", "GDAL", "grid_map_geo/grid_map_geo/CMakeLists.txt:26", "build"], ["find_package", "yaml_cpp_vendor", "grid_map_geo/grid_map_geo/CMakeLists.txt:65", "build"], ["include", "tf2_ros/transform_broadcaster.h", "grid_map_geo/grid_map_geo/include/grid_map_geo/grid_map_geo.hpp:37", "build"], ["include", "grid_map_core/GridMap.hpp", "grid_map_geo/grid_map_geo/include/grid_map_geo/grid_map_geo.hpp:39", "build"], ["include", "grid_map_core/iterators/GridMapIterator.hpp", "grid_map_geo/grid_map_geo/include/grid_map_geo/grid_map_geo.hpp:40", "build"], ["include", "Eigen/Dense", "grid_map_geo/grid_map_geo/include/grid_map_geo/transform.hpp:37", "build"], ["include", "grid_map_core/GridMapMath.hpp", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:43", "build"], ["include", "grid_map_core/iterators/CircleIterator.hpp", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:44", "build"], ["include", "grid_map_core/iterators/GridMapIterator.hpp", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:45", "build"], ["include", "gdal/cpl_string.h", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:54", "build"], ["include", "gdal/gdal.h", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:55", "build"], ["include", "gdal/gdal_priv.h", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:56", "build"], ["include", "gdal/ogr_p.h", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:57", "build"], ["include", "gdal/ogr_spatialref.h", "grid_map_geo/grid_map_geo/src/grid_map_geo.cpp:58", "build"], ["include", "grid_map_msgs/msg/grid_map.h", "grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:40", "build"], ["include", "tf2_ros/static_transform_broadcaster.h", "grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:41", "build"], ["include", "geometry_msgs/msg/transform_stamped.hpp", "grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:43", "build"], ["include", "grid_map_ros/GridMapRosConverter.hpp", "grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:44", "build"], ["include", "rclcpp/rclcpp.hpp", "grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:45", "build"], ["include", "std_msgs/msg/string.hpp", "grid_map_geo/grid_map_geo/src/test_tif_loader.cpp:46", "build"], ["include", "gdal/gdal.h", "grid_map_geo/grid_map_geo/src/transform.cpp:42", "build"], ["include", "gdal/gdal_priv.h", "grid_map_geo/grid_map_geo/src/transform.cpp:43", "build"], ["include", "gdal/ogr_p.h", "grid_map_geo/grid_map_geo/src/transform.cpp:44", "build"], ["include", "gdal/ogr_spatialref.h", "grid_map_geo/grid_map_geo/src/transform.cpp:45", "build"], ["include", "gtest/gtest.h", "grid_map_geo/grid_map_geo/test/unit/main.cpp:1", "test"], ["include", "gtest/gtest.h", "grid_map_geo/grid_map_geo/test/unit/test_grid_map_geo.cpp:1", "test"]]
+  },
+  "grid_map_geo_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 20,
+     "license": 11,
+     "maintainer": 10,
+     "member_of_group": 18,
+     "name": 4,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      16
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "grid_map_geo_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 3,
+    "maintainer": [["Jaeyoung Lim", true, 10]],
+    "member_of_group": [["rosidl_interface_packages", null, 18]],
+    "metapackage": null,
+    "name": [["grid_map_geo_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.1", null, 5]]
+   },
+   "path": "grid_map_geo/grid_map_geo_msgs",
+   "refs": [["find_package", "ament_cmake", "grid_map_geo/grid_map_geo_msgs/CMakeLists.txt:4", "build"], ["find_package", "std_msgs", "grid_map_geo/grid_map_geo_msgs/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "grid_map_geo/grid_map_geo_msgs/CMakeLists.txt:6", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "grid_map_geo",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/ethz-asl/grid_map_geo.git",
+ "version": "ros2",
+ "warn": 3
+}

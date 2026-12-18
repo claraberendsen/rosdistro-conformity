@@ -1,0 +1,138 @@
+{
+ "commit": "c1d15c88a6bccbd6790bc1070e0ca28b4ef3f2f3",
+ "core": false,
+ "deny": 5,
+ "extractor": 3,
+ "findings": {
+  "tsid": {
+   "deny": [["undeclared-dependency", "osqp_eigen", "build", "include", "tsid/include/tsid/solvers/solver-osqp.hpp:22"], ["undeclared-dependency", "proxsuite", "build", "find_package", "tsid/CMakeLists.txt:194"], ["undeclared-dependency", "proxsuite", "build", "include", "tsid/include/tsid/solvers/solver-proxqp.hpp:22"], ["undeclared-dependency", "proxsuite", "build", "include", "tsid/include/tsid/solvers/solver-proxqp.hpp:23"], ["undeclared-dependency", "proxsuite", "build", "include", "tsid/include/tsid/solvers/solver-proxqp.hpp:24"]],
+   "fingerprint": "8eaeb81e8a7c7fd760bb",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "tsid": {
+   "compiles": true,
+   "include": {
+    "tsid": {
+     "dirs": ["bindings", "contacts", "formulations", "math", "robots", "solvers", "tasks", "trajectories", "utils"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 27]],
+    "children": {
+     "author": 10,
+     "build_depend": 14,
+     "buildtool_depend": 24,
+     "depend": 18,
+     "description": 5,
+     "exec_depend": 17,
+     "export": 26,
+     "license": 9,
+     "maintainer": 12,
+     "name": 3,
+     "url": 8,
+     "version": 4
+    },
+    "deps": [
+     [
+      "build_depend",
+      "git",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "doxygen",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "jrl_cmakemodules",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "ament_cmake",
+      "$ROS_VERSION == 2",
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pinocchio",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "eiquadprog",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "eigenpy",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "boost",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "graphviz",
+      null,
+      {},
+      22
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "tsid",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-2-Clause", null, false, 9]],
+    "line": 2,
+    "maintainer": [["Guilhem Saurel", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tsid", 3]],
+    "root": "package",
+    "url": [[null, 8]],
+    "version": [["1.10.0", null, 4]]
+   },
+   "path": "tsid",
+   "refs": [["find_package", "jrl-cmakemodules", "tsid/CMakeLists.txt:53", "build"], ["find_package", "qpmad", "tsid/CMakeLists.txt:118", "build"], ["find_package", "Boost", "tsid/CMakeLists.txt:125", "test"], ["find_package", "proxsuite", "tsid/CMakeLists.txt:194", "build"], ["find_package", "OsqpEigen", "tsid/CMakeLists.txt:214", "build"], ["include", "pinocchio/bindings/python/utils/deprecation.hpp", "tsid/bindings/python/math/utils.cpp:6", "build"], ["include", "eigenpy/geometry.hpp", "tsid/bindings/python/module.cpp:6", "build"], ["include", "tsid/contacts/contact-two-frames.hpp", "tsid/include/tsid/bindings/python/contacts/contact-two-frames.hpp:23", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/bindings/python/contacts/measured-6d-wrench.hpp:23", "build"], ["include", "pinocchio/bindings/python/utils/deprecation.hpp", "tsid/include/tsid/bindings/python/formulations/formulation.hpp:23", "build"], ["include", "pinocchio/fwd.hpp", "tsid/include/tsid/bindings/python/fwd.hpp:28", "build"], ["include", "eigenpy/eigenpy.hpp", "tsid/include/tsid/bindings/python/fwd.hpp:29", "build"], ["include", "boost/python.hpp", "tsid/include/tsid/bindings/python/fwd.hpp:31", "build"], ["include", "boost/python/suite/indexing/vector_indexing_suite.hpp", "tsid/include/tsid/bindings/python/fwd.hpp:32", "build"], ["include", "boost/python/make_constructor.hpp", "tsid/include/tsid/bindings/python/fwd.hpp:33", "build"], ["include", "pinocchio/bindings/python/utils/deprecation.hpp", "tsid/include/tsid/bindings/python/trajectories/trajectory-base.hpp:14", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/contacts/contact-6d.hpp:8", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/contacts/measured-3d-force.hpp:8", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/contacts/measured-6d-wrench.hpp:8", "build"], ["include", "pinocchio/multibody/fwd.hpp", "tsid/include/tsid/contacts/measured-force-base.hpp:8", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/formulations/inverse-dynamics-formulation-base.hpp:14", "build"], ["include", "pinocchio/macros.hpp", "tsid/include/tsid/math/constraint-base.hpp:10", "build"], ["include", "Eigen/Core", "tsid/include/tsid/math/fwd.hpp:8", "build"], ["include", "pinocchio/spatial/se3.hpp", "tsid/include/tsid/math/utils.hpp:10", "build"], ["include", "pinocchio/spatial/explog.hpp", "tsid/include/tsid/math/utils.hpp:11", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/robots/robot-wrapper.hpp:21", "build"], ["include", "pinocchio/multibody/model.hpp", "tsid/include/tsid/robots/robot-wrapper.hpp:25", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/robots/robot-wrapper.hpp:26", "build"], ["include", "pinocchio/spatial/fwd.hpp", "tsid/include/tsid/robots/robot-wrapper.hpp:27", "build"], ["include", "tsid/config.hh", "tsid/include/tsid/solvers/fwd.hpp:23", "build"], ["include", "pinocchio/container/aligned-vector.hpp", "tsid/include/tsid/solvers/fwd.hpp:26", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/solvers/solver-HQP-eiquadprog-fast.hpp:21", "build"], ["include", "eiquadprog/eiquadprog-fast.hpp", "tsid/include/tsid/solvers/solver-HQP-eiquadprog-fast.hpp:23", "build"], ["include", "eiquadprog/eiquadprog-rt.hpp", "tsid/include/tsid/solvers/solver-HQP-eiquadprog-rt.hpp:25", "build"], ["include", "eiquadprog/eiquadprog-rt.hxx", "tsid/include/tsid/solvers/solver-HQP-eiquadprog-rt.hxx:8", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/solvers/solver-HQP-eiquadprog.hpp:21", "build"], ["include", "pinocchio/macros.hpp", "tsid/include/tsid/solvers/solver-HQP-factory.hpp:11", "build"], ["include", "qpmad/solver.h", "tsid/include/tsid/solvers/solver-HQP-qpmad.hpp:10", "build"], ["include", "OsqpEigen/OsqpEigen.h", "tsid/include/tsid/solvers/solver-osqp.hpp:22", "build"], ["include", "Eigen/Sparse", "tsid/include/tsid/solvers/solver-osqp.hpp:23", "build"], ["include", "proxsuite/proxqp/dense/dense.hpp", "tsid/include/tsid/solvers/solver-proxqp.hpp:22", "build"], ["include", "proxsuite/proxqp/sparse/sparse.hpp", "tsid/include/tsid/solvers/solver-proxqp.hpp:23", "build"], ["include", "proxsuite/proxqp/results.hpp", "tsid/include/tsid/solvers/solver-proxqp.hpp:24", "build"], ["include", "pinocchio/multibody/model.hpp", "tsid/include/tsid/tasks/task-angular-momentum-equality.hpp:26", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/tasks/task-angular-momentum-equality.hpp:27", "build"], ["include", "pinocchio/multibody/fwd.hpp", "tsid/include/tsid/tasks/task-base.hpp:25", "build"], ["include", "pinocchio/multibody/model.hpp", "tsid/include/tsid/tasks/task-capture-point-inequality.hpp:25", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/tasks/task-capture-point-inequality.hpp:26", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/tasks/task-contact-force.hpp:21", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/tasks/task-joint-posVelAcc-bounds.hpp:24", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/tasks/task-joint-posture.hpp:24", "build"], ["include", "pinocchio/multibody/model.hpp", "tsid/include/tsid/tasks/task-se3-equality.hpp:25", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/tasks/task-se3-equality.hpp:26", "build"], ["include", "pinocchio/multibody/model.hpp", "tsid/include/tsid/tasks/task-two-frames-equality.hpp:25", "build"], ["include", "pinocchio/multibody/data.hpp", "tsid/include/tsid/tasks/task-two-frames-equality.hpp:26", "build"], ["include", "tsid/deprecated.hh", "tsid/include/tsid/trajectories/trajectory-base.hpp:21", "build"], ["include", "pinocchio/spatial/se3.hpp", "tsid/include/tsid/trajectories/trajectory-se3.hpp:23", "build"], ["include", "pinocchio/spatial/skew.hpp", "tsid/src/contacts/contact-6d.cpp:9", "build"], ["include", "pinocchio/spatial/skew.hpp", "tsid/src/contacts/contact-point.cpp:8", "build"], ["include", "pinocchio/spatial/skew.hpp", "tsid/src/contacts/contact-two-frame-positions.cpp:9", "build"], ["include", "pinocchio/algorithm/center-of-mass.hpp", "tsid/src/robots/robot-wrapper.cpp:7", "build"], ["include", "pinocchio/algorithm/centroidal.hpp", "tsid/src/robots/robot-wrapper.cpp:8", "build"], ["include", "pinocchio/algorithm/compute-all-terms.hpp", "tsid/src/robots/robot-wrapper.cpp:9", "build"], ["include", "pinocchio/algorithm/frames.hpp", "tsid/src/robots/robot-wrapper.cpp:10", "build"], ["include", "pinocchio/algorithm/jacobian.hpp", "tsid/src/robots/robot-wrapper.cpp:11", "build"], ["include", "pinocchio/multibody/model.hpp", "tsid/src/robots/robot-wrapper.cpp:12", "build"], ["include", "pinocchio/parsers/urdf.hpp", "tsid/src/robots/robot-wrapper.cpp:13", "build"], ["include", "daqp/api.h", "tsid/src/solvers/solver-HQP-daqp.cpp:8", "build"], ["include", "daqp/utils.h", "tsid/src/solvers/solver-HQP-daqp.cpp:9", "build"], ["include", "pinocchio/macros.hpp", "tsid/src/solvers/solver-HQP-daqp.cpp:18", "build"], ["include", "eiquadprog/eiquadprog-fast.hpp", "tsid/src/solvers/solver-HQP-eiquadprog-fast.cpp:6", "build"], ["include", "eiquadprog/eiquadprog.hpp", "tsid/src/solvers/solver-HQP-eiquadprog.cpp:6", "build"], ["include", "tsid/solvers/solver-HQP-qpoases.hh", "tsid/src/solvers/solver-HQP-factory.cpp:26", "build"], ["include", "pinocchio/algorithm/joint-configuration.hpp", "tsid/src/tasks/task-angular-momentum-equality.cpp:7", "build"], ["include", "pinocchio/algorithm/centroidal.hpp", "tsid/src/tasks/task-angular-momentum-equality.cpp:8", "build"], ["include", "Eigen/Dense", "tsid/src/tasks/task-contact-force-equality.cpp:5", "build"], ["include", "pinocchio/multibody/model.hpp", "tsid/src/tasks/task-contact-force-equality.cpp:6", "build"], ["include", "pinocchio/algorithm/joint-configuration.hpp", "tsid/src/tasks/task-joint-posture.cpp:7", "build"], ["include", "sys/time.h", "tsid/src/utils/stop-watch.cpp:30", "build"], ["include", "boost/test/unit_test.hpp", "tsid/tests/constraints.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/constraints.cpp:8", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/contacts.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/contacts.cpp:8", "test"], ["include", "pinocchio/algorithm/joint-configuration.hpp", "tsid/tests/contacts.cpp:10", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/hqp_solvers.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/hqp_solvers.cpp:8", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/math_utils.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/math_utils.cpp:8", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/robot-wrapper.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/robot-wrapper.cpp:8", "test"], ["include", "pinocchio/algorithm/joint-configuration.hpp", "tsid/tests/robot-wrapper.cpp:11", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/set_gravity.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/set_gravity.cpp:8", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/tasks.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/tasks.cpp:8", "test"], ["include", "pinocchio/parsers/srdf.hpp", "tsid/tests/tasks.cpp:23", "test"], ["include", "pinocchio/algorithm/joint-configuration.hpp", "tsid/tests/tasks.cpp:24", "test"], ["include", "pinocchio/algorithm/center-of-mass.hpp", "tsid/tests/tasks.cpp:25", "test"], ["include", "Eigen/SVD", "tsid/tests/tasks.cpp:26", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/trajectories.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/trajectories.cpp:8", "test"], ["include", "boost/test/unit_test.hpp", "tsid/tests/tsid-formulation.cpp:7", "test"], ["include", "boost/utility/binary.hpp", "tsid/tests/tsid-formulation.cpp:8", "test"], ["include", "pinocchio/algorithm/joint-configuration.hpp", "tsid/tests/tsid-formulation.cpp:24", "test"], ["include", "pinocchio/parsers/srdf.hpp", "tsid/tests/tsid-formulation.cpp:25", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "tsid",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/stack-of-tasks/tsid.git",
+ "version": "devel",
+ "warn": 0
+}

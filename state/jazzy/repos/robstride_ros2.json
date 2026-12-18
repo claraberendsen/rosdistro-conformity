@@ -1,0 +1,459 @@
+{
+ "commit": "037be9febd2906573073f4ea5694977e72560a44",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "robstride_driver": {
+   "deny": [],
+   "fingerprint": "745ca792111091695af5",
+   "unresolved": false,
+   "warn": [
+    ["url-type", "documentation", "manifest", "unknown type", ["robstride_ros2/robstride_driver/package.xml:10"], []]
+   ]
+  },
+  "robstride_examples": {
+   "deny": [],
+   "fingerprint": "b62bb2ba7fe3fff2df8e",
+   "unresolved": false,
+   "warn": [
+    ["url-type", "documentation", "manifest", "unknown type", ["robstride_ros2/robstride_examples/package.xml:10"], []]
+   ]
+  },
+  "robstride_ros2": {
+   "deny": [],
+   "fingerprint": "182e677842f70f43dca3",
+   "unresolved": false,
+   "warn": [
+    ["url-type", "documentation", "manifest", "unknown type", ["robstride_ros2/robstride_ros2/package.xml:10"], []]
+   ]
+  },
+  "robstride_ros2_control": {
+   "deny": [],
+   "fingerprint": "af7825a1eff5f7385edf",
+   "unresolved": false,
+   "warn": [
+    ["url-type", "documentation", "manifest", "unknown type", ["robstride_ros2/robstride_ros2_control/package.xml:10"], []]
+   ]
+  }
+ },
+ "packages": {
+  "robstride_driver": {
+   "compiles": true,
+   "include": {
+    "robstride_driver": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 15,
+     "description": 6,
+     "export": 20,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 18,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "can_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "diagnostic_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robstride_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["yamato", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robstride_driver", 4]],
+    "root": "package",
+    "url": [["website", 9], ["documentation", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "robstride_ros2/robstride_driver",
+   "refs": [["find_package", "ament_cmake", "robstride_ros2/robstride_driver/CMakeLists.txt:9", "build"], ["find_package", "can_msgs", "robstride_ros2/robstride_driver/CMakeLists.txt:10", "build"], ["find_package", "diagnostic_msgs", "robstride_ros2/robstride_driver/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "robstride_ros2/robstride_driver/CMakeLists.txt:12", "build"], ["find_package", "Threads", "robstride_ros2/robstride_driver/CMakeLists.txt:13", "build"], ["find_package", "ament_cmake_gtest", "robstride_ros2/robstride_driver/CMakeLists.txt:49", "test"], ["include", "can_msgs/msg/frame.hpp", "robstride_ros2/robstride_driver/include/robstride_driver/can_transport.hpp:17", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "robstride_ros2/robstride_driver/include/robstride_driver/can_transport.hpp:18", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "robstride_ros2/robstride_driver/include/robstride_driver/can_transport.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "robstride_ros2/robstride_driver/include/robstride_driver/can_transport.hpp:20", "build"], ["include", "can_msgs/msg/frame.hpp", "robstride_ros2/robstride_driver/include/robstride_driver/driver.hpp:13", "build"], ["include", "rclcpp/clock.hpp", "robstride_ros2/robstride_driver/include/robstride_driver/driver.hpp:14", "build"], ["include", "rclcpp/logger.hpp", "robstride_ros2/robstride_driver/include/robstride_driver/driver.hpp:15", "build"], ["include", "rclcpp/logging.hpp", "robstride_ros2/robstride_driver/src/driver.cpp:10", "build"], ["include", "linux/can.h", "robstride_ros2/robstride_driver/test/support/fake_robstride_motor.cpp:3", "test"], ["include", "net/if.h", "robstride_ros2/robstride_driver/test/support/vcan_socket.cpp:3", "test"], ["include", "sys/ioctl.h", "robstride_ros2/robstride_driver/test/support/vcan_socket.cpp:5", "test"], ["include", "sys/socket.h", "robstride_ros2/robstride_driver/test/support/vcan_socket.cpp:6", "test"], ["include", "linux/can.h", "robstride_ros2/robstride_driver/test/support/vcan_socket.hpp:3", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_driver/test/test_can_transport.cpp:1", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_driver/test/test_command_safety.cpp:6", "test"], ["include", "rclcpp/logging.hpp", "robstride_ros2/robstride_driver/test/test_command_safety.cpp:7", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_driver/test/test_driver_configuration.cpp:1", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_driver/test/test_executor_exceptions.cpp:1", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_driver/test/test_joint_data.cpp:3", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_driver/test/test_metrics.cpp:1", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_driver/test/test_protocol.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "robstride_ros2/robstride_driver/test/test_vcan_fake_motor_integration.cpp:10", "test"], ["include", "linux/can.h", "robstride_ros2/robstride_driver/test/test_vcan_transport_integration.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "robstride_ros2/robstride_driver/test/test_vcan_transport_integration.cpp:13", "test"]]
+  },
+  "robstride_examples": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "buildtool_depend": 14,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 33,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 25,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "forward_command_controller",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "robstride_ros2_control",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ros2_socketcan",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "lifecycle_msgs",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ros2run",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "std_msgs",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robstride_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["yamato", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robstride_examples", 4]],
+    "root": "package",
+    "url": [["website", 9], ["documentation", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "robstride_ros2/robstride_examples",
+   "refs": [["find_package", "ament_cmake", "robstride_ros2/robstride_examples/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_pytest", "robstride_ros2/robstride_examples/CMakeLists.txt:10", "test"]]
+  },
+  "robstride_ros2": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 20]],
+    "children": {
+     "buildtool_depend": 14,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 19,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "robstride_driver",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "robstride_examples",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "robstride_ros2_control",
+      null,
+      {},
+      17
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robstride_ros2",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["yamato", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robstride_ros2", 4]],
+    "root": "package",
+    "url": [["website", 9], ["documentation", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "robstride_ros2/robstride_ros2",
+   "refs": [["find_package", "ament_cmake", "robstride_ros2/robstride_ros2/CMakeLists.txt:4", "build"]]
+  },
+  "robstride_ros2_control": {
+   "compiles": true,
+   "include": {
+    "robstride_ros2_control": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 14,
+     "depend": 15,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "robstride_driver",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "robstride_ros2_control",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["yamato", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["robstride_ros2_control", 4]],
+    "root": "package",
+    "url": [["website", 9], ["documentation", 10], ["repository", 11], ["bugtracker", 12]],
+    "version": [["0.3.0", null, 5]]
+   },
+   "path": "robstride_ros2/robstride_ros2_control",
+   "refs": [["find_package", "ament_cmake", "robstride_ros2/robstride_ros2_control/CMakeLists.txt:9", "build"], ["find_package", "hardware_interface", "robstride_ros2/robstride_ros2_control/CMakeLists.txt:10", "build"], ["find_package", "pluginlib", "robstride_ros2/robstride_ros2_control/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "robstride_ros2/robstride_ros2_control/CMakeLists.txt:12", "build"], ["find_package", "rclcpp_lifecycle", "robstride_ros2/robstride_ros2_control/CMakeLists.txt:13", "build"], ["find_package", "robstride_driver", "robstride_ros2/robstride_ros2_control/CMakeLists.txt:14", "build"], ["find_package", "ament_cmake_gtest", "robstride_ros2/robstride_ros2_control/CMakeLists.txt:64", "test"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "robstride_ros2/robstride_ros2_control/include/robstride_ros2_control/robstride_system.hpp:9", "build"], ["include", "hardware_interface/system_interface.hpp", "robstride_ros2/robstride_ros2_control/include/robstride_ros2_control/robstride_system.hpp:11", "build"], ["include", "rclcpp_lifecycle/state.hpp", "robstride_ros2/robstride_ros2_control/include/robstride_ros2_control/robstride_system.hpp:12", "build"], ["include", "hardware_interface/system_interface.hpp", "robstride_ros2/robstride_ros2_control/internal/robstride_ros2_control/driver_config.hpp:3", "build"], ["include", "robstride_driver/config.hpp", "robstride_ros2/robstride_ros2_control/internal/robstride_ros2_control/driver_config.hpp:5", "build"], ["include", "robstride_ros2_control/command_mode.hpp", "robstride_ros2/robstride_ros2_control/src/command_mode.cpp:1", "build"], ["include", "robstride_ros2_control/driver_config.hpp", "robstride_ros2/robstride_ros2_control/src/driver_config.cpp:1", "build"], ["include", "robstride_driver/motor_profile.hpp", "robstride_ros2/robstride_ros2_control/src/driver_config.cpp:2", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "robstride_ros2/robstride_ros2_control/src/driver_config.cpp:14", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "robstride_ros2/robstride_ros2_control/src/robstride_system.cpp:7", "build"], ["include", "pluginlib/class_list_macros.hpp", "robstride_ros2/robstride_ros2_control/src/robstride_system.cpp:8", "build"], ["include", "rclcpp/logging.hpp", "robstride_ros2/robstride_ros2_control/src/robstride_system.cpp:9", "build"], ["include", "robstride_ros2_control/command_mode.hpp", "robstride_ros2/robstride_ros2_control/src/robstride_system.cpp:11", "build"], ["include", "robstride_ros2_control/driver_config.hpp", "robstride_ros2/robstride_ros2_control/src/robstride_system.cpp:12", "build"], ["include", "robstride_driver/driver.hpp", "robstride_ros2/robstride_ros2_control/src/robstride_system.cpp:13", "build"], ["include", "robstride_ros2_control/interface_value_bindings.hpp", "robstride_ros2/robstride_ros2_control/src/robstride_system.cpp:15", "build"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_ros2_control/test/test_command_limit_config.cpp:1", "test"], ["include", "hardware_interface/system_interface.hpp", "robstride_ros2/robstride_ros2_control/test/test_command_limit_config.cpp:10", "test"], ["include", "robstride_ros2_control/driver_config.hpp", "robstride_ros2/robstride_ros2_control/test/test_command_limit_config.cpp:12", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_ros2_control/test/test_command_mode.cpp:1", "test"], ["include", "robstride_ros2_control/command_mode.hpp", "robstride_ros2/robstride_ros2_control/test/test_command_mode.cpp:6", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_ros2_control/test/test_driver_config.cpp:1", "test"], ["include", "hardware_interface/system_interface.hpp", "robstride_ros2/robstride_ros2_control/test/test_driver_config.cpp:8", "test"], ["include", "robstride_ros2_control/driver_config.hpp", "robstride_ros2/robstride_ros2_control/test/test_driver_config.cpp:10", "test"], ["include", "gtest/gtest.h", "robstride_ros2/robstride_ros2_control/test/test_managed_interfaces.cpp:1", "test"], ["include", "hardware_interface/handle.hpp", "robstride_ros2/robstride_ros2_control/test/test_managed_interfaces.cpp:13", "test"], ["include", "robstride_driver/driver.hpp", "robstride_ros2/robstride_ros2_control/test/test_managed_interfaces.cpp:15", "test"], ["include", "robstride_ros2_control/driver_config.hpp", "robstride_ros2/robstride_ros2_control/test/test_managed_interfaces.cpp:16", "test"], ["include", "robstride_ros2_control/interface_value_bindings.hpp", "robstride_ros2/robstride_ros2_control/test/test_managed_interfaces.cpp:17", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "robstride_ros2",
+ "updated": "2026-12-16T02:50:43Z",
+ "url": "https://github.com/s2015-turtle/robstride_ros2.git",
+ "version": "main",
+ "warn": 4
+}

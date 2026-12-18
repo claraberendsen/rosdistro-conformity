@@ -1,0 +1,748 @@
+{
+ "commit": "5b1e88705584a2c0e29aa10d77447a69961dab3b",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "wuji_bringup": {
+   "deny": [],
+   "fingerprint": "891f1db32d05b001d105",
+   "unresolved": false,
+   "warn": []
+  },
+  "wuji_glove_driver": {
+   "deny": [],
+   "fingerprint": "ebc04231455fc4272f64",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "test", "include", ["wuji_ros2/wuji_glove_driver/test/fake_sdk/test_glove_node.cpp:22"], ["rclcpp"]]
+   ]
+  },
+  "wuji_hand2_driver": {
+   "deny": [],
+   "fingerprint": "19cac1222c72d9daca82",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl", "test", "include", ["wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:22"], ["rclcpp"]],
+    ["transitive-only", "rcutils", "test", "include", ["wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:22"], ["rclcpp", "sensor_msgs", "std_msgs", "std_srvs", "wuji_msgs"]]
+   ]
+  },
+  "wuji_msgs": {
+   "deny": [],
+   "fingerprint": "81dbe045a050e06e42a2",
+   "unresolved": false,
+   "warn": []
+  },
+  "wuji_sdk_vendor": {
+   "deny": [],
+   "fingerprint": "5a8a8c710f25fa5362a7",
+   "unresolved": false,
+   "warn": []
+  },
+  "wuji_tools": {
+   "deny": [],
+   "fingerprint": "4b34ef2452e593bfcffc",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "wuji_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 40,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 28,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "wuji_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "wuji_hand2_1_description",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "wuji_hand2_2_description",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "wuji_hand2_driver",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "wuji_glove_driver",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "wuji_tools",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "launch_testing_ros",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ros2launch",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "tf2_msgs",
+      null,
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wuji_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Wuji Technology", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["wuji_bringup", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["2026.12.7", null, 5]]
+   },
+   "path": "wuji_ros2/wuji_bringup",
+   "refs": [["find_package", "ament_cmake", "wuji_ros2/wuji_bringup/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_pytest", "wuji_ros2/wuji_bringup/CMakeLists.txt:27", "test"], ["find_package", "ament_lint_auto", "wuji_ros2/wuji_bringup/CMakeLists.txt:28", "test"], ["find_package", "launch_testing_ament_cmake", "wuji_ros2/wuji_bringup/CMakeLists.txt:29", "test"]]
+  },
+  "wuji_glove_driver": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 26,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 21,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "wuji_sdk_vendor",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "wuji_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wuji_glove_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Wuji Technology", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["wuji_glove_driver", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["2026.12.7", null, 5]]
+   },
+   "path": "wuji_ros2/wuji_glove_driver",
+   "refs": [["find_package", "ament_cmake", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:4", "build"], ["find_package", "rclcpp", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:5", "build"], ["find_package", "sensor_msgs", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:6", "build"], ["find_package", "std_msgs", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:7", "build"], ["find_package", "wuji_sdk_vendor", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:8", "build"], ["find_package", "wuji_msgs", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_gtest", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:67", "test"], ["find_package", "ament_cmake_pytest", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:68", "test"], ["find_package", "ament_lint_auto", "wuji_ros2/wuji_glove_driver/CMakeLists.txt:69", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "wuji_ros2/wuji_glove_driver/src/main.cpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_glove_driver/src/main.cpp:26", "build"], ["include", "wuji_glove_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/imu_conversion.cpp:21", "build"], ["include", "wuji_glove_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/imu_conversion.cpp:27", "build"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/imu_conversion.hpp:25", "build"], ["include", "wuji_glove_driver/conversion/joint_angles_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/joint_angles_conversion.cpp:21", "build"], ["include", "wuji_glove_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/joint_angles_conversion.cpp:26", "build"], ["include", "wuji_msgs/msg/hand_joint_angles.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/joint_angles_conversion.hpp:26", "build"], ["include", "wuji_glove_driver/conversion/point_cloud_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/point_cloud_conversion.cpp:21", "build"], ["include", "sensor_msgs/msg/point_field.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/point_cloud_conversion.cpp:30", "build"], ["include", "wuji_glove_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/point_cloud_conversion.cpp:31", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/point_cloud_conversion.hpp:25", "build"], ["include", "wuji_glove_driver/conversion/pose_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/pose_conversion.cpp:21", "build"], ["include", "wuji_glove_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/pose_conversion.cpp:28", "build"], ["include", "wuji_msgs/msg/tracked_pose_array.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/pose_conversion.hpp:26", "build"], ["include", "wuji_glove_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/ros_header_conversion.cpp:21", "build"], ["include", "std_msgs/msg/header.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/ros_header_conversion.hpp:26", "build"], ["include", "wuji_glove_driver/conversion/tactile_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/tactile_conversion.cpp:21", "build"], ["include", "wuji_glove_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/tactile_conversion.cpp:27", "build"], ["include", "wuji_msgs/msg/tactile_grid.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/tactile_conversion.hpp:25", "build"], ["include", "wuji_msgs/msg/tactile_zone_array.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/conversion/tactile_conversion.hpp:26", "build"], ["include", "wuji_glove_driver/driver_config.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/driver_config.cpp:21", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/driver_config.hpp:26", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/driver_config.hpp:28", "build"], ["include", "wuji_glove_driver/glove_node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:21", "build"], ["include", "rclcpp/context.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:35", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:36", "build"], ["include", "rclcpp/timer.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:37", "build"], ["include", "wuji_glove_driver/driver_config.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:41", "build"], ["include", "wuji_glove_driver/lifecycle/exit_state.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:42", "build"], ["include", "wuji_glove_driver/sdk/glove_session.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:43", "build"], ["include", "wuji_glove_driver/stream/emf_poses_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:44", "build"], ["include", "wuji_glove_driver/stream/imu_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:45", "build"], ["include", "wuji_glove_driver/stream/joint_angles_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:46", "build"], ["include", "wuji_glove_driver/stream/skeleton_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:47", "build"], ["include", "wuji_glove_driver/stream/tactile_binary_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:48", "build"], ["include", "wuji_glove_driver/stream/tactile_point_cloud_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:49", "build"], ["include", "wuji_glove_driver/stream/tactile_residual_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:50", "build"], ["include", "wuji_glove_driver/stream/tactile_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:51", "build"], ["include", "wuji_glove_driver/stream/tactile_zones_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:52", "build"], ["include", "wuji_glove_driver/stream/tip_poses_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.cpp:53", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.hpp:29", "build"], ["include", "rclcpp/node_options.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.hpp:30", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.hpp:32", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/glove_node.hpp:33", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/sdk/glove_sdk_api.cpp:21", "build"], ["include", "wuji_glove_driver/sdk/glove_session.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/sdk/glove_session.cpp:21", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/sdk/glove_session.hpp:31", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/sdk/glove_session.hpp:32", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/sdk/sdk_status.hpp:31", "build"], ["include", "wuji_glove_driver/stream/emf_poses_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.cpp:23", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.cpp:24", "build"], ["include", "wuji_glove_driver/conversion/pose_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.cpp:26", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.cpp:27", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.hpp:27", "build"], ["include", "wuji_msgs/msg/tracked_pose_array.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.hpp:28", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/emf_poses_stream.hpp:33", "build"], ["include", "wuji_glove_driver/stream/imu_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.cpp:23", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.cpp:24", "build"], ["include", "wuji_glove_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.cpp:26", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.cpp:27", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.hpp:27", "build"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.hpp:28", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/imu_stream.hpp:33", "build"], ["include", "wuji_glove_driver/stream/joint_angles_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.cpp:23", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.cpp:24", "build"], ["include", "wuji_glove_driver/conversion/joint_angles_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.cpp:26", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.cpp:27", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.hpp:27", "build"], ["include", "wuji_msgs/msg/hand_joint_angles.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.hpp:28", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/joint_angles_stream.hpp:33", "build"], ["include", "wuji_glove_driver/stream/skeleton_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.cpp:23", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.cpp:24", "build"], ["include", "wuji_glove_driver/conversion/pose_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.cpp:26", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.cpp:27", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.hpp:27", "build"], ["include", "wuji_msgs/msg/tracked_pose_array.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.hpp:28", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/skeleton_stream.hpp:33", "build"], ["include", "wuji_glove_driver/stream/tactile_binary_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.cpp:22", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.cpp:23", "build"], ["include", "wuji_glove_driver/conversion/tactile_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.cpp:24", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.cpp:25", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.hpp:25", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.hpp:26", "build"], ["include", "wuji_msgs/msg/tactile_grid.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.hpp:27", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_binary_stream.hpp:31", "build"], ["include", "wuji_glove_driver/stream/tactile_point_cloud_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.cpp:22", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.cpp:23", "build"], ["include", "wuji_glove_driver/conversion/point_cloud_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.cpp:24", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.cpp:25", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.hpp:25", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.hpp:26", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.hpp:27", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_point_cloud_stream.hpp:31", "build"], ["include", "wuji_glove_driver/stream/tactile_residual_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.cpp:22", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.cpp:23", "build"], ["include", "wuji_glove_driver/conversion/tactile_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.cpp:24", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.cpp:25", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.hpp:25", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.hpp:26", "build"], ["include", "wuji_msgs/msg/tactile_grid.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.hpp:27", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_residual_stream.hpp:31", "build"], ["include", "wuji_glove_driver/stream/tactile_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.cpp:22", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.cpp:23", "build"], ["include", "wuji_glove_driver/conversion/tactile_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.cpp:24", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.cpp:25", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.hpp:25", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.hpp:26", "build"], ["include", "wuji_msgs/msg/tactile_grid.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.hpp:27", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_stream.hpp:31", "build"], ["include", "wuji_glove_driver/stream/tactile_zones_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.cpp:22", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.cpp:23", "build"], ["include", "wuji_glove_driver/conversion/tactile_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.cpp:24", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.cpp:25", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.hpp:25", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.hpp:26", "build"], ["include", "wuji_msgs/msg/tactile_zone_array.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.hpp:27", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tactile_zones_stream.hpp:31", "build"], ["include", "wuji_glove_driver/stream/tip_poses_stream.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.cpp:23", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.cpp:24", "build"], ["include", "wuji_glove_driver/conversion/pose_conversion.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.cpp:26", "build"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.cpp:27", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.hpp:27", "build"], ["include", "wuji_msgs/msg/tracked_pose_array.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.hpp:28", "build"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/src/wuji_glove_driver/stream/tip_poses_stream.hpp:33", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/fake_glove_node_main.cpp:35", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/fake_glove_node_main.cpp:36", "test"], ["include", "fake_sdk/fake_glove_sdk.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/fake_glove_node_main.cpp:38", "test"], ["include", "wuji_glove_driver/glove_node.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/fake_glove_node_main.cpp:39", "test"], ["include", "fake_sdk/fake_glove_sdk.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/fake_glove_sdk.cpp:21", "test"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/fake_glove_sdk.hpp:34", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/fake_sdk/test_glove_node.cpp:21", "test"], ["include", "rcl/timer.h", "wuji_ros2/wuji_glove_driver/test/fake_sdk/test_glove_node.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/test_glove_node.cpp:38", "test"], ["include", "fake_sdk/fake_glove_sdk.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/test_glove_node.cpp:40", "test"], ["include", "wuji_glove_driver/glove_node.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/test_glove_node.cpp:41", "test"], ["include", "wuji_glove_driver/lifecycle/exit_state.hpp", "wuji_ros2/wuji_glove_driver/test/fake_sdk/test_glove_node.cpp:42", "test"], ["include", "wuji_glove_driver/driver_config.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/hardware_test_config.hpp:33", "test"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/read_only_stream_probe.hpp:39", "test"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/read_only_stream_probe.hpp:40", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/hardware/test_hardware_api_surface.cpp:21", "test"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_hardware_api_surface.cpp:25", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/hardware/test_hardware_validation.cpp:21", "test"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:32", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:33", "test"], ["include", "wuji_msgs/msg/hand_joint_angles.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:34", "test"], ["include", "wuji_msgs/msg/tactile_grid.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:35", "test"], ["include", "wuji_msgs/msg/tactile_zone_array.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:36", "test"], ["include", "wuji_msgs/msg/tracked_pose_array.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:37", "test"], ["include", "wuji_glove_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:42", "test"], ["include", "wuji_glove_driver/conversion/joint_angles_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:43", "test"], ["include", "wuji_glove_driver/conversion/point_cloud_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:44", "test"], ["include", "wuji_glove_driver/conversion/pose_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:45", "test"], ["include", "wuji_glove_driver/conversion/tactile_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:46", "test"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:47", "test"], ["include", "wuji_glove_driver/sdk/glove_session.hpp", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_smoke.cpp:48", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/hardware/test_read_only_stream_probe.cpp:21", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_conversion.cpp:21", "test"], ["include", "wuji_glove_driver/conversion/joint_angles_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_conversion.cpp:30", "test"], ["include", "wuji_glove_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_conversion.cpp:31", "test"], ["include", "wuji_glove_driver/conversion/point_cloud_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_conversion.cpp:32", "test"], ["include", "wuji_glove_driver/conversion/pose_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_conversion.cpp:33", "test"], ["include", "wuji_glove_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_conversion.cpp:34", "test"], ["include", "wuji_glove_driver/conversion/tactile_conversion.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_conversion.cpp:35", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_sdk_api.cpp:21", "test"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_sdk_api.cpp:24", "test"], ["include", "wuji_glove_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_sdk_api.cpp:25", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_session.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_session.cpp:33", "test"], ["include", "fake_sdk/fake_glove_sdk.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_session.cpp:35", "test"], ["include", "wuji_glove_driver/driver_config.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_session.cpp:36", "test"], ["include", "wuji_glove_driver/sdk/glove_session.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_session.cpp:37", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:36", "test"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:37", "test"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:38", "test"], ["include", "wuji_msgs/msg/hand_joint_angles.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:39", "test"], ["include", "wuji_msgs/msg/tactile_grid.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:40", "test"], ["include", "wuji_msgs/msg/tactile_zone_array.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:41", "test"], ["include", "wuji_msgs/msg/tracked_pose_array.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:42", "test"], ["include", "wuji_glove_driver/sdk/glove_sdk_api.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:46", "test"], ["include", "wuji_glove_driver/stream/emf_poses_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:47", "test"], ["include", "wuji_glove_driver/stream/joint_angles_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:48", "test"], ["include", "wuji_glove_driver/stream/imu_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:49", "test"], ["include", "wuji_glove_driver/stream/skeleton_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:50", "test"], ["include", "wuji_glove_driver/stream/tactile_binary_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:51", "test"], ["include", "wuji_glove_driver/stream/tactile_point_cloud_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:52", "test"], ["include", "wuji_glove_driver/stream/tactile_residual_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:53", "test"], ["include", "wuji_glove_driver/stream/tactile_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:54", "test"], ["include", "wuji_glove_driver/stream/tactile_zones_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:55", "test"], ["include", "wuji_glove_driver/stream/tip_poses_stream.hpp", "wuji_ros2/wuji_glove_driver/test/unit/test_glove_streams.cpp:56", "test"]]
+  },
+  "wuji_hand2_driver": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 29,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "nlohmann-json-dev",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "wuji_sdk_vendor",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "wuji_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wuji_hand2_driver",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Wuji Technology", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["wuji_hand2_driver", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["2026.12.7", null, 5]]
+   },
+   "path": "wuji_ros2/wuji_hand2_driver",
+   "refs": [["find_package", "ament_cmake", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:4", "build"], ["find_package", "nlohmann_json", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:5", "build"], ["find_package", "rclcpp", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:6", "build"], ["find_package", "sensor_msgs", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:7", "build"], ["find_package", "std_msgs", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:8", "build"], ["find_package", "std_srvs", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:9", "build"], ["find_package", "wuji_sdk_vendor", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:10", "build"], ["find_package", "wuji_msgs", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:11", "build"], ["find_package", "ament_cmake_gtest", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:78", "test"], ["find_package", "ament_cmake_pytest", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:79", "test"], ["find_package", "ament_lint_auto", "wuji_ros2/wuji_hand2_driver/CMakeLists.txt:285", "test"], ["include", "rclcpp/executors/multi_threaded_executor.hpp", "wuji_ros2/wuji_hand2_driver/src/main.cpp:25", "build"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/src/main.cpp:26", "build"], ["include", "wuji_hand2_driver/control/control_plane.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.cpp:21", "build"], ["include", "rclcpp/callback_group.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.hpp:26", "build"], ["include", "wuji_hand2_driver/control/hand_action_services.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.hpp:28", "build"], ["include", "wuji_hand2_driver/control/hand_configuration_services.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.hpp:29", "build"], ["include", "wuji_hand2_driver/control/joint_command_controller.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.hpp:30", "build"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.hpp:31", "build"], ["include", "wuji_hand2_driver/control/tactile_calibration_service.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.hpp:32", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/control_plane.hpp:33", "build"], ["include", "wuji_hand2_driver/control/hand_action_services.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.cpp:21", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.cpp:29", "build"], ["include", "rclcpp/callback_group.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.hpp:27", "build"], ["include", "rclcpp/service.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.hpp:28", "build"], ["include", "std_srvs/srv/trigger.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.hpp:29", "build"], ["include", "wuji_msgs/srv/clear_faults.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.hpp:30", "build"], ["include", "wuji_msgs/srv/set_enabled.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.hpp:31", "build"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.hpp:33", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_action_services.hpp:34", "build"], ["include", "wuji_hand2_driver/control/hand_configuration_services.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.cpp:21", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.cpp:29", "build"], ["include", "rclcpp/callback_group.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.hpp:26", "build"], ["include", "rclcpp/service.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.hpp:27", "build"], ["include", "wuji_msgs/srv/set_effort_limit.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.hpp:28", "build"], ["include", "wuji_msgs/srv/set_effort_limits.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.hpp:29", "build"], ["include", "wuji_msgs/srv/set_mit_params.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.hpp:30", "build"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.hpp:32", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/hand_configuration_services.hpp:33", "build"], ["include", "wuji_hand2_driver/control/joint_command_controller.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.cpp:21", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.cpp:28", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.cpp:29", "build"], ["include", "rclcpp/subscription_options.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.cpp:30", "build"], ["include", "wuji_hand2_driver/conversion/joint_command_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.cpp:32", "build"], ["include", "rclcpp/callback_group.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.hpp:27", "build"], ["include", "rclcpp/subscription.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.hpp:28", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.hpp:29", "build"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.hpp:31", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/joint_command_controller.hpp:32", "build"], ["include", "rclcpp/logger.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/operation_context.hpp:26", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/operation_context.hpp:27", "build"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/operation_context.hpp:29", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/operation_context.hpp:30", "build"], ["include", "wuji_hand2_driver/sdk/hand2_session.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/operation_context.hpp:31", "build"], ["include", "wuji_hand2_driver/control/tactile_calibration_service.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/tactile_calibration_service.cpp:21", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/tactile_calibration_service.cpp:30", "build"], ["include", "rclcpp/callback_group.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/tactile_calibration_service.hpp:28", "build"], ["include", "rclcpp/service.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/tactile_calibration_service.hpp:29", "build"], ["include", "std_srvs/srv/trigger.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/tactile_calibration_service.hpp:30", "build"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/tactile_calibration_service.hpp:32", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/control/tactile_calibration_service.hpp:33", "build"], ["include", "wuji_hand2_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/imu_conversion.cpp:21", "build"], ["include", "wuji_hand2_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/imu_conversion.cpp:28", "build"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/imu_conversion.hpp:24", "build"], ["include", "wuji_hand2_driver/conversion/joint_command_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_command_conversion.cpp:21", "build"], ["include", "wuji_hand2_driver/conversion/joint_command_conversion_detail.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_command_conversion.cpp:28", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_command_conversion.hpp:24", "build"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_command_conversion.hpp:30", "build"], ["include", "wuji_hand2_driver/conversion/joint_diagnostics_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_diagnostics_conversion.cpp:21", "build"], ["include", "wuji_hand2_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_diagnostics_conversion.cpp:27", "build"], ["include", "wuji_msgs/msg/joint_diagnostics_array.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_diagnostics_conversion.hpp:24", "build"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_diagnostics_conversion.hpp:28", "build"], ["include", "wuji_hand2_driver/conversion/joint_state_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_state_conversion.cpp:21", "build"], ["include", "wuji_hand2_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_state_conversion.cpp:28", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_state_conversion.hpp:24", "build"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/joint_state_conversion.hpp:28", "build"], ["include", "wuji_hand2_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/ros_header_conversion.cpp:21", "build"], ["include", "std_msgs/msg/header.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/ros_header_conversion.hpp:26", "build"], ["include", "wuji_hand2_driver/conversion/tactile_decoder.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/tactile_decoder.cpp:21", "build"], ["include", "nlohmann/json.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/tactile_decoder.cpp:39", "build"], ["include", "wuji_hand2_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/tactile_decoder.cpp:41", "build"], ["include", "wuji_msgs/msg/fingertip_tactile.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/conversion/tactile_decoder.hpp:29", "build"], ["include", "wuji_hand2_driver/driver_config.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/driver_config.cpp:21", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/driver_config.hpp:26", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/driver_config.hpp:28", "build"], ["include", "wuji_hand2_driver/hand2_node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:21", "build"], ["include", "rclcpp/callback_group.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:42", "build"], ["include", "rclcpp/context.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:43", "build"], ["include", "rclcpp/logging.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:44", "build"], ["include", "rclcpp/timer.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:45", "build"], ["include", "wuji_hand2_driver/control/control_plane.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:50", "build"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:51", "build"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:52", "build"], ["include", "wuji_hand2_driver/driver_config.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:53", "build"], ["include", "wuji_hand2_driver/lifecycle/exit_state.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:54", "build"], ["include", "wuji_hand2_driver/sdk/hand2_session.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:55", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:56", "build"], ["include", "wuji_hand2_driver/stream/fingertip_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:57", "build"], ["include", "wuji_hand2_driver/stream/imu_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:58", "build"], ["include", "wuji_hand2_driver/stream/joint_diagnostics_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:59", "build"], ["include", "wuji_hand2_driver/stream/joint_state_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.cpp:60", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.hpp:29", "build"], ["include", "rclcpp/node_options.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.hpp:30", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.hpp:32", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/hand2_node.hpp:33", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/sdk/hand2_sdk_api.cpp:21", "build"], ["include", "wuji_hand2_driver/sdk/hand2_session.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/sdk/hand2_session.cpp:21", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/sdk/hand2_session.hpp:31", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/sdk/hand2_session.hpp:32", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/sdk/sdk_status.hpp:31", "build"], ["include", "wuji_hand2_driver/stream/fingertip_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.cpp:21", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.cpp:28", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.cpp:30", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.hpp:29", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.hpp:30", "build"], ["include", "wuji_msgs/msg/fingertip_tactile.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.hpp:31", "build"], ["include", "wuji_hand2_driver/conversion/tactile_decoder.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.hpp:36", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/fingertip_stream.hpp:37", "build"], ["include", "wuji_hand2_driver/stream/imu_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.cpp:21", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.cpp:26", "build"], ["include", "wuji_hand2_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.cpp:28", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.cpp:29", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.hpp:27", "build"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.hpp:28", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/imu_stream.hpp:33", "build"], ["include", "wuji_hand2_driver/stream/joint_diagnostics_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.cpp:21", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.cpp:26", "build"], ["include", "wuji_hand2_driver/conversion/joint_diagnostics_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.cpp:28", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.cpp:29", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.hpp:27", "build"], ["include", "wuji_msgs/msg/joint_diagnostics_array.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.hpp:28", "build"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.hpp:33", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_diagnostics_stream.hpp:34", "build"], ["include", "wuji_hand2_driver/stream/joint_state_stream.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.cpp:21", "build"], ["include", "rclcpp/qos.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.cpp:26", "build"], ["include", "wuji_hand2_driver/conversion/joint_state_conversion.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.cpp:28", "build"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.cpp:29", "build"], ["include", "rclcpp/node.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.hpp:26", "build"], ["include", "rclcpp/publisher.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.hpp:27", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.hpp:28", "build"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.hpp:33", "build"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/src/wuji_hand2_driver/stream/joint_state_stream.hpp:34", "build"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/common/test_stream_controller.cpp:21", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/common/test_stream_registry.cpp:21", "test"], ["include", "rclcpp/executors/multi_threaded_executor.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/fake_hand2_node_main.cpp:33", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/fake_hand2_node_main.cpp:34", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/fake_hand2_node_main.cpp:36", "test"], ["include", "wuji_hand2_driver/hand2_node.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/fake_hand2_node_main.cpp:37", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/fake_hand2_sdk.cpp:21", "test"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/fake_hand2_sdk.hpp:39", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:21", "test"], ["include", "rcl/timer.h", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:43", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:44", "test"], ["include", "std_srvs/srv/trigger.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:45", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:47", "test"], ["include", "wuji_hand2_driver/hand2_node.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:48", "test"], ["include", "wuji_hand2_driver/lifecycle/exit_state.hpp", "wuji_ros2/wuji_hand2_driver/test/fake_sdk/test_hand2_node.cpp:49", "test"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/read_only_hardware_api.hpp:38", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/hardware/test_hardware_validation.cpp:21", "test"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_mutating_controls.cpp:32", "test"], ["include", "wuji_hand2_driver/sdk/hand2_session.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_mutating_controls.cpp:33", "test"], ["include", "wuji_hand2_driver/sdk/sdk_status.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_mutating_controls.cpp:34", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_hardware_api.cpp:21", "test"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:34", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:35", "test"], ["include", "std_msgs/msg/header.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:36", "test"], ["include", "wuji_msgs/msg/joint_diagnostics_array.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:37", "test"], ["include", "wuji_hand2_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:42", "test"], ["include", "wuji_hand2_driver/conversion/joint_diagnostics_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:43", "test"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:44", "test"], ["include", "wuji_hand2_driver/conversion/joint_state_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:45", "test"], ["include", "wuji_hand2_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/hardware/test_read_only_smoke.cpp:46", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:21", "test"], ["include", "rcutils/logging.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:44", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:45", "test"], ["include", "std_srvs/srv/trigger.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:46", "test"], ["include", "wuji_msgs/srv/clear_faults.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:47", "test"], ["include", "wuji_msgs/srv/set_enabled.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:48", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:50", "test"], ["include", "wuji_hand2_driver/control/hand_action_services.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:51", "test"], ["include", "wuji_hand2_driver/control/joint_command_controller.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:52", "test"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:53", "test"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:54", "test"], ["include", "wuji_hand2_driver/sdk/hand2_session.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_command_and_actions.cpp:55", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:41", "test"], ["include", "std_srvs/srv/trigger.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:42", "test"], ["include", "wuji_msgs/srv/set_effort_limit.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:43", "test"], ["include", "wuji_msgs/srv/set_enabled.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:44", "test"], ["include", "wuji_msgs/srv/set_effort_limits.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:45", "test"], ["include", "wuji_msgs/srv/set_mit_params.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:46", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:48", "test"], ["include", "wuji_hand2_driver/control/control_plane.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:49", "test"], ["include", "wuji_hand2_driver/control/hand_action_services.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:50", "test"], ["include", "wuji_hand2_driver/control/hand_configuration_services.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:51", "test"], ["include", "wuji_hand2_driver/control/operation_context.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:52", "test"], ["include", "wuji_hand2_driver/control/tactile_calibration_service.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:53", "test"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:54", "test"], ["include", "wuji_hand2_driver/sdk/hand2_session.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_configuration_and_calibration.cpp:55", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_fingertip_stream.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_fingertip_stream.cpp:39", "test"], ["include", "wuji_msgs/msg/fingertip_tactile.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_fingertip_stream.cpp:40", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_fingertip_stream.cpp:42", "test"], ["include", "wuji_hand2_driver/stream/fingertip_stream.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_fingertip_stream.cpp:44", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_session.cpp:21", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_session.cpp:34", "test"], ["include", "wuji_hand2_driver/sdk/hand2_sdk_api.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_session.cpp:35", "test"], ["include", "wuji_hand2_driver/sdk/hand2_session.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_session.cpp:36", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_startup.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_startup.cpp:35", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_startup.cpp:37", "test"], ["include", "wuji_hand2_driver/hand2_node.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_startup.cpp:38", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:21", "test"], ["include", "rclcpp/rclcpp.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:40", "test"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:41", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:42", "test"], ["include", "wuji_msgs/msg/joint_diagnostics_array.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:43", "test"], ["include", "fake_sdk/fake_hand2_sdk.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:45", "test"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:47", "test"], ["include", "wuji_hand2_driver/stream/imu_stream.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:48", "test"], ["include", "wuji_hand2_driver/stream/joint_diagnostics_stream.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:49", "test"], ["include", "wuji_hand2_driver/stream/joint_state_stream.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_hand2_streams.cpp:50", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:21", "test"], ["include", "sensor_msgs/msg/imu.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:35", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:36", "test"], ["include", "wuji_msgs/msg/joint_diagnostics_array.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:37", "test"], ["include", "wuji_hand2_driver/conversion/imu_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:39", "test"], ["include", "wuji_hand2_driver/conversion/joint_command_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:40", "test"], ["include", "wuji_hand2_driver/conversion/joint_command_conversion_detail.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:41", "test"], ["include", "wuji_hand2_driver/conversion/joint_diagnostics_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:42", "test"], ["include", "wuji_hand2_driver/conversion/joint_mapping.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:43", "test"], ["include", "wuji_hand2_driver/conversion/joint_state_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:44", "test"], ["include", "wuji_hand2_driver/conversion/ros_header_conversion.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_joint_conversion.cpp:45", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_hand2_driver/test/unit/test_tactile_decoder.cpp:21", "test"], ["include", "wuji_msgs/msg/fingertip_tactile.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_tactile_decoder.cpp:34", "test"], ["include", "wuji_hand2_driver/conversion/tactile_decoder.hpp", "wuji_ros2/wuji_hand2_driver/test/unit/test_tactile_decoder.cpp:36", "test"]]
+  },
+  "wuji_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 16,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 26,
+     "name": 4,
+     "test_depend": 21,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "rosidl_runtime_py",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wuji_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Wuji Technology", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 26]],
+    "metapackage": null,
+    "name": [["wuji_msgs", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["2026.12.7", null, 5]]
+   },
+   "path": "wuji_ros2/wuji_msgs",
+   "refs": [["find_package", "ament_cmake", "wuji_ros2/wuji_msgs/CMakeLists.txt:4", "build"], ["find_package", "geometry_msgs", "wuji_ros2/wuji_msgs/CMakeLists.txt:5", "build"], ["find_package", "rosidl_default_generators", "wuji_ros2/wuji_msgs/CMakeLists.txt:6", "build"], ["find_package", "std_msgs", "wuji_ros2/wuji_msgs/CMakeLists.txt:7", "build"], ["find_package", "ament_cmake_pytest", "wuji_ros2/wuji_msgs/CMakeLists.txt:29", "test"], ["find_package", "ament_lint_auto", "wuji_ros2/wuji_msgs/CMakeLists.txt:32", "test"]]
+  },
+  "wuji_sdk_vendor": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 13,
+     "description": 6,
+     "exec_depend": 15,
+     "export": 20,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "libudev-dev",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wuji_sdk_vendor",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Wuji Technology", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["wuji_sdk_vendor", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["2026.12.7", null, 5]]
+   },
+   "path": "wuji_ros2/wuji_sdk_vendor",
+   "refs": [["find_package", "ament_cmake", "wuji_ros2/wuji_sdk_vendor/CMakeLists.txt:4", "build"], ["find_package", "ament_lint_auto", "wuji_ros2/wuji_sdk_vendor/CMakeLists.txt:104", "test"]]
+  },
+  "wuji_tools": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 22]],
+    "children": {
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 6,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 17,
+     "url": 9,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "wuji_sdk_vendor",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "wuji_tools",
+    "format": "3",
+    "group_depend": [],
+    "license": [["MIT", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Wuji Technology", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["wuji_tools", 4]],
+    "root": "package",
+    "url": [["website", 9], ["repository", 10], ["bugtracker", 11]],
+    "version": [["2026.12.7", null, 5]]
+   },
+   "path": "wuji_ros2/wuji_tools",
+   "refs": [["find_package", "ament_cmake", "wuji_ros2/wuji_tools/CMakeLists.txt:4", "build"], ["find_package", "wuji_sdk_vendor", "wuji_ros2/wuji_tools/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_gtest", "wuji_ros2/wuji_tools/CMakeLists.txt:30", "test"], ["find_package", "ament_lint_auto", "wuji_ros2/wuji_tools/CMakeLists.txt:42", "test"], ["include", "gtest/gtest.h", "wuji_ros2/wuji_tools/test/test_wuji_list.cpp:21", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "wuji_ros2",
+ "updated": "2026-12-16T02:23:41Z",
+ "url": "https://github.com/wuji-technology/wuji-ros2.git",
+ "version": "main",
+ "warn": 3
+}

@@ -1,0 +1,2979 @@
+{
+ "commit": "3b50164eabbe2d461baca007bbbbe03c024387bd",
+ "core": false,
+ "deny": 15,
+ "extractor": 3,
+ "findings": {
+  "franka_bringup": {
+   "deny": [],
+   "fingerprint": "fb202f88a5ef049ef589",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_desk_api": {
+   "deny": [],
+   "fingerprint": "834667b48904134b4d7e",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_example_controllers": {
+   "deny": [["undeclared-dependency", "moveit_core", "build", "find_package", "franka_ros2/franka_example_controllers/CMakeLists.txt:23"], ["undeclared-dependency", "moveit_msgs", "build", "find_package", "franka_ros2/franka_example_controllers/CMakeLists.txt:24"], ["undeclared-dependency", "moveit_msgs", "build", "include", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_with_ik_example_controller.hpp:22"]],
+   "fingerprint": "1d945da7d43c92f366eb",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "build", "find_package, include", ["franka_ros2/franka_example_controllers/CMakeLists.txt:18", "franka_ros2/franka_example_controllers/src/fr3/gripper_example_controller.cpp:20"], ["controller_interface", "franka_semantic_components", "pluginlib", "rclcpp", "rclcpp_lifecycle"]],
+    ["transitive-only", "hardware_interface", "build", "find_package, include", ["franka_ros2/franka_example_controllers/CMakeLists.txt:22", "franka_ros2/franka_example_controllers/src/fr3/model_example_controller.cpp:17", "franka_ros2/franka_example_controllers/src/fr3/model_example_controller.cpp:18", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:22", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:23", "franka_ros2/franka_example_controllers/test/test_load_all_example_controllers.cpp:21", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.cpp:21", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.cpp:22", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.hpp:24", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.hpp:25"], ["controller_interface", "franka_semantic_components"]],
+    ["transitive-only", "rclcpp_action", "build", "find_package, include", ["franka_ros2/franka_example_controllers/CMakeLists.txt:28", "franka_ros2/franka_example_controllers/include/franka_example_controllers/async_motions/ptp_motion_example_node.hpp:22", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:21", "franka_ros2/franka_example_controllers/src/async_motions/ptp_motion_example_node.cpp:18"], ["franka_semantic_components"]]
+   ]
+  },
+  "franka_fr3_moveit_config": {
+   "deny": [],
+   "fingerprint": "f019d22a5056caae8dec",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_gazebo_bringup": {
+   "deny": [["undeclared-dependency", "launch_testing_ament_cmake", "test", "find_package", "franka_ros2/franka_gazebo/franka_gazebo_bringup/CMakeLists.txt:18"]],
+   "fingerprint": "e4e29aa9d42d43d0763e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_ros", "test", "find_package", ["franka_ros2/franka_gazebo/franka_gazebo_bringup/CMakeLists.txt:17"], ["franka_description", "franka_example_controllers", "franka_gazebo_hardware", "franka_hardware", "franka_mobile", "franka_mobile_sensors", "gz_ros2_control", "joint_state_publisher_gui", "ros2controlcli", "ros_gz"]]
+   ]
+  },
+  "franka_gazebo_hardware": {
+   "deny": [],
+   "fingerprint": "773f15bbc466d8356edc",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_gripper": {
+   "deny": [["undeclared-dependency", "ament_cmake_clang_format", "test", "find_package", "franka_ros2/franka_gripper/CMakeLists.txt:64"]],
+   "fingerprint": "e11d8802fde35314ac0c",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_hardware": {
+   "deny": [],
+   "fingerprint": "8b97ca18cc1808d5325a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rclcpp_lifecycle", "build", "include", ["franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:32"], ["hardware_interface"]]
+   ]
+  },
+  "franka_mobile": {
+   "deny": [],
+   "fingerprint": "b49b957607806e0d17db",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "ament_cmake_gtest", "test", "find_package", ["franka_ros2/franka_mobile/CMakeLists.txt:93"], ["controller_interface", "diff_drive_controller", "franka_semantic_components", "generate_parameter_library", "geometry_msgs", "kdl_parser", "launch_ros", "nav_msgs", "pluginlib", "rclcpp", "rclcpp_lifecycle", "rclpy", "realtime_tools", "sensor_msgs", "std_srvs", "tf2", "tf2_msgs", "urdf"]],
+    ["transitive-only", "hardware_interface", "build", "find_package", ["franka_ros2/franka_mobile/CMakeLists.txt:12"], ["controller_interface", "diff_drive_controller", "franka_semantic_components"]],
+    ["transitive-only", "rcpputils", "build", "include", ["franka_ros2/franka_mobile/include/franka_mobile/odometry.hpp:17", "franka_ros2/franka_mobile/include/franka_mobile/odometry.hpp:22"], ["controller_interface", "diff_drive_controller", "franka_semantic_components", "generate_parameter_library", "geometry_msgs", "kdl_parser", "launch_ros", "nav_msgs", "pluginlib", "rclcpp", "rclcpp_lifecycle", "rclpy", "realtime_tools", "sensor_msgs", "std_srvs", "tf2", "tf2_msgs", "urdf"]]
+   ]
+  },
+  "franka_mobile_sensors": {
+   "deny": [],
+   "fingerprint": "277f1180e9a82466a02d",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_msgs": {
+   "deny": [],
+   "fingerprint": "61c859d8252bb3f0dea2",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_robot_state_broadcaster": {
+   "deny": [["undeclared-dependency", "ament_cmake_clang_format", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:71"], ["undeclared-dependency", "ament_cmake_clang_tidy", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:90"], ["undeclared-dependency", "ament_cmake_copyright", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:72"], ["undeclared-dependency", "ament_cmake_cppcheck", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:73"], ["undeclared-dependency", "ament_cmake_flake8", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:74"], ["undeclared-dependency", "ament_cmake_lint_cmake", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:75"], ["undeclared-dependency", "ament_cmake_pep257", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:76"], ["undeclared-dependency", "ament_cmake_xmllint", "test", "find_package", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:77"]],
+   "fingerprint": "a3b662d848e67958a42a",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "hardware_interface", "build", "include", ["franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:24", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:25"], ["controller_interface", "franka_semantic_components"]],
+    ["transitive-only", "rclcpp", "build", "include", ["franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:26", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:27", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:28", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:29"], ["controller_interface", "franka_semantic_components", "generate_parameter_library", "rclcpp_lifecycle", "realtime_tools"]],
+    ["transitive-only", "rcpputils", "build", "include", ["franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:31"], ["builtin_interfaces", "control_msgs", "controller_interface", "franka_msgs", "franka_semantic_components", "generate_parameter_library", "pluginlib", "rclcpp_lifecycle", "realtime_tools", "sensor_msgs"]]
+   ]
+  },
+  "franka_ros2": {
+   "deny": [],
+   "fingerprint": "a3b15202414812468f0b",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_semantic_components": {
+   "deny": [],
+   "fingerprint": "dfa91082a5599d547dce",
+   "unresolved": true,
+   "warn": [
+    ["transitive-only", "ament_index_cpp", "test", "include", ["franka_ros2/franka_semantic_components/test/franka_robot_state_test.hpp:21"], ["controller_interface", "franka_hardware", "hardware_interface", "rclcpp", "rclcpp_lifecycle", "urdf"]],
+    ["transitive-only", "builtin_interfaces", "build", "include", ["franka_ros2/franka_semantic_components/src/translation_utils.hpp:24"], ["controller_interface", "franka_hardware", "franka_msgs", "geometry_msgs", "hardware_interface", "rclcpp", "rclcpp_lifecycle", "sensor_msgs"]],
+    ["transitive-only", "std_msgs", "build", "include", ["franka_ros2/franka_semantic_components/src/franka_robot_state.cpp:22", "franka_ros2/franka_semantic_components/src/franka_robot_state.cpp:23"], ["controller_interface", "franka_hardware", "franka_msgs", "geometry_msgs", "hardware_interface", "rclcpp", "rclcpp_lifecycle", "sensor_msgs"]]
+   ]
+  },
+  "franka_spine_examples": {
+   "deny": [["undeclared-dependency", "ament_cmake_clang_format", "test", "find_package", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:38"], ["undeclared-dependency", "ament_cmake_clang_tidy", "test", "find_package", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:56"]],
+   "fingerprint": "a996266aaa0848b848e2",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_spine_msgs": {
+   "deny": [],
+   "fingerprint": "900d0d8672a4c1828eb7",
+   "unresolved": false,
+   "warn": []
+  },
+  "franka_spine_server": {
+   "deny": [],
+   "fingerprint": "ce053dabed2f5128fdc2",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "franka_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 54]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 13,
+     "export": 53,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 28,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      11
+     ],
+     [
+      "exec_depend",
+      "franka_description",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "franka_hardware",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "franka_robot_state_broadcaster",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "joy",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "teleop_twist_joy",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "teleop_twist_keyboard",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "franka_example_controllers",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "franka_mobile",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_flake8",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "python3-yaml",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "controller_manager_msgs",
+      null,
+      {},
+      43
+     ],
+     [
+      "test_depend",
+      "geometry_msgs",
+      null,
+      {},
+      44
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      46
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "franka_msgs",
+      null,
+      {},
+      48
+     ],
+     [
+      "test_depend",
+      "franka_gazebo_bringup",
+      null,
+      {},
+      49
+     ],
+     [
+      "test_depend",
+      "franka_gripper",
+      null,
+      {},
+      50
+     ],
+     [
+      "test_depend",
+      "franka_mobile_sensors",
+      null,
+      {},
+      51
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_bringup", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_bringup",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_bringup/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_python", "franka_ros2/franka_bringup/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_bringup/CMakeLists.txt:20", "test"], ["find_package", "launch_testing_ament_cmake", "franka_ros2/franka_bringup/CMakeLists.txt:21", "test"], ["find_package", "ament_cmake_ros", "franka_ros2/franka_bringup/CMakeLists.txt:22", "test"], ["find_package", "ament_cmake_pytest", "franka_ros2/franka_bringup/CMakeLists.txt:45", "test"]]
+  },
+  "franka_desk_api": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 15,
+     "description": 6,
+     "exec_depend": 18,
+     "export": 23,
+     "license": 13,
+     "maintainer": 12,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "python3-requests",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_desk_api",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 13]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_desk_api", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["3.4.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_desk_api",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_desk_api/CMakeLists.txt:5", "build"], ["find_package", "ament_cmake_python", "franka_ros2/franka_desk_api/CMakeLists.txt:6", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_desk_api/CMakeLists.txt:15", "test"]]
+  },
+  "franka_example_controllers": {
+   "compiles": true,
+   "include": {
+    "franka_example_controllers": {
+     "dirs": ["async_motions", "fr3"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 38,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "franka_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "franka_semantic_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "pinocchio",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_tidy",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_cppcheck",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_flake8",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "controller_manager",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "hardware_interface_testing",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      35
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_example_controllers",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_example_controllers", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_example_controllers",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_example_controllers/CMakeLists.txt:17", "build"], ["find_package", "ament_index_cpp", "franka_ros2/franka_example_controllers/CMakeLists.txt:18", "build"], ["find_package", "controller_interface", "franka_ros2/franka_example_controllers/CMakeLists.txt:19", "build"], ["find_package", "franka_msgs", "franka_ros2/franka_example_controllers/CMakeLists.txt:20", "build"], ["find_package", "franka_semantic_components", "franka_ros2/franka_example_controllers/CMakeLists.txt:21", "build"], ["find_package", "hardware_interface", "franka_ros2/franka_example_controllers/CMakeLists.txt:22", "build"], ["find_package", "moveit_core", "franka_ros2/franka_example_controllers/CMakeLists.txt:23", "build"], ["find_package", "moveit_msgs", "franka_ros2/franka_example_controllers/CMakeLists.txt:24", "build"], ["find_package", "pinocchio", "franka_ros2/franka_example_controllers/CMakeLists.txt:25", "build"], ["find_package", "pluginlib", "franka_ros2/franka_example_controllers/CMakeLists.txt:26", "build"], ["find_package", "rclcpp", "franka_ros2/franka_example_controllers/CMakeLists.txt:27", "build"], ["find_package", "rclcpp_action", "franka_ros2/franka_example_controllers/CMakeLists.txt:28", "build"], ["find_package", "rclcpp_lifecycle", "franka_ros2/franka_example_controllers/CMakeLists.txt:29", "build"], ["find_package", "std_srvs", "franka_ros2/franka_example_controllers/CMakeLists.txt:30", "build"], ["find_package", "Eigen3", "franka_ros2/franka_example_controllers/CMakeLists.txt:31", "build"], ["find_package", "ament_cmake_clang_format", "franka_ros2/franka_example_controllers/CMakeLists.txt:105", "test"], ["find_package", "ament_cmake_copyright", "franka_ros2/franka_example_controllers/CMakeLists.txt:106", "test"], ["find_package", "ament_cmake_cppcheck", "franka_ros2/franka_example_controllers/CMakeLists.txt:107", "test"], ["find_package", "ament_cmake_flake8", "franka_ros2/franka_example_controllers/CMakeLists.txt:108", "test"], ["find_package", "ament_cmake_lint_cmake", "franka_ros2/franka_example_controllers/CMakeLists.txt:109", "test"], ["find_package", "ament_cmake_pep257", "franka_ros2/franka_example_controllers/CMakeLists.txt:110", "test"], ["find_package", "ament_cmake_xmllint", "franka_ros2/franka_example_controllers/CMakeLists.txt:111", "test"], ["find_package", "ament_cmake_gmock", "franka_ros2/franka_example_controllers/CMakeLists.txt:112", "test"], ["find_package", "controller_manager", "franka_ros2/franka_example_controllers/CMakeLists.txt:113", "test"], ["find_package", "ros2_control_test_assets", "franka_ros2/franka_example_controllers/CMakeLists.txt:114", "test"], ["find_package", "ament_cmake_clang_tidy", "franka_ros2/franka_example_controllers/CMakeLists.txt:146", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/async_motions/ptp_motion_example_node.hpp:21", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/async_motions/ptp_motion_example_node.hpp:22", "build"], ["include", "franka_msgs/action/ptp_motion.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/async_motions/ptp_motion_example_node.hpp:24", "build"], ["include", "franka_msgs/srv/set_full_collision_behavior.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/default_robot_behavior_utils.hpp:17", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_elbow_example_controller.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_elbow_example_controller.hpp:20", "build"], ["include", "franka_semantic_components/franka_cartesian_pose_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_elbow_example_controller.hpp:23", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_orientation_example_controller.hpp:19", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_orientation_example_controller.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_orientation_example_controller.hpp:21", "build"], ["include", "franka_semantic_components/franka_cartesian_pose_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_orientation_example_controller.hpp:24", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_pose_example_controller.hpp:17", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_pose_example_controller.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_pose_example_controller.hpp:21", "build"], ["include", "franka_semantic_components/franka_cartesian_pose_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_pose_example_controller.hpp:24", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_velocity_example_controller.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_velocity_example_controller.hpp:20", "build"], ["include", "franka_semantic_components/franka_cartesian_velocity_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/cartesian_velocity_example_controller.hpp:22", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/elbow_example_controller.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/elbow_example_controller.hpp:20", "build"], ["include", "franka_semantic_components/franka_cartesian_velocity_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/elbow_example_controller.hpp:23", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gravity_compensation_example_controller.hpp:20", "build"], ["include", "rclcpp/duration.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gravity_compensation_example_controller.hpp:23", "build"], ["include", "rclcpp/time.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gravity_compensation_example_controller.hpp:24", "build"], ["include", "semantic_components/force_torque_sensor.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gravity_compensation_example_controller.hpp:25", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:20", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:21", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:22", "build"], ["include", "std_srvs/srv/trigger.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:23", "build"], ["include", "franka_msgs/action/grasp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:26", "build"], ["include", "franka_msgs/action/move.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/gripper_example_controller.hpp:27", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_example_controller.hpp:19", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_example_controller.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_example_controller.hpp:21", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_with_ik_example_controller.hpp:17", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_with_ik_example_controller.hpp:20", "build"], ["include", "moveit_msgs/srv/get_position_ik.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_with_ik_example_controller.hpp:22", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_with_ik_example_controller.hpp:23", "build"], ["include", "franka_semantic_components/franka_cartesian_pose_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_with_ik_example_controller.hpp:24", "build"], ["include", "franka_semantic_components/franka_robot_model.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_impedance_with_ik_example_controller.hpp:25", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_position_example_controller.hpp:19", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_position_example_controller.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_position_example_controller.hpp:21", "build"], ["include", "franka_semantic_components/franka_robot_state.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_position_example_controller.hpp:22", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_velocity_example_controller.hpp:19", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/joint_velocity_example_controller.hpp:20", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/model_example_controller.hpp:20", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/model_example_controller.hpp:21", "build"], ["include", "franka_semantic_components/franka_robot_model.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/model_example_controller.hpp:22", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/move_to_start_example_controller.hpp:20", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/move_to_start_example_controller.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/fr3/move_to_start_example_controller.hpp:22", "build"], ["include", "Eigen/Core", "franka_ros2/franka_example_controllers/include/franka_example_controllers/motion_generator.hpp:20", "build"], ["include", "rclcpp/duration.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/motion_generator.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/include/franka_example_controllers/robot_utils.hpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/src/async_motions/ptp_motion_example_node.cpp:17", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_example_controllers/src/async_motions/ptp_motion_example_node.cpp:18", "build"], ["include", "franka_msgs/action/ptp_motion.hpp", "franka_ros2/franka_example_controllers/src/async_motions/ptp_motion_example_node.cpp:20", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/cartesian_elbow_example_controller.cpp:139", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/cartesian_orientation_example_controller.cpp:142", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/cartesian_pose_example_controller.cpp:147", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/src/fr3/cartesian_velocity_example_controller.cpp:24", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/cartesian_velocity_example_controller.cpp:115", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/elbow_example_controller.cpp:143", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/gravity_compensation_example_controller.cpp:98", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "franka_ros2/franka_example_controllers/src/fr3/gripper_example_controller.cpp:20", "build"], ["include", "fmt/format.h", "franka_ros2/franka_example_controllers/src/fr3/gripper_example_controller.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/gripper_example_controller.cpp:237", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/src/fr3/joint_impedance_example_controller.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/joint_impedance_example_controller.cpp:153", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/joint_impedance_with_ik_example_controller.cpp:325", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/src/fr3/joint_position_example_controller.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/joint_position_example_controller.cpp:131", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/src/fr3/joint_velocity_example_controller.cpp:24", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/joint_velocity_example_controller.cpp:135", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_example_controllers/src/fr3/model_example_controller.cpp:17", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_example_controllers/src/fr3/model_example_controller.cpp:18", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/model_example_controller.cpp:130", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_example_controllers/src/fr3/move_to_start_example_controller.cpp:21", "build"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_example_controllers/src/fr3/move_to_start_example_controller.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_example_controllers/src/fr3/move_to_start_example_controller.cpp:150", "build"], ["include", "Eigen/Core", "franka_ros2/franka_example_controllers/src/motion_generator.cpp:23", "build"], ["include", "gtest/gtest.h", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:20", "test"], ["include", "hardware_interface/handle.hpp", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:22", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:23", "test"], ["include", "rclcpp/utilities.hpp", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:24", "test"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "franka_ros2/franka_example_controllers/test/test_gravity_compensation_example.cpp:25", "test"], ["include", "gtest/gtest.h", "franka_ros2/franka_example_controllers/test/test_load_all_example_controllers.cpp:15", "test"], ["include", "controller_manager/controller_manager.hpp", "franka_ros2/franka_example_controllers/test/test_load_all_example_controllers.cpp:20", "test"], ["include", "hardware_interface/resource_manager.hpp", "franka_ros2/franka_example_controllers/test/test_load_all_example_controllers.cpp:21", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "franka_ros2/franka_example_controllers/test/test_load_all_example_controllers.cpp:22", "test"], ["include", "ros2_control_test_assets/descriptions.hpp", "franka_ros2/franka_example_controllers/test/test_load_all_example_controllers.cpp:23", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.cpp:18", "test"], ["include", "hardware_interface/handle.hpp", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.cpp:21", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.cpp:22", "test"], ["include", "rclcpp/utilities.hpp", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.cpp:23", "test"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.cpp:24", "test"], ["include", "gtest/gtest.h", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.hpp:21", "test"], ["include", "hardware_interface/handle.hpp", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.hpp:24", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_example_controllers/test/test_move_to_start_example_controller.hpp:25", "test"]]
+  },
+  "franka_fr3_moveit_config": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 43]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 42,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 29,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "franka_bringup",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "franka_description",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "franka_hardware",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "franka_gripper",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "joint_state_publisher",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "joint_state_broadcaster",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "controller_manager",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_move_group",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "moveit_kinematics",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "moveit_planners_ompl",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "moveit_ros_visualization",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "joint_trajectory_controller",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "moveit_simple_controller_manager",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_index_python",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "python3-yaml",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      38
+     ],
+     [
+      "test_depend",
+      "moveit_msgs",
+      null,
+      {},
+      39
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      40
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_fr3_moveit_config",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_fr3_moveit_config", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_fr3_moveit_config",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_fr3_moveit_config/CMakeLists.txt:9", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_fr3_moveit_config/CMakeLists.txt:17", "test"], ["find_package", "launch_testing_ament_cmake", "franka_ros2/franka_fr3_moveit_config/CMakeLists.txt:18", "test"], ["find_package", "ament_cmake_ros", "franka_ros2/franka_fr3_moveit_config/CMakeLists.txt:19", "test"], ["find_package", "ament_cmake_pytest", "franka_ros2/franka_fr3_moveit_config/CMakeLists.txt:30", "test"]]
+  },
+  "franka_gazebo_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 17,
+     "depend": 10,
+     "description": 6,
+     "exec_depend": 19,
+     "export": 27,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "ros_gz",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "sdformat_urdf",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "joint_state_publisher_gui",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "franka_description",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "gz_ros2_control",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "franka_mobile_sensors",
+      null,
+      {},
+      15
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "franka_gazebo_hardware",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "franka_hardware",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ros2controlcli",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "franka_mobile",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "franka_example_controllers",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_gazebo_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_gazebo_bringup", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_gazebo/franka_gazebo_bringup",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_gazebo/franka_gazebo_bringup/CMakeLists.txt:4", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_gazebo/franka_gazebo_bringup/CMakeLists.txt:14", "test"], ["find_package", "ament_cmake_ros", "franka_ros2/franka_gazebo/franka_gazebo_bringup/CMakeLists.txt:17", "test"], ["find_package", "launch_testing_ament_cmake", "franka_ros2/franka_gazebo/franka_gazebo_bringup/CMakeLists.txt:18", "test"]]
+  },
+  "franka_gazebo_hardware": {
+   "compiles": true,
+   "include": {
+    "franka_gazebo_hardware": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 32]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 25,
+     "export": 31,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 28,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "franka_hardware",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "gz_ros2_control",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "ignition-gazebo6",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "libfranka",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pinocchio",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "franka_description",
+      null,
+      {},
+      25
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_gazebo_hardware",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_gazebo_hardware", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_gazebo/franka_gazebo_hardware",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:18", "build"], ["find_package", "ament_index_cpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:19", "build"], ["find_package", "Franka", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:20", "build"], ["find_package", "franka_hardware", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:21", "build"], ["find_package", "gz_ros2_control", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:22", "build"], ["find_package", "ignition-gazebo6", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:23", "build"], ["find_package", "hardware_interface", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:24", "build"], ["find_package", "pinocchio", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:25", "build"], ["find_package", "pluginlib", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:26", "build"], ["find_package", "rclcpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:27", "build"], ["find_package", "rclcpp_lifecycle", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:28", "build"], ["find_package", "realtime_tools", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:29", "build"], ["find_package", "Eigen3", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:30", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:78", "test"], ["find_package", "ament_cmake_gmock", "franka_ros2/franka_gazebo/franka_gazebo_hardware/CMakeLists.txt:81", "test"], ["include", "franka/model.h", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:17", "build"], ["include", "franka/robot_state.h", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:18", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:19", "build"], ["include", "franka_hardware/model.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:24", "build"], ["include", "gz/sim/EntityComponentManager.hh", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:25", "build"], ["include", "gz_ros2_control/gz_system_interface.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:26", "build"], ["include", "hardware_interface/hardware_info.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:27", "build"], ["include", "pluginlib/class_loader.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:30", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:31", "build"], ["include", "rclcpp_lifecycle/state.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:32", "build"], ["include", "realtime_tools/realtime_buffer.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/franka_gazebo_hardware_interface.hpp:33", "build"], ["include", "Eigen/Core", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/gravity_compensation_model.hpp:21", "build"], ["include", "pinocchio/multibody/data.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/gravity_compensation_model.hpp:22", "build"], ["include", "pinocchio/multibody/model.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/include/franka_gazebo_hardware/gravity_compensation_model.hpp:23", "build"], ["include", "sys/wait.h", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:15", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:17", "build"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:19", "build"], ["include", "gz/sim/components/JointAxis.hh", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:29", "build"], ["include", "gz/sim/components/JointForceCmd.hh", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:30", "build"], ["include", "gz/sim/components/JointPosition.hh", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:31", "build"], ["include", "gz/sim/components/JointTransmittedWrench.hh", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:32", "build"], ["include", "gz/sim/components/JointVelocity.hh", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:33", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:34", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:36", "build"], ["include", "rclcpp/logging.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/franka_gazebo_hardware_interface.cpp:37", "build"], ["include", "pinocchio/algorithm/joint-configuration.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/gravity_compensation_model.cpp:20", "build"], ["include", "pinocchio/algorithm/rnea.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/gravity_compensation_model.cpp:21", "build"], ["include", "pinocchio/parsers/urdf.hpp", "franka_ros2/franka_gazebo/franka_gazebo_hardware/src/gravity_compensation_model.cpp:22", "build"], ["include", "gmock/gmock.h", "franka_ros2/franka_gazebo/franka_gazebo_hardware/test/gravity_compensation_model_test.cpp:15", "test"], ["include", "gtest/gtest.h", "franka_ros2/franka_gazebo/franka_gazebo_hardware/test/gravity_compensation_model_test.cpp:16", "test"]]
+  },
+  "franka_gripper": {
+   "compiles": true,
+   "include": {
+    "franka_gripper": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 41]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "export": 40,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "libfranka",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "franka_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "control_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_flake8",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "rclpy",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "rcl_interfaces",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "sensor_msgs",
+      null,
+      {},
+      37
+     ],
+     [
+      "test_depend",
+      "franka_msgs",
+      null,
+      {},
+      38
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_gripper",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_gripper", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_gripper",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_gripper/CMakeLists.txt:16", "build"], ["find_package", "ament_cmake_python", "franka_ros2/franka_gripper/CMakeLists.txt:17", "build"], ["find_package", "franka_msgs", "franka_ros2/franka_gripper/CMakeLists.txt:18", "build"], ["find_package", "rclcpp", "franka_ros2/franka_gripper/CMakeLists.txt:19", "build"], ["find_package", "rclcpp_action", "franka_ros2/franka_gripper/CMakeLists.txt:20", "build"], ["find_package", "rclcpp_components", "franka_ros2/franka_gripper/CMakeLists.txt:21", "build"], ["find_package", "std_srvs", "franka_ros2/franka_gripper/CMakeLists.txt:22", "build"], ["find_package", "sensor_msgs", "franka_ros2/franka_gripper/CMakeLists.txt:23", "build"], ["find_package", "control_msgs", "franka_ros2/franka_gripper/CMakeLists.txt:24", "build"], ["find_package", "Franka", "franka_ros2/franka_gripper/CMakeLists.txt:26", "build"], ["find_package", "ament_cmake_ros", "franka_ros2/franka_gripper/CMakeLists.txt:63", "test"], ["find_package", "ament_cmake_clang_format", "franka_ros2/franka_gripper/CMakeLists.txt:64", "test"], ["find_package", "ament_cmake_copyright", "franka_ros2/franka_gripper/CMakeLists.txt:65", "test"], ["find_package", "ament_cmake_cppcheck", "franka_ros2/franka_gripper/CMakeLists.txt:66", "test"], ["find_package", "ament_cmake_flake8", "franka_ros2/franka_gripper/CMakeLists.txt:67", "test"], ["find_package", "ament_cmake_lint_cmake", "franka_ros2/franka_gripper/CMakeLists.txt:68", "test"], ["find_package", "ament_cmake_pep257", "franka_ros2/franka_gripper/CMakeLists.txt:69", "test"], ["find_package", "ament_cmake_xmllint", "franka_ros2/franka_gripper/CMakeLists.txt:70", "test"], ["find_package", "launch_testing_ament_cmake", "franka_ros2/franka_gripper/CMakeLists.txt:71", "test"], ["include", "franka/exception.h", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:24", "build"], ["include", "franka/gripper.h", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:25", "build"], ["include", "franka/gripper_state.h", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:26", "build"], ["include", "control_msgs/action/gripper_command.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:27", "build"], ["include", "franka_msgs/action/grasp.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:28", "build"], ["include", "franka_msgs/action/homing.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:29", "build"], ["include", "franka_msgs/action/move.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:31", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:32", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:33", "build"], ["include", "std_srvs/srv/trigger.hpp", "franka_ros2/franka_gripper/include/franka_gripper/gripper_action_server.hpp:34", "build"], ["include", "franka/exception.h", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:21", "build"], ["include", "franka/gripper.h", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:22", "build"], ["include", "franka/gripper_state.h", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:23", "build"], ["include", "control_msgs/action/gripper_command.hpp", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:24", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:25", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:26", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:27", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:28", "build"], ["include", "std_srvs/srv/trigger.hpp", "franka_ros2/franka_gripper/src/gripper_action_server.cpp:29", "build"]]
+  },
+  "franka_hardware": {
+   "compiles": true,
+   "include": {
+    "franka_hardware": {
+     "dirs": ["actions_helper"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 20,
+     "export": 35,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 22,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "libfranka",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "franka_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_cppcheck",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_flake8",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_tidy",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "xacro",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "franka_description",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_hardware",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_hardware", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_hardware",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_hardware/CMakeLists.txt:16", "build"], ["find_package", "rclcpp", "franka_ros2/franka_hardware/CMakeLists.txt:17", "build"], ["find_package", "rclcpp_action", "franka_ros2/franka_hardware/CMakeLists.txt:18", "build"], ["find_package", "franka_msgs", "franka_ros2/franka_hardware/CMakeLists.txt:19", "build"], ["find_package", "hardware_interface", "franka_ros2/franka_hardware/CMakeLists.txt:20", "build"], ["find_package", "pluginlib", "franka_ros2/franka_hardware/CMakeLists.txt:21", "build"], ["find_package", "Franka", "franka_ros2/franka_hardware/CMakeLists.txt:22", "build"], ["find_package", "rclcpp_components", "franka_ros2/franka_hardware/CMakeLists.txt:23", "build"], ["find_package", "ament_cmake_clang_format", "franka_ros2/franka_hardware/CMakeLists.txt:69", "test"], ["find_package", "ament_cmake_copyright", "franka_ros2/franka_hardware/CMakeLists.txt:70", "test"], ["find_package", "ament_cmake_cppcheck", "franka_ros2/franka_hardware/CMakeLists.txt:71", "test"], ["find_package", "ament_cmake_flake8", "franka_ros2/franka_hardware/CMakeLists.txt:72", "test"], ["find_package", "ament_cmake_lint_cmake", "franka_ros2/franka_hardware/CMakeLists.txt:73", "test"], ["find_package", "ament_cmake_pep257", "franka_ros2/franka_hardware/CMakeLists.txt:74", "test"], ["find_package", "ament_cmake_xmllint", "franka_ros2/franka_hardware/CMakeLists.txt:75", "test"], ["find_package", "ament_cmake_clang_tidy", "franka_ros2/franka_hardware/CMakeLists.txt:89", "test"], ["include", "franka/async_control/async_position_control_handler.hpp", "franka_ros2/franka_hardware/include/franka_hardware/actions_helper/ptp_motion_handler.hpp:21", "build"], ["include", "franka_msgs/action/ptp_motion.hpp", "franka_ros2/franka_hardware/include/franka_hardware/actions_helper/ptp_motion_handler.hpp:23", "build"], ["include", "franka_msgs/action/error_recovery.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_action_server.hpp:20", "build"], ["include", "franka/exception.h", "franka_ros2/franka_hardware/include/franka_hardware/franka_action_server.hpp:21", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_action_server.hpp:25", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_action_server.hpp:26", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_executor.hpp:17", "build"], ["include", "hardware_interface/visibility_control.h", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:24", "build"], ["include", "hardware_interface/hardware_info.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:25", "build"], ["include", "hardware_interface/system_interface.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:26", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:27", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:28", "build"], ["include", "rclcpp/logger.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:29", "build"], ["include", "rclcpp/macros.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:30", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:31", "build"], ["include", "rclcpp_lifecycle/state.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_hardware_interface.hpp:32", "build"], ["include", "franka/exception.h", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:19", "build"], ["include", "franka_msgs/srv/set_cartesian_stiffness.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:22", "build"], ["include", "franka_msgs/srv/set_force_torque_collision_behavior.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:23", "build"], ["include", "franka_msgs/srv/set_full_collision_behavior.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:24", "build"], ["include", "franka_msgs/srv/set_joint_stiffness.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:25", "build"], ["include", "franka_msgs/srv/set_load.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:26", "build"], ["include", "franka_msgs/srv/set_stiffness_frame.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:27", "build"], ["include", "franka_msgs/srv/set_tcp_frame.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:30", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_hardware/include/franka_hardware/franka_param_service_server.hpp:31", "build"], ["include", "franka/model.h", "franka_ros2/franka_hardware/include/franka_hardware/model.hpp:19", "build"], ["include", "franka/active_control.h", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:25", "build"], ["include", "franka/active_control_base.h", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:26", "build"], ["include", "franka/active_motion_generator.h", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:27", "build"], ["include", "franka/active_torque_control.h", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:28", "build"], ["include", "franka/model.h", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:30", "build"], ["include", "franka/robot.h", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:31", "build"], ["include", "franka_msgs/srv/set_cartesian_stiffness.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:34", "build"], ["include", "franka_msgs/srv/set_force_torque_collision_behavior.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:35", "build"], ["include", "franka_msgs/srv/set_full_collision_behavior.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:36", "build"], ["include", "franka_msgs/srv/set_joint_stiffness.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:37", "build"], ["include", "franka_msgs/srv/set_load.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:38", "build"], ["include", "franka_msgs/srv/set_stiffness_frame.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:39", "build"], ["include", "franka_msgs/srv/set_tcp_frame.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:40", "build"], ["include", "rclcpp/logger.hpp", "franka_ros2/franka_hardware/include/franka_hardware/robot.hpp:42", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/include/franka_hardware/ros_libfranka_logger.hpp:17", "build"], ["include", "franka/logging/logging_sink_interface.hpp", "franka_ros2/franka_hardware/include/franka_hardware/ros_libfranka_logger.hpp:19", "build"], ["include", "fmt/core.h", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:15", "build"], ["include", "franka/exception.h", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:20", "build"], ["include", "franka/logging/logger.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:21", "build"], ["include", "hardware_interface/handle.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:22", "build"], ["include", "hardware_interface/hardware_info.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:23", "build"], ["include", "hardware_interface/system_interface.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:24", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:25", "build"], ["include", "rclcpp/macros.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:27", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:28", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_hardware/src/franka_hardware_interface.cpp:554", "build"], ["include", "franka/control_tools.h", "franka_ros2/franka_hardware/src/robot.cpp:18", "build"], ["include", "franka/rate_limiting.h", "franka_ros2/franka_hardware/src/robot.cpp:19", "build"], ["include", "research_interface/robot/rbk_types.h", "franka_ros2/franka_hardware/src/robot.cpp:20", "build"], ["include", "rclcpp/logging.hpp", "franka_ros2/franka_hardware/src/robot.cpp:21", "build"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/franka_action_server_test.cpp:1", "test"], ["include", "gtest/gtest.h", "franka_ros2/franka_hardware/test/franka_action_server_test.cpp:2", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/test/franka_action_server_test.cpp:3", "test"], ["include", "hardware_interface/component_parser.hpp", "franka_ros2/franka_hardware/test/franka_action_server_test.cpp:5", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/franka_hardware_cartesian_command_interface_test.hpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/test/franka_hardware_cartesian_command_interface_test.hpp:17", "test"], ["include", "hardware_interface/component_parser.hpp", "franka_ros2/franka_hardware/test/franka_hardware_cartesian_command_interface_test.hpp:21", "test"], ["include", "hardware_interface/hardware_info.hpp", "franka_ros2/franka_hardware/test/franka_hardware_cartesian_command_interface_test.hpp:22", "test"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_hardware/test/franka_hardware_cartesian_command_interface_test.hpp:23", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_hardware/test/franka_hardware_cartesian_command_interface_test.hpp:24", "test"], ["include", "franka/exception.h", "franka_ros2/franka_hardware/test/franka_hardware_cartesian_command_interface_test.hpp:26", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:18", "test"], ["include", "hardware_interface/component_parser.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:24", "test"], ["include", "hardware_interface/hardware_info.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:25", "test"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:26", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:27", "test"], ["include", "franka/exception.h", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:29", "test"], ["include", "franka_msgs/srv/set_cartesian_stiffness.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:31", "test"], ["include", "franka_msgs/srv/set_force_torque_collision_behavior.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:32", "test"], ["include", "franka_msgs/srv/set_full_collision_behavior.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:33", "test"], ["include", "franka_msgs/srv/set_joint_stiffness.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:34", "test"], ["include", "franka_msgs/srv/set_load.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:35", "test"], ["include", "franka_msgs/srv/set_stiffness_frame.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:36", "test"], ["include", "franka_msgs/srv/set_tcp_frame.hpp", "franka_ros2/franka_hardware/test/franka_hardware_interface_test.cpp:37", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/franka_robot_test.hpp:1", "test"], ["include", "franka/active_control_base.h", "franka_ros2/franka_hardware/test/franka_robot_test.hpp:5", "test"], ["include", "franka/robot.h", "franka_ros2/franka_hardware/test/franka_robot_test.hpp:6", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/include/franka_hardware_mocks/franka_active_control_mock.hpp:3", "test"], ["include", "franka/active_control_base.h", "franka_ros2/franka_hardware/test/include/franka_hardware_mocks/franka_active_control_mock.hpp:5", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/include/franka_hardware_mocks/franka_hardware_robot_mock.hpp:3", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/include/franka_hardware_mocks/franka_model_mock.hpp:3", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/include/franka_hardware_mocks/franka_robot_mock.hpp:3", "test"], ["include", "franka/robot.h", "franka_ros2/franka_hardware/test/include/franka_hardware_mocks/franka_robot_mock.hpp:5", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/ptp_motion_test.cpp:1", "test"], ["include", "gtest/gtest.h", "franka_ros2/franka_hardware/test/ptp_motion_test.cpp:2", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_hardware/test/test_utils.hpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_hardware/test/test_utils.hpp:18", "test"], ["include", "hardware_interface/hardware_info.hpp", "franka_ros2/franka_hardware/test/test_utils.hpp:24", "test"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_hardware/test/test_utils.hpp:25", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_hardware/test/test_utils.hpp:26", "test"]]
+  },
+  "franka_mobile": {
+   "compiles": true,
+   "include": {
+    "franka_mobile": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 40]],
+    "children": {
+     "buildtool_depend": 29,
+     "depend": 10,
+     "description": 6,
+     "exec_depend": 32,
+     "export": 39,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 36,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "franka_semantic_components",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "tf2_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "diff_drive_controller",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "kdl_parser",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "franka_desk_api",
+      null,
+      {},
+      27
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      29
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      33
+     ],
+     [
+      "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      37
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_mobile",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["user", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_mobile", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_mobile",
+   "refs": [["find_package", "pluginlib", "franka_ros2/franka_mobile/CMakeLists.txt:8", "build"], ["find_package", "ament_cmake", "franka_ros2/franka_mobile/CMakeLists.txt:9", "build"], ["find_package", "ament_cmake_python", "franka_ros2/franka_mobile/CMakeLists.txt:10", "build"], ["find_package", "controller_interface", "franka_ros2/franka_mobile/CMakeLists.txt:11", "build"], ["find_package", "hardware_interface", "franka_ros2/franka_mobile/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "franka_ros2/franka_mobile/CMakeLists.txt:13", "build"], ["find_package", "Eigen3", "franka_ros2/franka_mobile/CMakeLists.txt:14", "build"], ["find_package", "tf2", "franka_ros2/franka_mobile/CMakeLists.txt:15", "build"], ["find_package", "tf2_msgs", "franka_ros2/franka_mobile/CMakeLists.txt:16", "build"], ["find_package", "geometry_msgs", "franka_ros2/franka_mobile/CMakeLists.txt:17", "build"], ["find_package", "nav_msgs", "franka_ros2/franka_mobile/CMakeLists.txt:18", "build"], ["find_package", "diff_drive_controller", "franka_ros2/franka_mobile/CMakeLists.txt:19", "build"], ["find_package", "generate_parameter_library", "franka_ros2/franka_mobile/CMakeLists.txt:20", "build"], ["find_package", "franka_semantic_components", "franka_ros2/franka_mobile/CMakeLists.txt:21", "build"], ["find_package", "kdl_parser", "franka_ros2/franka_mobile/CMakeLists.txt:22", "build"], ["find_package", "realtime_tools", "franka_ros2/franka_mobile/CMakeLists.txt:23", "build"], ["find_package", "urdf", "franka_ros2/franka_mobile/CMakeLists.txt:24", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_mobile/CMakeLists.txt:92", "test"], ["find_package", "ament_cmake_gtest", "franka_ros2/franka_mobile/CMakeLists.txt:93", "test"], ["include", "rcpputils/version.h", "franka_ros2/franka_mobile/include/franka_mobile/odometry.hpp:17", "build"], ["include", "rclcpp/time.hpp", "franka_ros2/franka_mobile/include/franka_mobile/odometry.hpp:18", "build"], ["include", "rcpputils/rolling_mean_accumulator.hpp", "franka_ros2/franka_mobile/include/franka_mobile/odometry.hpp:22", "build"], ["include", "rcppmath/rolling_mean_accumulator.hpp", "franka_ros2/franka_mobile/include/franka_mobile/odometry.hpp:24", "build"], ["include", "controller_interface/chainable_controller_interface.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:21", "build"], ["include", "diff_drive_controller/speed_limiter.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:22", "build"], ["include", "franka_mobile/swerve_drive_controller_parameters.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:23", "build"], ["include", "franka_semantic_components/franka_cartesian_pose_interface.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:24", "build"], ["include", "franka_semantic_components/franka_cartesian_velocity_interface.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:25", "build"], ["include", "geometry_msgs/msg/twist.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:26", "build"], ["include", "geometry_msgs/msg/twist_stamped.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:27", "build"], ["include", "nav_msgs/msg/odometry.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:28", "build"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:29", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:30", "build"], ["include", "realtime_tools/realtime_thread_safe_box.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:32", "build"], ["include", "realtime_tools/realtime_box.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:34", "build"], ["include", "tf2_msgs/msg/tf_message.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_drive_controller.hpp:37", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_mobile/include/franka_mobile/swerve_ik_controller.hpp:22", "build"], ["include", "controller_interface/chainable_controller_interface.hpp", "franka_ros2/franka_mobile/include/franka_mobile/swerve_ik_controller.hpp:24", "build"], ["include", "Eigen/Core", "franka_ros2/franka_mobile/include/franka_mobile/swerve_kinematics.hpp:17", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_mobile/src/swerve_drive_controller.cpp:22", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_mobile/src/swerve_drive_controller.cpp:409", "build"], ["include", "controller_interface/helpers.hpp", "franka_ros2/franka_mobile/src/swerve_ik_controller.cpp:15", "build"], ["include", "franka_semantic_components/franka_cartesian_pose_interface.hpp", "franka_ros2/franka_mobile/src/swerve_ik_controller.cpp:17", "build"], ["include", "franka_semantic_components/franka_cartesian_velocity_interface.hpp", "franka_ros2/franka_mobile/src/swerve_ik_controller.cpp:18", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_mobile/src/swerve_ik_controller.cpp:204", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_mobile/src/swerve_kinematics.cpp:15", "build"], ["include", "kdl/chain.hpp", "franka_ros2/franka_mobile/src/urdf_utils.cpp:15", "build"], ["include", "kdl/tree.hpp", "franka_ros2/franka_mobile/src/urdf_utils.cpp:16", "build"], ["include", "kdl_parser/kdl_parser.hpp", "franka_ros2/franka_mobile/src/urdf_utils.cpp:17", "build"], ["include", "urdf/model.h", "franka_ros2/franka_mobile/src/urdf_utils.cpp:19", "build"], ["include", "Eigen/Eigen", "franka_ros2/franka_mobile/src/urdf_utils.hpp:17", "build"], ["include", "gtest/gtest.h", "franka_ros2/franka_mobile/test/test_odometry.cpp:1", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_mobile/test/test_odometry.cpp:2", "test"], ["include", "gtest/gtest.h", "franka_ros2/franka_mobile/test/test_swerve_kinematics.cpp:1", "test"], ["include", "Eigen/Dense", "franka_ros2/franka_mobile/test/test_swerve_kinematics.cpp:2", "test"]]
+  },
+  "franka_mobile_sensors": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 13,
+     "export": 27,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      11
+     ],
+     [
+      "exec_depend",
+      "franka_description",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "realsense2_camera",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "realsense2_description",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "olv_module_descriptions",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "sick_safetyscanners2",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_flake8",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_mobile_sensors",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_mobile_sensors", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_mobile_sensors",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_mobile_sensors/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "franka_ros2/franka_mobile_sensors/CMakeLists.txt:5", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_mobile_sensors/CMakeLists.txt:15", "test"]]
+  },
+  "franka_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 10,
+     "build_depend": 15,
+     "buildtool_depend": 11,
+     "depend": 17,
+     "description": 6,
+     "exec_depend": 22,
+     "export": 25,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 24,
+     "name": 4,
+     "test_depend": 13,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      13
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      14
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 24]],
+    "metapackage": null,
+    "name": [["franka_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_msgs",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_msgs/CMakeLists.txt:8", "build"], ["find_package", "rosidl_default_generators", "franka_ros2/franka_msgs/CMakeLists.txt:9", "build"], ["find_package", "std_msgs", "franka_ros2/franka_msgs/CMakeLists.txt:10", "build"], ["find_package", "geometry_msgs", "franka_ros2/franka_msgs/CMakeLists.txt:11", "build"], ["find_package", "sensor_msgs", "franka_ros2/franka_msgs/CMakeLists.txt:12", "build"], ["find_package", "builtin_interfaces", "franka_ros2/franka_msgs/CMakeLists.txt:13", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_msgs/CMakeLists.txt:39", "test"]]
+  },
+  "franka_robot_state_broadcaster": {
+   "compiles": true,
+   "include": {
+    "franka_robot_state_broadcaster": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 31]],
+    "children": {
+     "buildtool_depend": 9,
+     "depend": 11,
+     "description": 5,
+     "export": 30,
+     "license": 7,
+     "maintainer": 6,
+     "name": 3,
+     "test_depend": 24,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      9
+     ],
+     [
+      "depend",
+      "backward_ros",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "control_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "franka_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "franka_semantic_components",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "generate_parameter_library",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "pluginlib",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "rcutils",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "realtime_tools",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "controller_manager",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "hardware_interface",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "rclcpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ros2_control_test_assets",
+      null,
+      {},
+      28
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "franka_robot_state_broadcaster",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 7]],
+    "line": 2,
+    "maintainer": [["Franka Robotics GmbH", true, 6]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_robot_state_broadcaster", 3]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 4]]
+   },
+   "path": "franka_ros2/franka_robot_state_broadcaster",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:32", "build"], ["find_package", "${Dependency}", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:35", "build"], ["find_package", "ament_cmake_gmock", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:70", "test"], ["find_package", "ament_cmake_clang_format", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:71", "test"], ["find_package", "ament_cmake_copyright", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:72", "test"], ["find_package", "ament_cmake_cppcheck", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:73", "test"], ["find_package", "ament_cmake_flake8", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:74", "test"], ["find_package", "ament_cmake_lint_cmake", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:75", "test"], ["find_package", "ament_cmake_pep257", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:76", "test"], ["find_package", "ament_cmake_xmllint", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:77", "test"], ["find_package", "ros2_control_test_assets", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:78", "test"], ["find_package", "controller_manager", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:79", "test"], ["find_package", "ament_cmake_clang_tidy", "franka_ros2/franka_robot_state_broadcaster/CMakeLists.txt:90", "test"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp:23", "build"], ["include", "rclcpp_lifecycle/lifecycle_publisher.hpp", "franka_ros2/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp:24", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "franka_ros2/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp:25", "build"], ["include", "franka_msgs/msg/franka_robot_state.hpp", "franka_ros2/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp:27", "build"], ["include", "franka_robot_state_broadcaster/franka_robot_state_broadcaster_parameters.hpp", "franka_ros2/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp:29", "build"], ["include", "franka_semantic_components/franka_robot_state.hpp", "franka_ros2/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp:30", "build"], ["include", "rcutils/logging_macros.h", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:23", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:24", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:25", "build"], ["include", "rclcpp/clock.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:26", "build"], ["include", "rclcpp/qos.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:27", "build"], ["include", "rclcpp/qos_event.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:28", "build"], ["include", "rclcpp/time.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:29", "build"], ["include", "rclcpp_lifecycle/lifecycle_node.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:30", "build"], ["include", "rcpputils/split.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:31", "build"], ["include", "pluginlib/class_list_macros.hpp", "franka_ros2/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster.cpp:257", "build"], ["include", "gmock/gmock.h", "franka_ros2/franka_robot_state_broadcaster/test/test_franka_robot_state_broadcaster.cpp:15", "test"], ["include", "ros2_control_test_assets/descriptions.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_franka_robot_state_broadcaster.cpp:17", "test"], ["include", "controller_interface/controller_interface.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_franka_robot_state_broadcaster.cpp:18", "test"], ["include", "franka_semantic_components/franka_robot_state.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_franka_robot_state_broadcaster.cpp:20", "test"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_franka_robot_state_broadcaster.cpp:21", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_franka_robot_state_broadcaster.cpp:22", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_franka_robot_state_broadcaster.cpp:23", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_robot_state_broadcaster/test/test_load_franka_robot_state_broadcaster.cpp:15", "test"], ["include", "controller_manager/controller_manager.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_load_franka_robot_state_broadcaster.cpp:18", "test"], ["include", "hardware_interface/resource_manager.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_load_franka_robot_state_broadcaster.cpp:19", "test"], ["include", "rclcpp/executor.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_load_franka_robot_state_broadcaster.cpp:20", "test"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_load_franka_robot_state_broadcaster.cpp:21", "test"], ["include", "rclcpp/utilities.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_load_franka_robot_state_broadcaster.cpp:22", "test"], ["include", "ros2_control_test_assets/descriptions.hpp", "franka_ros2/franka_robot_state_broadcaster/test/test_load_franka_robot_state_broadcaster.cpp:23", "test"]]
+  },
+  "franka_ros2": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 27,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 24,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "franka_bringup",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "franka_description",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "franka_example_controllers",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "franka_fr3_moveit_config",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "franka_gazebo_bringup",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "franka_gazebo_hardware",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "gz_ros2_control",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "franka_gripper",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "franka_hardware",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "franka_msgs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "libfranka",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_ros2",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_ros2", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_ros2",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_ros2/CMakeLists.txt:14", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_ros2/CMakeLists.txt:20", "test"]]
+  },
+  "franka_semantic_components": {
+   "compiles": true,
+   "include": {
+    "franka_semantic_components": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 34]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 33,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "franka_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "hardware_interface",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "controller_interface",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "franka_hardware",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "rclcpp_lifecycle",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "urdf",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_format",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_cppcheck",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "ament_cmake_flake8",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pep257",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      29
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gmock",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_clang_tidy",
+      null,
+      {},
+      31
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_semantic_components",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_semantic_components", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_semantic_components",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_semantic_components/CMakeLists.txt:28", "build"], ["find_package", "${Dependency}", "franka_ros2/franka_semantic_components/CMakeLists.txt:30", "build"], ["find_package", "Franka", "franka_ros2/franka_semantic_components/CMakeLists.txt:33", "build"], ["find_package", "Eigen3", "franka_ros2/franka_semantic_components/CMakeLists.txt:34", "build"], ["find_package", "controller_interface", "franka_ros2/franka_semantic_components/CMakeLists.txt:35", "build"], ["find_package", "ament_cmake_clang_format", "franka_ros2/franka_semantic_components/CMakeLists.txt:58", "test"], ["find_package", "ament_cmake_copyright", "franka_ros2/franka_semantic_components/CMakeLists.txt:59", "test"], ["find_package", "ament_cmake_cppcheck", "franka_ros2/franka_semantic_components/CMakeLists.txt:60", "test"], ["find_package", "ament_cmake_flake8", "franka_ros2/franka_semantic_components/CMakeLists.txt:61", "test"], ["find_package", "ament_cmake_lint_cmake", "franka_ros2/franka_semantic_components/CMakeLists.txt:62", "test"], ["find_package", "ament_cmake_pep257", "franka_ros2/franka_semantic_components/CMakeLists.txt:63", "test"], ["find_package", "ament_cmake_xmllint", "franka_ros2/franka_semantic_components/CMakeLists.txt:64", "test"], ["find_package", "franka_msgs", "franka_ros2/franka_semantic_components/CMakeLists.txt:65", "test"], ["find_package", "ament_cmake_gmock", "franka_ros2/franka_semantic_components/CMakeLists.txt:66", "test"], ["find_package", "ament_cmake_clang_tidy", "franka_ros2/franka_semantic_components/CMakeLists.txt:77", "test"], ["include", "Eigen/Dense", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_cartesian_pose_interface.hpp:17", "build"], ["include", "franka/control_types.h", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_cartesian_pose_interface.hpp:22", "build"], ["include", "franka/robot_state.h", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_cartesian_pose_interface.hpp:23", "build"], ["include", "franka/control_types.h", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_cartesian_velocity_interface.hpp:17", "build"], ["include", "franka/robot_state.h", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_cartesian_velocity_interface.hpp:18", "build"], ["include", "geometry_msgs/msg/twist.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_cartesian_velocity_interface.hpp:21", "build"], ["include", "Eigen/Dense", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_cartesian_velocity_interface.hpp:28", "build"], ["include", "franka/robot_state.h", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_robot_model.hpp:22", "build"], ["include", "franka_hardware/model.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_robot_model.hpp:23", "build"], ["include", "semantic_components/semantic_component_interface.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_robot_model.hpp:25", "build"], ["include", "urdf/model.h", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_robot_state.hpp:21", "build"], ["include", "franka/robot_state.h", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_robot_state.hpp:23", "build"], ["include", "franka_msgs/msg/franka_robot_state.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_robot_state.hpp:24", "build"], ["include", "semantic_components/semantic_component_interface.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_robot_state.hpp:25", "build"], ["include", "controller_interface/helpers.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_semantic_component_interface.hpp:23", "build"], ["include", "hardware_interface/loaned_command_interface.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_semantic_component_interface.hpp:24", "build"], ["include", "hardware_interface/loaned_state_interface.hpp", "franka_ros2/franka_semantic_components/include/franka_semantic_components/franka_semantic_component_interface.hpp:25", "build"], ["include", "rclcpp/logging.hpp", "franka_ros2/franka_semantic_components/src/franka_cartesian_pose_interface.cpp:19", "build"], ["include", "rclcpp/logging.hpp", "franka_ros2/franka_semantic_components/src/franka_cartesian_velocity_interface.cpp:20", "build"], ["include", "rclcpp/logging.hpp", "franka_ros2/franka_semantic_components/src/franka_robot_model.cpp:19", "build"], ["include", "rclcpp/logging.hpp", "franka_ros2/franka_semantic_components/src/franka_robot_state.cpp:20", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "franka_ros2/franka_semantic_components/src/franka_robot_state.cpp:21", "build"], ["include", "std_msgs/msg/header.hpp", "franka_ros2/franka_semantic_components/src/franka_robot_state.cpp:22", "build"], ["include", "std_msgs/msg/string.hpp", "franka_ros2/franka_semantic_components/src/franka_robot_state.cpp:23", "build"], ["include", "Eigen/Core", "franka_ros2/franka_semantic_components/src/translation_utils.cpp:17", "build"], ["include", "Eigen/Geometry", "franka_ros2/franka_semantic_components/src/translation_utils.cpp:18", "build"], ["include", "franka/robot_state.h", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:17", "build"], ["include", "franka_msgs/msg/collision_indicators.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:19", "build"], ["include", "franka_msgs/msg/elbow.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:20", "build"], ["include", "franka_msgs/msg/errors.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:21", "build"], ["include", "franka_msgs/msg/franka_robot_state.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:22", "build"], ["include", "builtin_interfaces/msg/time.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:24", "build"], ["include", "geometry_msgs/msg/accel.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:26", "build"], ["include", "geometry_msgs/msg/inertia.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:27", "build"], ["include", "geometry_msgs/msg/point.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:28", "build"], ["include", "geometry_msgs/msg/pose.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:29", "build"], ["include", "geometry_msgs/msg/quaternion.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:30", "build"], ["include", "geometry_msgs/msg/twist.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:31", "build"], ["include", "geometry_msgs/msg/vector3.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:32", "build"], ["include", "geometry_msgs/msg/wrench.hpp", "franka_ros2/franka_semantic_components/src/translation_utils.hpp:33", "build"], ["include", "hardware_interface/loaned_command_interface.hpp", "franka_ros2/franka_semantic_components/test/franka_cartesian_pose_interface_test.hpp:20", "test"], ["include", "hardware_interface/loaned_state_interface.hpp", "franka_ros2/franka_semantic_components/test/franka_cartesian_pose_interface_test.hpp:21", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_semantic_components/test/franka_cartesian_pose_interface_test.hpp:24", "test"], ["include", "hardware_interface/loaned_command_interface.hpp", "franka_ros2/franka_semantic_components/test/franka_cartesian_velocity_interface_test.hpp:20", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_semantic_components/test/franka_cartesian_velocity_interface_test.hpp:23", "test"], ["include", "franka/model.h", "franka_ros2/franka_semantic_components/test/franka_robot_model_test.hpp:22", "test"], ["include", "franka/robot_state.h", "franka_ros2/franka_semantic_components/test/franka_robot_model_test.hpp:23", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_semantic_components/test/franka_robot_model_test.hpp:25", "test"], ["include", "ament_index_cpp/get_package_share_directory.hpp", "franka_ros2/franka_semantic_components/test/franka_robot_state_test.hpp:21", "test"], ["include", "franka/robot_state.h", "franka_ros2/franka_semantic_components/test/franka_robot_state_test.hpp:24", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_semantic_components/test/franka_robot_state_test.hpp:26", "test"], ["include", "gmock/gmock.h", "franka_ros2/franka_semantic_components/test/franka_semantic_interface_test.hpp:28", "test"]]
+  },
+  "franka_spine_examples": {
+   "compiles": true,
+   "include": {
+    "franka_spine_examples": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 23,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 20,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "franka_spine_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "franka_spine_server",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      21
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_spine_examples",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache-2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_spine_examples", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_spine/franka_spine_examples",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:15", "build"], ["find_package", "rclcpp", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:16", "build"], ["find_package", "rclcpp_action", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:17", "build"], ["find_package", "franka_spine_msgs", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:18", "build"], ["find_package", "ament_cmake_clang_format", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:38", "test"], ["find_package", "ament_cmake_copyright", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:39", "test"], ["find_package", "ament_cmake_cppcheck", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:40", "test"], ["find_package", "ament_cmake_flake8", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:41", "test"], ["find_package", "ament_cmake_lint_cmake", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:42", "test"], ["find_package", "ament_cmake_pep257", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:43", "test"], ["find_package", "ament_cmake_xmllint", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:44", "test"], ["find_package", "ament_cmake_clang_tidy", "franka_ros2/franka_spine/franka_spine_examples/CMakeLists.txt:56", "test"], ["include", "rclcpp/rclcpp.hpp", "franka_ros2/franka_spine/franka_spine_examples/include/franka_spine_examples/spine_client_example.hpp:21", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "franka_ros2/franka_spine/franka_spine_examples/include/franka_spine_examples/spine_client_example.hpp:22", "build"], ["include", "franka_spine_msgs/action/move_absolute.hpp", "franka_ros2/franka_spine/franka_spine_examples/include/franka_spine_examples/spine_client_example.hpp:24", "build"], ["include", "franka_spine_msgs/srv/get_position.hpp", "franka_ros2/franka_spine/franka_spine_examples/include/franka_spine_examples/spine_client_example.hpp:25", "build"], ["include", "franka_spine_msgs/srv/get_spine_state.hpp", "franka_ros2/franka_spine/franka_spine_examples/include/franka_spine_examples/spine_client_example.hpp:26", "build"], ["include", "franka_spine_msgs/srv/switch_off.hpp", "franka_ros2/franka_spine/franka_spine_examples/include/franka_spine_examples/spine_client_example.hpp:27", "build"], ["include", "franka_spine_msgs/srv/switch_on.hpp", "franka_ros2/franka_spine/franka_spine_examples/include/franka_spine_examples/spine_client_example.hpp:28", "build"]]
+  },
+  "franka_spine_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "build_depend": 11,
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 17,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 22,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "build_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "builtin_interfaces",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "action_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_spine_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 22]],
+    "metapackage": null,
+    "name": [["franka_spine_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_spine/franka_spine_msgs",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_spine/franka_spine_msgs/CMakeLists.txt:7", "build"], ["find_package", "rosidl_default_generators", "franka_ros2/franka_spine/franka_spine_msgs/CMakeLists.txt:8", "build"], ["find_package", "std_msgs", "franka_ros2/franka_spine/franka_spine_msgs/CMakeLists.txt:9", "build"], ["find_package", "builtin_interfaces", "franka_ros2/franka_spine/franka_spine_msgs/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_spine/franka_spine_msgs/CMakeLists.txt:30", "test"]]
+  },
+  "franka_spine_server": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 28]],
+    "children": {
+     "buildtool_depend": 11,
+     "depend": 14,
+     "description": 6,
+     "export": 27,
+     "license": 9,
+     "maintainer": 8,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      11
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      12
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "franka_spine_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "franka_desk_api",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      19
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      20
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "launch",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "launch_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "launch_testing",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "launch_testing_ament_cmake",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "franka_spine_server",
+    "format": "3",
+    "group_depend": [],
+    "license": [["Apache 2.0", null, false, 9]],
+    "line": 3,
+    "maintainer": [["Franka Robotics GmbH", true, 8]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["franka_spine_server", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.7.1", null, 5]]
+   },
+   "path": "franka_ros2/franka_spine/franka_spine_server",
+   "refs": [["find_package", "ament_cmake", "franka_ros2/franka_spine/franka_spine_server/CMakeLists.txt:7", "build"], ["find_package", "ament_cmake_python", "franka_ros2/franka_spine/franka_spine_server/CMakeLists.txt:8", "build"], ["find_package", "ament_lint_auto", "franka_ros2/franka_spine/franka_spine_server/CMakeLists.txt:23", "test"], ["find_package", "ament_cmake_pytest", "franka_ros2/franka_spine/franka_spine_server/CMakeLists.txt:25", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "franka_ros2",
+ "updated": "2026-12-16T02:22:43Z",
+ "url": "https://github.com/frankaemika/franka_ros2.git",
+ "version": "humble",
+ "warn": 14
+}

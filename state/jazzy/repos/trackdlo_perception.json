@@ -1,0 +1,735 @@
+{
+ "commit": "70dda1c9555efbccadcf073093fa2abd995ebfa0",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "trackdlo_bringup": {
+   "deny": [],
+   "fingerprint": "c622095b7dcddb83de13",
+   "unresolved": false,
+   "warn": []
+  },
+  "trackdlo_core": {
+   "deny": [],
+   "fingerprint": "8256aefe6238caae7cc3",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "rcl_interfaces", "build", "include", ["trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:15"], ["cv_bridge", "image_transport", "message_filters", "pcl_conversions", "pcl_ros", "rclcpp", "rclpy", "rosbag2_cpp", "tf2_ros"]]
+   ]
+  },
+  "trackdlo_msgs": {
+   "deny": [],
+   "fingerprint": "1d05409760ee7690de93",
+   "unresolved": false,
+   "warn": []
+  },
+  "trackdlo_segmentation": {
+   "deny": [],
+   "fingerprint": "ea10f8c0d065355b17f6",
+   "unresolved": false,
+   "warn": []
+  },
+  "trackdlo_utils": {
+   "deny": [],
+   "fingerprint": "134ffe79416feb974013",
+   "unresolved": false,
+   "warn": []
+  }
+ },
+ "packages": {
+  "trackdlo_bringup": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 29]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 28,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 23,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "trackdlo_core",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "trackdlo_segmentation",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "trackdlo_utils",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "launch",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "launch_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "rviz2",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "robot_state_publisher",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "xacro",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "realsense2_camera",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      26
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "trackdlo_bringup",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Hayato Shimada", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["trackdlo_bringup", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "trackdlo_perception/trackdlo_bringup",
+   "refs": [["find_package", "ament_cmake", "trackdlo_perception/trackdlo_bringup/CMakeLists.txt:4", "build"], ["find_package", "ament_lint_auto", "trackdlo_perception/trackdlo_bringup/CMakeLists.txt:22", "test"], ["find_package", "ament_cmake_pytest", "trackdlo_perception/trackdlo_bringup/CMakeLists.txt:25", "test"]]
+  },
+  "trackdlo_core": {
+   "compiles": true,
+   "include": {
+    "trackdlo_core": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "export": 35,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 30,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake_python",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "std_srvs",
+      null,
+      {},
+      14
+     ],
+     [
+      "depend",
+      "trackdlo_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "rclpy",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "sensor_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "cv_bridge",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "image_transport",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "pcl_conversions",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "pcl_ros",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "message_filters",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "rosbag2_cpp",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "ament_index_cpp",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "sensor_msgs_py",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      31
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_pytest",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "trackdlo_core",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Hayato Shimada", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["trackdlo_core", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "trackdlo_perception/trackdlo_core",
+   "refs": [["find_package", "ament_cmake", "trackdlo_perception/trackdlo_core/CMakeLists.txt:24", "build"], ["find_package", "ament_cmake_python", "trackdlo_perception/trackdlo_core/CMakeLists.txt:25", "build"], ["find_package", "rclcpp", "trackdlo_perception/trackdlo_core/CMakeLists.txt:26", "build"], ["find_package", "sensor_msgs", "trackdlo_perception/trackdlo_core/CMakeLists.txt:27", "build"], ["find_package", "std_msgs", "trackdlo_perception/trackdlo_core/CMakeLists.txt:28", "build"], ["find_package", "visualization_msgs", "trackdlo_perception/trackdlo_core/CMakeLists.txt:29", "build"], ["find_package", "cv_bridge", "trackdlo_perception/trackdlo_core/CMakeLists.txt:30", "build"], ["find_package", "image_transport", "trackdlo_perception/trackdlo_core/CMakeLists.txt:31", "build"], ["find_package", "pcl_conversions", "trackdlo_perception/trackdlo_core/CMakeLists.txt:32", "build"], ["find_package", "message_filters", "trackdlo_perception/trackdlo_core/CMakeLists.txt:33", "build"], ["find_package", "tf2_ros", "trackdlo_perception/trackdlo_core/CMakeLists.txt:34", "build"], ["find_package", "rosbag2_cpp", "trackdlo_perception/trackdlo_core/CMakeLists.txt:35", "build"], ["find_package", "ament_index_cpp", "trackdlo_perception/trackdlo_core/CMakeLists.txt:36", "build"], ["find_package", "OpenCV", "trackdlo_perception/trackdlo_core/CMakeLists.txt:37", "build"], ["find_package", "Eigen3", "trackdlo_perception/trackdlo_core/CMakeLists.txt:38", "build"], ["find_package", "PCL", "trackdlo_perception/trackdlo_core/CMakeLists.txt:39", "build"], ["find_package", "std_srvs", "trackdlo_perception/trackdlo_core/CMakeLists.txt:40", "build"], ["find_package", "trackdlo_msgs", "trackdlo_perception/trackdlo_core/CMakeLists.txt:41", "build"], ["find_package", "ament_lint_auto", "trackdlo_perception/trackdlo_core/CMakeLists.txt:145", "test"], ["find_package", "ament_cmake_gtest", "trackdlo_perception/trackdlo_core/CMakeLists.txt:148", "test"], ["include", "opencv2/opencv.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/image_preprocessor.hpp:11", "build"], ["include", "Eigen/Dense", "trackdlo_perception/trackdlo_core/include/trackdlo_core/pipeline_manager.hpp:9", "build"], ["include", "pcl/point_cloud.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/pipeline_manager.hpp:10", "build"], ["include", "pcl/point_types.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/pipeline_manager.hpp:11", "build"], ["include", "opencv2/opencv.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/pipeline_manager.hpp:16", "build"], ["include", "Eigen/Core", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:11", "build"], ["include", "Eigen/Dense", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:12", "build"], ["include", "Eigen/Geometry", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:13", "build"], ["include", "message_filters/subscriber.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:16", "build"], ["include", "message_filters/time_synchronizer.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:17", "build"], ["include", "message_filters/sync_policies/approximate_time.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:18", "build"], ["include", "pcl_conversions/pcl_conversions.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:19", "build"], ["include", "pcl/point_types.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:20", "build"], ["include", "pcl/io/pcd_io.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:21", "build"], ["include", "pcl/point_cloud.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:22", "build"], ["include", "pcl/filters/voxel_grid.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:23", "build"], ["include", "pcl/filters/radius_outlier_removal.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:24", "build"], ["include", "pcl/filters/conditional_removal.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:25", "build"], ["include", "opencv2/core/core.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:35", "build"], ["include", "opencv2/core/cvstd.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:36", "build"], ["include", "opencv2/core/eigen.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:37", "build"], ["include", "opencv2/features2d.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:38", "build"], ["include", "opencv2/highgui/highgui.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:39", "build"], ["include", "opencv2/imgproc/imgproc.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:40", "build"], ["include", "opencv2/rgbd.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:41", "build"], ["include", "rclcpp/rclcpp.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:42", "build"], ["include", "image_transport/image_transport.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:43", "build"], ["include", "cv_bridge/cv_bridge.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:45", "build"], ["include", "cv_bridge/cv_bridge.h", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:47", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:49", "build"], ["include", "visualization_msgs/msg/marker.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:50", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:51", "build"], ["include", "std_msgs/msg/float64.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/trackdlo.hpp:52", "build"], ["include", "Eigen/Dense", "trackdlo_perception/trackdlo_core/include/trackdlo_core/visibility_checker.hpp:9", "build"], ["include", "opencv2/opencv.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/visibility_checker.hpp:13", "build"], ["include", "Eigen/Dense", "trackdlo_perception/trackdlo_core/include/trackdlo_core/visualizer.hpp:9", "build"], ["include", "opencv2/opencv.hpp", "trackdlo_perception/trackdlo_core/include/trackdlo_core/visualizer.hpp:13", "build"], ["include", "pcl/filters/voxel_grid.h", "trackdlo_perception/trackdlo_core/src/pipeline_manager.cpp:8", "build"], ["include", "rclcpp/rclcpp.hpp", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:10", "build"], ["include", "rosbag2_cpp/reader.hpp", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:11", "build"], ["include", "std_msgs/msg/int32_multi_array.hpp", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:12", "build"], ["include", "sensor_msgs/msg/image.hpp", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:13", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:14", "build"], ["include", "image_transport/image_transport.hpp", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:15", "build"], ["include", "cv_bridge/cv_bridge.hpp", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:17", "build"], ["include", "cv_bridge/cv_bridge.h", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:19", "build"], ["include", "pcl_conversions/pcl_conversions.h", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:21", "build"], ["include", "message_filters/subscriber.h", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:22", "build"], ["include", "message_filters/synchronizer.h", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:23", "build"], ["include", "message_filters/sync_policies/approximate_time.h", "trackdlo_perception/trackdlo_core/src/run_evaluation.cpp:24", "build"], ["include", "std_srvs/srv/trigger.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:11", "build"], ["include", "trackdlo_msgs/msg/tracking_status.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:12", "build"], ["include", "rclcpp/rclcpp.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:14", "build"], ["include", "rcl_interfaces/msg/set_parameters_result.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:15", "build"], ["include", "sensor_msgs/msg/image.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:16", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:17", "build"], ["include", "sensor_msgs/msg/camera_info.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:18", "build"], ["include", "visualization_msgs/msg/marker.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:19", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:20", "build"], ["include", "std_msgs/msg/header.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:21", "build"], ["include", "image_transport/image_transport.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:22", "build"], ["include", "message_filters/subscriber.h", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:24", "build"], ["include", "message_filters/sync_policies/approximate_time.h", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:25", "build"], ["include", "message_filters/synchronizer.h", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:26", "build"], ["include", "cv_bridge/cv_bridge.hpp", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:28", "build"], ["include", "cv_bridge/cv_bridge.h", "trackdlo_perception/trackdlo_core/src/trackdlo_node.cpp:30", "build"], ["include", "gtest/gtest.h", "trackdlo_perception/trackdlo_core/test/test_image_preprocessor.cpp:7", "test"], ["include", "opencv2/opencv.hpp", "trackdlo_perception/trackdlo_core/test/test_image_preprocessor.cpp:11", "test"], ["include", "gtest/gtest.h", "trackdlo_perception/trackdlo_core/test/test_trackdlo.cpp:7", "test"], ["include", "Eigen/Dense", "trackdlo_perception/trackdlo_core/test/test_trackdlo.cpp:9", "test"], ["include", "gtest/gtest.h", "trackdlo_perception/trackdlo_core/test/test_visibility_checker.cpp:7", "test"], ["include", "Eigen/Dense", "trackdlo_perception/trackdlo_core/test/test_visibility_checker.cpp:9", "test"], ["include", "opencv2/opencv.hpp", "trackdlo_perception/trackdlo_core/test/test_visibility_checker.cpp:13", "test"]]
+  },
+  "trackdlo_msgs": {
+   "compiles": false,
+   "include": {},
+   "interface": true,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 13,
+     "description": 6,
+     "exec_depend": 16,
+     "export": 23,
+     "license": 8,
+     "maintainer": 7,
+     "member_of_group": 21,
+     "name": 4,
+     "test_depend": 18,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "buildtool_depend",
+      "rosidl_default_generators",
+      null,
+      {},
+      11
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "rosidl_default_runtime",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      18
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "trackdlo_msgs",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Hayato Shimada", true, 7]],
+    "member_of_group": [["rosidl_interface_packages", null, 21]],
+    "metapackage": null,
+    "name": [["trackdlo_msgs", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "trackdlo_perception/trackdlo_msgs",
+   "refs": [["find_package", "ament_cmake", "trackdlo_perception/trackdlo_msgs/CMakeLists.txt:4", "build"], ["find_package", "rosidl_default_generators", "trackdlo_perception/trackdlo_msgs/CMakeLists.txt:5", "build"], ["find_package", "std_msgs", "trackdlo_perception/trackdlo_msgs/CMakeLists.txt:6", "build"], ["find_package", "geometry_msgs", "trackdlo_perception/trackdlo_msgs/CMakeLists.txt:7", "build"], ["find_package", "ament_lint_auto", "trackdlo_perception/trackdlo_msgs/CMakeLists.txt:16", "test"]]
+  },
+  "trackdlo_segmentation": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 22]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 21,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 19,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_python",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "cv_bridge",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "python3-opencv",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "trackdlo_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      19
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "trackdlo_segmentation",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Hayato Shimada", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["trackdlo_segmentation", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "trackdlo_perception/trackdlo_segmentation",
+   "refs": []
+  },
+  "trackdlo_utils": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_python", null, 32]],
+    "children": {
+     "buildtool_depend": 10,
+     "description": 6,
+     "exec_depend": 12,
+     "export": 31,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 26,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_python",
+      null,
+      {},
+      10
+     ],
+     [
+      "exec_depend",
+      "rclpy",
+      null,
+      {},
+      12
+     ],
+     [
+      "exec_depend",
+      "std_srvs",
+      null,
+      {},
+      13
+     ],
+     [
+      "exec_depend",
+      "trackdlo_msgs",
+      null,
+      {},
+      14
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "std_msgs",
+      null,
+      {},
+      16
+     ],
+     [
+      "exec_depend",
+      "visualization_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "cv_bridge",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "message_filters",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "sensor_msgs_py",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "python3-opencv",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "python3-scipy",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_copyright",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "ament_flake8",
+      null,
+      {},
+      27
+     ],
+     [
+      "test_depend",
+      "ament_pep257",
+      null,
+      {},
+      28
+     ],
+     [
+      "test_depend",
+      "python3-pytest",
+      null,
+      {},
+      29
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "trackdlo_utils",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Hayato Shimada", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["trackdlo_utils", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["2.0.0", null, 5]]
+   },
+   "path": "trackdlo_perception/trackdlo_utils",
+   "refs": []
+  }
+ },
+ "problems": [],
+ "repo": "trackdlo_perception",
+ "updated": "2026-12-16T02:23:11Z",
+ "url": "https://github.com/HayatoShimada/trackdlo_perception.git",
+ "version": "master",
+ "warn": 1
+}

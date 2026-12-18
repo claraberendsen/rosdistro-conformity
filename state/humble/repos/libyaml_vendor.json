@@ -1,0 +1,113 @@
+{
+ "commit": "239f695ceaa0820255f3d0fe02ec8c2bd41b8e78",
+ "core": true,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "libyaml_vendor": {
+   "deny": [],
+   "fingerprint": "e8b871076524ed83a822",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["libyaml_vendor/package.xml:5"], []],
+    ["transitive-only", "rcutils", "test", "include", ["libyaml_vendor/test/test_reader.cpp:26"], ["rcpputils"]]
+   ]
+  }
+ },
+ "packages": {
+  "libyaml_vendor": {
+   "compiles": true,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 30]],
+    "children": {
+     "author": 17,
+     "buildtool_depend": 20,
+     "description": 8,
+     "export": 29,
+     "license": 12,
+     "maintainer": 10,
+     "name": 6,
+     "test_depend": 23,
+     "url": 15,
+     "version": 7
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      20
+     ],
+     [
+      "buildtool_depend",
+      "git",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ],
+     [
+      "test_depend",
+      "performance_test_fixture",
+      null,
+      {},
+      26
+     ],
+     [
+      "test_depend",
+      "rcpputils",
+      null,
+      {},
+      27
+     ]
+    ],
+    "description": [[true, 8]],
+    "folder": "libyaml_vendor",
+    "format": "2",
+    "group_depend": [],
+    "license": [["Apache License 2.0", null, false, 12], ["MIT", null, false, 13]],
+    "line": 5,
+    "maintainer": [["Audrow Nash", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["libyaml_vendor", 6]],
+    "root": "package",
+    "url": [["website", 15]],
+    "version": [["1.2.2", null, 7]]
+   },
+   "path": "libyaml_vendor",
+   "refs": [["find_package", "ament_cmake", "libyaml_vendor/CMakeLists.txt:17", "build"], ["find_package", "ament_lint_auto", "libyaml_vendor/CMakeLists.txt:102", "test"], ["find_package", "ament_cmake_gtest", "libyaml_vendor/CMakeLists.txt:105", "test"], ["find_package", "rcpputils", "libyaml_vendor/CMakeLists.txt:106", "test"], ["find_package", "performance_test_fixture", "libyaml_vendor/CMakeLists.txt:107", "test"], ["include", "rcpputils/filesystem_helper.hpp", "libyaml_vendor/test/benchmark/benchmark_reader.cpp:23", "test"], ["include", "performance_test_fixture/performance_test_fixture.hpp", "libyaml_vendor/test/benchmark/benchmark_reader.cpp:25", "test"], ["include", "gtest/gtest.h", "libyaml_vendor/test/test_reader.cpp:20", "test"], ["include", "rcpputils/filesystem_helper.hpp", "libyaml_vendor/test/test_reader.cpp:25", "test"], ["include", "rcutils/filesystem.h", "libyaml_vendor/test/test_reader.cpp:26", "test"]]
+  }
+ },
+ "problems": [],
+ "repo": "libyaml_vendor",
+ "updated": "2026-12-16T02:50:04Z",
+ "url": "https://github.com/ros2/libyaml_vendor.git",
+ "version": "humble",
+ "warn": 2
+}

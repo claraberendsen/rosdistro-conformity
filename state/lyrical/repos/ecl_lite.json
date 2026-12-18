@@ -1,0 +1,864 @@
+{
+ "commit": "f9b8aa04c97ea332ae8ea7e052a31f7ec2670c9a",
+ "core": false,
+ "deny": 0,
+ "extractor": 3,
+ "findings": {
+  "ecl_config": {
+   "deny": [],
+   "fingerprint": "2e766ad3039c29024b73",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_config/package.xml:2"], []]
+   ]
+  },
+  "ecl_console": {
+   "deny": [],
+   "fingerprint": "4d57454298731fc5ca97",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_console/package.xml:2"], []]
+   ]
+  },
+  "ecl_converters_lite": {
+   "deny": [],
+   "fingerprint": "9d050dfde1cc00f782f9",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_converters_lite/package.xml:2"], []],
+    ["transitive-only", "ecl_build", "build", "find_package", ["ecl_lite/ecl_converters_lite/CMakeLists.txt:17"], ["ecl_config"]]
+   ]
+  },
+  "ecl_errors": {
+   "deny": [],
+   "fingerprint": "196abd86a460a8522701",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_errors/package.xml:2"], []]
+   ]
+  },
+  "ecl_io": {
+   "deny": [],
+   "fingerprint": "8641fa7080f22790ae2a",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_io/package.xml:2"], []]
+   ]
+  },
+  "ecl_lite": {
+   "deny": [],
+   "fingerprint": "e870939c66cd1f4b05b7",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_lite/package.xml:2"], []]
+   ]
+  },
+  "ecl_sigslots_lite": {
+   "deny": [],
+   "fingerprint": "7a75ec7a91c15bcf4cb1",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_sigslots_lite/package.xml:2"], []]
+   ]
+  },
+  "ecl_time_lite": {
+   "deny": [],
+   "fingerprint": "5e1faf46d5a4aa77cc79",
+   "unresolved": false,
+   "warn": [
+    ["manifest-format", "format=\"2\"", "manifest", "older format", ["ecl_lite/ecl_time_lite/package.xml:2"], []]
+   ]
+  }
+ },
+ "packages": {
+  "ecl_config": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["config"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 9,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 20,
+     "export": 25,
+     "license": 11,
+     "maintainer": 10,
+     "name": 3,
+     "test_depend": 22,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      21
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_config",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_config", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_config",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_config/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_lite/ecl_config/CMakeLists.txt:17", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_config/include/ecl/config/macros.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_config/include/ecl/config/portable_types.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_config/include/ecl/config/windows.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_config/include/ecl/config.hpp:23", "build"], ["include", "gtest/gtest.h", "ecl_lite/ecl_config/src/test/char_sign.cpp:14", "test"], ["include", "gtest/gtest.h", "ecl_lite/ecl_config/src/test/endianness.cpp:14", "test"], ["include", "gtest/gtest.h", "ecl_lite/ecl_config/src/test/macros.cpp:12", "test"], ["include", "gtest/gtest.h", "ecl_lite/ecl_config/src/test/portable_types.cpp:14", "test"]]
+  },
+  "ecl_console": {
+   "compiles": false,
+   "include": {
+    "ecl": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 24]],
+    "children": {
+     "author": 8,
+     "build_depend": 17,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 20,
+     "export": 23,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_console",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_console", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_console",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_console/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_lite/ecl_console/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_lite/ecl_console/CMakeLists.txt:18", "build"]]
+  },
+  "ecl_converters_lite": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["converters_lite"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 10,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 21,
+     "export": 26,
+     "license": 12,
+     "maintainer": 11,
+     "name": 3,
+     "test_depend": 23,
+     "url": 13,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      22
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      23
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_converters_lite",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_converters_lite", 3]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_converters_lite",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_converters_lite/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_lite/ecl_converters_lite/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_lite/ecl_converters_lite/CMakeLists.txt:18", "build"], ["include", "ecl/config/portable_types.hpp", "ecl_lite/ecl_converters_lite/include/ecl/converters_lite/byte_array.hpp:19", "build"], ["include", "gtest/gtest.h", "ecl_lite/ecl_converters_lite/src/test/byte_array.cpp:13", "test"]]
+  },
+  "ecl_errors": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["errors"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 26]],
+    "children": {
+     "author": 11,
+     "build_depend": 20,
+     "buildtool_depend": 18,
+     "description": 5,
+     "exec_depend": 23,
+     "export": 25,
+     "license": 13,
+     "maintainer": 12,
+     "name": 3,
+     "url": 14,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_errors",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 13]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 12]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_errors", 3]],
+    "root": "package",
+    "url": [["website", 14], ["repository", 15], ["bugtracker", 16]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_errors",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_errors/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_lite/ecl_errors/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_lite/ecl_errors/CMakeLists.txt:18", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_errors/include/ecl/errors/handlers.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_errors/include/ecl/errors/macros.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_errors/include/ecl/errors/run_time_functions.hpp:22", "build"]]
+  },
+  "ecl_io": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["io"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 10,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 23,
+     "export": 26,
+     "license": 12,
+     "maintainer": 11,
+     "name": 3,
+     "url": 13,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_io",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_io", 3]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_io",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_io/CMakeLists.txt:29", "build"], ["find_package", "ecl_build", "ecl_lite/ecl_io/CMakeLists.txt:30", "build"], ["find_package", "ecl_config", "ecl_lite/ecl_io/CMakeLists.txt:31", "build"], ["find_package", "ecl_errors", "ecl_lite/ecl_io/CMakeLists.txt:32", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_lite/ecl_io/include/ecl/io/socketpair.hpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_io/include/ecl/io/sockets.hpp:27", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_lite/ecl_io/include/ecl/io/sockets.hpp:28", "build"], ["include", "ecl/config/windows.hpp", "ecl_lite/ecl_io/include/ecl/io/sockets.hpp:31", "build"], ["include", "netinet/in.h", "ecl_lite/ecl_io/include/ecl/io/sockets.hpp:37", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_io/src/examples/poll.cpp:14", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_lite/ecl_io/src/examples/poll.cpp:15", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_io/src/examples/socketpair.cpp:15", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_lite/ecl_io/src/examples/socketpair.cpp:19", "build"], ["include", "ecl/config/ecl.hpp", "ecl_lite/ecl_io/src/lib/sockets.cpp:14", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_lite/ecl_io/src/lib/sockets.cpp:18", "build"]]
+  },
+  "ecl_lite": {
+   "compiles": false,
+   "include": {},
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 25]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 15,
+     "description": 5,
+     "exec_depend": 17,
+     "export": 24,
+     "license": 10,
+     "maintainer": 9,
+     "name": 3,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      15
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      17
+     ],
+     [
+      "exec_depend",
+      "ecl_converters_lite",
+      null,
+      {},
+      18
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "ecl_io",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "ecl_sigslots_lite",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ecl_time_lite",
+      null,
+      {},
+      22
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_lite",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 9]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_lite", 3]],
+    "root": "package",
+    "url": [["website", 11], ["repository", 12], ["bugtracker", 13]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_lite",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_lite/CMakeLists.txt:3", "build"]]
+  },
+  "ecl_sigslots_lite": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["sigslots_lite"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 10,
+     "build_depend": 19,
+     "buildtool_depend": 17,
+     "description": 5,
+     "exec_depend": 23,
+     "export": 26,
+     "license": 12,
+     "maintainer": 11,
+     "name": 3,
+     "url": 13,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      17
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      21
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_sigslots_lite",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 12]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 11]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_sigslots_lite", 3]],
+    "root": "package",
+    "url": [["website", 13], ["repository", 14], ["bugtracker", 15]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_sigslots_lite",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_sigslots_lite/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_lite/ecl_sigslots_lite/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_lite/ecl_sigslots_lite/CMakeLists.txt:18", "build"], ["find_package", "ecl_errors", "ecl_lite/ecl_sigslots_lite/CMakeLists.txt:19", "build"]]
+  },
+  "ecl_time_lite": {
+   "compiles": true,
+   "include": {
+    "ecl": {
+     "dirs": ["time_lite"],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 27]],
+    "children": {
+     "author": 9,
+     "build_depend": 18,
+     "buildtool_depend": 16,
+     "description": 5,
+     "exec_depend": 22,
+     "export": 26,
+     "license": 11,
+     "maintainer": 10,
+     "name": 3,
+     "url": 12,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      16
+     ],
+     [
+      "build_depend",
+      "ecl_license",
+      null,
+      {},
+      18
+     ],
+     [
+      "build_depend",
+      "ecl_build",
+      null,
+      {},
+      19
+     ],
+     [
+      "build_depend",
+      "ecl_config",
+      null,
+      {},
+      20
+     ],
+     [
+      "build_depend",
+      "ecl_errors",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "ecl_license",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "ecl_build",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "ecl_config",
+      null,
+      {},
+      24
+     ],
+     [
+      "exec_depend",
+      "ecl_errors",
+      null,
+      {},
+      25
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "ecl_time_lite",
+    "format": "2",
+    "group_depend": [],
+    "license": [["BSD", null, false, 11]],
+    "line": 2,
+    "maintainer": [["Daniel Stonier", true, 10]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["ecl_time_lite", 3]],
+    "root": "package",
+    "url": [["website", 12], ["repository", 13], ["bugtracker", 14]],
+    "version": [["1.2.0", null, 4]]
+   },
+   "path": "ecl_lite/ecl_time_lite",
+   "refs": [["find_package", "ament_cmake_ros", "ecl_lite/ecl_time_lite/CMakeLists.txt:16", "build"], ["find_package", "ecl_build", "ecl_lite/ecl_time_lite/CMakeLists.txt:17", "build"], ["find_package", "ecl_config", "ecl_lite/ecl_time_lite/CMakeLists.txt:18", "build"], ["find_package", "ecl_errors", "ecl_lite/ecl_time_lite/CMakeLists.txt:19", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/cpu_time.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/cpu_time.hpp:22", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/date.hpp:17", "build"], ["include", "ecl/errors/handlers.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/errors.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/errors.hpp:22", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions.hpp:27", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions.hpp:28", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_mac.hpp:21", "build"], ["include", "sys/time.h", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_mac.hpp:31", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_mac.hpp:32", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_pos.hpp:22", "build"], ["include", "sys/time.h", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_pos.hpp:32", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_pos.hpp:33", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_rt.hpp:21", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_rt.hpp:31", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_win.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/functions_win.hpp:29", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/macros.hpp:21", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/types.hpp:19", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/types_pos.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/types_pos.hpp:28", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/types_win.hpp:19", "build"], ["include", "ecl/config/macros.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite/types_win.hpp:29", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/include/ecl/time_lite.hpp:19", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/src/examples/time_functions.cpp:18", "build"], ["include", "ecl/time_lite/config.hpp", "ecl_lite/ecl_time_lite/src/lib/date.cpp:12", "build"], ["include", "ecl/config/windows.hpp", "ecl_lite/ecl_time_lite/src/lib/functions_win.cpp:12", "build"], ["include", "ecl/config/portable_types.hpp", "ecl_lite/ecl_time_lite/src/lib/functions_win.cpp:13", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "ecl_lite",
+ "updated": "2026-12-16T02:51:34Z",
+ "url": "https://github.com/stonier/ecl_lite.git",
+ "version": "release/1.2.x",
+ "warn": 9
+}

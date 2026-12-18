@@ -1,0 +1,662 @@
+{
+ "commit": "ff605f2a1c4942f25a474c3f102174848b2423e2",
+ "core": false,
+ "deny": 2,
+ "extractor": 3,
+ "findings": {
+  "mola_libvision": {
+   "deny": [],
+   "fingerprint": "ff9fc00ff4ead252c75e",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:11", "mola_vision/mola_libvision/src/camera_model.cpp:7", "mola_vision/mola_libvision/src/motion_model.cpp:8"], ["mrpt_img", "mrpt_poses"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:14", "mola_vision/mola_libvision/include/mola_libvision/MapPoint.h:10", "mola_vision/mola_libvision/include/mola_libvision/feature_detection.h:9", "mola_vision/mola_libvision/include/mola_libvision/geometry.h:10", "mola_vision/mola_libvision/include/mola_libvision/geometry.h:9", "mola_vision/mola_libvision/include/mola_libvision/loop_closure.h:11", "mola_vision/mola_libvision/include/mola_libvision/loop_closure.h:12", "mola_vision/mola_libvision/include/mola_libvision/motion_model.h:8", "mola_vision/mola_libvision/include/mola_libvision/optical_flow.h:10", "mola_vision/mola_libvision/include/mola_libvision/orb_descriptor.h:9", "mola_vision/mola_libvision/include/mola_libvision/pnp_solver.h:11", "mola_vision/mola_libvision/include/mola_libvision/pnp_solver.h:12", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:10", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:11", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:12", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:9", "mola_vision/mola_libvision/include/mola_libvision/sliding_window_ba.h:10", "mola_vision/mola_libvision/include/mola_libvision/sliding_window_ba.h:9", "mola_vision/mola_libvision/include/mola_libvision/stereo_matcher.h:10", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:21"], ["mrpt_img", "mrpt_poses"]]
+   ]
+  },
+  "mola_rgbd_slam": {
+   "deny": [],
+   "fingerprint": "dda3e46d249f5720e0bb",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:14"], ["mola_bridge_ros2", "mola_input_rosbag2", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:15", "mola_vision/mola_rgbd_slam/src/register.cpp:7", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:8", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:13"], ["mola_bridge_ros2", "mola_input_rosbag2", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:15", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:16", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:10"], ["mola_bridge_ros2", "mola_input_rosbag2", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:17", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:18", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:11"], ["mola_bridge_ros2", "mola_input_rosbag2", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:19", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:12", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:17"], ["mola_bridge_ros2", "mola_input_rosbag2", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]]
+   ]
+  },
+  "mola_visual_slam": {
+   "deny": [["undeclared-dependency", "mola_input_rosbag1", "build", "find_package", "mola_vision/mola_visual_slam/CMakeLists.txt:77"], ["undeclared-dependency", "mola_input_rosbag1", "build", "include", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:40"]],
+   "fingerprint": "87deaf26d24e0869b17a",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mola_yaml", "build", "include", ["mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:25"], ["mola_input_kitti_dataset", "mola_input_video", "mola_kernel", "mola_launcher", "mola_viz"]],
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_vision/mola_visual_slam/src/VisualSlam.cpp:16"], ["mola_input_kitti_dataset", "mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:26", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:27", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:17", "mola_vision/mola_visual_slam/src/register.cpp:7", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:20", "mola_vision/mola_visual_slam/tests/test_kitti_stereo.cpp:13", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:23", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:24", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:13", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:8"], ["mola_input_kitti_dataset", "mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:16", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:17", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:18", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:21"], ["mola_input_kitti_dataset", "mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_poses", "build", "include", ["mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:29", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:20", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:23", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:27", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:10"], ["mola_input_kitti_dataset", "mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_maps", "mrpt_obs", "mrpt_viz"]],
+    ["transitive-only", "mrpt_system", "build", "include", ["mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:30", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:31", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:32", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:33", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:21", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:22", "mola_vision/mola_visual_slam/tests/test_kitti_stereo.cpp:15", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:17", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:11"], ["mola_input_kitti_dataset", "mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_maps", "mrpt_obs", "mrpt_viz"]]
+   ]
+  },
+  "mola_visual_tracking": {
+   "deny": [],
+   "fingerprint": "4988b48b8aafb1cdaf0b",
+   "unresolved": false,
+   "warn": [
+    ["transitive-only", "mrpt_containers", "build", "include", ["mola_vision/mola_visual_tracking/src/VisualTracking.cpp:10"], ["mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_obs"]],
+    ["transitive-only", "mrpt_core", "build", "include", ["mola_vision/mola_visual_tracking/src/register.cpp:8"], ["mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_obs"]],
+    ["transitive-only", "mrpt_math", "build", "include", ["mola_vision/mola_visual_tracking/include/mola_visual_tracking/VisualTracking.h:11"], ["mola_input_video", "mola_kernel", "mola_launcher", "mola_libvision", "mola_viz", "mrpt_img", "mrpt_obs"]]
+   ]
+  }
+ },
+ "packages": {
+  "mola_libvision": {
+   "compiles": true,
+   "include": {
+    "mola_libvision": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["cmake", null, 32]],
+    "children": {
+     "buildtool_depend": 30,
+     "depend": 19,
+     "description": 6,
+     "doc_depend": 28,
+     "export": 31,
+     "license": 15,
+     "maintainer": 14,
+     "name": 4,
+     "test_depend": 26,
+     "url": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mrpt_img",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mrpt_poses",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "gtsam",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "eigen",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "tbb",
+      null,
+      {},
+      24
+     ],
+     [
+      "test_depend",
+      "libgtest-dev",
+      null,
+      {},
+      26
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      28
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      30
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola_libvision",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL-3.0-or-later", "LICENSE", true, 15]],
+    "line": 3,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_libvision", 4]],
+    "root": "package",
+    "url": [["website", 17]],
+    "version": [["0.1.0", null, 5]]
+   },
+   "path": "mola_vision/mola_libvision",
+   "refs": [["find_package", "mola_common", "mola_vision/mola_libvision/CMakeLists.txt:17", "build"], ["find_package", "mrpt_img", "mola_vision/mola_libvision/CMakeLists.txt:21", "build"], ["find_package", "mrpt_poses", "mola_vision/mola_libvision/CMakeLists.txt:22", "build"], ["find_package", "GTSAM", "mola_vision/mola_libvision/CMakeLists.txt:23", "build"], ["find_package", "TBB", "mola_vision/mola_libvision/CMakeLists.txt:24", "build"], ["find_package", "Eigen3", "mola_vision/mola_libvision/CMakeLists.txt:25", "build"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:11", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:12", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:13", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:14", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:15", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/Keyframe.h:17", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_libvision/include/mola_libvision/MapPoint.h:10", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/MapPoint.h:12", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/bundle_adjustment.h:9", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/bundle_adjustment.h:11", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_libvision/include/mola_libvision/camera_model.h:8", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/camera_model.h:10", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_libvision/include/mola_libvision/feature_detection.h:8", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/feature_detection.h:9", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/feature_detection.h:11", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/focal_initialization.h:11", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_libvision/include/mola_libvision/geometry.h:8", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/geometry.h:9", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_libvision/include/mola_libvision/geometry.h:10", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/geometry.h:12", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/gravity_estimator.h:8", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_libvision/include/mola_libvision/image_utils.h:8", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/image_utils.h:10", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/imu_preintegration.h:8", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/lie_utils.h:8", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/lm_solver.h:13", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/include/mola_libvision/lm_solver.h:14", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_libvision/include/mola_libvision/loop_closure.h:10", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/loop_closure.h:11", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_libvision/include/mola_libvision/loop_closure.h:12", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/loop_closure.h:13", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/marg_prior.h:8", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/minimal_solvers.h:8", "build"], ["include", "mrpt/math/CVectorFixed.h", "mola_vision/mola_libvision/include/mola_libvision/motion_model.h:8", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/motion_model.h:9", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_libvision/include/mola_libvision/optical_flow.h:8", "build"], ["include", "mrpt/img/CImagePyramid.h", "mola_vision/mola_libvision/include/mola_libvision/optical_flow.h:9", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/optical_flow.h:10", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/optical_flow.h:12", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_libvision/include/mola_libvision/orb_descriptor.h:8", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/orb_descriptor.h:9", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_libvision/include/mola_libvision/pnp_solver.h:10", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/pnp_solver.h:11", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_libvision/include/mola_libvision/pnp_solver.h:12", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/pnp_solver.h:13", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/pnp_solver.h:15", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/pose_graph_optimizer.h:8", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/pose_graph_optimizer.h:10", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:8", "build"], ["include", "mrpt/math/CMatrixDynamic.h", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:9", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:10", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:11", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:12", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:13", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/rgbd_depth.h:15", "build"], ["include", "Eigen/Core", "mola_vision/mola_libvision/include/mola_libvision/robust_estimators.h:10", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_libvision/include/mola_libvision/sliding_window_ba.h:8", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/sliding_window_ba.h:9", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_libvision/include/mola_libvision/sliding_window_ba.h:10", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_libvision/include/mola_libvision/sliding_window_ba.h:11", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_libvision/include/mola_libvision/stereo_matcher.h:9", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_libvision/include/mola_libvision/stereo_matcher.h:10", "build"], ["include", "gtsam/config.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:6", "build"], ["include", "gtsam/geometry/Point3.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:7", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:8", "build"], ["include", "gtsam/geometry/Rot3.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:9", "build"], ["include", "gtsam/geometry/Unit3.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:10", "build"], ["include", "gtsam/inference/Ordering.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:11", "build"], ["include", "gtsam/inference/Symbol.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:12", "build"], ["include", "gtsam/linear/NoiseModel.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:13", "build"], ["include", "gtsam/nonlinear/LevenbergMarquardtOptimizer.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:14", "build"], ["include", "gtsam/nonlinear/Marginals.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:15", "build"], ["include", "gtsam/nonlinear/NonlinearFactor.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:16", "build"], ["include", "gtsam/nonlinear/NonlinearFactorGraph.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:17", "build"], ["include", "gtsam/nonlinear/Values.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:18", "build"], ["include", "gtsam/slam/PriorFactor.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:19", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:21", "build"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/src/bundle_adjustment.cpp:23", "build"], ["include", "mrpt/core/exceptions.h", "mola_vision/mola_libvision/src/camera_model.cpp:7", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/camera_model.cpp:9", "build"], ["include", "Eigen/Eigenvalues", "mola_vision/mola_libvision/src/camera_model.cpp:10", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/focal_initialization.cpp:12", "build"], ["include", "mrpt/img/camera_geometry.h", "mola_vision/mola_libvision/src/geometry.cpp:7", "build"], ["include", "Eigen/LU", "mola_vision/mola_libvision/src/geometry.cpp:9", "build"], ["include", "Eigen/SVD", "mola_vision/mola_libvision/src/geometry.cpp:10", "build"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/src/gravity_estimator.cpp:9", "build"], ["include", "gtsam/geometry/Pose3.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:6", "build"], ["include", "gtsam/inference/Symbol.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:7", "build"], ["include", "gtsam/nonlinear/LevenbergMarquardtOptimizer.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:8", "build"], ["include", "gtsam/nonlinear/NonlinearFactorGraph.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:9", "build"], ["include", "gtsam/nonlinear/Values.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:10", "build"], ["include", "gtsam/slam/BetweenFactor.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:11", "build"], ["include", "gtsam/slam/PriorFactor.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:12", "build"], ["include", "mrpt/poses/gtsam_wrappers.h", "mola_vision/mola_libvision/src/gtsam_pose_graph_optimizer.cpp:14", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/marg_prior.cpp:11", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/minimal_solvers.cpp:19", "build"], ["include", "Eigen/Eigenvalues", "mola_vision/mola_libvision/src/minimal_solvers.cpp:20", "build"], ["include", "mrpt/core/exceptions.h", "mola_vision/mola_libvision/src/motion_model.cpp:8", "build"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/src/motion_model.cpp:10", "build"], ["include", "tbb/parallel_for.h", "mola_vision/mola_libvision/src/optical_flow.cpp:11", "build"], ["include", "Eigen/SVD", "mola_vision/mola_libvision/src/optical_flow.cpp:13", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/pnp_camera.cpp:9", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/pnp_solver.cpp:13", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/robust_estimators.cpp:12", "build"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/src/sliding_window_ba.cpp:14", "build"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_ba.cpp:5", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/tests/test_ba.cpp:9", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_camera_model.cpp:5", "test"], ["include", "mrpt/img/camera_geometry.h", "mola_vision/mola_libvision/tests/test_camera_model.cpp:7", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_essential_ransac.cpp:6", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/tests/test_essential_ransac.cpp:9", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_feature_detection.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_geometry.cpp:5", "test"], ["include", "Eigen/Core", "mola_vision/mola_libvision/tests/test_geometry.cpp:8", "test"], ["include", "Eigen/LU", "mola_vision/mola_libvision/tests/test_geometry.cpp:9", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_gravity_and_interfaces.cpp:5", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/tests/test_gravity_and_interfaces.cpp:10", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_image_utils.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_imu.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_keyframe_db.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_lm_solver.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_loop_closure.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_mappoint.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_marg_prior.cpp:5", "test"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/tests/test_marg_prior.cpp:8", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_minimal_solvers.cpp:5", "test"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/tests/test_minimal_solvers.cpp:10", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_motion_model.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_optical_flow.cpp:5", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/tests/test_optical_flow.cpp:9", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_orb_descriptor.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_orb_loop_detector.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_pnp.cpp:5", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_libvision/tests/test_pnp.cpp:8", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_pose_graph.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_rgbd.cpp:5", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_self_calibration.cpp:6", "test"], ["include", "Eigen/Dense", "mola_vision/mola_libvision/tests/test_self_calibration.cpp:12", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_libvision/tests/test_stereo.cpp:5", "test"]]
+  },
+  "mola_rgbd_slam": {
+   "compiles": true,
+   "include": {
+    "mola_rgbd_slam": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 44]],
+    "children": {
+     "build_depend": 26,
+     "buildtool_depend": 40,
+     "depend": 19,
+     "description": 6,
+     "doc_depend": 38,
+     "exec_depend": 29,
+     "export": 43,
+     "license": 15,
+     "maintainer": 14,
+     "name": 4,
+     "test_depend": 35,
+     "url": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mola_libvision",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mrpt_img",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "mrpt_viz",
+      null,
+      {},
+      25
+     ],
+     [
+      "build_depend",
+      "tbb",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "mola_viz",
+      null,
+      {},
+      29
+     ],
+     [
+      "exec_depend",
+      "mola_launcher",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "mola_input_rosbag2",
+      null,
+      {
+       "version_gte": "3.7.0"
+      },
+      32
+     ],
+     [
+      "exec_depend",
+      "mola_bridge_ros2",
+      null,
+      {
+       "version_gte": "3.7.0"
+      },
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "libgtest-dev",
+      null,
+      {},
+      36
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      38
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      39
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      40
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      41
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola_rgbd_slam",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL-3.0-or-later", "LICENSE", true, 15]],
+    "line": 3,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_rgbd_slam", 4]],
+    "root": "package",
+    "url": [["website", 17]],
+    "version": [["0.1.0", null, 5]]
+   },
+   "path": "mola_vision/mola_rgbd_slam",
+   "refs": [["find_package", "mola_common", "mola_vision/mola_rgbd_slam/CMakeLists.txt:18", "build"], ["find_package", "mrpt_obs", "mola_vision/mola_rgbd_slam/CMakeLists.txt:21", "build"], ["find_package", "mrpt_img", "mola_vision/mola_rgbd_slam/CMakeLists.txt:22", "build"], ["find_package", "mrpt_maps", "mola_vision/mola_rgbd_slam/CMakeLists.txt:23", "build"], ["find_package", "mrpt_viz", "mola_vision/mola_rgbd_slam/CMakeLists.txt:24", "build"], ["find_package", "TBB", "mola_vision/mola_rgbd_slam/CMakeLists.txt:25", "build"], ["find_package", "mola_libvision", "mola_vision/mola_rgbd_slam/CMakeLists.txt:26", "build"], ["find_package", "ament_cmake", "mola_vision/mola_rgbd_slam/CMakeLists.txt:86", "build"], ["include", "mola_kernel/interfaces/FrontEndBase.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:8", "build"], ["include", "mola_kernel/interfaces/LocalizationSourceBase.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:9", "build"], ["include", "mola_kernel/interfaces/MapSourceBase.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:10", "build"], ["include", "mola_libvision/motion_model.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:11", "build"], ["include", "mola_libvision/optical_flow.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:12", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:13", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:14", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:15", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:16", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:17", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:18", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola_vision/mola_rgbd_slam/include/mola_rgbd_slam/RgbdSlam.h:19", "build"], ["include", "mola_libvision/feature_detection.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:6", "build"], ["include", "mola_libvision/keyframe_selector.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:7", "build"], ["include", "mola_libvision/motion_model.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:8", "build"], ["include", "mola_libvision/optical_flow.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:9", "build"], ["include", "mola_libvision/pnp_solver.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:10", "build"], ["include", "mola_libvision/rgbd_depth.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:11", "build"], ["include", "mola_libvision/sliding_window_ba.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:12", "build"], ["include", "mrpt/containers/yaml.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:14", "build"], ["include", "mrpt/core/lock_helper.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:15", "build"], ["include", "mrpt/img/TColor.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:16", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:17", "build"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:18", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:19", "build"], ["include", "mrpt/viz/CFrustum.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:20", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:21", "build"], ["include", "mrpt/viz/CSetOfLines.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:22", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:23", "build"], ["include", "mrpt/viz/stock_objects.h", "mola_vision/mola_rgbd_slam/src/RgbdSlam.cpp:24", "build"], ["include", "mrpt/core/initializer.h", "mola_vision/mola_rgbd_slam/src/register.cpp:7", "build"], ["include", "gtest/gtest.h", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:6", "test"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:8", "test"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:9", "test"], ["include", "mrpt/math/CMatrixF.h", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:10", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:11", "test"], ["include", "mrpt/system/COutputLogger.h", "mola_vision/mola_rgbd_slam/tests/test_rgbd_slam.cpp:12", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:11", "test"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:13", "test"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:14", "test"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:15", "test"], ["include", "mrpt/obs/CRawlog.h", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:16", "test"], ["include", "mrpt/system/filesystem.h", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:17", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_rgbd_slam/tests/test_tum_rgbd.cpp:19", "test"]]
+  },
+  "mola_visual_slam": {
+   "compiles": true,
+   "include": {
+    "mola_visual_slam": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 54]],
+    "children": {
+     "build_depend": 27,
+     "buildtool_depend": 50,
+     "depend": 19,
+     "description": 6,
+     "doc_depend": 48,
+     "exec_depend": 30,
+     "export": 53,
+     "license": 15,
+     "maintainer": 14,
+     "name": 4,
+     "test_depend": 45,
+     "url": 17,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mola_libvision",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "mrpt_img",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "mrpt_maps",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "mrpt_viz",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "cli11",
+      null,
+      {},
+      26
+     ],
+     [
+      "build_depend",
+      "tbb",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "mola_viz",
+      null,
+      {},
+      30
+     ],
+     [
+      "exec_depend",
+      "mola_input_video",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "mola_launcher",
+      null,
+      {},
+      32
+     ],
+     [
+      "depend",
+      "mola_input_kitti_dataset",
+      null,
+      {},
+      36
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      45
+     ],
+     [
+      "test_depend",
+      "libgtest-dev",
+      null,
+      {},
+      46
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      48
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      49
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      50
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      51
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola_visual_slam",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL-3.0-or-later", "LICENSE", true, 15]],
+    "line": 3,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 14]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_visual_slam", 4]],
+    "root": "package",
+    "url": [["website", 17]],
+    "version": [["0.1.0", null, 5]]
+   },
+   "path": "mola_vision/mola_visual_slam",
+   "refs": [["find_package", "mola_common", "mola_vision/mola_visual_slam/CMakeLists.txt:18", "build"], ["find_package", "mrpt_obs", "mola_vision/mola_visual_slam/CMakeLists.txt:21", "build"], ["find_package", "mrpt_img", "mola_vision/mola_visual_slam/CMakeLists.txt:22", "build"], ["find_package", "mrpt_maps", "mola_vision/mola_visual_slam/CMakeLists.txt:23", "build"], ["find_package", "mrpt_viz", "mola_vision/mola_visual_slam/CMakeLists.txt:24", "build"], ["find_package", "TBB", "mola_vision/mola_visual_slam/CMakeLists.txt:25", "build"], ["find_package", "mola_libvision", "mola_vision/mola_visual_slam/CMakeLists.txt:26", "build"], ["find_package", "mola_input_kitti_dataset", "mola_vision/mola_visual_slam/CMakeLists.txt:76", "build"], ["find_package", "mola_input_rosbag1", "mola_vision/mola_visual_slam/CMakeLists.txt:77", "build"], ["find_package", "CLI11", "mola_vision/mola_visual_slam/CMakeLists.txt:78", "build"], ["find_package", "ament_cmake", "mola_vision/mola_visual_slam/CMakeLists.txt:115", "build"], ["include", "mola_kernel/interfaces/OfflineDatasetSource.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:22", "build"], ["include", "mola_kernel/pretty_print_exception.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:23", "build"], ["include", "mola_yaml/yaml_helpers.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:25", "build"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:26", "build"], ["include", "mrpt/core/exceptions.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:27", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:28", "build"], ["include", "mrpt/poses/CPose3DInterpolator.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:29", "build"], ["include", "mrpt/system/COutputLogger.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:30", "build"], ["include", "mrpt/system/os.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:31", "build"], ["include", "mrpt/system/progress.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:32", "build"], ["include", "mrpt/system/string_utils.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:33", "build"], ["include", "mola_input_kitti_dataset/KittiOdometryDataset.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:36", "build"], ["include", "mola_input_rosbag1/Rosbag1Dataset.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:40", "build"], ["include", "mola_kernel/utils/OfflineReplay.h", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:44", "build"], ["include", "CLI/CLI.hpp", "mola_vision/mola_visual_slam/apps/mola-visual-slam-cli.cpp:48", "build"], ["include", "mola_kernel/interfaces/FrontEndBase.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:8", "build"], ["include", "mola_kernel/interfaces/LocalizationSourceBase.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:9", "build"], ["include", "mola_kernel/interfaces/MapSourceBase.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:10", "build"], ["include", "mola_kernel/interfaces/NavStateFilter.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:11", "build"], ["include", "mola_libvision/optical_flow.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:12", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:13", "build"], ["include", "mrpt/img/CStereoRectifyMap.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:14", "build"], ["include", "mrpt/img/TCamera.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:15", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:16", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:17", "build"], ["include", "mrpt/math/TPoint3D.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:18", "build"], ["include", "mrpt/obs/CObservationIMU.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:19", "build"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:20", "build"], ["include", "mrpt/system/CTimeLogger.h", "mola_vision/mola_visual_slam/include/mola_visual_slam/VisualSlam.h:21", "build"], ["include", "mola_libvision/feature_detection.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:6", "build"], ["include", "mola_libvision/geometry.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:7", "build"], ["include", "mola_libvision/keyframe_selector.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:8", "build"], ["include", "mola_libvision/motion_model.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:9", "build"], ["include", "mola_libvision/optical_flow.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:10", "build"], ["include", "mola_libvision/pnp_solver.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:11", "build"], ["include", "mola_libvision/rgbd_depth.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:12", "build"], ["include", "mola_libvision/sliding_window_ba.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:13", "build"], ["include", "mola_libvision/stereo_matcher.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:14", "build"], ["include", "mrpt/containers/yaml.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:16", "build"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:17", "build"], ["include", "mrpt/img/TColor.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:18", "build"], ["include", "mrpt/img/TStereoCamera.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:19", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:20", "build"], ["include", "mrpt/math/CMatrixFixed.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:21", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:22", "build"], ["include", "mrpt/poses/CPose3DQuat.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:23", "build"], ["include", "mrpt/viz/CFrustum.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:24", "build"], ["include", "mrpt/viz/CPointCloud.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:25", "build"], ["include", "mrpt/viz/CSetOfLines.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:26", "build"], ["include", "mrpt/viz/CSetOfObjects.h", "mola_vision/mola_visual_slam/src/VisualSlam.cpp:27", "build"], ["include", "mrpt/core/initializer.h", "mola_vision/mola_visual_slam/src/register.cpp:7", "build"], ["include", "gtest/gtest.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:13", "test"], ["include", "mola_libvision/feature_detection.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:14", "test"], ["include", "mola_libvision/gtsam_pose_graph_optimizer.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:15", "test"], ["include", "mola_libvision/loop_closure.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:16", "test"], ["include", "mola_libvision/orb_descriptor.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:17", "test"], ["include", "mola_libvision/stereo_matcher.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:18", "test"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:20", "test"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:21", "test"], ["include", "mrpt/system/filesystem.h", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:22", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_visual_slam/tests/test_kitti_loop.cpp:24", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_visual_slam/tests/test_kitti_stereo.cpp:11", "test"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_visual_slam/tests/test_kitti_stereo.cpp:13", "test"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_visual_slam/tests/test_kitti_stereo.cpp:14", "test"], ["include", "mrpt/system/filesystem.h", "mola_vision/mola_visual_slam/tests/test_kitti_stereo.cpp:15", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_visual_slam/tests/test_kitti_stereo.cpp:17", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:18", "test"], ["include", "mola_libvision/feature_detection.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:19", "test"], ["include", "mola_libvision/optical_flow.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:20", "test"], ["include", "mola_libvision/stereo_matcher.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:21", "test"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:23", "test"], ["include", "mrpt/core/format.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:24", "test"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:25", "test"], ["include", "mrpt/obs/CObservationImage.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:26", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:27", "test"], ["include", "Eigen/Dense", "mola_vision/mola_visual_slam/tests/test_stereo_synthetic.cpp:29", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:11", "test"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:13", "test"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:14", "test"], ["include", "mrpt/obs/CObservation3DRangeScan.h", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:15", "test"], ["include", "mrpt/obs/CRawlog.h", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:16", "test"], ["include", "mrpt/system/filesystem.h", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:17", "test"], ["include", "Eigen/Geometry", "mola_vision/mola_visual_slam/tests/test_tum_mono.cpp:19", "test"], ["include", "gtest/gtest.h", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:6", "test"], ["include", "mrpt/core/Clock.h", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:8", "test"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:9", "test"], ["include", "mrpt/poses/CPose3D.h", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:10", "test"], ["include", "mrpt/system/COutputLogger.h", "mola_vision/mola_visual_slam/tests/test_visual_slam.cpp:11", "test"]]
+  },
+  "mola_visual_tracking": {
+   "compiles": true,
+   "include": {
+    "mola_visual_tracking": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 36]],
+    "children": {
+     "build_depend": 23,
+     "buildtool_depend": 32,
+     "depend": 18,
+     "description": 6,
+     "doc_depend": 30,
+     "exec_depend": 26,
+     "export": 35,
+     "license": 14,
+     "maintainer": 13,
+     "name": 4,
+     "url": 16,
+     "version": 5
+    },
+    "deps": [
+     [
+      "depend",
+      "mola_common",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mola_kernel",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "mola_libvision",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "mrpt_obs",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "mrpt_img",
+      null,
+      {},
+      22
+     ],
+     [
+      "build_depend",
+      "tbb",
+      null,
+      {},
+      23
+     ],
+     [
+      "exec_depend",
+      "mola_viz",
+      null,
+      {},
+      26
+     ],
+     [
+      "exec_depend",
+      "mola_input_video",
+      null,
+      {},
+      27
+     ],
+     [
+      "exec_depend",
+      "mola_launcher",
+      null,
+      {},
+      28
+     ],
+     [
+      "doc_depend",
+      "doxygen",
+      null,
+      {},
+      30
+     ],
+     [
+      "build_depend",
+      "ros_environment",
+      null,
+      {},
+      31
+     ],
+     [
+      "buildtool_depend",
+      "cmake",
+      null,
+      {},
+      32
+     ],
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      33
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "mola_visual_tracking",
+    "format": "3",
+    "group_depend": [],
+    "license": [["GPL-3.0-or-later", "LICENSE", true, 14]],
+    "line": 3,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 13]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mola_visual_tracking", 4]],
+    "root": "package",
+    "url": [["website", 16]],
+    "version": [["0.1.0", null, 5]]
+   },
+   "path": "mola_vision/mola_visual_tracking",
+   "refs": [["find_package", "mola_common", "mola_vision/mola_visual_tracking/CMakeLists.txt:18", "build"], ["find_package", "mrpt_obs", "mola_vision/mola_visual_tracking/CMakeLists.txt:21", "build"], ["find_package", "mrpt_img", "mola_vision/mola_visual_tracking/CMakeLists.txt:22", "build"], ["find_package", "TBB", "mola_vision/mola_visual_tracking/CMakeLists.txt:23", "build"], ["find_package", "mola_libvision", "mola_vision/mola_visual_tracking/CMakeLists.txt:24", "build"], ["find_package", "ament_cmake", "mola_vision/mola_visual_tracking/CMakeLists.txt:67", "build"], ["include", "mola_kernel/interfaces/FrontEndBase.h", "mola_vision/mola_visual_tracking/include/mola_visual_tracking/VisualTracking.h:9", "build"], ["include", "mrpt/img/CImage.h", "mola_vision/mola_visual_tracking/include/mola_visual_tracking/VisualTracking.h:10", "build"], ["include", "mrpt/math/TPoint2D.h", "mola_vision/mola_visual_tracking/include/mola_visual_tracking/VisualTracking.h:11", "build"], ["include", "mola_libvision/feature_detection.h", "mola_vision/mola_visual_tracking/src/VisualTracking.cpp:7", "build"], ["include", "mola_libvision/optical_flow.h", "mola_vision/mola_visual_tracking/src/VisualTracking.cpp:8", "build"], ["include", "mrpt/containers/yaml.h", "mola_vision/mola_visual_tracking/src/VisualTracking.cpp:10", "build"], ["include", "mrpt/img/TColor.h", "mola_vision/mola_visual_tracking/src/VisualTracking.cpp:11", "build"], ["include", "mrpt/obs/CObservationImage.h", "mola_vision/mola_visual_tracking/src/VisualTracking.cpp:12", "build"], ["include", "mrpt/core/initializer.h", "mola_vision/mola_visual_tracking/src/register.cpp:8", "build"]]
+  }
+ },
+ "problems": [],
+ "repo": "mola_vision",
+ "updated": "2026-12-18T12:29:40Z",
+ "url": "https://github.com/MOLAorg/mola_vision.git",
+ "version": "develop",
+ "warn": 16
+}
