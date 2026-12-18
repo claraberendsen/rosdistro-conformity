@@ -1,0 +1,270 @@
+"""Read one repository: its packages and the raw references its code makes.
+
+Everything here depends only on the repository's own files, so the result can be cached
+against the repository's commit. Deciding which package a reference points at needs the
+whole distribution and happens later (attribute.py).
+
+Per package:
+  path        "<repo>/<dir>", the package directory
+  manifest    what REP 149 rules look at in package.xml, with line numbers: tags directly
+              under <package>, name, version, maintainers, licenses, urls, every dependency
+              tag with its condition and version attributes, groups, <export> contents,
+              invalid conditions. Dependencies, groups and the build type that apply to a
+              distribution are worked out later (attribute.effective), since conditions
+              depend on the distribution.
+  compiles    true if it has C or C++ sources (not just headers)
+  include     {top: {"dirs": [...], "files": bool}}  what include/<top>/ holds, for ownership
+  interface   true if it has msg/, srv/ or action/ (rosidl generates include/<name>/)
+  refs        [via, target, where, kind]:
+                ["find_package", "rclcpp", "<repo>/<dir>/CMakeLists.txt:12", "build"]
+                ["include", "rclcpp/rclcpp.hpp", "<repo>/<dir>/src/x.cpp:3", "test"]
+              includes of the package's own headers and code in vendored directories or
+              nested packages are left out.
+"""
+import re
+import sys
+from pathlib import Path
+from xml.parsers import expat
+
+from . import conditions
+
+# Bump when the output changes: every repository is read again on the next run
+VERSION = 2
+
+# package.xml tag -> colcon dependency categories (mirrors colcon-ros)
+CATEGORIES = {
+    'build_depend': ['build'],
+    'buildtool_depend': ['build'],
+    'build_export_depend': ['run'],
+    'buildtool_export_depend': ['run'],
+    'exec_depend': ['run'],
+    'test_depend': ['test'],
+    'depend': ['build', 'run'],
+}
+SKIP_DIRS = {'build', 'install', 'log', '.git'}
+CPP_SUFFIXES = {'.c', '.cc', '.cpp', '.cxx', '.h', '.hh', '.hpp', '.hxx'}
+SOURCE_SUFFIXES = {'.c', '.cc', '.cpp', '.cxx'}
+# REP 149 dependency tags (format 1's run_depend too, to report it precisely)
+DEPENDENCY_TAGS = ('build_depend', 'build_export_depend', 'buildtool_depend',
+                   'buildtool_export_depend', 'exec_depend', 'depend', 'doc_depend',
+                   'test_depend', 'conflict', 'replace', 'run_depend')
+VERSION_ATTRS = ('version_lt', 'version_lte', 'version_eq', 'version_gte', 'version_gt')
+FIND_PACKAGE = re.compile(r'find_package\s*\(\s*([^\s)]+)', re.IGNORECASE)
+CMAKE_IF = re.compile(r'^\s*if\s*\((.*)', re.IGNORECASE)
+CMAKE_ENDIF = re.compile(r'^\s*endif\s*\(', re.IGNORECASE)
+CMAKE_TARGET = re.compile(r'^\s*(add_library|add_executable)\s*\(', re.IGNORECASE | re.MULTILINE)
+TEST_DIRS = {'test', 'tests', 'testing'}
+INTERFACE_DIRS = ('msg', 'srv', 'action')
+TEST_FLAGS = ('BUILD_TESTING', 'CATKIN_ENABLE_TESTING')  # if(...) around test-only code
+# Copies of other projects' code inside a package: not the package's own use
+VENDORED_DIRS = {'third_party', 'third-party', 'thirdparty', '3rdparty', 'external', 'extern'}
+INCLUDE = re.compile(r'^\s*#\s*include\s*[<"]([^>"]+/[^>"]+)[>"]', re.MULTILINE)
+
+
+def find_packages(root):
+    """Yield package directories in name order (colcon stops descending at a package)."""
+    stack = [root]
+    while stack:
+        d = stack.pop()
+        if (d / 'COLCON_IGNORE').exists():
+            continue
+        if (d / 'package.xml').is_file():
+            yield d
+            continue
+        stack.extend(sorted(
+            (c for c in d.iterdir() if c.is_dir() and c.name not in SKIP_DIRS),
+            reverse=True))
+
+
+class ManifestError(ValueError):
+    pass
+
+
+class Node:
+    __slots__ = ('tag', 'attrs', 'text', 'line', 'children')
+
+    def __init__(self, tag, attrs, line):
+        self.tag, self.attrs, self.line, self.text, self.children = tag, attrs, line, '', []
+
+    def find(self, tag):
+        return [c for c in self.children if c.tag == tag]
+
+
+def read_xml(path):
+    """The element tree of an XML file, with line numbers (ElementTree has none)."""
+    parser = expat.ParserCreate()
+    stack, root = [], []
+
+    def start(tag, attrs):
+        node = Node(tag, attrs, parser.CurrentLineNumber)
+        (stack[-1].children if stack else root).append(node)
+        stack.append(node)
+
+    def end(tag):
+        node = stack.pop()
+        node.text = node.text.strip()
+
+    def text(data):
+        if stack:
+            stack[-1].text += data
+
+    parser.StartElementHandler, parser.EndElementHandler = start, end
+    parser.CharacterDataHandler = text
+    try:
+        parser.Parse(Path(path).read_bytes(), True)
+    except expat.ExpatError as e:
+        raise ManifestError(f'invalid XML: {e}') from None
+    return root[0]
+
+
+def parse_manifest(pkg_dir):
+    """(name, info) with the REP 149 facts of <pkg_dir>/package.xml."""
+    root = read_xml(pkg_dir / 'package.xml')
+    names = root.find('name') if root.tag == 'package' else []
+    if not names or not names[0].text:
+        raise ManifestError('no <name>')
+    bad_conditions = []
+
+    def cond(node):
+        c = node.attrs.get('condition')
+        if c is not None:
+            err = conditions.error(c)
+            if err:
+                bad_conditions.append([node.tag, node.attrs['condition'], err, node.line])
+        return c
+
+    export = (root.find('export') or [None])[0]
+    exports = export.children if export is not None else []
+    manifest = {
+        'root': root.tag,
+        'format': root.attrs.get('format'),
+        'line': root.line,
+        'folder': pkg_dir.name,
+        'children': {t: l for t, l in reversed([(c.tag, c.line) for c in root.children])},
+        'name': [[n.text, n.line] for n in names],
+        'version': [[v.text, v.attrs.get('compatibility'), v.line] for v in root.find('version')],
+        'description': [[bool(d.text or d.children), d.line] for d in root.find('description')],
+        'maintainer': [[m.text, m.attrs.get('email'), m.line] for m in root.find('maintainer')],
+        'license': [[lic.text, lic.attrs.get('file'),
+                     bool(lic.attrs.get('file')) and (pkg_dir / lic.attrs['file']).is_file(), lic.line]
+                    for lic in root.find('license')],
+        'url': [[u.attrs.get('type'), u.line] for u in root.find('url')],
+        'deps': [[c.tag, c.text, cond(c), {k: v for k, v in c.attrs.items() if k in VERSION_ATTRS}, c.line]
+                 for c in root.children if c.tag in DEPENDENCY_TAGS],
+        'group_depend': [[g.text, cond(g), g.line] for g in root.find('group_depend')],
+        'member_of_group': [[g.text, cond(g), g.line] for g in root.find('member_of_group')],
+        'build_type': [[b.text, cond(b), b.line] for b in exports if b.tag == 'build_type'],
+        'metapackage': next((e.line for e in exports if e.tag == 'metapackage'), None),
+        'architecture_independent': next((e.line for e in exports if e.tag == 'architecture_independent'), None),
+    }
+    manifest['bad_conditions'] = bad_conditions
+    return names[0].text, {'manifest': manifest}
+
+
+def strip_cmake_comments(text):
+    return '\n'.join(line.split('#', 1)[0] for line in text.splitlines())
+
+
+def test_lines(text):
+    """Line numbers (1-based) inside an if(...BUILD_TESTING...) block (or catkin's flag)."""
+    lines, stack = set(), []
+    for number, line in enumerate(text.splitlines(), 1):
+        m = CMAKE_IF.match(line)
+        if m:
+            stack.append(any(flag in m.group(1) for flag in TEST_FLAGS))
+        elif CMAKE_ENDIF.match(line) and stack:
+            stack.pop()
+        if any(stack):
+            lines.add(number)
+    return lines
+
+
+def only_builds_tests(text, testing):
+    """True if the CMake code has targets and every one is inside a test block.
+
+    Such a package (e.g. test_quality_of_service) builds nothing but tests, so all of
+    its code, include/ headers too, is test code and may rely on test_depend.
+    """
+    lines = [text.count('\n', 0, m.start(1)) + 1 for m in CMAKE_TARGET.finditer(text)]
+    return bool(lines) and all(line in testing for line in lines)
+
+
+def include_layout(pkg_dir):
+    """{top: {"dirs": [...], "files": bool}} for each directory include/<top>/."""
+    include = pkg_dir / 'include'
+    layout = {}
+    if include.is_dir():
+        for top in sorted(include.iterdir()):
+            if top.is_dir():
+                entries = list(top.iterdir())
+                layout[top.name] = {
+                    'dirs': sorted(e.name for e in entries if e.is_dir()),
+                    'files': any(not e.is_dir() for e in entries),
+                }
+    return layout
+
+
+def references(pkg_dir, rel_dir):
+    """(refs, compiles): the package's raw references, and whether it has C/C++ sources."""
+    refs, compiles = [], False
+    test_only = False
+    cmake = pkg_dir / 'CMakeLists.txt'
+    if cmake.is_file():
+        text = strip_cmake_comments(cmake.read_text(errors='replace'))
+        testing = test_lines(text)
+        test_only = only_builds_tests(text, testing)
+        for m in FIND_PACKAGE.finditer(text):
+            line = text.count('\n', 0, m.start()) + 1
+            refs.append(['find_package', m.group(1), f'{rel_dir}/CMakeLists.txt:{line}',
+                         'test' if test_only or line in testing else 'build'])
+    # Headers the package ships itself: its root and every include/ directory in it
+    local_roots = [pkg_dir] + [d for d in pkg_dir.rglob('include') if d.is_dir()]
+    nested = {m.parent for m in pkg_dir.rglob('package.xml') if m.parent != pkg_dir}
+    for src in sorted(pkg_dir.rglob('*')):
+        if src.suffix not in CPP_SUFFIXES or not src.is_file():
+            continue
+        rel = src.relative_to(pkg_dir)
+        if set(rel.parts[:-1]) & VENDORED_DIRS or any(n in src.parents for n in nested):
+            continue
+        compiles = compiles or src.suffix in SOURCE_SUFFIXES
+        text = src.read_text(errors='replace')
+        kind = 'test' if test_only or set(rel.parts[:-1]) & TEST_DIRS else 'build'
+        for m in INCLUDE.finditer(text):
+            path = m.group(1)
+            if any((root / path).is_file() for root in [src.parent] + local_roots):
+                continue  # the package's own header
+            line = text.count('\n', 0, m.start(1)) + 1
+            refs.append(['include', path, f'{rel_dir}/{rel.as_posix()}:{line}', kind])
+    return refs, compiles
+
+
+def extract_repo(repo_dir, repo_name):
+    """{"packages": {name: {...}}, "problems": [...]} for one cloned repository."""
+    repo_dir = Path(repo_dir)
+    packages, problems = {}, []
+    for pkg_dir in find_packages(repo_dir):
+        rel_dir = '/'.join([repo_name, *pkg_dir.relative_to(repo_dir).parts])
+        try:
+            name, info = parse_manifest(pkg_dir)
+        except (ManifestError, OSError) as e:  # bad XML or no <name>
+            problems.append(f'{rel_dir}/package.xml skipped: {e}')
+            continue
+        if name in packages:
+            problems.append(f'duplicate package {name}: {rel_dir} ignored, '
+                            f'using {packages[name]["path"]}')
+            continue
+        info['path'] = rel_dir
+        info['include'] = include_layout(pkg_dir)
+        info['interface'] = any((pkg_dir / sub).is_dir() for sub in INTERFACE_DIRS)
+        try:
+            info['refs'], info['compiles'] = references(pkg_dir, rel_dir)
+        except OSError as e:  # unreadable file, broken symlink loop, ...
+            problems.append(f'{rel_dir}: {e}')
+            info['refs'], info['compiles'] = [], False
+        packages[name] = info
+    return {'packages': packages, 'problems': problems}
+
+
+if __name__ == '__main__':  # debugging aid: python -m conformity.extract <dir> <name>
+    import json
+    json.dump(extract_repo(sys.argv[1], sys.argv[2]), sys.stdout, indent=1)
