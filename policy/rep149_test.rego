@@ -11,7 +11,7 @@ good := {
 	"name": [["pkg", 3]],
 	"version": [["1.2.3", null, 4]],
 	"description": [[true, 5]],
-	"maintainer": [["Someone", "someone@example.com", 6]],
+	"maintainer": [["Someone", true, 6]],
 	"license": [["Apache-2.0", null, false, 7]],
 	"url": [["website", 8]],
 	"deps": [
@@ -103,7 +103,7 @@ test_version_format if {
 }
 
 test_maintainer_without_email_is_denied if {
-	m := object.union(good, {"maintainer": [["Someone", null, 6], ["Other", "not-an-email", 7]]})
+	m := object.union(good, {"maintainer": [["Someone", false, 6], ["Other", false, 7]]})
 	found(inp(m)) == {["maintainer-email", "deny", "Someone"], ["maintainer-email", "deny", "Other"]}
 }
 

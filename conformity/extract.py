@@ -29,7 +29,7 @@ from xml.parsers import expat
 from . import conditions
 
 # Bump when the output changes: every repository is read again on the next run
-VERSION = 2
+VERSION = 3
 
 # package.xml tag -> colcon dependency categories (mirrors colcon-ros)
 CATEGORIES = {
@@ -58,11 +58,38 @@ INTERFACE_DIRS = ('msg', 'srv', 'action')
 TEST_FLAGS = ('BUILD_TESTING', 'CATKIN_ENABLE_TESTING')  # if(...) around test-only code
 # Copies of other projects' code inside a package: not the package's own use
 VENDORED_DIRS = {'third_party', 'third-party', 'thirdparty', '3rdparty', 'external', 'extern'}
+# REP 149 maintainer email="name@domain.tld". Only whether it's valid is kept: the
+# state is published, and it shouldn't become a list of every maintainer's address.
+EMAIL = re.compile(r'[^@\t\n\f\r ]+@[^@\t\n\f\r ]+')
 INCLUDE = re.compile(r'^\s*#\s*include\s*[<"]([^>"]+/[^>"]+)[>"]', re.MULTILINE)
 
 
+def inside(path, root):
+    """Whether path, symlinks followed, stays under root (an already resolved directory).
+
+    A cloned repository is untrusted: a symlink in it may point anywhere on the machine
+    (for example at the checkout's .git/config, which can hold a token). Nothing outside
+    the repository is read or tested for existence.
+    """
+    try:
+        Path(path).resolve().relative_to(root)
+        return True
+    except (ValueError, OSError, RuntimeError):  # outside, unreadable, symlink loop
+        return False
+
+
+def valid_email(email):
+    """Whether a maintainer's email attribute is present and name@domain."""
+    return email is not None and EMAIL.fullmatch(email) is not None
+
+
 def find_packages(root):
-    """Yield package directories in name order (colcon stops descending at a package)."""
+    """Yield package directories in name order (colcon stops descending at a package).
+
+    Directories that are symlinks leading out of root are not entered.
+    """
+    root = Path(root)
+    real = root.resolve()
     stack = [root]
     while stack:
         d = stack.pop()
@@ -72,7 +99,8 @@ def find_packages(root):
             yield d
             continue
         stack.extend(sorted(
-            (c for c in d.iterdir() if c.is_dir() and c.name not in SKIP_DIRS),
+            (c for c in d.iterdir() if c.is_dir() and c.name not in SKIP_DIRS
+             and (not c.is_symlink() or inside(c, real))),
             reverse=True))
 
 
@@ -117,8 +145,14 @@ def read_xml(path):
     return root[0]
 
 
-def parse_manifest(pkg_dir):
-    """(name, info) with the REP 149 facts of <pkg_dir>/package.xml."""
+def parse_manifest(pkg_dir, repo_root=None):
+    """(name, info) with the REP 149 facts of <pkg_dir>/package.xml.
+
+    Files are only read under repo_root (default: pkg_dir), symlinks followed.
+    """
+    real = Path(repo_root or pkg_dir).resolve()
+    if not inside(pkg_dir / 'package.xml', real):
+        raise ManifestError('package.xml is a symlink out of the repository')
     root = read_xml(pkg_dir / 'package.xml')
     names = root.find('name') if root.tag == 'package' else []
     if not names or not names[0].text:
@@ -144,9 +178,11 @@ def parse_manifest(pkg_dir):
         'name': [[n.text, n.line] for n in names],
         'version': [[v.text, v.attrs.get('compatibility'), v.line] for v in root.find('version')],
         'description': [[bool(d.text or d.children), d.line] for d in root.find('description')],
-        'maintainer': [[m.text, m.attrs.get('email'), m.line] for m in root.find('maintainer')],
+        'maintainer': [[m.text, valid_email(m.attrs.get('email')), m.line]
+                       for m in root.find('maintainer')],
         'license': [[lic.text, lic.attrs.get('file'),
-                     bool(lic.attrs.get('file')) and (pkg_dir / lic.attrs['file']).is_file(), lic.line]
+                     bool(lic.attrs.get('file')) and inside(pkg_dir / lic.attrs['file'], real)
+                     and (pkg_dir / lic.attrs['file']).is_file(), lic.line]
                     for lic in root.find('license')],
         'url': [[u.attrs.get('type'), u.line] for u in root.find('url')],
         'deps': [[c.tag, c.text, cond(c), {k: v for k, v in c.attrs.items() if k in VERSION_ATTRS}, c.line]
@@ -189,13 +225,17 @@ def only_builds_tests(text, testing):
     return bool(lines) and all(line in testing for line in lines)
 
 
-def include_layout(pkg_dir):
-    """{top: {"dirs": [...], "files": bool}} for each directory include/<top>/."""
+def include_layout(pkg_dir, repo_root=None):
+    """{top: {"dirs": [...], "files": bool}} for each directory include/<top>/.
+
+    Directories that are symlinks out of repo_root (default: pkg_dir) aren't listed.
+    """
+    real = Path(repo_root or pkg_dir).resolve()
     include = pkg_dir / 'include'
     layout = {}
-    if include.is_dir():
+    if include.is_dir() and inside(include, real):
         for top in sorted(include.iterdir()):
-            if top.is_dir():
+            if top.is_dir() and inside(top, real):
                 entries = list(top.iterdir())
                 layout[top.name] = {
                     'dirs': sorted(e.name for e in entries if e.is_dir()),
@@ -204,12 +244,16 @@ def include_layout(pkg_dir):
     return layout
 
 
-def references(pkg_dir, rel_dir):
-    """(refs, compiles): the package's raw references, and whether it has C/C++ sources."""
+def references(pkg_dir, rel_dir, repo_root=None):
+    """(refs, compiles): the package's raw references, and whether it has C/C++ sources.
+
+    Files that are symlinks out of repo_root (default: pkg_dir) are skipped.
+    """
+    real = Path(repo_root or pkg_dir).resolve()
     refs, compiles = [], False
     test_only = False
     cmake = pkg_dir / 'CMakeLists.txt'
-    if cmake.is_file():
+    if cmake.is_file() and inside(cmake, real):
         text = strip_cmake_comments(cmake.read_text(errors='replace'))
         testing = test_lines(text)
         test_only = only_builds_tests(text, testing)
@@ -218,10 +262,11 @@ def references(pkg_dir, rel_dir):
             refs.append(['find_package', m.group(1), f'{rel_dir}/CMakeLists.txt:{line}',
                          'test' if test_only or line in testing else 'build'])
     # Headers the package ships itself: its root and every include/ directory in it
-    local_roots = [pkg_dir] + [d for d in pkg_dir.rglob('include') if d.is_dir()]
+    local_roots = [pkg_dir] + [d for d in pkg_dir.rglob('include')
+                               if d.is_dir() and inside(d, real)]
     nested = {m.parent for m in pkg_dir.rglob('package.xml') if m.parent != pkg_dir}
     for src in sorted(pkg_dir.rglob('*')):
-        if src.suffix not in CPP_SUFFIXES or not src.is_file():
+        if src.suffix not in CPP_SUFFIXES or not src.is_file() or not inside(src, real):
             continue
         rel = src.relative_to(pkg_dir)
         if set(rel.parts[:-1]) & VENDORED_DIRS or any(n in src.parents for n in nested):
@@ -245,7 +290,7 @@ def extract_repo(repo_dir, repo_name):
     for pkg_dir in find_packages(repo_dir):
         rel_dir = '/'.join([repo_name, *pkg_dir.relative_to(repo_dir).parts])
         try:
-            name, info = parse_manifest(pkg_dir)
+            name, info = parse_manifest(pkg_dir, repo_dir)
         except (ManifestError, OSError) as e:  # bad XML or no <name>
             problems.append(f'{rel_dir}/package.xml skipped: {e}')
             continue
@@ -254,10 +299,10 @@ def extract_repo(repo_dir, repo_name):
                             f'using {packages[name]["path"]}')
             continue
         info['path'] = rel_dir
-        info['include'] = include_layout(pkg_dir)
+        info['include'] = include_layout(pkg_dir, repo_dir)
         info['interface'] = any((pkg_dir / sub).is_dir() for sub in INTERFACE_DIRS)
         try:
-            info['refs'], info['compiles'] = references(pkg_dir, rel_dir)
+            info['refs'], info['compiles'] = references(pkg_dir, rel_dir, repo_dir)
         except OSError as e:  # unreadable file, broken symlink loop, ...
             problems.append(f'{rel_dir}: {e}')
             info['refs'], info['compiles'] = [], False
