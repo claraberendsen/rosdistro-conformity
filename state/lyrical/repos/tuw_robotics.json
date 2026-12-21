@@ -1,9 +1,15 @@
 {
- "commit": "c8e74f5e81006bd53733d88d3553888613d72d97",
+ "commit": "e43313db7ea694eb8ad92732d90419804d587944",
  "core": false,
  "deny": 0,
  "extractor": 3,
  "findings": {
+  "tf2_geometry": {
+   "deny": [],
+   "fingerprint": "1ceb9993c113e94ba6f1",
+   "unresolved": false,
+   "warn": []
+  },
   "tuw": {
    "deny": [],
    "fingerprint": "2bb5c9af5cc544578b73",
@@ -54,7 +60,7 @@
   },
   "tuw_robotics": {
    "deny": [],
-   "fingerprint": "2b11bcba66ff1fc388a8",
+   "fingerprint": "a38ddf3826a97923cd11",
    "unresolved": false,
    "warn": []
   },
@@ -63,18 +69,101 @@
    "fingerprint": "5f84f38c7d6dbbd30469",
    "unresolved": false,
    "warn": []
-  },
-  "tuw_rviz_shapes": {
-   "deny": [],
-   "fingerprint": "a802d7067d6086b76ac3",
-   "unresolved": false,
-   "warn": [
-    ["transitive-only", "rcpputils", "build", "find_package", ["tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:12"], ["pluginlib", "rclcpp", "rclpy", "rviz2", "rviz_common", "rviz_default_plugins", "rviz_rendering", "tuw_graph_msgs", "tuw_object_msgs"]],
-    ["transitive-only", "tuw_geometry_msgs", "build", "include", ["tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:49"], ["tuw_graph_msgs", "tuw_object_msgs"]]
-   ]
   }
  },
  "packages": {
+  "tf2_geometry": {
+   "compiles": true,
+   "include": {
+    "tf2_geometry": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 21]],
+    "children": {
+     "buildtool_depend": 10,
+     "depend": 12,
+     "description": 6,
+     "export": 20,
+     "license": 8,
+     "maintainer": 7,
+     "name": 4,
+     "test_depend": 14,
+     "version": 5
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      10
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      12
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      14
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      15
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      16
+     ],
+     [
+      "test_depend",
+      "ament_cmake_uncrustify",
+      null,
+      {},
+      17
+     ],
+     [
+      "test_depend",
+      "ament_cmake_cppcheck",
+      null,
+      {},
+      18
+     ]
+    ],
+    "description": [[true, 6]],
+    "folder": "tf2_geometry",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 8]],
+    "line": 3,
+    "maintainer": [["Markus Bader", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["tf2_geometry", 4]],
+    "root": "package",
+    "url": [],
+    "version": [["0.0.0", null, 5]]
+   },
+   "path": "tuw_robotics/tuw_utils/tf2_geometry",
+   "refs": [["find_package", "ament_cmake", "tuw_robotics/tuw_utils/tf2_geometry/CMakeLists.txt:9", "build"], ["find_package", "tf2", "tuw_robotics/tuw_utils/tf2_geometry/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "tuw_robotics/tuw_utils/tf2_geometry/CMakeLists.txt:66", "test"], ["find_package", "ament_cmake_uncrustify", "tuw_robotics/tuw_utils/tf2_geometry/CMakeLists.txt:74", "test"], ["include", "tf2/LinearMath/Transform.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/convert.hpp:5", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/line2d.hpp:6", "build"], ["include", "Eigen/Dense", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/map2d.hpp:4", "build"], ["include", "tuw2_geometry/core.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/map2d.hpp:6", "build"], ["include", "tf2/LinearMath/Scalar.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/plane3d.hpp:4", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/point3d.hpp:4", "build"], ["include", "tf2/LinearMath/Scalar.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/utils.hpp:5", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/utils.hpp:6", "build"], ["include", "tf2/LinearMath/Scalar.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/vector2.hpp:4", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/vector2.hpp:5", "build"], ["include", "tf2/LinearMath/Scalar.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/vector4.hpp:4", "build"], ["include", "tf2/LinearMath/Vector3.hpp", "tuw_robotics/tuw_utils/tf2_geometry/include/tf2_geometry/vector4.hpp:5", "build"], ["include", "tuw2_geometry/map2d.hpp", "tuw_robotics/tuw_utils/tf2_geometry/src/map2d.cpp:1", "build"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_convert.cpp:1", "test"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_line2d.cpp:1", "test"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_linesegment2d.cpp:1", "test"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_plane3d.cpp:1", "test"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_point2d.cpp:1", "test"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_transform2d.cpp:1", "test"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_vector2.cpp:1", "test"], ["include", "gtest/gtest.h", "tuw_robotics/tuw_utils/tf2_geometry/test/test_vector4.cpp:1", "test"]]
+  },
   "tuw": {
    "compiles": true,
    "include": {
@@ -944,49 +1033,49 @@
      ],
      [
       "exec_depend",
-      "tuw",
+      "tf2_geometry",
       null,
       {},
       12
      ],
      [
       "exec_depend",
-      "tuw_camera",
+      "tuw",
       null,
       {},
       13
      ],
      [
       "exec_depend",
-      "tuw_checkerboard",
+      "tuw_camera",
       null,
       {},
       14
      ],
      [
       "exec_depend",
-      "tuw_gamepad",
+      "tuw_checkerboard",
       null,
       {},
       15
      ],
      [
       "exec_depend",
-      "tuw_json",
+      "tuw_gamepad",
       null,
       {},
       16
      ],
      [
       "exec_depend",
-      "tuw_mouse",
+      "tuw_json",
       null,
       {},
       17
      ],
      [
       "exec_depend",
-      "tuw_rviz_shapes",
+      "tuw_mouse",
       null,
       {},
       18
@@ -1109,176 +1198,12 @@
    },
    "path": "tuw_robotics/tuw_utils/tuw_rosbag",
    "refs": [["find_package", "ament_cmake", "tuw_robotics/tuw_utils/tuw_rosbag/CMakeLists.txt:5", "build"]]
-  },
-  "tuw_rviz_shapes": {
-   "compiles": true,
-   "include": {
-    "tuw_graph": {
-     "dirs": [],
-     "files": true
-    },
-    "tuw_rviz_shapes": {
-     "dirs": [],
-     "files": true
-    },
-    "tuw_shape_array": {
-     "dirs": [],
-     "files": true
-    }
-   },
-   "interface": false,
-   "manifest": {
-    "architecture_independent": null,
-    "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 36]],
-    "children": {
-     "buildtool_depend": 10,
-     "depend": 14,
-     "description": 6,
-     "exec_depend": 31,
-     "export": 35,
-     "license": 8,
-     "maintainer": 7,
-     "name": 4,
-     "test_depend": 33,
-     "version": 5
-    },
-    "deps": [
-     [
-      "buildtool_depend",
-      "ament_cmake",
-      null,
-      {},
-      10
-     ],
-     [
-      "buildtool_depend",
-      "ament_cmake_python",
-      null,
-      {},
-      11
-     ],
-     [
-      "depend",
-      "yaml_cpp_vendor",
-      null,
-      {},
-      14
-     ],
-     [
-      "depend",
-      "rviz2",
-      null,
-      {},
-      15
-     ],
-     [
-      "depend",
-      "rclcpp",
-      null,
-      {},
-      18
-     ],
-     [
-      "depend",
-      "rclpy",
-      null,
-      {},
-      19
-     ],
-     [
-      "depend",
-      "pluginlib",
-      null,
-      {},
-      20
-     ],
-     [
-      "depend",
-      "rviz_common",
-      null,
-      {},
-      22
-     ],
-     [
-      "depend",
-      "rviz_default_plugins",
-      null,
-      {},
-      23
-     ],
-     [
-      "depend",
-      "rviz_rendering",
-      null,
-      {},
-      24
-     ],
-     [
-      "depend",
-      "tuw_object_msgs",
-      null,
-      {},
-      25
-     ],
-     [
-      "depend",
-      "tuw_graph_msgs",
-      null,
-      {},
-      26
-     ],
-     [
-      "depend",
-      "qtbase5-dev",
-      null,
-      {},
-      27
-     ],
-     [
-      "exec_depend",
-      "python3-numpy",
-      null,
-      {},
-      31
-     ],
-     [
-      "test_depend",
-      "ament_lint_auto",
-      null,
-      {},
-      33
-     ],
-     [
-      "test_depend",
-      "ament_lint_common",
-      null,
-      {},
-      34
-     ]
-    ],
-    "description": [[true, 6]],
-    "folder": "tuw_rviz_shapes",
-    "format": "3",
-    "group_depend": [],
-    "license": [["BSD-3-Clause", null, false, 8]],
-    "line": 3,
-    "maintainer": [["markus", true, 7]],
-    "member_of_group": [],
-    "metapackage": null,
-    "name": [["tuw_rviz_shapes", 4]],
-    "root": "package",
-    "url": [],
-    "version": [["0.0.2", null, 5]]
-   },
-   "path": "tuw_robotics/tuw_rviz/tuw_rviz_shapes",
-   "refs": [["find_package", "Qt5", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:9", "build"], ["find_package", "yaml_cpp_vendor", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:10", "build"], ["find_package", "ament_cmake", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:11", "build"], ["find_package", "rcpputils", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:12", "build"], ["find_package", "rclcpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:13", "build"], ["find_package", "rclpy", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:14", "build"], ["find_package", "tuw_object_msgs", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:15", "build"], ["find_package", "tuw_graph_msgs", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:16", "build"], ["find_package", "rviz_common", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:17", "build"], ["find_package", "rviz_default_plugins", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:18", "build"], ["find_package", "rviz_rendering", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:19", "build"], ["find_package", "ament_lint_auto", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:113", "test"], ["find_package", "ament_cmake_uncrustify", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/CMakeLists.txt:123", "test"], ["include", "rviz_common/interaction/forwards.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_graph/graph_display.hpp:36", "build"], ["include", "rviz_common/message_filter_display.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_graph/graph_display.hpp:37", "build"], ["include", "tuw_graph_msgs/msg/graph.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_graph/graph_display.hpp:38", "build"], ["include", "tuw_graph_msgs/msg/state.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_graph/graph_display.hpp:39", "build"], ["include", "rviz_common/interaction/selection_handler.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_graph/graph_display_selection_handler.hpp:35", "build"], ["include", "tuw_graph_msgs/msg/graph.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_graph/graph_display_selection_handler.hpp:37", "build"], ["include", "rviz_common/interaction/forwards.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_shape_array/shape_array_display.hpp:35", "build"], ["include", "rviz_common/message_filter_display.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_shape_array/shape_array_display.hpp:36", "build"], ["include", "tuw_object_msgs/shape_array.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_shape_array/shape_array_display.hpp:37", "build"], ["include", "rviz_common/interaction/selection_handler.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_shape_array/shape_array_display_selection_handler.hpp:35", "build"], ["include", "tuw_object_msgs/msg/shape_array.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/include/tuw_shape_array/shape_array_display_selection_handler.hpp:36", "build"], ["include", "rviz_common/display_context.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:36", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:37", "build"], ["include", "rviz_common/interaction/selection_manager.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:38", "build"], ["include", "rviz_common/logging.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:39", "build"], ["include", "rviz_common/properties/color_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:40", "build"], ["include", "rviz_common/properties/enum_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:41", "build"], ["include", "rviz_common/properties/float_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:42", "build"], ["include", "rviz_common/properties/quaternion_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:43", "build"], ["include", "rviz_common/properties/vector_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:44", "build"], ["include", "rviz_common/validate_floats.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:45", "build"], ["include", "rviz_rendering/objects/arrow.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:46", "build"], ["include", "rviz_rendering/objects/axes.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:47", "build"], ["include", "rviz_rendering/objects/billboard_line.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:48", "build"], ["include", "rviz_rendering/objects/line.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:49", "build"], ["include", "rviz_rendering/objects/movable_text.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:50", "build"], ["include", "rviz_rendering/objects/shape.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:51", "build"], ["include", "pluginlib/class_list_macros.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display.cpp:366", "build"], ["include", "rviz_common/display_context.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:34", "build"], ["include", "rviz_common/interaction/selection_handler.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:35", "build"], ["include", "rviz_common/msg_conversions.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:36", "build"], ["include", "rviz_common/properties/enum_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:37", "build"], ["include", "rviz_common/properties/quaternion_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:38", "build"], ["include", "rviz_common/properties/string_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:39", "build"], ["include", "rviz_common/properties/vector_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:40", "build"], ["include", "rviz_rendering/objects/arrow.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:41", "build"], ["include", "rviz_rendering/objects/axes.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:42", "build"], ["include", "rviz_rendering/objects/shape.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_graph/graph_display_selection_handler.cpp:43", "build"], ["include", "rviz_common/display_context.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:36", "build"], ["include", "rviz_common/frame_manager_iface.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:37", "build"], ["include", "rviz_common/interaction/selection_manager.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:38", "build"], ["include", "rviz_common/logging.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:39", "build"], ["include", "rviz_common/properties/color_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:40", "build"], ["include", "rviz_common/properties/enum_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:41", "build"], ["include", "rviz_common/properties/float_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:42", "build"], ["include", "rviz_common/properties/quaternion_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:43", "build"], ["include", "rviz_common/properties/vector_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:44", "build"], ["include", "rviz_common/validate_floats.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:45", "build"], ["include", "rviz_rendering/objects/billboard_line.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:46", "build"], ["include", "rviz_rendering/objects/point_cloud.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:47", "build"], ["include", "rviz_rendering/objects/shape.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:48", "build"], ["include", "tuw_geometry_msgs/pose.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:49", "build"], ["include", "pluginlib/class_list_macros.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display.cpp:212", "build"], ["include", "rviz_common/display_context.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:34", "build"], ["include", "rviz_common/interaction/selection_handler.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:35", "build"], ["include", "rviz_common/msg_conversions.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:36", "build"], ["include", "rviz_common/properties/enum_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:37", "build"], ["include", "rviz_common/properties/quaternion_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:38", "build"], ["include", "rviz_common/properties/string_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:39", "build"], ["include", "rviz_common/properties/vector_property.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:40", "build"], ["include", "rviz_rendering/objects/arrow.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:41", "build"], ["include", "rviz_rendering/objects/axes.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:42", "build"], ["include", "rviz_rendering/objects/shape.hpp", "tuw_robotics/tuw_rviz/tuw_rviz_shapes/src/tuw_shape_array/shape_array_display_selection_handler.cpp:43", "build"]]
   }
  },
  "problems": [],
  "repo": "tuw_robotics",
- "updated": "2026-12-20T10:54:42Z",
+ "updated": "2026-12-21T13:07:56Z",
  "url": "https://github.com/tuw-robotics/tuw_robotics.git",
  "version": "lyrical",
- "warn": 6
+ "warn": 4
 }
