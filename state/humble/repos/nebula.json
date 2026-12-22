@@ -1,5 +1,5 @@
 {
- "commit": "4377ff3b1e6629079d8a60ffdf1789e2be9ac8ac",
+ "commit": "ca71346219ecaefe5465d946eb6d0436af994fec",
  "core": false,
  "deny": 12,
  "extractor": 3,
@@ -123,11 +123,11 @@
   },
   "nebula_py": {
    "deny": [],
-   "fingerprint": "f3376bbf4eec4e33a392",
+   "fingerprint": "5db55f41382aacdcac8c",
    "unresolved": false,
    "warn": [
-    ["transitive-only", "builtin_interfaces", "build", "include", ["nebula/src/nebula_py/src/hesai_pybind.cpp:20"], ["nebula_core_ros", "nebula_msgs", "pandar_msgs", "rclcpp", "rclpy", "sensor_msgs"]],
-    ["transitive-only", "rosidl_runtime_cpp", "build", "include", ["nebula/src/nebula_py/src/binding_utils.hpp:22"], ["nebula_core_ros", "nebula_msgs", "pandar_msgs", "rclcpp", "rclpy", "sensor_msgs"]]
+    ["transitive-only", "builtin_interfaces", "build", "include", ["nebula/src/nebula_py/src/hesai_pybind.cpp:20"], ["continental_msgs", "nebula_continental_decoders", "nebula_core_ros", "nebula_msgs", "pandar_msgs", "rclcpp", "rclpy", "sensor_msgs"]],
+    ["transitive-only", "rosidl_runtime_cpp", "build", "include", ["nebula/src/nebula_py/src/binding_utils.hpp:22"], ["continental_msgs", "nebula_continental_decoders", "nebula_core_ros", "nebula_msgs", "pandar_msgs", "rclcpp", "rclpy", "sensor_msgs"]]
    ]
   },
   "nebula_robosense": {
@@ -2020,18 +2020,18 @@
    "manifest": {
     "architecture_independent": null,
     "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 41]],
+    "build_type": [["ament_cmake", null, 45]],
     "children": {
      "author": 11,
      "buildtool_depend": 13,
      "depend": 17,
      "description": 6,
-     "exec_depend": 28,
-     "export": 40,
+     "exec_depend": 31,
+     "export": 44,
      "license": 10,
      "maintainer": 7,
      "name": 4,
-     "test_depend": 33,
+     "test_depend": 36,
      "version": 5
     },
     "deps": [
@@ -2058,143 +2058,171 @@
      ],
      [
       "depend",
-      "nebula_core_common",
+      "continental_msgs",
       null,
       {},
       17
      ],
      [
       "depend",
-      "nebula_core_ros",
+      "nebula_continental_common",
       null,
       {},
       18
      ],
      [
       "depend",
-      "nebula_hesai_common",
+      "nebula_continental_decoders",
       null,
       {},
       19
      ],
      [
       "depend",
-      "nebula_hesai_decoders",
+      "nebula_core_common",
       null,
       {},
       20
      ],
      [
       "depend",
-      "nebula_msgs",
+      "nebula_core_ros",
       null,
       {},
       21
      ],
      [
       "depend",
-      "pandar_msgs",
+      "nebula_hesai_common",
       null,
       {},
       22
      ],
      [
       "depend",
-      "pybind11_vendor",
+      "nebula_hesai_decoders",
       null,
       {},
       23
      ],
      [
       "depend",
-      "python3-dev",
+      "nebula_msgs",
       null,
       {},
       24
      ],
      [
       "depend",
-      "rclcpp",
+      "pandar_msgs",
       null,
       {},
       25
      ],
      [
       "depend",
-      "sensor_msgs",
+      "pybind11_vendor",
       null,
       {},
       26
      ],
      [
-      "exec_depend",
-      "ament_index_python",
+      "depend",
+      "python3-dev",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "rclcpp",
       null,
       {},
       28
      ],
      [
-      "exec_depend",
-      "python3-numpy",
+      "depend",
+      "sensor_msgs",
       null,
       {},
       29
      ],
      [
       "exec_depend",
+      "ament_index_python",
+      null,
+      {},
+      31
+     ],
+     [
+      "exec_depend",
+      "python3-numpy",
+      null,
+      {},
+      32
+     ],
+     [
+      "exec_depend",
       "python3-yaml",
       null,
       {},
-      30
+      33
      ],
      [
       "exec_depend",
       "rclpy",
       null,
       {},
-      31
+      34
      ],
      [
       "test_depend",
       "ament_cmake_pytest",
       null,
       {},
-      33
+      36
      ],
      [
       "test_depend",
       "ament_lint_auto",
       null,
       {},
-      34
+      37
+     ],
+     [
+      "test_depend",
+      "nebula_continental",
+      null,
+      {},
+      38
      ],
      [
       "test_depend",
       "nebula_hesai",
       null,
       {},
-      35
+      39
      ],
      [
       "test_depend",
       "python3-pytest",
       null,
       {},
-      36
+      40
      ],
      [
       "test_depend",
       "rosbag2_py",
       null,
       {},
-      37
+      41
      ],
      [
       "test_depend",
       "rosbag2_storage_default_plugins",
       null,
       {},
-      38
+      42
      ]
     ],
     "description": [[true, 6]],
@@ -2212,7 +2240,7 @@
     "version": [["1.6.0", null, 5]]
    },
    "path": "nebula/src/nebula_py",
-   "refs": [["find_package", "autoware_cmake", "nebula/src/nebula_py/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "nebula/src/nebula_py/CMakeLists.txt:7", "build"], ["find_package", "Python3", "nebula/src/nebula_py/CMakeLists.txt:8", "build"], ["find_package", "pybind11_vendor", "nebula/src/nebula_py/CMakeLists.txt:9", "build"], ["find_package", "pybind11", "nebula/src/nebula_py/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "nebula/src/nebula_py/CMakeLists.txt:37", "test"], ["find_package", "ament_cmake_pytest", "nebula/src/nebula_py/CMakeLists.txt:38", "test"], ["include", "nebula_core_common/loggers/logger.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:19", "build"], ["include", "rclcpp/serialization.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:20", "build"], ["include", "rclcpp/serialized_message.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:21", "build"], ["include", "rosidl_runtime_cpp/traits.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:22", "build"], ["include", "pybind11/pybind11.h", "nebula/src/nebula_py/src/binding_utils.hpp:24", "build"], ["include", "builtin_interfaces/msg/time.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:20", "build"], ["include", "nebula_core_common/nebula_status.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:21", "build"], ["include", "nebula_core_common/point_types.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:22", "build"], ["include", "nebula_core_common/util/string_conversions.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:23", "build"], ["include", "nebula_core_ros/point_cloud_conversions.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:24", "build"], ["include", "nebula_hesai_common/hesai_common.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:25", "build"], ["include", "nebula_hesai_decoders/decoders/packet_loss_detector.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:26", "build"], ["include", "nebula_hesai_decoders/hesai_decoder_settings.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:27", "build"], ["include", "nebula_hesai_decoders/hesai_driver.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:28", "build"], ["include", "nebula_hesai_decoders/point_filters.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:29", "build"], ["include", "rclcpp/time.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:30", "build"], ["include", "nebula_msgs/msg/nebula_packet.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:32", "build"], ["include", "nebula_msgs/msg/nebula_packets.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:33", "build"], ["include", "pandar_msgs/msg/pandar_scan.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:34", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:35", "build"], ["include", "pybind11/numpy.h", "nebula/src/nebula_py/src/hesai_pybind.cpp:37", "build"], ["include", "pybind11/pybind11.h", "nebula/src/nebula_py/src/hesai_pybind.cpp:38", "build"], ["include", "pybind11/stl.h", "nebula/src/nebula_py/src/hesai_pybind.cpp:39", "build"]]
+   "refs": [["find_package", "autoware_cmake", "nebula/src/nebula_py/CMakeLists.txt:4", "build"], ["find_package", "ament_cmake_python", "nebula/src/nebula_py/CMakeLists.txt:7", "build"], ["find_package", "Python3", "nebula/src/nebula_py/CMakeLists.txt:8", "build"], ["find_package", "pybind11_vendor", "nebula/src/nebula_py/CMakeLists.txt:9", "build"], ["find_package", "pybind11", "nebula/src/nebula_py/CMakeLists.txt:10", "build"], ["find_package", "ament_lint_auto", "nebula/src/nebula_py/CMakeLists.txt:55", "test"], ["find_package", "ament_cmake_pytest", "nebula/src/nebula_py/CMakeLists.txt:56", "test"], ["include", "nebula_core_common/loggers/logger.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:19", "build"], ["include", "rclcpp/serialization.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:20", "build"], ["include", "rclcpp/serialized_message.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:21", "build"], ["include", "rosidl_runtime_cpp/traits.hpp", "nebula/src/nebula_py/src/binding_utils.hpp:22", "build"], ["include", "pybind11/pybind11.h", "nebula/src/nebula_py/src/binding_utils.hpp:24", "build"], ["include", "nebula_continental_common/continental_ars548.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:20", "build"], ["include", "nebula_continental_decoders/continental_ars548_point_clouds.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:21", "build"], ["include", "nebula_continental_decoders/decoders/continental_ars548_decoder.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:22", "build"], ["include", "nebula_core_common/nebula_common.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:23", "build"], ["include", "nebula_core_ros/point_cloud_conversions.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:24", "build"], ["include", "continental_msgs/msg/continental_ars548_detection_list.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:26", "build"], ["include", "nebula_msgs/msg/nebula_packet.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:27", "build"], ["include", "nebula_msgs/msg/nebula_packets.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:28", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:29", "build"], ["include", "pybind11/pybind11.h", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:31", "build"], ["include", "pybind11/stl.h", "nebula/src/nebula_py/src/continental_ars548_pybind.cpp:32", "build"], ["include", "builtin_interfaces/msg/time.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:20", "build"], ["include", "nebula_core_common/nebula_status.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:21", "build"], ["include", "nebula_core_common/point_types.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:22", "build"], ["include", "nebula_core_common/util/string_conversions.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:23", "build"], ["include", "nebula_core_ros/point_cloud_conversions.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:24", "build"], ["include", "nebula_hesai_common/hesai_common.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:25", "build"], ["include", "nebula_hesai_decoders/decoders/packet_loss_detector.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:26", "build"], ["include", "nebula_hesai_decoders/hesai_decoder_settings.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:27", "build"], ["include", "nebula_hesai_decoders/hesai_driver.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:28", "build"], ["include", "nebula_hesai_decoders/point_filters.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:29", "build"], ["include", "rclcpp/time.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:30", "build"], ["include", "nebula_msgs/msg/nebula_packet.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:32", "build"], ["include", "nebula_msgs/msg/nebula_packets.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:33", "build"], ["include", "pandar_msgs/msg/pandar_scan.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:34", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "nebula/src/nebula_py/src/hesai_pybind.cpp:35", "build"], ["include", "pybind11/numpy.h", "nebula/src/nebula_py/src/hesai_pybind.cpp:37", "build"], ["include", "pybind11/pybind11.h", "nebula/src/nebula_py/src/hesai_pybind.cpp:38", "build"], ["include", "pybind11/stl.h", "nebula/src/nebula_py/src/hesai_pybind.cpp:39", "build"]]
   },
   "nebula_robosense": {
    "compiles": true,
@@ -3636,7 +3664,7 @@
  },
  "problems": [],
  "repo": "nebula",
- "updated": "2026-12-21T13:07:26Z",
+ "updated": "2026-12-22T12:46:22Z",
  "url": "https://github.com/tier4/nebula.git",
  "version": "main",
  "warn": 24
