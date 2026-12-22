@@ -6,8 +6,9 @@
 # One-time setup: Settings -> Pages -> Build and deployment -> Source: GitHub Actions.
 #
 # Security: the check job reads ~3,200 third-party repositories (as data, never built or
-# run). The token is therefore not stored in .git/config (persist-credentials: false) and
-# is handed only to the step that pushes state/. Pages permissions live on the deploy job.
+# run), so its token can only read. It hands state/ as an artifact to the commit job, which
+# can push but runs no code from this repository and accepts only the JSON files state/ is
+# made of. Pages permissions live on the deploy job.
 name: conformity
 
 on:
@@ -36,14 +37,15 @@ env:
 
 jobs:
   check:
-    name: Check distributions and commit state/
+    name: Check distributions
     # Not in forks: they'd clone every repository and push to their own copy
     if: github.repository == 'claraberendsen/rosdistro-conformity'
     runs-on: ubuntu-latest
     timeout-minutes: 360
     permissions:
-      contents: write   # commit state/
+      contents: read   # never write: this job handles untrusted repositories
     outputs:
+      state: ${{ steps.state.outcome == 'success' }}
       site: ${{ steps.upload.outcome == 'success' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
@@ -73,7 +75,64 @@ jobs:
         # DISTROS is split into words on purpose
         run: python3 -m conformity run --discard-sources $FORCE $DISTROS
 
-      - name: Commit state/
+      - id: state
+        name: Hand state/ to the commit job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: state
+          path: state/
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Build the site
+        run: python3 -m conformity site --out _site
+
+      - id: upload
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
+        with:
+          path: _site
+
+      - name: Fail if a distribution failed
+        if: steps.run.outcome == 'failure'
+        run: |
+          echo "::error::at least one distribution could not be checked; see 'Check distributions'"
+          exit 1
+
+  commit:
+    name: Commit state/
+    needs: check
+    # Also after a failed distribution: the others are still committed
+    if: ${{ !cancelled() && needs.check.outputs.state == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write   # push state/
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          name: state
+          path: ${{ runner.temp }}/state
+
+      - name: Replace state/
+        run: |
+          # Untrusted, like the job it comes from: only regular files named as state/ names them
+          name='[A-Za-z0-9_][A-Za-z0-9_.-]*'
+          cd "$RUNNER_TEMP/state"
+          unexpected=$(find . -regextype posix-extended ! -type d ! \( -type f \
+            -regex "\./$name/(distro|repos/$name)\.json" \) -printf '%y %P\n')
+          if [ -n "$unexpected" ]; then
+            echo "unexpected files in the state artifact:"
+            printf '%s\n' "$unexpected" | cat -A | sed 's/^/| /'   # never at the start of a line: ::commands::
+            exit 1
+          fi
+          rm -rf "$GITHUB_WORKSPACE/state"
+          cp -r . "$GITHUB_WORKSPACE/state"
+
+      - name: Commit and push
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -91,25 +150,11 @@ jobs:
           git -c http.https://github.com/.extraheader="$auth" pull --rebase --quiet
           git -c http.https://github.com/.extraheader="$auth" push
 
-      - name: Build the site
-        run: python3 -m conformity site --out _site
-
-      - id: upload
-        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
-        with:
-          path: _site
-
-      - name: Fail if a distribution failed
-        if: steps.run.outcome == 'failure'
-        run: |
-          echo "::error::at least one distribution could not be checked; see 'Check distributions'"
-          exit 1
-
   deploy:
     name: Deploy to GitHub Pages
-    needs: check
-    # Also after a failed distribution, but only if a site was uploaded
-    if: ${{ !cancelled() && needs.check.outputs.site == 'true' }}
+    needs: [check, commit]
+    # Also after a failed distribution, but only if a site was uploaded and state/ accepted
+    if: ${{ !cancelled() && needs.check.outputs.site == 'true' && needs.commit.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write      # deploy the site

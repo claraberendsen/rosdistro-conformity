@@ -212,8 +212,9 @@ Every view can be limited to the ROS 2 core (repositories in ros2/ros2 `ros2.rep
 - `.github/workflows/conformity.yml` runs daily and on demand (with optional
   distributions and `force` inputs). It:
   1. runs the check with `--discard-sources`
-  2. commits `state/` to `main` (`state: N repository files changed`)
-  3. builds `_site/` and deploys it to Pages
+  2. builds `_site/`
+  3. commits `state/` to `main` in a separate job (`state: N repository files changed`)
+  4. deploys the site to Pages
 
   If one distribution fails, the others are still committed and published, and the run
   is marked failed.
@@ -241,9 +242,11 @@ The daily job reads about 3,200 third-party repositories, so it treats them as u
 
 Workflow hardening:
 - Actions are pinned to commit SHAs; the OPA download is checked against a sha256.
-- The token isn't persisted to `.git/config` and is given only to the step that pushes
-  `state/`.
-- Each job gets least-privilege permissions (`contents: write` for the check job,
+- The job that reads third-party repositories has a read-only token. It hands `state/` as
+  an artifact to a separate commit job, which runs no code from this repository and
+  refuses anything but `<distro>/distro.json` and `<distro>/repos/<repo>.json`.
+- The token isn't persisted to `.git/config`; only the commit job's push step uses it.
+- Each job gets least-privilege permissions (`contents: write` only for the commit job,
   `pages: write` and `id-token: write` only for the deploy job; tests are read-only).
 - The daily job runs only in `claraberendsen/rosdistro-conformity`, not in forks.
 
