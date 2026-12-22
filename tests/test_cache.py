@@ -4,15 +4,19 @@
 Usage: python3 -m unittest discover -v tests
 """
 import gzip
+import io
 import json
+import os
 import pkgutil
 import shutil
 import subprocess
+import tarfile
 import tempfile
 import textwrap
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from urllib.error import HTTPError
 
 from conformity import cache as cache_mod, extract, pipeline, site
 from conformity.__main__ import main as cli_main
@@ -26,10 +30,13 @@ try:
         DistributionCache,
         ResourceRegistry,
         get_resource_registry,
+        reset_resource_registry,
         use_resource_registry,
     )
+    from rosdistro.cli.rosdistro_build_cache import main as rosdistro_build_cache_main
     from rosdistro.distribution_cache_generator import generate_distribution_caches
     from rosdistro.manifest_provider.engine import ManifestProvider, ManifestSession, fetch_source_cache
+    from rosdistro.manifest_provider.github import github_source_manifest_provider
     from rosdistro.source_repository_specification import SourceRepositorySpecification
     from conformity.rosdistro_scanners import CodeDependencyScanner, ManifestFactsScanner
     HAS_ROSDISTRO_EXTENDED = True
@@ -354,6 +361,96 @@ class ScannerParityTest(unittest.TestCase):
         self.assertEqual(rc['pkg']['include_layout'], {'pkg': {'dirs': [], 'files': True}})
         self.assertEqual(rc['pkg']['manifest_facts']['name'], [['pkg', 3]])
 
+    def test_github_tarball_prefetch_with_conformity_scanners(self):
+        sha = 'e' * 40
+        cpp_files = {f'pkg_a/src/f{i:02d}.cpp': f'#include <dep_{i:02d}/h.hpp>\n' for i in range(28)}
+        tar_files = {
+            'pkg_a/package.xml': MANIFEST.format(name='pkg_a', deps=''),
+            'pkg_a/CMakeLists.txt': 'find_package(rclcpp REQUIRED)\n',
+            'shared.hpp': '#include <linked_dep/api.hpp>\n',
+            'pkg_a/src/bin.h': b'\xff\xfe\x00\x01',
+            **cpp_files,
+        }
+        symlinks = {
+            'pkg_a/hop.hpp': '../shared.hpp',
+            'pkg_a/src/in_link.hpp': '../hop.hpp',
+            'pkg_a/src/out_link.hpp': '../../../../etc/passwd',
+        }
+        buf = io.BytesIO()
+        with tarfile.open(fileobj=buf, mode='w:gz') as tf:
+            for path, content in tar_files.items():
+                raw = content if isinstance(content, bytes) else content.encode('utf-8')
+                ti = tarfile.TarInfo(name=f'my_repo-{sha}/{path}')
+                ti.size = len(raw)
+                tf.addfile(ti, io.BytesIO(raw))
+            for link_path, target in symlinks.items():
+                ti = tarfile.TarInfo(name=f'my_repo-{sha}/{link_path}')
+                ti.type = tarfile.SYMTYPE
+                ti.linkname = target
+                tf.addfile(ti)
+        tar_bytes = buf.getvalue()
+
+        tree_paths = list(tar_files) + list(symlinks)
+        raw_files = {k: (v if isinstance(v, str) else '') for k, v in tar_files.items()}
+        raw_files['pkg_a/src/in_link.hpp'] = '#include <raw_fallback/unused.hpp>\n'
+        raw_files['pkg_a/src/out_link.hpp'] = '#include <leaked/passwd.hpp>\n'
+
+        class _MockResp(io.BytesIO):
+            def __init__(self, payload, headers=None):
+                super().__init__(payload)
+                self.headers = headers or {}
+                self.status = 200
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                self.close()
+                return False
+
+        requested = []
+
+        def fake_urlopen(req, timeout=None):
+            url = req.get_full_url() if hasattr(req, 'get_full_url') else str(req)
+            requested.append(url)
+            if url == 'https://api.github.com/repos/org/my_repo/commits/main':
+                return _MockResp(sha.encode('utf-8'))
+            if url == f'https://api.github.com/repos/org/my_repo/git/trees/{sha}?recursive=1':
+                tree = [{'path': p, 'type': 'blob'} for p in tree_paths]
+                return _MockResp(json.dumps({'tree': tree, 'truncated': False}).encode('utf-8'))
+            if url == f'https://codeload.github.com/org/my_repo/tar.gz/{sha}':
+                return _MockResp(tar_bytes, headers={'Content-Length': str(len(tar_bytes))})
+            raw_prefix = f'https://raw.githubusercontent.com/org/my_repo/{sha}/'
+            if url.startswith(raw_prefix):
+                rel = url[len(raw_prefix):]
+                if rel in raw_files:
+                    return _MockResp(raw_files[rel].encode('utf-8'))
+            raise HTTPError(url, 404, 'Not Found', {}, io.BytesIO(b''))
+
+        spec = SourceRepositorySpecification(
+            'my_repo', {'type': 'git', 'url': 'https://github.com/org/my_repo.git', 'version': 'main'}
+        )
+        env = {'GITHUB_TOKEN': '', 'ROSDISTRO_GITHUB_TARBALL': '1', 'ROSDISTRO_GITHUB_TARBALL_THRESHOLD': '5'}
+        with use_resource_registry(self.registry), \
+                patch.dict(os.environ, env), \
+                patch('rosdistro.manifest_provider.github.urlopen', side_effect=fake_urlopen):
+            rc = github_source_manifest_provider(
+                spec,
+                filepaths=('manifest_facts', 'include_layout', 'code_references'),
+                metadata=(),
+            )
+
+        self.assertEqual(requested.count(f'https://codeload.github.com/org/my_repo/tar.gz/{sha}'), 1)
+        raw_prefix = f'https://raw.githubusercontent.com/org/my_repo/{sha}/'
+        self.assertEqual([u[len(raw_prefix):] for u in requested if u.startswith(raw_prefix)], ['pkg_a/package.xml'])
+        targets = {r[1] for r in rc['pkg_a']['code_references']['refs']}
+        self.assertIn('rclcpp', targets)
+        self.assertIn('dep_00/h.hpp', targets)
+        self.assertIn('dep_27/h.hpp', targets)
+        self.assertIn('linked_dep/api.hpp', targets)
+        self.assertNotIn('leaked/passwd.hpp', targets)
+        self.assertNotIn('raw_fallback/unused.hpp', targets)
+
 
 @unittest.skipUnless(
     HAS_ROSDISTRO_EXTENDED and shutil.which('opa') and shutil.which('git'),
@@ -627,6 +724,103 @@ class CachePipelineTest(unittest.TestCase):
         }).encode('utf-8')))
         with self.assertRaises(ValueError):
             cache_mod.load_cache(v2_path)
+
+    def test_repos_core_without_core_repos_in_cache_mode_fails(self):
+        cache_path = self.build_local_cache(preclean=True)
+        with self.assertRaises(SystemExit) as ctx:
+            pipeline.run(
+                'testdistro',
+                index='',
+                state_root=self.state_cache,
+                sources_dir=self.tmp / 'unused',
+                only={'core'},
+                cache=str(cache_path),
+            )
+        self.assertIn('--core-repos', str(ctx.exception))
+
+    def test_git_provider_symlink_containment_parity(self):
+        secret = self.tmp / 'secret.hpp'
+        secret.write_text('#include <leaked_secret/top_secret.hpp>\n')
+        d = self.upstream / 'symrepo'
+        (d / 'sympkg' / 'src').mkdir(parents=True)
+        (d / 'sympkg' / 'include' / 'sympkg').mkdir(parents=True)
+        (d / 'sympkg' / 'include' / 'sympkg' / 'api.hpp').write_text('#pragma once\n')
+        (d / 'sympkg' / 'package.xml').write_text(MANIFEST.format(name='sympkg', deps=''))
+        (d / 'sympkg' / 'src' / 'main.cpp').write_text('#include <rclcpp/rclcpp.hpp>\n')
+        (d / 'shared.hpp').write_text('#include <std_msgs/msg/string.hpp>\n')
+        (d / 'sympkg' / 'src' / 'in_repo_link.hpp').symlink_to('../../shared.hpp')
+        (d / 'sympkg' / 'src' / 'escaped_link.hpp').symlink_to(secret)
+        (d / 'sympkg' / 'CATKIN_IGNORE').symlink_to(secret)
+        git(d, 'init', '-q', '-b', 'main')
+        (d / 'sympkg' / 'src' / 'git_cfg_link.hpp').symlink_to('../../.git/config')
+        git(d, 'add', '-A')
+        git(d, 'commit', '-q', '-m', 'init')
+
+        self._write_distribution(['symrepo'])
+        cache_path = self.build_local_cache(preclean=True)
+        data = cache_mod.load_cache(cache_path)
+        _, cached_ext, err = cache_mod.extract_repo_from_cache('symrepo', data['repositories']['symrepo'])
+        self.assertIsNone(err)
+        disk_ext = extract.extract_repo(d, 'symrepo')
+        self.assertEqual(cached_ext['packages'], disk_ext['packages'])
+        self.assertNotIn('leaked_secret', json.dumps(cached_ext))
+
+    def test_cli_extended_preset_auto_discovery_and_backfill(self):
+        reset_resource_registry()
+        discovered = {s.name for s in get_resource_registry().scanners}
+        if not {'manifest_facts', 'code_dependencies'} <= discovered:
+            self.skipTest('rosdistro-conformity entry points not installed in this environment')
+
+        # 1. Pure CLI `rosdistro_build_cache --extended` discovers and enables plugins automatically
+        cli_out = self.tmp / 'cli_out'
+        cli_out.mkdir()
+        orig_cwd = os.getcwd()
+        try:
+            os.chdir(cli_out)
+            rc = rosdistro_build_cache_main([
+                '--extended', '--preclean', '--ignore-remote',
+                str(self.index_dir / 'index-v4.yaml'), 'testdistro',
+            ])
+        finally:
+            os.chdir(orig_cwd)
+        self.assertIn(rc, (0, None))
+        cache_gz = cli_out / 'testdistro-extended-cache.json.gz'
+        self.assertTrue(cache_gz.is_file())
+        cache_mod.check_required_resources(cache_mod.load_cache(cache_gz), cache_gz)
+        run_info = self.run_from_cache(cache_gz)
+        self.assertEqual((run_info['read'], run_info['evaluated']), (4, 4))
+
+        # 2. Incremental backfill from a plain extended cache built without conformity plugins
+        plain_out = self.tmp / 'plain_out'
+        plain_out.mkdir()
+        builtins_only = ResourceRegistry([
+            s for s in get_resource_registry().scanners
+            if s.name not in ('manifest_facts', 'code_dependencies')
+        ])
+        with use_resource_registry(builtins_only):
+            generate_distribution_caches(
+                str(self.index_dir / 'index-v4.yaml'),
+                dist_names=['testdistro'],
+                preclean=True,
+                ignore_remote=True,
+                config='extended',
+                output_dir=str(plain_out),
+                max_workers=1,
+            )
+        plain_gz = plain_out / 'testdistro-extended-cache.json.gz'
+        with self.assertRaises(RuntimeError):
+            cache_mod.check_required_resources(cache_mod.load_cache(plain_gz), plain_gz)
+
+        try:
+            os.chdir(plain_out)
+            rc = rosdistro_build_cache_main([
+                '--extended', '--ignore-remote', '--min-update-delta', '86400',
+                str(self.index_dir / 'index-v4.yaml'), 'testdistro',
+            ])
+        finally:
+            os.chdir(orig_cwd)
+        self.assertIn(rc, (0, None))
+        cache_mod.check_required_resources(cache_mod.load_cache(plain_gz), plain_gz)
 
 
 if __name__ == '__main__':

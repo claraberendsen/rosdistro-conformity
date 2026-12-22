@@ -209,7 +209,11 @@ def run(distro, *, index, state_root, sources_dir, offline=False, only=None, job
     picked, skipped = sources.sources(dist)
     if only:
         if 'core' in only:
-            only = (set(only) - {'core'}) | (core or set())
+            if core is None:
+                raise SystemExit(
+                    '--repos core requires --core-repos when running offline or with --cache'
+                )
+            only = (set(only) - {'core'}) | core
         missing = set(only) - set(picked) - set(skipped)
         if missing:
             raise SystemExit(f'not in {distro}/distribution.yaml: {", ".join(sorted(missing))}')

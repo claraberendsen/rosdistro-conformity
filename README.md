@@ -192,17 +192,18 @@ active ROS 2 distributions from local Format 3 cache files without network acces
 
 This package registers two `rosdistro.resource_scanners` plugins (`manifest_facts` and
 `code_dependencies`) for `rosdistro`'s Format 3 extended cache (`extended_cache_refactor`
-branch). Once both packages are installed in the same environment, `rosdistro_build_cache
---extended` automatically captures `manifest_facts`, `include_layout`, and
-`code_references` per package:
+branch of `ros-infrastructure/rosdistro`). Once both packages are installed in the same
+environment, `rosdistro_build_cache --extended` automatically discovers the plugins and
+captures `manifest_facts`, `include_layout`, and `code_references` per package:
 
 ```sh
-pip install -e /path/to/rosdistro -e .
-rosdistro_build_cache --extended index-v4.yaml rolling
+pip install "git+https://github.com/ros-infrastructure/rosdistro.git@extended_cache_refactor" -e .
+rosdistro_build_cache --extended /path/to/rosdistro/index-v4.yaml rolling
 python3 -m conformity run --cache ./rolling-extended-cache.json.gz --core-repos ./ros2.repos
 ```
 
-Running with `--cache` requires no repository checkouts and makes zero network calls.
+Running with `--cache` requires no repository checkouts and makes zero network calls (and
+reading an existing cache only needs `PyYAML`, not `rosdistro`).
 
 A run from an empty `state/` clones every repository of the distribution once (~3,200
 across the active distributions). Add `--discard-sources` to keep the disk small. With a
@@ -269,8 +270,9 @@ Workflow hardening:
 
 ```sh
 opa test policy                         # 46 policy tests
-python3 -m unittest discover tests      # 19 tests: extraction, manifest facts, conditions,
-                                        # symlink containment, maintainer-email privacy, the cache
+python3 -m unittest discover tests      # extraction, manifest facts, conditions, symlink
+                                        # containment, maintainer-email privacy, incremental
+                                        # pipeline, and extended rosdistro cache integration
 ```
 
 `tests/test_incremental.py` builds four local git repositories and a one-distribution
