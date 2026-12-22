@@ -69,6 +69,7 @@ jobs:
         env:
           DISTROS: ${{ inputs.distros }}
           FORCE: ${{ inputs.force && '--force' || '' }}
+          GIT_ALLOW_PROTOCOL: https   # the URLs come from rosdistro
         # DISTROS is split into words on purpose
         run: python3 -m conformity run --discard-sources $FORCE $DISTROS
 

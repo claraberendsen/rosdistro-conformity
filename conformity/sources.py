@@ -1,5 +1,6 @@
 """rosdistro distributions, their repositories' current commits, and checkouts."""
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -16,6 +17,12 @@ DEFAULT_INDEX = 'https://raw.githubusercontent.com/ros/rosdistro/master'
 # git ls-remote errors not worth retrying
 PERMANENT = ('not found', 'could not read Username', 'does not appear to be a git repository',
              'Authentication failed')
+# What a rosdistro entry may hold. Its values become git arguments and folder names, so
+# nothing may start with a dash (a git option) or leave its folder (../). file:// is for
+# local indexes and tests; the daily workflow only lets git use https.
+NAME = re.compile(r'[A-Za-z0-9_][A-Za-z0-9_.-]*')
+URL = re.compile(r'(https|file)://\S+')
+VERSION = re.compile(r'[A-Za-z0-9_][A-Za-z0-9_./+-]*')
 DEFAULT_CORE = 'https://raw.githubusercontent.com/ros2/ros2/{distro}/ros2.repos'
 
 
@@ -41,7 +48,7 @@ def active_distros(index):
     """ROS 2 distributions that aren't end-of-life (rolling and prereleases included)."""
     distributions = yaml.safe_load(index_file(index, 'index-v4.yaml'))['distributions']
     return sorted(name for name, d in distributions.items()
-                  if d.get('distribution_type') == 'ros2'
+                  if NAME.fullmatch(name) and d.get('distribution_type') == 'ros2'
                   and d.get('distribution_status') != 'end-of-life')
 
 
@@ -63,6 +70,17 @@ def core_repositories(location, dist):
             if u in by_url}
 
 
+def invalid(name, src):
+    """Why a git source entry can't be used safely, or None."""
+    if not NAME.fullmatch(name):
+        return 'invalid repository name'
+    if not URL.fullmatch(str(src.get('url'))):
+        return 'invalid source url (only https is supported)'
+    if src.get('version') is not None and not VERSION.fullmatch(str(src['version'])):
+        return 'invalid source version'
+    return None
+
+
 def sources(dist):
     """{name: {url, version}} for git sources; {name: reason} for the rest."""
     picked, skipped = {}, {}
@@ -72,6 +90,8 @@ def sources(dist):
             skipped[name] = 'no source entry'
         elif src.get('type') != 'git':
             skipped[name] = f'source type {src.get("type")}'
+        elif invalid(name, src):
+            skipped[name] = invalid(name, src)
         else:
             picked[name] = {'url': src['url'], 'version': src.get('version')}
     return picked, skipped
@@ -96,7 +116,7 @@ def remote_head(url, version):
     """(commit, None) for the branch or tag, or (None, error). No clone needed."""
     refs = [f'refs/heads/{version}', f'refs/tags/{version}'] if version else ['HEAD']
     for attempt in range(3):  # many parallel requests: GitHub drops a few, retry those
-        res = git('ls-remote', url, *refs, timeout=120)
+        res = git('ls-remote', '--', url, *refs, timeout=120)
         if res.returncode == 0 or any(m in res.stderr for m in PERMANENT):
             break
         time.sleep(2 + 4 * attempt)
@@ -130,7 +150,7 @@ def checkout(path, url, version, commit=None):
             return commit, None
         same = git('remote', 'get-url', 'origin', cwd=path).stdout.strip()
         if _norm_url(same) == _norm_url(url):
-            res = git('fetch', '--quiet', '--depth', '1', '--no-tags', 'origin',
+            res = git('fetch', '--quiet', '--depth', '1', '--no-tags', '--', 'origin',
                       version or 'HEAD', cwd=path)
             if res.returncode == 0:
                 res = git('checkout', '--quiet', '--force', 'FETCH_HEAD', cwd=path)
@@ -142,7 +162,7 @@ def checkout(path, url, version, commit=None):
     args = ['clone', '--quiet', '--depth', '1', '--no-tags']
     if version:
         args += ['--branch', version]
-    res = git(*args, url, str(path))
+    res = git(*args, '--', url, str(path))
     if res.returncode != 0:
         shutil.rmtree(path, ignore_errors=True)
         return None, _error(res, 'git clone failed')
