@@ -10,7 +10,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import findings as naming, pipeline, site, sources
+from . import cache as cache_mod, findings as naming, pipeline, site, sources
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -26,6 +26,9 @@ def main(argv=None):
 
     p = sub.add_parser('run', help='check distributions, reading only what changed')
     p.add_argument('distros', nargs='*', help='default: every active ROS 2 distribution')
+    p.add_argument('--cache', metavar='PATH',
+                   help='Format 3 rosdistro extended cache file, directory, or {distro} template '
+                        '(runs completely offline without git checkouts or network access)')
     p.add_argument('--sources', default=str(ROOT / 'ws' / '{distro}'),
                    help='where clones live; {distro} is replaced (default: ws/{distro})')
     p.add_argument('--discard-sources', action='store_true',
@@ -44,6 +47,8 @@ def main(argv=None):
     p.add_argument('--out', default=str(ROOT / '_site'), help='output folder (default: _site/)')
 
     p = sub.add_parser('active', help='list active ROS 2 distributions')
+    p.add_argument('--cache', metavar='PATH',
+                   help='discover active ROS 2 distributions from local Format 3 rosdistro cache(s)')
     p.add_argument('--json', action='store_true')
 
     p = sub.add_parser('check', help='fail on deny findings not in the baseline')
@@ -53,12 +58,15 @@ def main(argv=None):
     state = Path(args.state)
 
     if args.command == 'active':
-        names = sources.active_distros(args.index)
+        names = cache_mod.discover_distros(args.cache) if args.cache else sources.active_distros(args.index)
         print(json.dumps(names) if args.json else '\n'.join(names))
         return 0
 
     if args.command == 'run':
-        distros = args.distros or sources.active_distros(args.index)
+        if args.cache:
+            distros = args.distros or cache_mod.discover_distros(args.cache)
+        else:
+            distros = args.distros or sources.active_distros(args.index)
         only = set(args.repos.split(',')) if args.repos else None
         status = 0
         for d in distros:
@@ -66,7 +74,7 @@ def main(argv=None):
                 pipeline.run(d, index=args.index, state_root=state, sources_dir=args.sources,
                              offline=args.offline, only=only, jobs=args.jobs,
                              discard=args.discard_sources, force=args.force,
-                             core_repos=args.core_repos)
+                             core_repos=args.core_repos, cache=args.cache)
             except Exception as e:  # one broken distribution doesn't stop the others
                 print(f'conformity: {d} failed: {e}', file=sys.stderr)
                 status = 1

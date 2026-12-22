@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rosdistro-conformity"
+version = "0.1.0"
+description = "REP 149 and dependency conformity checks for ROS 2 distributions"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "Apache-2.0"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.entry-points."rosdistro.resource_scanners"]
+manifest_facts = "conformity.rosdistro_scanners:ManifestFactsScanner"
+code_dependencies = "conformity.rosdistro_scanners:CodeDependencyScanner"
+
+[tool.setuptools.packages.find]
+include = ["conformity*"]

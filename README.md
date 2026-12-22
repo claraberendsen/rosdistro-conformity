@@ -175,16 +175,34 @@ Global options go before the command:
 
 | Option | |
 |---|---|
+| `--cache PATH` | Format 3 extended rosdistro cache file, directory, or `{distro}` template (runs completely offline without git checkouts or network access) |
 | `--sources DIR` | where clones live, `{distro}` replaced (default `ws/{distro}`) |
 | `--discard-sources` | delete each clone once read |
 | `--offline` | no network: take the commits of the clones in `--sources` as they are |
 | `--repos a,b\|core` | check only these repositories; the others keep their cached results |
-| `--core-repos FILE\|URL` | `.repos` file listing the core repositories (default: ros2/ros2 `ros2.repos` on the distribution's branch) |
+| `--core-repos FILE\|URL` | `.repos` file listing the core repositories (default: ros2/ros2 `ros2.repos` on the distribution's branch; skipped when `--cache` or `--offline` is used without `--core-repos`) |
 | `--force` | read every repository again |
 | `--jobs N` | parallel git operations (default 16; `ls-remote` uses twice that) |
 
 `site` and `check` take distributions as arguments (default: every distribution in
-`state/`); `site --out DIR` changes the output folder.
+`state/`); `site --out DIR` changes the output folder. `active --cache PATH` discovers
+active ROS 2 distributions from local Format 3 cache files without network access.
+
+### Running from an extended rosdistro cache (offline)
+
+This package registers two `rosdistro.resource_scanners` plugins (`manifest_facts` and
+`code_dependencies`) for `rosdistro`'s Format 3 extended cache (`extended_cache_refactor`
+branch). Once both packages are installed in the same environment, `rosdistro_build_cache
+--extended` automatically captures `manifest_facts`, `include_layout`, and
+`code_references` per package:
+
+```sh
+pip install -e /path/to/rosdistro -e .
+rosdistro_build_cache --extended index-v4.yaml rolling
+python3 -m conformity run --cache ./rolling-extended-cache.json.gz --core-repos ./ros2.repos
+```
+
+Running with `--cache` requires no repository checkouts and makes zero network calls.
 
 A run from an empty `state/` clones every repository of the distribution once (~3,200
 across the active distributions). Add `--discard-sources` to keep the disk small. With a
