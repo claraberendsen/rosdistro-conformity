@@ -181,7 +181,10 @@ class ManifestTest(unittest.TestCase):
         self.assertEqual(m['license'], [['Apache-2.0', 'LICENSE', True, 7], ['MIT', 'MISSING', False, 8]])
         self.assertEqual(m['url'], [['docs', 9]])
         self.assertEqual(m['deps'][0], ['build_depend', 'genmsg', None, {'version_gte': '1.1', 'version_lt': '2.0'}, 10])
-        self.assertEqual(m['bad_conditions'], [['exec_depend', '($ROS_VERSION == 2', 'unbalanced parenthesis', 11]])
+        self.assertEqual(len(m['bad_conditions']), 1)
+        tag, expr, msg, line = m['bad_conditions'][0]
+        self.assertEqual((tag, expr, line), ('exec_depend', '($ROS_VERSION == 2', 11))
+        self.assertIn('failed to parse', msg)
         self.assertEqual(m['group_depend'], [['rosidl_interface_packages', None, 12]])
         self.assertEqual(m['build_type'], [['ament_cmake', None, 15]])
         self.assertEqual(m['architecture_independent'], 16)
@@ -208,6 +211,11 @@ class ManifestTest(unittest.TestCase):
         self.assertEqual(pkg['build_type'], 'ament_cmake')
         humble, _ = attribute.merge_packages({'repo': {'packages': packages}}, conditions.ros2_env('humble'))
         self.assertEqual(humble['pkg']['deps']['test'], ['old_test'])
+
+    def test_conditions_reject_invalid_syntax_and_default_active(self):
+        for bad in ('', 'foo', '$A == 1 == 1', '($ROS_VERSION == 2'):
+            self.assertIsNotNone(conditions.error(bad))
+            self.assertTrue(conditions.active(bad, {'ROS_VERSION': '2'}))
 
     def test_maintainer_email_is_kept_only_as_valid_or_not(self):
         packages, _ = self.manifest(MANIFEST.format(name='pkg', deps='').replace(
