@@ -8,11 +8,13 @@ Checks every source repository of the active ROS 2 distributions against
 `package.xml` doesn't declare. The results are published daily as a static website:
 **https://claraberendsen.github.io/rosdistro-conformity/**
 
-A run is incremental. `state/` keeps one JSON file per repository with the commit it was
-last checked at, its packages and its findings. Each run asks every repository for its
-current commit (`git ls-remote`, no clone), reads only the repositories that moved, and
-evaluates only the packages they affect. On rolling with nothing changed, a run takes
-about 30 s. The git history of `state/` is the history of every repository's results.
+A run is incremental and driven by a Format 3 extended `rosdistro` cache built with this
+package's `rosdistro.resource_scanners` plugins (`extended_cache_refactor` branch of
+`ros-infrastructure/rosdistro`). `state/` keeps one JSON file per repository with the
+commit it was last checked at, its packages and its findings. Each run reads only the
+repositories that moved in the cache and evaluates only the packages they affect — no git
+checkouts or network access during evaluation. The git history of `state/` is the history
+of every repository's results.
 
 ## The rules
 
@@ -93,11 +95,12 @@ build of the whole distribution meets these cycles.
 ## How it works
 
 ```
-python3 -m conformity run
-  1  git ls-remote every repository             no clone; compare with state/<d>/repos/<r>.json
-  2  clone + read only repositories that moved  extract.py: package.xml deps, include/ layout,
-                                                msg/srv/action, raw references (find_package,
-                                                #include, file:line, build|test)
+rosdistro_build_cache --extended <index-v4.yaml> <distro ...>
+  0  merge public/local extended caches and run rosdistro_scanners.py plugins to populate
+     manifest_facts, include_layout, and code_references in *-extended-cache.json.gz
+python3 -m conformity run --cache <path>
+  1  load Format 3 extended cache(s) and verify conformity scanner resources are present
+  2  read only repositories whose commit, URL, branch, or extractor changed
   3  attribute over the whole distribution      attribute.py, cached data only (seconds): which
                                                 package owns include/<prefix>/, evidence,
                                                 declared graph, fingerprint per package
@@ -149,72 +152,51 @@ results are kept and marked with `error`. The site shows them as stale.
 
 ## Use it
 
-Needs Python 3.8+, git, and [OPA](https://www.openpolicyagent.org/docs/latest/#running-opa)
-on `PATH` (CI uses OPA v1.23.3). Install the Python requirements (PyYAML) with:
+Needs Python 3.8+, `rosdistro` (`extended_cache_refactor` branch), `catkin_pkg`, `PyYAML`,
+and [OPA](https://www.openpolicyagent.org/docs/latest/#running-opa) on `PATH` (CI uses
+OPA v1.23.3; `git` is only needed when `rosdistro_build_cache` falls back to cloning).
+Install the package and its `rosdistro.resource_scanners` plugins (`manifest_facts` and
+`code_dependencies`) with:
 
 ```sh
-pip install -r requirements.txt
+pip install -r requirements.txt -e .
 ```
 
+Build (or extend a public) Format 3 extended cache, then evaluate completely offline:
+
 ```sh
-python3 -m conformity active                    # humble jazzy lyrical rolling
-python3 -m conformity run                       # every active ROS 2 distribution
-python3 -m conformity run rolling --repos core  # check only the ROS 2 core repositories
-python3 -m conformity site                      # writes _site/; open _site/index.html
-python3 -m conformity check                     # exit 1 on deny findings not in baseline/
+rosdistro_build_cache --extended \
+  https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml \
+  rolling
+python3 -m conformity active --cache .                                          # list active ROS 2 distros
+python3 -m conformity run --cache ./rolling-extended-cache.json.gz --core-repos ./ros2.repos
+python3 -m conformity site                                                      # writes _site/; open _site/index.html
+python3 -m conformity check                                                     # exit 1 on deny findings not in baseline/
 ```
+
+When pointing `rosdistro_build_cache` at an index with published `extended_distribution_cache`
+URLs, it automatically downloads and reuses the public cache's release packages and rosdep
+data, enriches source repositories locally with the conformity plugins, and merges both
+local and remote caches incrementally on subsequent runs.
 
 Global options go before the command:
 
 | Option | |
 |---|---|
-| `--index DIR\|URL` | local ros/rosdistro clone or raw URL (default: GitHub master) |
 | `--state DIR` | state folder (default `state/`) |
 
 `run` options:
 
 | Option | |
 |---|---|
-| `--cache PATH` | Format 3 extended rosdistro cache file, directory, or `{distro}` template (runs completely offline without git checkouts or network access) |
-| `--sources DIR` | where clones live, `{distro}` replaced (default `ws/{distro}`) |
-| `--discard-sources` | delete each clone once read |
-| `--offline` | no network: take the commits of the clones in `--sources` as they are |
-| `--repos a,b\|core` | check only these repositories; the others keep their cached results |
-| `--core-repos FILE\|URL` | `.repos` file, URL, or `{distro}` template listing the core repositories (default: ros2/ros2 `ros2.repos` on the distribution's branch; skipped when `--cache` or `--offline` is used without `--core-repos`) |
+| `--cache PATH` | *(required)* Format 3 extended rosdistro cache file, directory, or `{distro}` template (runs offline without git checkouts) |
+| `--repos a,b\|core` | check only these repositories; the others keep their cached results (`core` requires `--core-repos`) |
+| `--core-repos FILE\|URL` | `.repos` file, URL, or `{distro}` template listing the core repositories |
 | `--force` | read every repository again |
-| `--jobs N` | parallel git operations (default 16; `ls-remote` uses twice that) |
 
 `site` and `check` take distributions as arguments (default: every distribution in
 `state/`); `site --out DIR` changes the output folder. `active --cache PATH` discovers
 active ROS 2 distributions from local Format 3 cache files without network access.
-
-### Running from an extended rosdistro cache (offline)
-
-This package registers two `rosdistro.resource_scanners` plugins (`manifest_facts` and
-`code_dependencies`) for `rosdistro`'s Format 3 extended cache (`extended_cache_refactor`
-branch of `ros-infrastructure/rosdistro`). Once both packages are installed in the same
-environment, `rosdistro_build_cache --extended` automatically discovers the plugins and
-captures `manifest_facts`, `include_layout`, and `code_references` per package:
-
-```sh
-pip install "git+https://github.com/ros-infrastructure/rosdistro.git@extended_cache_refactor" -e .
-rosdistro_build_cache --extended \
-  https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml \
-  rolling
-python3 -m conformity run --cache ./rolling-extended-cache.json.gz --core-repos ./ros2.repos
-```
-
-When pointing `rosdistro_build_cache` at an index with published `extended_distribution_cache`
-URLs, it automatically downloads and reuses the public cache's release packages and rosdep
-data, enriches source repositories locally with the conformity plugins, and merges both
-local and remote caches incrementally on subsequent runs. Running with `--cache` requires
-no repository checkouts and makes zero network calls (and reading an existing cache only
-needs `PyYAML`, not `rosdistro`).
-
-A run from an empty `state/` clones every repository of the distribution once (~3,200
-across the active distributions). Add `--discard-sources` to keep the disk small. With a
-local rosdistro clone and existing clones in `--sources`, `--offline` builds `state/`
-without network access.
 
 The pages carry their data inline, so `_site/index.html` also opens straight from disk.
 
@@ -234,23 +216,22 @@ Every view can be limited to the ROS 2 core (repositories in ros2/ros2 `ros2.rep
 
 ## GitHub Actions and Pages
 
-- `.github/workflows/conformity.yml` runs daily and on demand (with optional
-  distributions and `force` inputs). It:
-  1. runs the check with `--discard-sources`
-  2. commits `state/` to `main` (`state: N repository files changed`)
-  3. builds `_site/` and deploys it to Pages
+- `.github/workflows/conformity.yml` runs daily (on `claraberendsen/rosdistro-conformity`)
+  and on demand via `workflow_dispatch` (including dry-runs on forks). Following
+  `ros-infrastructure/rosdistro`'s `build_cache.yaml` pattern, it:
+  1. `build-cache` restores local `*-extended-cache.json.gz` files from GitHub Actions
+     cache, merges them with the public extended caches in `index-v4.yaml`, enriches
+     source repositories with conformity's scanner plugins, saves the updated caches back
+     to Actions cache, and uploads a staged cache artifact (with `ros2.repos` manifests)
+  2. `check` downloads the staged artifact, runs `conformity run --cache` offline, commits
+     `state/` to `main` (upstream only), and builds `_site/`
+  3. `deploy` publishes `_site/` to GitHub Pages (upstream only)
 
   If one distribution fails, the others are still committed and published, and the run
   is marked failed.
-- `.github/workflows/conformity-cache.yml` runs the same check and site build using the
-  Format 3 extended rosdistro cache instead of cloning repositories directly (dry-run:
-  read-only permissions, no `state/` commit/push and no GitHub Pages upload/deploy).
-  Following `ros-infrastructure/rosdistro`'s `build_cache.yaml` pattern, its `build-cache`
-  job persists local `*-extended-cache.json.gz` files in GitHub Actions cache, extends
-  public caches with conformity's scanner plugins, and uploads a staged cache artifact
-  consumed offline by the `check` job.
-- `.github/workflows/tests.yml` runs the policy tests and the Python tests on pushes to
-  `main` and on pull requests.
+- `.github/workflows/tests.yml` installs `rosdistro` (`extended_cache_refactor`), the
+  package, and OPA, verifies scanner plugin discovery, and runs the policy and Python
+  tests on pushes to `main` and on pull requests.
 
 One-time setup:
 1. Settings → Pages → Build and deployment: set Source to **GitHub Actions**.
@@ -261,11 +242,10 @@ One-time setup:
 ## Security and privacy
 
 The daily job reads about 3,200 third-party repositories, so it treats them as untrusted:
-- Cloned repositories are read as data, never built or executed, and deleted after
-  reading (`--discard-sources`).
-- The extractor never follows a symlink out of a cloned repository
-  (`inside()` in `conformity/extract.py`), so a link can't make it read other files on
-  the machine.
+- Repositories are read as data via `rosdistro`'s manifest providers (GitHub API/tarball
+  prefetch, GitLab API, or temporary shallow git clones), never built or executed.
+- Symlink containment (blocking escapes outside the repository root and reads inside
+  `.git/`) is enforced by `rosdistro`'s manifest providers (`tree.py`, `git.py`, `github.py`).
 - No third-party source code is committed: `state/` holds only manifest facts,
   dependency names with `file:line`, and findings.
 - Maintainer emails are stored only as valid or invalid (`true`/`false`), never the
@@ -288,8 +268,9 @@ python3 -m unittest discover tests      # extraction, manifest facts, conditions
                                         # pipeline, and extended rosdistro cache integration
 ```
 
-`tests/test_incremental.py` builds four local git repositories and a one-distribution
-rosdistro index, then checks:
+`tests/test_cache.py` builds four local git repositories and a one-distribution
+rosdistro index, generates a real Format 3 extended cache with the scanner plugins, and
+checks:
 - a second run reads and evaluates nothing, and rewrites no file
 - when a dependency's manifest changes, the package depending on it is evaluated again
   without its repository being read, and its warn becomes a deny in the change log
@@ -305,9 +286,10 @@ rosdistro index, then checks:
 ## Layout
 
 ```
-conformity/   extract.py (one repository) · attribute.py (whole distribution, fingerprints)
-              conditions.py (REP 149 condition expressions) · findings.py (naming)
-              sources.py (rosdistro, ls-remote, checkout) · pipeline.py (a run) · site.py
+conformity/   rosdistro_scanners.py (rosdistro.resource_scanners plugins)
+              extract.py (pure XML/CMake/C++ parsers) · cache.py (Format 3 cache loader)
+              conditions.py (catkin_pkg.condition wrapper) · attribute.py (attribution, fingerprints)
+              findings.py (naming) · pipeline.py (incremental run) · site.py
 policy/       conformity.rego: dependency rules · rep149.rego: REP 149 manifest rules · tests
 conventions/  aggregators: packages whose exports count as declared (ament_cmake, ...)
 baseline/     deny findings accepted for now, for `check`
