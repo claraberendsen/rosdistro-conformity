@@ -34,7 +34,7 @@ from rosdistro.manifest_provider.engine import ManifestProvider, ManifestSession
 from rosdistro.manifest_provider.github import github_source_manifest_provider
 from rosdistro.source_repository_specification import SourceRepositorySpecification
 
-from conformity import cache as cache_mod, extract, pipeline, site
+from conformity import cache as cache_mod, pipeline, site
 from conformity.__main__ import main as cli_main
 from conformity.rosdistro_scanners import CodeDependencyScanner, ManifestFactsScanner
 
@@ -111,32 +111,13 @@ def _registry_with_conformity_scanners():
     return ResourceRegistry(scanners)
 
 
-class ScannerParityTest(unittest.TestCase):
-    """Tree-based rosdistro scanners must match extract.extract_repo() identically."""
+class ScannerTest(unittest.TestCase):
+    """Tree-based rosdistro scanners populate valid Format 3 extended cache resources."""
 
     def setUp(self):
-        self._tmp = tempfile.TemporaryDirectory()
-        self.tmp = Path(self._tmp.name)
         self.registry = _registry_with_conformity_scanners()
 
-    def tearDown(self):
-        self._tmp.cleanup()
-
-    def _populate_files(self, repo_dir, files):
-        for rel, content in files.items():
-            p = repo_dir / rel
-            p.parent.mkdir(parents=True, exist_ok=True)
-            if isinstance(content, bytes):
-                p.write_bytes(content)
-            else:
-                p.write_text(textwrap.dedent(content))
-
-    def _run_both(self, files, repo_name='my_repo'):
-        repo_dir = self.tmp / repo_name
-        repo_dir.mkdir(exist_ok=True)
-        self._populate_files(repo_dir, files)
-        disk_extracted = extract.extract_repo(repo_dir, repo_name)
-
+    def _run_scanner(self, files, repo_name='my_repo'):
         mem_files = {
             k: (v if isinstance(v, bytes) else textwrap.dedent(v))
             for k, v in files.items()
@@ -189,7 +170,7 @@ class ScannerParityTest(unittest.TestCase):
         )
         self.assertIsNone(error)
         self.assertEqual(commit, '1' * 40)
-        return disk_extracted, cached_extracted, provider, v3
+        return cached_extracted, provider, v3
 
     def test_multi_package_repo_exact_parity_and_prefetch(self):
         files = {
@@ -262,10 +243,41 @@ class ScannerParityTest(unittest.TestCase):
             'test_msgs_pkg/include/test_msgs_pkg/h.hpp': '#include <lib/lib.hpp>\n',
         }
 
-        disk, cached, provider, v3 = self._run_both(files)
-        self.assertEqual(disk['packages'], cached['packages'])
-        self.assertEqual(disk['problems'], [])
+        cached, provider, v3 = self._run_scanner(files)
         self.assertEqual(cached['problems'], [])
+        self.assertEqual(sorted(cached['packages']), ['app_pkg', 'test_msgs_pkg'])
+        app = cached['packages']['app_pkg']
+        self.assertEqual(app['path'], 'my_repo/app_pkg')
+        self.assertTrue(app['compiles'])
+        self.assertFalse(app['interface'])
+        self.assertEqual(
+            app['include'],
+            {
+                'app_pkg': {'dirs': ['detail'], 'files': True},
+                'custom_ns': {'dirs': ['sub'], 'files': False},
+            },
+        )
+        self.assertEqual(
+            app['refs'],
+            [
+                ['find_package', 'rclcpp', 'my_repo/app_pkg/CMakeLists.txt:4', 'build'],
+                ['find_package', 'ament_cmake_gtest', 'my_repo/app_pkg/CMakeLists.txt:7', 'test'],
+                ['include', 'rclcpp/rclcpp.hpp', 'my_repo/app_pkg/include/app_pkg/public.hpp:2', 'build'],
+                ['include', 'rcl/rcl.h', 'my_repo/app_pkg/src/app.cpp:3', 'build'],
+                ['include', 'gtest/gtest.h', 'my_repo/app_pkg/test/test_app.cpp:1', 'test'],
+                ['include', 'std_msgs/msg/string.hpp', 'my_repo/app_pkg/test/test_app.cpp:2', 'test'],
+            ],
+        )
+        tpkg = cached['packages']['test_msgs_pkg']
+        self.assertTrue(tpkg['interface'])
+        self.assertFalse(tpkg['compiles'])
+        self.assertEqual(
+            tpkg['refs'],
+            [
+                ['find_package', 'lib', 'my_repo/test_msgs_pkg/CMakeLists.txt:2', 'test'],
+                ['include', 'lib/lib.hpp', 'my_repo/test_msgs_pkg/include/test_msgs_pkg/h.hpp:1', 'test'],
+            ],
+        )
 
         # Privacy: email address must NOT appear in manifest_facts
         mf = v3['repositories']['my_repo']['packages']['app_pkg']['source']['manifest_facts']
@@ -296,13 +308,23 @@ class ScannerParityTest(unittest.TestCase):
             'include/root_pkg/api.hpp': '#include <rcl/node.h>\n',
             'src/main.cpp': '#include <root_pkg/api.hpp>\n#include <rcutils/logging.h>\n',
         }
-        disk, cached, _, v3 = self._run_both(files, repo_name='root_repo')
-        self.assertEqual(disk['packages'], cached['packages'])
+        cached, _, v3 = self._run_scanner(files, repo_name='root_repo')
+        pkg = cached['packages']['root_pkg']
+        self.assertEqual(pkg['path'], 'root_repo')
+        self.assertTrue(pkg['compiles'])
+        self.assertEqual(
+            pkg['refs'],
+            [
+                ['find_package', 'rclcpp', 'root_repo/CMakeLists.txt:1', 'build'],
+                ['include', 'rcl/node.h', 'root_repo/include/root_pkg/api.hpp:1', 'build'],
+                ['include', 'rcutils/logging.h', 'root_repo/src/main.cpp:2', 'build'],
+            ],
+        )
         # Stored manifest_facts keeps folder=None for repo-name independence
         mf = v3['repositories']['root_repo']['packages']['root_pkg']['source']['manifest_facts']
         self.assertIsNone(mf['folder'])
-        # Resolved package manifest uses repo_name as folder (matching extract_repo)
-        self.assertEqual(cached['packages']['root_pkg']['manifest']['folder'], 'root_repo')
+        # Resolved package manifest uses repo_name as folder
+        self.assertEqual(pkg['manifest']['folder'], 'root_repo')
 
     def test_binary_cpp_file_does_not_abort_scan(self):
         files = {
@@ -730,7 +752,7 @@ class CachePipelineTest(unittest.TestCase):
         warn = self.repo_state(self.state_cache, 'app')['findings']['app']['warn']
         self.assertEqual([w[:2] for w in warn], [['transitive-only', 'lib']])
 
-    def test_git_provider_symlink_containment_parity(self):
+    def test_git_provider_symlink_containment(self):
         secret = self.tmp / 'secret.hpp'
         secret.write_text('#include <leaked_secret/top_secret.hpp>\n')
         d = self.upstream / 'symrepo'
@@ -753,8 +775,13 @@ class CachePipelineTest(unittest.TestCase):
         data = cache_mod.load_cache(cache_path)
         _, cached_ext, err = cache_mod.extract_repo_from_cache('symrepo', data['repositories']['symrepo'])
         self.assertIsNone(err)
-        disk_ext = extract.extract_repo(d, 'symrepo')
-        self.assertEqual(cached_ext['packages'], disk_ext['packages'])
+        self.assertEqual(
+            cached_ext['packages']['sympkg']['refs'],
+            [
+                ['include', 'std_msgs/msg/string.hpp', 'symrepo/sympkg/src/in_repo_link.hpp:1', 'build'],
+                ['include', 'rclcpp/rclcpp.hpp', 'symrepo/sympkg/src/main.cpp:1', 'build'],
+            ],
+        )
         self.assertNotIn('leaked_secret', json.dumps(cached_ext))
 
     def test_cli_extended_preset_auto_discovery_and_backfill(self):

@@ -1,14 +1,23 @@
 #!/usr/bin/env python3
-"""Extraction + attribution on small temporary repositories (ported from the quickstart).
+"""Extraction, condition, and attribution tests backed by pure parsers and rosdistro scanners.
 
 Usage: python3 -m unittest discover tests
 """
-import tempfile
 import textwrap
 import unittest
-from pathlib import Path
 
-from conformity import attribute, conditions, extract
+from rosdistro import (
+    CacheConfig,
+    CachedSourceManifestProvider,
+    DistributionCache,
+    ResourceRegistry,
+    get_resource_registry,
+    use_resource_registry,
+)
+from rosdistro.manifest_provider.engine import ManifestProvider, ManifestSession
+
+from conformity import attribute, cache as cache_mod, conditions, extract
+from conformity.rosdistro_scanners import CodeDependencyScanner, ManifestFactsScanner
 
 MANIFEST = """<?xml version="1.0"?>
 <package format="3">
@@ -22,31 +31,82 @@ MANIFEST = """<?xml version="1.0"?>
 """
 
 
-def write(path, text):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(textwrap.dedent(text))
+class _MemorySession(ManifestSession):
+    def __init__(self, files):
+        self._files = dict(files)
+        self.ref = '1' * 40
+
+    def list_files(self):
+        return list(self._files)
+
+    def read_file(self, path):
+        return self._files.get(path.replace('\\', '/').strip('/'))
+
+
+class _MemoryProvider(ManifestProvider):
+    name = 'memory'
+
+    def __init__(self, files):
+        self._files = dict(files)
+
+    def accepts(self, repo):
+        return True
+
+    def open(self, query):
+        return _MemorySession(self._files)
+
+
+def _scan_repo(files, repo_name='repo'):
+    base = get_resource_registry()
+    scanners = list(base.scanners)
+    if base.get_package_resource('manifest_facts') is None:
+        scanners.append(ManifestFactsScanner())
+    if base.get_package_resource('code_references') is None:
+        scanners.append(CodeDependencyScanner())
+    dist_data = {
+        'type': 'distribution',
+        'version': 2,
+        'repositories': {
+            repo_name: {'source': {'type': 'git', 'url': f'https://example.com/{repo_name}.git', 'version': 'main'}}
+        },
+    }
+    with use_resource_registry(ResourceRegistry(scanners)):
+        cfg = CacheConfig({
+            'source_package_resources': {
+                'package.xml': True,
+                'manifest_facts': True,
+                'include_layout': True,
+                'code_references': True,
+            }
+        })
+        dc = DistributionCache('rolling', distribution_file_data=dist_data, config=cfg)
+        repo_spec = dc.distribution_file.repositories[repo_name].source_repository
+        CachedSourceManifestProvider(dc, [_MemoryProvider(files)])(repo_spec)
+        v3 = dc.get_data(version=3)
+    _, extracted, err = cache_mod.extract_repo_from_cache(repo_name, v3['repositories'][repo_name])
+    assert err is None, err
+    return extracted
 
 
 class ExtractTest(unittest.TestCase):
 
     def setUp(self):
-        self._tmp = tempfile.TemporaryDirectory()
-        self.src = Path(self._tmp.name)
         # lib provides include/lib/, used by the packages under test
-        write(self.src / 'lib/package.xml', MANIFEST.format(name='lib', deps=''))
-        write(self.src / 'lib/include/lib/lib.hpp', '#pragma once\n')
+        self.files = {
+            'lib/package.xml': MANIFEST.format(name='lib', deps=''),
+            'lib/include/lib/lib.hpp': '#pragma once\n',
+        }
 
-    def tearDown(self):
-        self._tmp.cleanup()
+    def write(self, rel, text):
+        self.files[rel] = textwrap.dedent(text)
 
     def package(self, name, cmake, deps='<test_depend>lib</test_depend>'):
-        write(self.src / name / 'package.xml', MANIFEST.format(name=name, deps=deps))
-        write(self.src / name / 'CMakeLists.txt', cmake)
-        write(self.src / name / 'include' / name / 'helper.hpp', '#include <lib/lib.hpp>\n')
+        self.write(f'{name}/package.xml', MANIFEST.format(name=name, deps=deps))
+        self.write(f'{name}/CMakeLists.txt', cmake)
+        self.write(f'{name}/include/{name}/helper.hpp', '#include <lib/lib.hpp>\n')
 
     def scan(self):
-        """Evidence for the whole folder, as if it were one repository named 'repo'."""
-        packages = extract.extract_repo(self.src, 'repo')['packages']
+        packages = _scan_repo(self.files, 'repo')['packages']
         owners = attribute.include_owners(packages)
         return [e for n, info in sorted(packages.items())
                 for e in attribute.evidence_of(n, info, owners)]
@@ -102,57 +162,47 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(kinds, {'build'})
 
     def test_generated_headers_belong_to_the_package_named_like_them(self):
-        # msgs has no include/ in its source (headers are generated at build time), and
-        # another package ships a copy of them: includes still mean msgs
-        write(self.src / 'msgs/package.xml', MANIFEST.format(name='msgs', deps=''))
-        write(self.src / 'msgs/msg/Thing.msg', 'int32 x\n')
-        write(self.src / 'copier/package.xml', MANIFEST.format(name='copier', deps=''))
-        write(self.src / 'copier/include/msgs/msg/thing.hpp', '#pragma once\n')
-        write(self.src / 'msgs/include/msgs/helpers.hpp', '#pragma once\n')  # some hand-written too
-        write(self.src / 'user/package.xml', MANIFEST.format(name='user', deps=''))
-        write(self.src / 'user/src/user.cpp', '#include <msgs/msg/thing.hpp>\n')
+        self.write('msgs/package.xml', MANIFEST.format(name='msgs', deps=''))
+        self.write('msgs/msg/Thing.msg', 'int32 x\n')
+        self.write('copier/package.xml', MANIFEST.format(name='copier', deps=''))
+        self.write('copier/include/msgs/msg/thing.hpp', '#pragma once\n')
+        self.write('msgs/include/msgs/helpers.hpp', '#pragma once\n')
+        self.write('user/package.xml', MANIFEST.format(name='user', deps=''))
+        self.write('user/src/user.cpp', '#include <msgs/msg/thing.hpp>\n')
         deps = {(e['dep'], e['confidence']) for e in self.scan() if e['pkg'] == 'user'}
         self.assertEqual(deps, {('msgs', 'high')})
 
     def test_prefix_shipped_by_namesake_and_another_package_is_ambiguous(self):
-        # depthai and depthai_v3 both ship include/depthai/
         for name in ('depthai', 'depthai_v3'):
-            write(self.src / name / 'package.xml', MANIFEST.format(name=name, deps=''))
-            write(self.src / name / 'include/depthai/device.hpp', '#pragma once\n')
-        write(self.src / 'driver/package.xml', MANIFEST.format(name='driver', deps=''))
-        write(self.src / 'driver/src/driver.cpp', '#include <depthai/device.hpp>\n')
+            self.write(f'{name}/package.xml', MANIFEST.format(name=name, deps=''))
+            self.write(f'{name}/include/depthai/device.hpp', '#pragma once\n')
+        self.write('driver/package.xml', MANIFEST.format(name='driver', deps=''))
+        self.write('driver/src/driver.cpp', '#include <depthai/device.hpp>\n')
         deps = {(e['dep'], e['confidence']) for e in self.scan() if e['pkg'] == 'driver'}
         self.assertEqual(deps, {('depthai', 'ambiguous')})
 
     def test_metapackage_does_not_own_its_name_as_prefix(self):
-        # moveit (no include/, no msg/) vs. moveit_core keeping moveit/ in a nested include/
-        write(self.src / 'moveit/package.xml', MANIFEST.format(name='moveit', deps=''))
-        write(self.src / 'moveit_core/package.xml', MANIFEST.format(name='moveit_core', deps=''))
-        write(self.src / 'moveit_core/robot_model/include/moveit/robot_model/model.hpp', '#pragma once\n')
-        write(self.src / 'user/package.xml', MANIFEST.format(name='user', deps=''))
-        write(self.src / 'user/src/user.cpp', '#include <moveit/robot_model/model.hpp>\n')
+        self.write('moveit/package.xml', MANIFEST.format(name='moveit', deps=''))
+        self.write('moveit_core/package.xml', MANIFEST.format(name='moveit_core', deps=''))
+        self.write('moveit_core/robot_model/include/moveit/robot_model/model.hpp', '#pragma once\n')
+        self.write('user/package.xml', MANIFEST.format(name='user', deps=''))
+        self.write('user/src/user.cpp', '#include <moveit/robot_model/model.hpp>\n')
         self.assertEqual([e for e in self.scan() if e['pkg'] == 'user'], [])
 
 
 class ManifestTest(unittest.TestCase):
     """The REP 149 facts the extractor records for the policy."""
 
-    def setUp(self):
-        self._tmp = tempfile.TemporaryDirectory()
-        self.src = Path(self._tmp.name)
-
-    def tearDown(self):
-        self._tmp.cleanup()
-
     def manifest(self, text, files=()):
-        write(self.src / 'folder' / 'package.xml', text)
-        for f in files:
-            write(self.src / 'folder' / f, 'x\n')
-        result = extract.extract_repo(self.src, 'repo')
-        return result['packages'], result['problems']
+        xml = textwrap.dedent(text)
+        file_set = set(files)
+        name, info = extract.parse_manifest_xml(xml, folder='folder', license_exists=file_set.__contains__)
+        cpp_paths = extract.cpp_source_paths(files)
+        info['compiles'] = extract.has_cpp_sources(cpp_paths)
+        return {name: info}
 
     def test_facts_with_line_numbers(self):
-        packages, _ = self.manifest("""\
+        packages = self.manifest("""\
             <?xml version="1.0"?>
             <package format="3">
               <name>pkg</name>
@@ -191,7 +241,7 @@ class ManifestTest(unittest.TestCase):
         self.assertTrue(info['compiles'])
 
     def test_conditions_decide_what_applies(self):
-        packages, _ = self.manifest("""\
+        packages = self.manifest("""\
             <package format="3">
               <name>pkg</name>
               <depend condition="$ROS_VERSION == 1">roscpp</depend>
@@ -204,12 +254,12 @@ class ManifestTest(unittest.TestCase):
               </export>
             </package>
         """)
-        merged, _ = attribute.merge_packages({'repo': {'packages': packages}}, conditions.ros2_env('rolling'))
+        merged, _ = attribute.merge_packages({'repo': {'packages': {k: {**v, 'path': f'repo/{k}'} for k, v in packages.items()}}}, conditions.ros2_env('rolling'))
         pkg = merged['pkg']
         self.assertEqual(pkg['deps'], {'build': ['rclcpp'], 'run': ['rclcpp'], 'test': []})
         self.assertEqual(pkg['groups'], ['plugins'])
         self.assertEqual(pkg['build_type'], 'ament_cmake')
-        humble, _ = attribute.merge_packages({'repo': {'packages': packages}}, conditions.ros2_env('humble'))
+        humble, _ = attribute.merge_packages({'repo': {'packages': {k: {**v, 'path': f'repo/{k}'} for k, v in packages.items()}}}, conditions.ros2_env('humble'))
         self.assertEqual(humble['pkg']['deps']['test'], ['old_test'])
 
     def test_conditions_reject_invalid_syntax_and_default_active(self):
@@ -218,7 +268,7 @@ class ManifestTest(unittest.TestCase):
             self.assertTrue(conditions.active(bad, {'ROS_VERSION': '2'}))
 
     def test_maintainer_email_is_kept_only_as_valid_or_not(self):
-        packages, _ = self.manifest(MANIFEST.format(name='pkg', deps='').replace(
+        packages = self.manifest(MANIFEST.format(name='pkg', deps='').replace(
             '<maintainer email="x@example.com">x</maintainer>',
             '<maintainer email="x@example.com">A</maintainer>'
             '<maintainer email="not an email">B</maintainer>'
@@ -227,67 +277,10 @@ class ManifestTest(unittest.TestCase):
                          [['A', True], ['B', False], ['C', False]])
         self.assertNotIn('example.com', repr(packages))
 
-    def test_unparseable_manifest_is_a_problem_not_a_package(self):
-        packages, problems = self.manifest('<package><name>pkg</name>')
-        self.assertEqual(packages, {})
-        self.assertIn('invalid XML', problems[0])
-
-
-
-class SymlinkTest(unittest.TestCase):
-    """A cloned repository is untrusted: nothing outside it is read, listed or probed."""
-
-    def setUp(self):
-        self._tmp = tempfile.TemporaryDirectory()
-        base = Path(self._tmp.name)
-        self.repo = base / 'repo'
-        # Outside the repository, like the checkout's .git/config with its token
-        self.secret = base / 'outside'
-        write(self.secret / 'config', '#include <leaked/token.hpp>\nfind_package(leaked_token)\n')
-        write(self.secret / 'leaked_dir/x.h', '')
-        write(self.secret / 'pkg/package.xml', MANIFEST.format(name='leaked_pkg', deps=''))
-        write(self.secret / 'pkg/src/a.cpp', '#include <leaked/token.hpp>\n')
-
-    def tearDown(self):
-        self._tmp.cleanup()
-
-    def link(self, rel, target):
-        path = self.repo / rel
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.symlink_to(target)
-
-    def test_symlinks_out_of_the_repository_are_not_followed(self):
-        write(self.repo / 'pkg/package.xml', MANIFEST.format(name='pkg', deps='').replace(
-            '<license>Apache-2.0</license>',
-            '<license file="LICENSE">Apache-2.0</license>'))
-        write(self.repo / 'pkg/src/ok.cpp', '#include <inside/fine.hpp>\n')
-        self.link('pkg/LICENSE', self.secret / 'config')                # license file
-        self.link('pkg/CMakeLists.txt', self.secret / 'config')         # CMake
-        self.link('pkg/src/evil.cpp', self.secret / 'config')           # a source file
-        self.link('pkg/include', self.secret)                           # include/ layout
-        self.link('elsewhere', self.secret / 'pkg')                     # a package dir
-        self.link('bad/package.xml', self.secret / 'pkg/package.xml')   # a manifest
-        result = extract.extract_repo(self.repo, 'repo')
-        self.assertEqual(sorted(result['packages']), ['pkg'])
-        pkg = result['packages']['pkg']
-        self.assertEqual(pkg['refs'], [['include', 'inside/fine.hpp', 'repo/pkg/src/ok.cpp:1', 'build']])
-        self.assertEqual(pkg['include'], {})
-        self.assertFalse(pkg['manifest']['license'][0][2])
-        self.assertEqual(len(result['problems']), 1)
-        self.assertIn('symlink out of the repository', result['problems'][0])
-        self.assertNotIn('leaked', repr(result))
-
-    def test_symlinks_inside_the_repository_still_work(self):
-        write(self.repo / 'pkg/package.xml', MANIFEST.format(name='pkg', deps='').replace(
-            '<license>Apache-2.0</license>',
-            '<license file="LICENSE">Apache-2.0</license>'))
-        write(self.repo / 'LICENSE.txt', 'x\n')
-        write(self.repo / 'shared/a.cpp', '#include <dep/dep.hpp>\n')
-        self.link('pkg/LICENSE', self.repo / 'LICENSE.txt')
-        self.link('pkg/src/a.cpp', self.repo / 'shared/a.cpp')
-        pkg = extract.extract_repo(self.repo, 'repo')['packages']['pkg']
-        self.assertTrue(pkg['manifest']['license'][0][2])
-        self.assertEqual([r[1] for r in pkg['refs']], ['dep/dep.hpp'])
+    def test_unparseable_manifest_raises_manifest_error(self):
+        with self.assertRaises(extract.ManifestError) as ctx:
+            extract.parse_manifest_xml('<package><name>pkg</name>', folder='folder')
+        self.assertIn('invalid XML', str(ctx.exception))
 
 
 if __name__ == '__main__':
