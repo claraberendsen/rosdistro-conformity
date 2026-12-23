@@ -6,9 +6,11 @@ needs (distribution metadata, repository commits, failure records, package manif
 with original line numbers, ``include/`` layouts, and static CMake/C++ references), so
 evaluating a distribution requires neither git checkouts nor network access.
 """
-import gzip
-import json
 from pathlib import Path
+
+import yaml
+from rosdistro import CacheConfig
+from rosdistro.distribution_cache import load_cache_data
 
 REQUIRED_RESOURCES = ('manifest_facts', 'include_layout', 'code_references')
 
@@ -18,12 +20,9 @@ def load_cache(path):
     path = Path(path).expanduser()
     if not path.is_file():
         raise FileNotFoundError(f'rosdistro cache not found: {path}')
-    raw = path.read_bytes()
-    if path.suffix == '.gz' or raw[:2] == b'\x1f\x8b':
-        raw = gzip.decompress(raw)
     try:
-        data = json.loads(raw.decode('utf-8'))
-    except (UnicodeDecodeError, ValueError) as e:
+        data = load_cache_data(path.read_bytes(), filename=path.name)
+    except (OSError, UnicodeDecodeError, ValueError, yaml.YAMLError) as e:
         raise ValueError(f'unreadable rosdistro cache {path}: {e}') from None
     if not isinstance(data, dict) or data.get('type') != 'cache':
         raise ValueError(f'{path} is not a rosdistro cache file')
@@ -99,12 +98,8 @@ def discover_distros(cache_spec):
 
 def check_required_resources(data, path=None):
     """Verify the cache was built with the conformity resource scanner plugins enabled."""
-    cfg = data.get('config') if isinstance(data.get('config'), dict) else {}
-    src_res = cfg.get('source_package_resources') if isinstance(cfg.get('source_package_resources'), dict) else {}
-    missing = [
-        res for res in REQUIRED_RESOURCES
-        if not (isinstance(src_res.get(res), dict) and src_res[res].get('enabled'))
-    ]
+    cfg = CacheConfig.from_cache_data(data)
+    missing = [res for res in REQUIRED_RESOURCES if not cfg.is_source_resource_enabled(res)]
     if missing:
         where = f' ({path})' if path else ''
         raise RuntimeError(

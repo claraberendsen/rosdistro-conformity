@@ -21,8 +21,9 @@ import sys
 import tempfile
 import time
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
-from datetime import datetime, timezone
 from pathlib import Path
+
+from rosdistro.common import format_utc_timestamp
 
 from . import attribute, cache as cache_mod, conditions, extract, findings as naming, sources
 
@@ -32,7 +33,7 @@ HISTORY = 200  # runs with changes kept in distro.json
 
 
 def now():
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
+    return format_utc_timestamp(strip_microseconds=True)
 
 
 def log(*args):
