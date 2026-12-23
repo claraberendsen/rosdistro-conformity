@@ -18,36 +18,25 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
 
+from jsonschema import Draft202012Validator
+from rosdistro import (
+    CacheConfig,
+    CachedSourceManifestProvider,
+    DistributionCache,
+    ResourceRegistry,
+    get_resource_registry,
+    reset_resource_registry,
+    use_resource_registry,
+)
+from rosdistro.cli.rosdistro_build_cache import main as rosdistro_build_cache_main
+from rosdistro.distribution_cache_generator import generate_distribution_caches
+from rosdistro.manifest_provider.engine import ManifestProvider, ManifestSession, fetch_source_cache
+from rosdistro.manifest_provider.github import github_source_manifest_provider
+from rosdistro.source_repository_specification import SourceRepositorySpecification
+
 from conformity import cache as cache_mod, extract, pipeline, site
 from conformity.__main__ import main as cli_main
-
-try:
-    import rosdistro
-    from rosdistro import (
-        CacheConfig,
-        CachedManifestProvider,
-        CachedSourceManifestProvider,
-        DistributionCache,
-        ResourceRegistry,
-        get_resource_registry,
-        reset_resource_registry,
-        use_resource_registry,
-    )
-    from rosdistro.cli.rosdistro_build_cache import main as rosdistro_build_cache_main
-    from rosdistro.distribution_cache_generator import generate_distribution_caches
-    from rosdistro.manifest_provider.engine import ManifestProvider, ManifestSession, fetch_source_cache
-    from rosdistro.manifest_provider.github import github_source_manifest_provider
-    from rosdistro.source_repository_specification import SourceRepositorySpecification
-    from conformity.rosdistro_scanners import CodeDependencyScanner, ManifestFactsScanner
-    HAS_ROSDISTRO_EXTENDED = True
-except ImportError:
-    HAS_ROSDISTRO_EXTENDED = False
-
-try:
-    from jsonschema import Draft202012Validator
-    HAS_JSONSCHEMA = True
-except ImportError:
-    HAS_JSONSCHEMA = False
+from conformity.rosdistro_scanners import CodeDependencyScanner, ManifestFactsScanner
 
 
 MANIFEST = """<?xml version="1.0"?>
@@ -76,41 +65,40 @@ def git(cwd, *args):
     )
 
 
-if HAS_ROSDISTRO_EXTENDED:
-    class _MemorySession(ManifestSession):
-        def __init__(self, files, ref='a' * 40, prefetched_log=None):
-            self._files = dict(files)
-            self.ref = ref
-            self._prefetched_log = prefetched_log
+class _MemorySession(ManifestSession):
+    def __init__(self, files, ref='a' * 40, prefetched_log=None):
+        self._files = dict(files)
+        self.ref = ref
+        self._prefetched_log = prefetched_log
 
-        def list_files(self):
-            return list(self._files.keys())
+    def list_files(self):
+        return list(self._files.keys())
 
-        def prefetch_files(self, paths):
-            if self._prefetched_log is not None:
-                self._prefetched_log.append(list(paths))
+    def prefetch_files(self, paths):
+        if self._prefetched_log is not None:
+            self._prefetched_log.append(list(paths))
 
-        def read_file(self, path):
-            norm = path.replace('\\', '/').strip('/')
-            val = self._files.get(norm)
-            if isinstance(val, bytes):
-                raise UnicodeDecodeError('utf-8', val, 0, 1, 'binary file')
-            return val
+    def read_file(self, path):
+        norm = path.replace('\\', '/').strip('/')
+        val = self._files.get(norm)
+        if isinstance(val, bytes):
+            raise UnicodeDecodeError('utf-8', val, 0, 1, 'binary file')
+        return val
 
 
-    class _MemoryProvider(ManifestProvider):
-        name = 'memory'
+class _MemoryProvider(ManifestProvider):
+    name = 'memory'
 
-        def __init__(self, files, ref='a' * 40):
-            self._files = dict(files)
-            self._ref = ref
-            self.prefetched = []
+    def __init__(self, files, ref='a' * 40):
+        self._files = dict(files)
+        self._ref = ref
+        self.prefetched = []
 
-        def accepts(self, repo):
-            return True
+    def accepts(self, repo):
+        return True
 
-        def open(self, query):
-            return _MemorySession(self._files, ref=self._ref, prefetched_log=self.prefetched)
+    def open(self, query):
+        return _MemorySession(self._files, ref=self._ref, prefetched_log=self.prefetched)
 
 
 def _registry_with_conformity_scanners():
@@ -123,7 +111,6 @@ def _registry_with_conformity_scanners():
     return ResourceRegistry(scanners)
 
 
-@unittest.skipUnless(HAS_ROSDISTRO_EXTENDED, 'needs extended rosdistro branch')
 class ScannerParityTest(unittest.TestCase):
     """Tree-based rosdistro scanners must match extract.extract_repo() identically."""
 
@@ -189,14 +176,13 @@ class ScannerParityTest(unittest.TestCase):
             CachedSourceManifestProvider(dist_cache, [provider])(repo_spec)
             v3 = dist_cache.get_data(version=3)
 
-        if HAS_JSONSCHEMA:
-            base_schema = json.loads(
-                pkgutil.get_data('rosdistro', 'rosdistro_cache_3.schema.json').decode('utf-8')
-            )
-            Draft202012Validator(base_schema).validate(v3)
-            composed_schema = self.registry.build_json_schema(base_schema)
-            Draft202012Validator.check_schema(composed_schema)
-            Draft202012Validator(composed_schema).validate(v3)
+        base_schema = json.loads(
+            pkgutil.get_data('rosdistro', 'rosdistro_cache_3.schema.json').decode('utf-8')
+        )
+        Draft202012Validator(base_schema).validate(v3)
+        composed_schema = self.registry.build_json_schema(base_schema)
+        Draft202012Validator.check_schema(composed_schema)
+        Draft202012Validator(composed_schema).validate(v3)
 
         commit, cached_extracted, error = cache_mod.extract_repo_from_cache(
             repo_name, v3['repositories'][repo_name]
@@ -452,10 +438,7 @@ class ScannerParityTest(unittest.TestCase):
         self.assertNotIn('raw_fallback/unused.hpp', targets)
 
 
-@unittest.skipUnless(
-    HAS_ROSDISTRO_EXTENDED and shutil.which('opa') and shutil.which('git'),
-    'needs extended rosdistro, opa, and git',
-)
+@unittest.skipUnless(shutil.which('opa') and shutil.which('git'), 'needs opa and git')
 class CachePipelineTest(unittest.TestCase):
     """End-to-end offline conformity pipeline using a real generated Format 3 rosdistro cache."""
 
@@ -490,7 +473,6 @@ class CachePipelineTest(unittest.TestCase):
             'lib': {'type': 'git', 'url': (self.upstream / 'lib').as_uri()}}}))
         self.cache_dir = self.tmp / 'caches'
         self.state_cache = self.tmp / 'state_cache'
-        self.state_git = self.tmp / 'state_git'
         self.registry = _registry_with_conformity_scanners()
 
     def tearDown(self):
@@ -552,22 +534,17 @@ class CachePipelineTest(unittest.TestCase):
         return self.cache_dir / 'testdistro-extended-cache.json.gz'
 
     def run_from_cache(self, cache_path, core_repos=None):
-        """Run conformity strictly offline: forbid urlopen and git invocations."""
+        """Run conformity strictly offline: forbid urlopen invocations."""
         def _no_network(*args, **kwargs):
             raise AssertionError(f'Network call forbidden in cache mode: {args} {kwargs}')
 
-        def _no_git(*args, **kwargs):
-            raise AssertionError(f'Git command forbidden in cache mode: {args} {kwargs}')
-
         with patch('urllib.request.urlopen', side_effect=_no_network), \
-                patch('conformity.sources.git', side_effect=_no_git):
+                patch('rosdistro.loader.urlopen', side_effect=_no_network):
             return pipeline.run(
                 'testdistro',
-                index='https://forbidden.invalid/rosdistro',
-                state_root=self.state_cache,
-                sources_dir=self.tmp / 'unused_ws' / '{distro}',
-                core_repos=core_repos,
                 cache=str(cache_path),
+                state_root=self.state_cache,
+                core_repos=core_repos,
             )
 
     def repo_state(self, state_root, repo):
@@ -577,31 +554,22 @@ class CachePipelineTest(unittest.TestCase):
         info = json.loads((state_root / 'testdistro' / 'distro.json').read_text())
         return {c['repo']: c for c in info['history'][0]['changes']}
 
-    def test_parity_with_git_checkout_and_strict_offline_execution(self):
+    def test_strict_offline_execution_and_site_build(self):
         cache_path = self.build_local_cache(preclean=True)
-
-        # Run both pipelines: full git checkout vs offline cache
-        pipeline.run(
-            'testdistro',
-            index=str(self.index_dir),
-            state_root=self.state_git,
-            sources_dir=self.tmp / 'ws' / '{distro}',
-            jobs=2,
-            core_repos=str(self.core),
-        )
         run_info = self.run_from_cache(cache_path, core_repos=str(self.core))
         self.assertEqual((run_info['read'], run_info['evaluated']), (4, 4))
         self.assertTrue(run_info['offline'])
         self.assertEqual(run_info['unreachable'], {})
-
-        for name in ('lib', 'mid', 'app', 'other'):
-            s_git = self.repo_state(self.state_git, name)
-            s_cache = self.repo_state(self.state_cache, name)
-            self.assertEqual(
-                {k: v for k, v in s_git.items() if k != 'updated'},
-                {k: v for k, v in s_cache.items() if k != 'updated'},
-                f'State mismatch for repo {name}',
-            )
+        self.assertEqual(
+            self.repo_state(self.state_cache, 'app')['findings']['app']['warn'][0][:3],
+            ['transitive-only', 'lib', 'build'],
+        )
+        self.assertEqual(
+            sum(self.repo_state(self.state_cache, r)['deny'] for r in ('lib', 'mid', 'app', 'other')),
+            0,
+        )
+        self.assertTrue(self.repo_state(self.state_cache, 'lib')['core'])
+        self.assertFalse(self.repo_state(self.state_cache, 'app')['core'])
 
         # Static site builds cleanly from cache-generated state
         out_site = self.tmp / '_site'
@@ -718,10 +686,8 @@ class CachePipelineTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             pipeline.run(
                 'other_distro',
-                index='',
-                state_root=self.state_cache,
-                sources_dir=self.tmp / 'unused',
                 cache=str(cache_path),
+                state_root=self.state_cache,
             )
         v2_path = self.tmp / 'v2-cache.json.gz'
         v2_path.write_bytes(gzip.compress(json.dumps({
@@ -735,13 +701,34 @@ class CachePipelineTest(unittest.TestCase):
         with self.assertRaises(SystemExit) as ctx:
             pipeline.run(
                 'testdistro',
-                index='',
-                state_root=self.state_cache,
-                sources_dir=self.tmp / 'unused',
-                only={'core'},
                 cache=str(cache_path),
+                state_root=self.state_cache,
+                only={'core'},
             )
         self.assertIn('--core-repos', str(ctx.exception))
+
+    def test_manifest_rule_finding_and_fix_are_logged(self):
+        cache_path = self.build_local_cache(preclean=True)
+        self.run_from_cache(cache_path)
+        d = self.upstream / 'other'
+        bad_xml = MANIFEST.format(name='other', deps='').replace(
+            '<license>Apache-2.0</license>', '<license file="MISSING">Apache-2.0</license>'
+        )
+        (d / 'other' / 'package.xml').write_text(bad_xml)
+        git(d, 'commit', '-q', '-am', 'missing license file')
+        cache_path = self.build_local_cache(preclean=False)
+        run = self.run_from_cache(cache_path)
+        self.assertEqual((run['read'], run['evaluated']), (1, 1))
+        deny = self.repo_state(self.state_cache, 'other')['findings']['other']['deny']
+        self.assertEqual(deny, [['license-file', 'MISSING', 'manifest', 'file not found', 'other/other/package.xml:7']])
+        self.assertEqual(self.last_changes(self.state_cache)['other']['deny_added'], ['other: license-file MISSING'])
+
+    def test_conditional_dependency_for_ros1_does_not_count(self):
+        self.change_manifest('app', 'app', '<depend>mid</depend><depend condition="$ROS_VERSION == 1">lib</depend>')
+        cache_path = self.build_local_cache(preclean=True)
+        self.run_from_cache(cache_path)
+        warn = self.repo_state(self.state_cache, 'app')['findings']['app']['warn']
+        self.assertEqual([w[:2] for w in warn], [['transitive-only', 'lib']])
 
     def test_git_provider_symlink_containment_parity(self):
         secret = self.tmp / 'secret.hpp'

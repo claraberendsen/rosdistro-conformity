@@ -1,8 +1,7 @@
-"""One incremental run over a distribution, with state/<distro>/ as the cache.
+"""One incremental run over a distribution from a Format 3 extended rosdistro cache.
 
-  1. Ask every repository for the commit of its branch (git ls-remote: no clone).
-  2. Check out and read only repositories whose commit, URL, branch or extractor changed.
-     Everyone else's packages and references come from their state file.
+  1. Load the local Format 3 extended rosdistro cache and verify conformity scanner data.
+  2. Read repositories whose commit, URL, branch, or extractor version changed.
   3. Attribute references to packages over the whole distribution (cheap, cached data).
   4. Evaluate the policy only for packages whose fingerprint changed: their own evidence
      or anything in their declared dependency closure. Others keep their findings.
@@ -14,18 +13,15 @@ state/<distro>/distro.json         last run and the history of changes
 """
 import hashlib
 import json
-import os
-import shutil
 import subprocess
 import sys
 import tempfile
 import time
-from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 from rosdistro.common import format_utc_timestamp
 
-from . import attribute, cache as cache_mod, conditions, extract, findings as naming, sources
+from . import attribute, cache as cache_mod, extract, findings as naming
 
 ROOT = Path(__file__).resolve().parent.parent
 POLICY_DIRS = [ROOT / 'policy', ROOT / 'conventions']
@@ -169,51 +165,27 @@ def evaluate(packages, evidence, check, graph):
 
 # ---- the run -------------------------------------------------------------------------
 
-def _extract(args):
-    path, name = args
-    try:
-        return extract.extract_repo(path, name)
-    except Exception as e:  # never let one odd repository stop the run
-        return {'packages': {}, 'problems': [f'extraction failed: {e!r}'], 'failed': True}
-
-
-def run(distro, *, index, state_root, sources_dir, offline=False, only=None, jobs=16,
-        discard=False, force=False, core_repos=None, cache=None):
+def run(distro, *, cache, state_root, only=None, force=False, core_repos=None):
     started, t0 = now(), time.monotonic()
     state_dir = Path(state_root) / distro
-    src_root = Path(str(sources_dir).format(distro=distro))
     log(f'== {distro}')
 
-    cache_path = None
-    cache_data = None
-    if cache is not None:
-        cache_path = cache_mod.resolve_cache_path(cache, distro)
-        cache_data = cache_mod.load_cache(cache_path)
-        cache_distro = cache_data.get('name')
-        if cache_distro and cache_distro != distro:
-            raise ValueError(f'cache {cache_path} is for {cache_distro!r}, not {distro!r}')
-        cache_mod.check_required_resources(cache_data, cache_path)
-        dist = cache_mod.distribution_from_cache(cache_data)
-        env = cache_mod.condition_env(cache_data, distro)
-        core_location = core_repos.format(distro=distro) if core_repos else None
-        core = sources.core_repositories(core_location, dist) if core_location else None
-    else:
-        dist = sources.load_distribution(index, distro)
-        env = conditions.ros2_env(distro)
-        if offline and not core_repos:
-            core_location = None
-            core = None
-        else:
-            core_location = (core_repos or sources.DEFAULT_CORE).format(distro=distro)
-            core = sources.core_repositories(core_location, dist)
+    cache_path = cache_mod.resolve_cache_path(cache, distro)
+    cache_data = cache_mod.load_cache(cache_path)
+    cache_distro = cache_data.get('name')
+    if cache_distro and cache_distro != distro:
+        raise ValueError(f'cache {cache_path} is for {cache_distro!r}, not {distro!r}')
+    cache_mod.check_required_resources(cache_data, cache_path)
+    dist = cache_mod.distribution_from_cache(cache_data)
+    env = cache_mod.condition_env(cache_data, distro)
+    core_location = core_repos.format(distro=distro) if core_repos else None
+    core = cache_mod.core_repositories(core_location, dist) if core_location else None
 
-    picked, skipped = sources.sources(dist)
+    picked, skipped = cache_mod.sources(dist)
     if only:
         if 'core' in only:
             if core is None:
-                raise SystemExit(
-                    '--repos core requires --core-repos when running offline or with --cache'
-                )
+                raise SystemExit('--repos core requires --core-repos')
             only = (set(only) - {'core'}) | core
         missing = set(only) - set(picked) - set(skipped)
         if missing:
@@ -223,83 +195,27 @@ def run(distro, *, index, state_root, sources_dir, offline=False, only=None, job
     states = load_states(state_dir)
     old = {n: json.dumps(s, sort_keys=True) for n, s in states.items()}
 
-    # 1 & 2. current commit and extracted packages/references
-    extracted = {}
-    if cache_data is not None:
-        log(f'  reading {len(check)} repositories from rosdistro cache ({cache_path})')
-        failed, todo = {}, []
-        cached_repos = cache_data.get('repositories') or {}
-        for name in check:
-            src, state = check[name], states.get(name)
-            repo_entry = cached_repos.get(name)
-            if not isinstance(repo_entry, dict):
-                failed[name] = 'not present in rosdistro cache'
-                continue
-            commit, result, error = cache_mod.extract_repo_from_cache(name, repo_entry)
-            if error:
-                failed[name] = error
-                continue
-            if force or not state or state.get('commit') != commit \
-                    or state.get('url') != src['url'] or state.get('version') != src['version'] \
-                    or state.get('extractor') != extract.VERSION:
-                todo.append((name, commit, result))
-        log(f'  {len(todo)} changed, {len(check) - len(todo) - len(failed)} unchanged, '
-            f'{len(failed)} unreachable')
-        extracted = {name: (commit, result) for name, commit, result in todo}
-    else:
-        # 1. current commit of every repository to check
-        log(f'  asking {len(check)} repositories for their commit'
-            + (' (offline: local clones)' if offline else ''))
-        if offline:
-            heads = {n: ((sources.local_head(src_root / n), None) if (src_root / n / '.git').is_dir()
-                         else (None, f'no clone in {src_root}')) for n in check}
-        else:
-            with ThreadPoolExecutor(max_workers=jobs * 2) as pool:
-                heads = dict(zip(check, pool.map(lambda n: sources.remote_head(
-                    check[n]['url'], check[n]['version']), check)))
-
-        failed, todo = {}, []
-        for name, (commit, error) in heads.items():
-            src, state = check[name], states.get(name)
-            if error:
-                failed[name] = error
-                continue
-            if force or not state or state.get('commit') != commit \
-                    or state.get('url') != src['url'] or state.get('version') != src['version'] \
-                    or state.get('extractor') != extract.VERSION:
-                todo.append((name, commit))
-        log(f'  {len(todo)} changed, {len(check) - len(todo) - len(failed)} unchanged, '
-            f'{len(failed)} unreachable')
-
-        # 2. check out and read the changed ones
-        if todo:
-            def fetch(item):
-                name, commit = item
-                if offline:
-                    return name, commit, None
-                got, error = sources.checkout(src_root / name, check[name]['url'],
-                                              check[name]['version'], commit)
-                return name, got, error
-
-            with ThreadPoolExecutor(max_workers=jobs) as pool:
-                fetched = list(pool.map(fetch, todo))
-            ready = []
-            for name, commit, error in fetched:
-                if error:
-                    failed[name] = error
-                else:
-                    ready.append((name, commit))
-            log(f'  reading {len(ready)} repositories')
-            with ProcessPoolExecutor(max_workers=os.cpu_count()) as pool:
-                results = pool.map(_extract, [(src_root / n, n) for n, _ in ready], chunksize=4)
-                for (name, commit), result in zip(ready, results):
-                    if result.pop('failed', False):
-                        failed[name] = result['problems'][0]
-                        continue
-                    extracted[name] = (commit, result)
-            if discard:
-                for name, _ in todo:
-                    shutil.rmtree(src_root / name, ignore_errors=True)
+    # 1 & 2. current commit and extracted packages/references from cache
+    log(f'  reading {len(check)} repositories from rosdistro cache ({cache_path})')
+    failed, todo = {}, []
+    cached_repos = cache_data.get('repositories') or {}
+    for name in check:
+        src, state = check[name], states.get(name)
+        repo_entry = cached_repos.get(name)
+        if not isinstance(repo_entry, dict):
+            failed[name] = 'not present in rosdistro cache'
+            continue
+        commit, result, error = cache_mod.extract_repo_from_cache(name, repo_entry)
+        if error:
+            failed[name] = error
+            continue
+        if force or not state or state.get('commit') != commit \
+                or state.get('url') != src['url'] or state.get('version') != src['version'] \
+                or state.get('extractor') != extract.VERSION:
+            todo.append((name, commit, result))
+    log(f'  {len(todo)} changed, {len(check) - len(todo) - len(failed)} unchanged, '
+        f'{len(failed)} unreachable')
+    extracted = {name: (commit, result) for name, commit, result in todo}
 
     for name, (commit, result) in extracted.items():
         src = check[name]
@@ -389,7 +305,7 @@ def run(distro, *, index, state_root, sources_dir, offline=False, only=None, job
     warn = sum(s['warn'] for s in states.values())
     last = {
         'started': started, 'finished': now(), 'seconds': round(time.monotonic() - t0, 1),
-        'offline': offline or cache_data is not None, 'checked': len(check), 'read': len(extracted),
+        'offline': True, 'checked': len(check), 'read': len(extracted),
         'evaluated': len(stale), 'packages': len(packages), 'deny': deny, 'warn': warn,
         'changed': len(changes), 'unreachable': failed,
     }
@@ -398,14 +314,12 @@ def run(distro, *, index, state_root, sources_dir, offline=False, only=None, job
         history = ([{'time': started, 'deny': deny, 'warn': warn, 'changes': changes}]
                    + history)[:HISTORY]
     info = {
-        'distro': distro, 'index': str(cache_path) if cache_path is not None else index,
+        'distro': distro, 'index': str(cache_path), 'cache': str(cache_path),
         'core_source': core_location,
         'core': sorted(core) if core is not None else None,
         'skipped': skipped, 'problems': dup_problems,
         'last_run': last, 'history': history,
     }
-    if cache_path is not None:
-        info['cache'] = str(cache_path)
     write_if_changed(distro_file, info)
     log(f'  {len(changes)} repositories changed; deny {deny}, warn {warn}; '
         f'{last["seconds"]} s')
