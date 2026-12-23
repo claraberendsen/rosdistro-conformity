@@ -194,7 +194,7 @@ def run(distro, *, index, state_root, sources_dir, offline=False, only=None, job
         cache_mod.check_required_resources(cache_data, cache_path)
         dist = cache_mod.distribution_from_cache(cache_data)
         env = cache_mod.condition_env(cache_data, distro)
-        core_location = core_repos
+        core_location = core_repos.format(distro=distro) if core_repos else None
         core = sources.core_repositories(core_location, dist) if core_location else None
     else:
         dist = sources.load_distribution(index, distro)
@@ -203,7 +203,7 @@ def run(distro, *, index, state_root, sources_dir, offline=False, only=None, job
             core_location = None
             core = None
         else:
-            core_location = core_repos or sources.DEFAULT_CORE.format(distro=distro)
+            core_location = (core_repos or sources.DEFAULT_CORE).format(distro=distro)
             core = sources.core_repositories(core_location, dist)
 
     picked, skipped = sources.sources(dist)

@@ -180,7 +180,7 @@ Global options go before the command:
 | `--discard-sources` | delete each clone once read |
 | `--offline` | no network: take the commits of the clones in `--sources` as they are |
 | `--repos a,b\|core` | check only these repositories; the others keep their cached results |
-| `--core-repos FILE\|URL` | `.repos` file listing the core repositories (default: ros2/ros2 `ros2.repos` on the distribution's branch; skipped when `--cache` or `--offline` is used without `--core-repos`) |
+| `--core-repos FILE\|URL` | `.repos` file, URL, or `{distro}` template listing the core repositories (default: ros2/ros2 `ros2.repos` on the distribution's branch; skipped when `--cache` or `--offline` is used without `--core-repos`) |
 | `--force` | read every repository again |
 | `--jobs N` | parallel git operations (default 16; `ls-remote` uses twice that) |
 
@@ -198,12 +198,18 @@ captures `manifest_facts`, `include_layout`, and `code_references` per package:
 
 ```sh
 pip install "git+https://github.com/ros-infrastructure/rosdistro.git@extended_cache_refactor" -e .
-rosdistro_build_cache --extended /path/to/rosdistro/index-v4.yaml rolling
+rosdistro_build_cache --extended \
+  https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml \
+  rolling
 python3 -m conformity run --cache ./rolling-extended-cache.json.gz --core-repos ./ros2.repos
 ```
 
-Running with `--cache` requires no repository checkouts and makes zero network calls (and
-reading an existing cache only needs `PyYAML`, not `rosdistro`).
+When pointing `rosdistro_build_cache` at an index with published `extended_distribution_cache`
+URLs, it automatically downloads and reuses the public cache's release packages and rosdep
+data, enriches source repositories locally with the conformity plugins, and merges both
+local and remote caches incrementally on subsequent runs. Running with `--cache` requires
+no repository checkouts and makes zero network calls (and reading an existing cache only
+needs `PyYAML`, not `rosdistro`).
 
 A run from an empty `state/` clones every repository of the distribution once (~3,200
 across the active distributions). Add `--discard-sources` to keep the disk small. With a
@@ -236,6 +242,13 @@ Every view can be limited to the ROS 2 core (repositories in ros2/ros2 `ros2.rep
 
   If one distribution fails, the others are still committed and published, and the run
   is marked failed.
+- `.github/workflows/conformity-cache.yml` runs the same check and site build using the
+  Format 3 extended rosdistro cache instead of cloning repositories directly (dry-run:
+  read-only permissions, no `state/` commit/push and no GitHub Pages upload/deploy).
+  Following `ros-infrastructure/rosdistro`'s `build_cache.yaml` pattern, its `build-cache`
+  job persists local `*-extended-cache.json.gz` files in GitHub Actions cache, extends
+  public caches with conformity's scanner plugins, and uploads a staged cache artifact
+  consumed offline by the `check` job.
 - `.github/workflows/tests.yml` runs the policy tests and the Python tests on pushes to
   `main` and on pull requests.
 

@@ -37,7 +37,7 @@ def main(argv=None):
                    help="no network: use the clones in --sources as they are")
     p.add_argument('--repos', help="comma-separated repository names, or 'core': check only these")
     p.add_argument('--core-repos', metavar='REPOS_FILE',
-                   help='vcs .repos file or URL listing the core repositories '
+                   help='vcs .repos file, URL, or {distro} template listing the core repositories '
                         '(default: ros2/ros2 ros2.repos on the distro branch)')
     p.add_argument('--force', action='store_true', help='read every repository again')
     p.add_argument('--jobs', type=int, default=16, help='parallel git operations (default: 16)')

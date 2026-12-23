@@ -673,13 +673,18 @@ class CachePipelineTest(unittest.TestCase):
             self.assertEqual(cache_mod.discover_distros(self.cache_dir), ['testdistro'])
             self.assertEqual(cache_mod.discover_distros(cache_path), ['testdistro'])
 
-            # CLI: run without distro name, passing single cache file
+            # CLI: run without distro name, passing single cache file and {distro} core-repos template
+            core_dir = self.tmp / 'core_tpl'
+            core_dir.mkdir()
+            shutil.copy2(self.core, core_dir / 'testdistro.repos')
             rc = cli_main([
                 '--state', str(self.state_cache),
                 'run', '--cache', str(cache_path),
+                '--core-repos', str(core_dir / '{distro}.repos'),
             ])
             self.assertEqual(rc, 0)
             self.assertTrue((self.state_cache / 'testdistro' / 'distro.json').is_file())
+            self.assertTrue(self.repo_state(self.state_cache, 'lib')['core'])
 
             # CLI: active from cache dir
             rc = cli_main(['active', '--cache', str(self.cache_dir)])
