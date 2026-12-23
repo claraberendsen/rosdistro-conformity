@@ -30,39 +30,9 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Python requirements and OPA
+      - name: Install Python dependencies and OPA
         run: |
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-          curl -fsSL -o "$RUNNER_TEMP/opa" \
-            "https://github.com/open-policy-agent/opa/releases/download/${OPA_VERSION}/opa_linux_amd64_static"
-          echo "${OPA_SHA256}  $RUNNER_TEMP/opa" | sha256sum --check --strict
-          chmod +x "$RUNNER_TEMP/opa"
-          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
-
-      # Skipped until the folder exists, so this workflow can land before the code
-      - name: Policy tests
-        if: hashFiles('policy/**') != ''
-        run: opa test policy
-
-      - name: Python tests
-        if: hashFiles('tests/**') != ''
-        run: python3 -m unittest discover -v tests
-
-  extended-cache:
-    name: Extended rosdistro cache tests
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
-        with:
-          persist-credentials: false
-
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
-        with:
-          python-version: '3.12'
-
-      - name: Install rosdistro (extended_cache_refactor), package, and OPA
-        run: |
-          pip install -r requirements.txt
+          set -euo pipefail
           pip install "git+https://github.com/ros-infrastructure/rosdistro.git@extended_cache_refactor" -e .
           curl -fsSL -o "$RUNNER_TEMP/opa" \
             "https://github.com/open-policy-agent/opa/releases/download/${OPA_VERSION}/opa_linux_amd64_static"
@@ -72,15 +42,19 @@ jobs:
 
       - name: Verify extended rosdistro plugin discovery
         run: |
-          python3 -c "
+          python3 - <<'PY'
           from rosdistro import CacheConfig, get_resource_registry
+
           reg = get_resource_registry()
           names = {s.name for s in reg.scanners}
           assert {'manifest_facts', 'code_dependencies'} <= names, names
           cfg = CacheConfig.from_input('extended')
           for res in ('manifest_facts', 'include_layout', 'code_references'):
               assert cfg['source_package_resources'][res]['enabled'], res
-          "
+          PY
 
-      - name: Python tests (with extended rosdistro)
+      - name: Policy tests
+        run: opa test policy
+
+      - name: Python tests
         run: python3 -m unittest discover -v tests
