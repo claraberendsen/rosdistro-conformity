@@ -1,0 +1,314 @@
+# Build extended rosdistro caches with conformity scanner plugins, then run conformity
+# and build the static site offline from those cached artifacts (no state/ commit or Pages upload).
+#
+# Follows the local GitHub Actions cache + staged cache artifact pattern from
+# ros-infrastructure/rosdistro's build_cache.yaml workflow:
+#   1. build-cache restores prior local *-extended-cache.json.gz files from actions/cache,
+#      merges them with the public extended caches referenced by index-v4.yaml, enriches
+#      source repositories with conformity's rosdistro.resource_scanners plugins, saves
+#      the updated caches back to actions/cache, and uploads a staged cache artifact.
+#   2. check downloads the staged cache artifact and runs `conformity run --cache` and
+#      `conformity site` without cloning repositories, committing state/, or uploading Pages.
+name: conformity (rosdistro cache)
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+    inputs:
+      distros:
+        description: 'Distributions, space-separated (empty: every active ROS 2 distribution)'
+        required: false
+        default: ''
+      index:
+        description: 'URL or local path to rosdistro index-v4.yaml'
+        required: false
+        default: 'https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml'
+      force:
+        description: 'Re-evaluate every repository from the cache (ignore state/)'
+        type: boolean
+        default: false
+      preclean:
+        description: 'Ignore saved local rosdistro cache and rebuild from scratch'
+        type: boolean
+        default: false
+      min_update_delta:
+        description: 'Minimum source cache age in seconds before revalidation (0 forces revalidation)'
+        required: false
+        default: '21600'
+      jobs:
+        description: 'Parallel worker threads for rosdistro_build_cache'
+        required: false
+        default: '16'
+      rosdistro_ref:
+        description: 'ros-infrastructure/rosdistro branch/ref to install'
+        required: false
+        default: 'extended_cache_refactor'
+
+permissions: {}
+
+concurrency:
+  group: conformity-cache-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  OPA_VERSION: v1.23.3
+  OPA_SHA256: eb9f15fa31dcef64b0becae753dbd3e27ec6fe7641748614d4ea7903af50bd1c
+  CACHE_KEY_PREFIX: rosdistro-conformity-extended-cache-v3-json-gz
+  CACHE_ARTIFACT_NAME: rosdistro-conformity-cache
+
+jobs:
+  build-cache:
+    name: Build extended rosdistro cache
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: read
+    outputs:
+      distros: ${{ steps.target-distros.outputs.distros }}
+    steps:
+      - name: Checkout rosdistro-conformity
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Checkout rosdistro
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          repository: ros-infrastructure/rosdistro
+          ref: ${{ inputs.rosdistro_ref || 'extended_cache_refactor' }}
+          path: _rosdistro_src
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Install rosdistro and conformity scanner plugins
+        run: |
+          set -euo pipefail
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -r requirements.txt "./_rosdistro_src" -e .
+          python3 - <<'PY'
+          from rosdistro import CacheConfig, get_resource_registry
+
+          reg = get_resource_registry()
+          names = {s.name for s in reg.scanners}
+          assert {'manifest_facts', 'code_dependencies'} <= names, names
+          cfg = CacheConfig.from_input('extended')
+          for res in ('manifest_facts', 'include_layout', 'code_references'):
+              assert cfg['source_package_resources'][res]['enabled'], res
+          print('Verified conformity resource scanner plugins:', sorted(names))
+          PY
+
+      - name: Resolve target distributions
+        id: target-distros
+        env:
+          INDEX: ${{ inputs.index || 'https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml' }}
+          DISTROS: ${{ inputs.distros }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          from rosdistro import get_index
+          from rosdistro.common import path_to_url
+
+          raw_distros = os.environ.get('DISTROS', '').strip()
+          if raw_distros:
+              distros = raw_distros.split()
+          else:
+              index_arg = os.environ['INDEX']
+              index_url = path_to_url(index_arg) if os.path.isfile(index_arg) else index_arg
+              index = get_index(index_url)
+              distros = sorted(
+                  name for name, d in index.distributions.items()
+                  if d.get('distribution_type') == 'ros2'
+                  and d.get('distribution_status') != 'end-of-life'
+              )
+          if not distros:
+              raise SystemExit('No target distributions resolved from index')
+          joined = ' '.join(distros)
+          print(f'Target distributions: {joined}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
+              out.write(f'distros={joined}\n')
+          PY
+
+      - name: Compute cache key
+        id: cache-key
+        env:
+          PREFIX: ${{ env.CACHE_KEY_PREFIX }}
+          INDEX: ${{ inputs.index || 'https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml' }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          hash_input() {
+            printf 'index=%s\n' "${INDEX}"
+            if [ -f "${INDEX}" ]; then
+              sha256sum "${INDEX}" | awk '{print $1}'
+            fi
+            sha256sum conformity/rosdistro_scanners.py conformity/extract.py conformity/conditions.py \
+              | awk '{print $1}'
+          }
+          h="$(hash_input | sha256sum | cut -c1-16)"
+          {
+            echo "hash=${h}"
+            echo "key=${PREFIX}-${h}-${RUN_ID}-${RUN_ATTEMPT}"
+            echo "restore_exact=${PREFIX}-${h}-"
+            echo "restore_any=${PREFIX}-"
+          } >> "${GITHUB_OUTPUT}"
+
+      - name: Restore local rosdistro extended cache
+        if: ${{ !(inputs.preclean || false) }}
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: _cache/*-extended-cache.json.gz
+          key: ${{ steps.cache-key.outputs.key }}
+          restore-keys: |
+            ${{ steps.cache-key.outputs.restore_exact }}
+            ${{ steps.cache-key.outputs.restore_any }}
+
+      - name: Build and extend rosdistro caches
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          INDEX: ${{ inputs.index || 'https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml' }}
+          DISTROS: ${{ steps.target-distros.outputs.distros }}
+          MIN_UPDATE_DELTA: ${{ inputs.min_update_delta || '21600' }}
+          JOBS: ${{ inputs.jobs || '16' }}
+          PRECLEAN: ${{ inputs.preclean || false }}
+        run: |
+          set -euo pipefail
+          mkdir -p _cache
+          index_arg="${INDEX}"
+          if [ -f "${INDEX}" ]; then
+            index_arg="$(realpath "${INDEX}")"
+          fi
+
+          args=(--extended)
+          [ -n "${MIN_UPDATE_DELTA}" ] && args+=(--min-update-delta "${MIN_UPDATE_DELTA}")
+          [ -n "${JOBS}" ] && args+=(--jobs "${JOBS}")
+          [ "${PRECLEAN}" = "true" ] && args+=(--preclean)
+          args+=("${index_arg}")
+
+          read -r -a distro_list <<< "${DISTROS}"
+          args+=("${distro_list[@]}")
+
+          (cd _cache && rosdistro_build_cache "${args[@]}")
+
+      - name: Check cache files before saving
+        id: check-cache
+        if: always()
+        run: |
+          if compgen -G "_cache/*-extended-cache.json.gz" > /dev/null; then
+            echo "has_files=true" >> "${GITHUB_OUTPUT}"
+          else
+            echo "has_files=false" >> "${GITHUB_OUTPUT}"
+          fi
+
+      - name: Save local rosdistro extended cache
+        if: always() && steps.check-cache.outputs.has_files == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: _cache/*-extended-cache.json.gz
+          key: ${{ steps.cache-key.outputs.key }}
+
+      - name: Stage local cache and core repository manifests
+        env:
+          DISTROS: ${{ steps.target-distros.outputs.distros }}
+        run: |
+          set -euo pipefail
+          mkdir -p _publish/core
+          copied=0
+          read -r -a distro_list <<< "${DISTROS}"
+          for d in "${distro_list[@]}"; do
+            src="_cache/${d}-extended-cache.json.gz"
+            if [ -f "${src}" ]; then
+              cp -p "${src}" "_publish/${d}-extended-cache.json.gz"
+              copied=$((copied + 1))
+            fi
+            curl -fsSL -o "_publish/core/${d}.repos" \
+              "https://raw.githubusercontent.com/ros2/ros2/${d}/ros2.repos" \
+              || rm -f "_publish/core/${d}.repos"
+          done
+          if [ "${copied}" -eq 0 ]; then
+            echo "::error::No extended cache files found to stage in _publish/"
+            exit 1
+          fi
+          ls -lh _publish _publish/core
+
+      - name: Upload staged cache artifact
+        id: upload-cache
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: ${{ env.CACHE_ARTIFACT_NAME }}
+          path: _publish
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  check:
+    name: Check distributions and build site (from cache)
+    needs: [build-cache]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout rosdistro-conformity
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Install Python requirements and OPA
+        run: |
+          set -euo pipefail
+          pip install -r requirements.txt
+          curl -fsSL -o "$RUNNER_TEMP/opa" \
+            "https://github.com/open-policy-agent/opa/releases/download/${OPA_VERSION}/opa_linux_amd64_static"
+          echo "${OPA_SHA256}  $RUNNER_TEMP/opa" | sha256sum --check --strict
+          chmod +x "$RUNNER_TEMP/opa"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Download staged cache artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          name: ${{ env.CACHE_ARTIFACT_NAME }}
+          path: _cache
+
+      - name: Check distributions (offline from cache)
+        id: run
+        continue-on-error: true
+        env:
+          DISTROS: ${{ needs.build-cache.outputs.distros }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: |
+          set -euo pipefail
+          read -r -a distro_list <<< "${DISTROS}"
+          args=(run --cache _cache --core-repos "_cache/core/{distro}.repos")
+          [ -n "${FORCE}" ] && args+=("${FORCE}")
+          args+=("${distro_list[@]}")
+          python3 -m conformity "${args[@]}"
+
+      - name: Summarize state changes (dry-run, no commit/push)
+        run: |
+          git status --short state | head -n 50
+          changed="$(git status --porcelain -- 'state/*/repos/*.json' | wc -l)"
+          echo "Repository state files modified: ${changed}"
+
+      - name: Build the site (no Pages upload/deploy)
+        run: |
+          set -euo pipefail
+          python3 -m conformity site --out _site
+          ls -lh _site
+
+      - name: Fail if a distribution failed
+        if: steps.run.outcome == 'failure'
+        run: |
+          echo "::error::at least one distribution could not be checked; see 'Check distributions (offline from cache)'"
+          exit 1

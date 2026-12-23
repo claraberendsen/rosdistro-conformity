@@ -175,16 +175,41 @@ Global options go before the command:
 
 | Option | |
 |---|---|
+| `--cache PATH` | Format 3 extended rosdistro cache file, directory, or `{distro}` template (runs completely offline without git checkouts or network access) |
 | `--sources DIR` | where clones live, `{distro}` replaced (default `ws/{distro}`) |
 | `--discard-sources` | delete each clone once read |
 | `--offline` | no network: take the commits of the clones in `--sources` as they are |
 | `--repos a,b\|core` | check only these repositories; the others keep their cached results |
-| `--core-repos FILE\|URL` | `.repos` file listing the core repositories (default: ros2/ros2 `ros2.repos` on the distribution's branch) |
+| `--core-repos FILE\|URL` | `.repos` file, URL, or `{distro}` template listing the core repositories (default: ros2/ros2 `ros2.repos` on the distribution's branch; skipped when `--cache` or `--offline` is used without `--core-repos`) |
 | `--force` | read every repository again |
 | `--jobs N` | parallel git operations (default 16; `ls-remote` uses twice that) |
 
 `site` and `check` take distributions as arguments (default: every distribution in
-`state/`); `site --out DIR` changes the output folder.
+`state/`); `site --out DIR` changes the output folder. `active --cache PATH` discovers
+active ROS 2 distributions from local Format 3 cache files without network access.
+
+### Running from an extended rosdistro cache (offline)
+
+This package registers two `rosdistro.resource_scanners` plugins (`manifest_facts` and
+`code_dependencies`) for `rosdistro`'s Format 3 extended cache (`extended_cache_refactor`
+branch of `ros-infrastructure/rosdistro`). Once both packages are installed in the same
+environment, `rosdistro_build_cache --extended` automatically discovers the plugins and
+captures `manifest_facts`, `include_layout`, and `code_references` per package:
+
+```sh
+pip install "git+https://github.com/ros-infrastructure/rosdistro.git@extended_cache_refactor" -e .
+rosdistro_build_cache --extended \
+  https://raw.githubusercontent.com/tfoote/rosdistro/refs/heads/master/index-v4.yaml \
+  rolling
+python3 -m conformity run --cache ./rolling-extended-cache.json.gz --core-repos ./ros2.repos
+```
+
+When pointing `rosdistro_build_cache` at an index with published `extended_distribution_cache`
+URLs, it automatically downloads and reuses the public cache's release packages and rosdep
+data, enriches source repositories locally with the conformity plugins, and merges both
+local and remote caches incrementally on subsequent runs. Running with `--cache` requires
+no repository checkouts and makes zero network calls (and reading an existing cache only
+needs `PyYAML`, not `rosdistro`).
 
 A run from an empty `state/` clones every repository of the distribution once (~3,200
 across the active distributions). Add `--discard-sources` to keep the disk small. With a
@@ -218,6 +243,13 @@ Every view can be limited to the ROS 2 core (repositories in ros2/ros2 `ros2.rep
 
   If one distribution fails, the others are still committed and published, and the run
   is marked failed.
+- `.github/workflows/conformity-cache.yml` runs the same check and site build using the
+  Format 3 extended rosdistro cache instead of cloning repositories directly (dry-run:
+  read-only permissions, no `state/` commit/push and no GitHub Pages upload/deploy).
+  Following `ros-infrastructure/rosdistro`'s `build_cache.yaml` pattern, its `build-cache`
+  job persists local `*-extended-cache.json.gz` files in GitHub Actions cache, extends
+  public caches with conformity's scanner plugins, and uploads a staged cache artifact
+  consumed offline by the `check` job.
 - `.github/workflows/tests.yml` runs the policy tests and the Python tests on pushes to
   `main` and on pull requests.
 
@@ -254,8 +286,9 @@ Workflow hardening:
 
 ```sh
 opa test policy                         # 46 policy tests
-python3 -m unittest discover tests      # 19 tests: extraction, manifest facts, conditions,
-                                        # symlink containment, maintainer-email privacy, the cache
+python3 -m unittest discover tests      # extraction, manifest facts, conditions, symlink
+                                        # containment, maintainer-email privacy, incremental
+                                        # pipeline, and extended rosdistro cache integration
 ```
 
 `tests/test_incremental.py` builds four local git repositories and a one-distribution
