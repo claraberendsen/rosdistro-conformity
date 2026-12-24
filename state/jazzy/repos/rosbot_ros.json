@@ -1,5 +1,5 @@
 {
- "commit": "7c1c8b33a6d5e188d7c05eaed6a0febc3ff53331",
+ "commit": "9291521c8b6075eed313ce63612889a3ec1b7b61",
  "core": false,
  "deny": 0,
  "extractor": 3,
@@ -12,19 +12,19 @@
   },
   "rosbot": {
    "deny": [],
-   "fingerprint": "2a556f885b57e7083c67",
+   "fingerprint": "9268bd6d0acf536de742",
    "unresolved": false,
    "warn": []
   },
   "rosbot_bringup": {
    "deny": [],
-   "fingerprint": "ab23072611a044294eee",
+   "fingerprint": "68df829043cfc43a6d14",
    "unresolved": false,
    "warn": []
   },
   "rosbot_controller": {
    "deny": [],
-   "fingerprint": "74a8eda5f37a93b6bccb",
+   "fingerprint": "3678685e2722b702253f",
    "unresolved": false,
    "warn": []
   },
@@ -36,17 +36,17 @@
   },
   "rosbot_gazebo": {
    "deny": [],
-   "fingerprint": "0c6f324bb1c25932956d",
+   "fingerprint": "0825a682ef5219eb1730",
    "unresolved": false,
    "warn": []
   },
   "rosbot_hardware_interfaces": {
    "deny": [],
-   "fingerprint": "f8b918d340e5ca335412",
+   "fingerprint": "ab2fd3ff98fc641902eb",
    "unresolved": false,
    "warn": [
-    ["transitive-only", "lifecycle_msgs", "test", "include", ["rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:30"], ["diff_drive_controller", "hardware_interface", "imu_sensor_broadcaster", "rclcpp_lifecycle", "ros2_control"]],
-    ["transitive-only", "sensor_msgs", "build", "include", ["rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:32", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:32", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:33", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:34"], ["diff_drive_controller", "hardware_interface", "imu_sensor_broadcaster", "ros2_control"]]
+    ["transitive-only", "lifecycle_msgs", "test", "include", ["rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:31"], ["diff_drive_controller", "hardware_interface", "imu_sensor_broadcaster", "rclcpp_lifecycle", "ros2_control"]],
+    ["transitive-only", "sensor_msgs", "build", "include", ["rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:32", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:39", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:34", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:35"], ["diff_drive_controller", "hardware_interface", "imu_sensor_broadcaster", "ros2_control"]]
    ]
   },
   "rosbot_joy": {
@@ -942,18 +942,18 @@
    "manifest": {
     "architecture_independent": null,
     "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 29]],
+    "build_type": [["ament_cmake", null, 30]],
     "children": {
      "author": 10,
-     "build_depend": 25,
+     "build_depend": 26,
      "buildtool_depend": 14,
      "depend": 16,
      "description": 6,
-     "export": 28,
+     "export": 29,
      "license": 8,
      "maintainer": 7,
      "name": 4,
-     "test_depend": 26,
+     "test_depend": 27,
      "version": 5
     },
     "deps": [
@@ -966,73 +966,80 @@
      ],
      [
       "depend",
-      "diff_drive_controller",
+      "diagnostic_msgs",
       null,
       {},
       16
      ],
      [
       "depend",
-      "hardware_interface",
+      "diff_drive_controller",
       null,
       {},
       17
      ],
      [
       "depend",
-      "imu_sensor_broadcaster",
+      "hardware_interface",
       null,
       {},
       18
      ],
      [
       "depend",
-      "rclcpp",
+      "imu_sensor_broadcaster",
       null,
       {},
       19
      ],
      [
       "depend",
-      "rclcpp_lifecycle",
+      "rclcpp",
       null,
       {},
       20
      ],
      [
       "depend",
-      "realtime_tools",
+      "rclcpp_lifecycle",
       null,
       {},
       21
      ],
      [
       "depend",
-      "ros2_control",
+      "realtime_tools",
       null,
       {},
       22
      ],
      [
       "depend",
-      "std_msgs",
+      "ros2_control",
       null,
       {},
       23
+     ],
+     [
+      "depend",
+      "std_msgs",
+      null,
+      {},
+      24
      ],
      [
       "build_depend",
       "pluginlib",
       null,
       {},
-      25
+      26
      ],
      [
       "test_depend",
       "ament_cmake_gtest",
       null,
       {},
-      26
+      27
      ]
     ],
     "description": [[true, 6]],
@@ -1050,7 +1057,7 @@
     "version": [["1.3.1", null, 5]]
    },
    "path": "rosbot_ros/rosbot_hardware_interfaces",
-   "refs": [["find_package", "ament_cmake", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:14", "build"], ["find_package", "hardware_interface", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:15", "build"], ["find_package", "std_msgs", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:16", "build"], ["find_package", "pluginlib", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:17", "build"], ["find_package", "rclcpp", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:18", "build"], ["find_package", "rclcpp_lifecycle", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:19", "build"], ["find_package", "realtime_tools", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:20", "build"], ["find_package", "ament_cmake_gtest", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:59", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:20", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:21", "build"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:22", "build"], ["include", "hardware_interface/handle.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:24", "build"], ["include", "hardware_interface/sensor_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:25", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:26", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:27", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:29", "build"], ["include", "realtime_tools/realtime_thread_safe_box.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:30", "build"], ["include", "sensor_msgs/msg/imu.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:20", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:21", "build"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:22", "build"], ["include", "hardware_interface/handle.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:24", "build"], ["include", "hardware_interface/system_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:25", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:26", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:27", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:29", "build"], ["include", "realtime_tools/realtime_thread_safe_box.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:30", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:32", "build"], ["include", "std_msgs/msg/float32_multi_array.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:33", "build"], ["include", "rclcpp/logging.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:21", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:171", "build"], ["include", "rclcpp/logging.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:24", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:352", "build"], ["include", "gtest/gtest.h", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:19", "test"], ["include", "hardware_interface/types/hardware_component_params.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:28", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:29", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:30", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:31", "test"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:32", "test"], ["include", "sensor_msgs/msg/imu.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:33", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:34", "test"], ["include", "gtest/gtest.h", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:20", "test"], ["include", "hardware_interface/sensor_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:25", "test"], ["include", "hardware_interface/system_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:26", "test"], ["include", "pluginlib/class_loader.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:27", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:28", "test"]]
+   "refs": [["find_package", "ament_cmake", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:14", "build"], ["find_package", "diagnostic_msgs", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:15", "build"], ["find_package", "hardware_interface", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:16", "build"], ["find_package", "std_msgs", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:17", "build"], ["find_package", "pluginlib", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:18", "build"], ["find_package", "rclcpp", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:19", "build"], ["find_package", "rclcpp_lifecycle", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:20", "build"], ["find_package", "realtime_tools", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:21", "build"], ["find_package", "ament_cmake_gtest", "rosbot_ros/rosbot_hardware_interfaces/CMakeLists.txt:61", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:20", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:21", "build"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:22", "build"], ["include", "hardware_interface/handle.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:24", "build"], ["include", "hardware_interface/sensor_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:25", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:26", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:27", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:29", "build"], ["include", "realtime_tools/realtime_thread_safe_box.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:30", "build"], ["include", "sensor_msgs/msg/imu.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_imu_sensor.hpp:32", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:26", "build"], ["include", "rclcpp_lifecycle/node_interfaces/lifecycle_node_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:27", "build"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:28", "build"], ["include", "hardware_interface/handle.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:30", "build"], ["include", "hardware_interface/system_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:31", "build"], ["include", "hardware_interface/types/hardware_component_interface_params.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:32", "build"], ["include", "hardware_interface/types/hardware_interface_return_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:33", "build"], ["include", "realtime_tools/realtime_publisher.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:35", "build"], ["include", "realtime_tools/realtime_thread_safe_box.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:36", "build"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:38", "build"], ["include", "sensor_msgs/msg/joint_state.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:39", "build"], ["include", "std_msgs/msg/float32_multi_array.hpp", "rosbot_ros/rosbot_hardware_interfaces/include/rosbot_hardware_interfaces/rosbot_system.hpp:40", "build"], ["include", "rclcpp/logging.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:21", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:23", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp:171", "build"], ["include", "rclcpp/logging.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:24", "build"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:26", "build"], ["include", "pluginlib/class_list_macros.hpp", "rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp:411", "build"], ["include", "gtest/gtest.h", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:19", "test"], ["include", "diagnostic_msgs/msg/diagnostic_array.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:28", "test"], ["include", "hardware_interface/types/hardware_component_params.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:29", "test"], ["include", "hardware_interface/types/hardware_interface_type_values.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:30", "test"], ["include", "lifecycle_msgs/msg/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:31", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:32", "test"], ["include", "rclcpp_lifecycle/state.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:33", "test"], ["include", "sensor_msgs/msg/imu.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:34", "test"], ["include", "sensor_msgs/msg/joint_state.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_activation.cpp:35", "test"], ["include", "gtest/gtest.h", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:20", "test"], ["include", "hardware_interface/sensor_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:25", "test"], ["include", "hardware_interface/system_interface.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:26", "test"], ["include", "pluginlib/class_loader.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:27", "test"], ["include", "rclcpp/rclcpp.hpp", "rosbot_ros/rosbot_hardware_interfaces/test/test_plugins.cpp:28", "test"]]
   },
   "rosbot_joy": {
    "compiles": false,
@@ -1683,7 +1690,7 @@
  },
  "problems": [],
  "repo": "rosbot_ros",
- "updated": "2026-12-21T13:07:41Z",
+ "updated": "2026-12-24T12:34:39Z",
  "url": "https://github.com/husarion/rosbot_ros.git",
  "version": "jazzy",
  "warn": 3

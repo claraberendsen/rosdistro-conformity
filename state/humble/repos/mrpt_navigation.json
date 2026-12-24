@@ -1,5 +1,5 @@
 {
- "commit": "4cde5994b6cacfc45a4a84f0f9734ea0a06ef901",
+ "commit": "57c4386c0398d7908293eebb79f4f447746077f2",
  "core": false,
  "deny": 4,
  "extractor": 3,
@@ -36,13 +36,13 @@
   },
   "mrpt_navigation": {
    "deny": [],
-   "fingerprint": "3df2de15f09c5490ee1f",
+   "fingerprint": "32559d6e544f4c794fd3",
    "unresolved": false,
    "warn": []
   },
   "mrpt_pf_localization": {
    "deny": [],
-   "fingerprint": "db274c6af01863b964e1",
+   "fingerprint": "cfdc912717db1d9a6600",
    "unresolved": false,
    "warn": [
     ["transitive-only", "geometry_msgs", "build", "find_package, include", ["mrpt_navigation/mrpt_pf_localization/CMakeLists.txt:13", "mrpt_navigation/mrpt_pf_localization/include/mrpt_pf_localization_node.h:16", "mrpt_navigation/mrpt_pf_localization/include/mrpt_pf_localization_node.h:17", "mrpt_navigation/mrpt_pf_localization/include/mrpt_pf_localization_node.h:18", "mrpt_navigation/mrpt_pf_localization/src/mrpt_pf_localization_component.cpp:30"], ["mrpt_libros_bridge", "mrpt_msgs", "mrpt_msgs_bridge", "nav_msgs", "pose_cov_ops", "sensor_msgs", "tf2", "tf2_geometry_msgs"]],
@@ -81,9 +81,15 @@
     ["transitive-only", "rclcpp_action", "build", "include", ["mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:36"], ["mrpt_libros_bridge", "tf2_geometry_msgs", "tf2_ros"]]
    ]
   },
+  "mrpt_route_planner": {
+   "deny": [],
+   "fingerprint": "9e198bb46a3d01a8f6fb",
+   "unresolved": false,
+   "warn": []
+  },
   "mrpt_tps_astar_planner": {
    "deny": [["undeclared-dependency", "mrpt_path_planning", "build", "find_package", "mrpt_navigation/mrpt_tps_astar_planner/CMakeLists.txt:39"]],
-   "fingerprint": "ebada217d284b8670b1f",
+   "fingerprint": "b95660120b6b3cef42a5",
    "unresolved": false,
    "warn": [
     ["transitive-only", "mrpt_config", "build", "include", ["mrpt_navigation/mrpt_tps_astar_planner/include/mrpt_tps_astar_planner/mrpt_tps_astar_planner_node.hpp:25"], ["mrpt_gui", "mrpt_kinematics", "mrpt_libros_bridge", "mrpt_maps", "mrpt_nav", "mrpt_opengl", "mrpt_path_planning_apps", "mrpt_path_planning_core", "mrpt_viz"]],
@@ -94,7 +100,7 @@
   },
   "mrpt_trajectory_follower": {
    "deny": [["undeclared-dependency", "mrpt_path_planning", "build", "find_package", "mrpt_navigation/mrpt_trajectory_follower/CMakeLists.txt:30"]],
-   "fingerprint": "083a82028140a3335284",
+   "fingerprint": "243015617e0b4766faae",
    "unresolved": false,
    "warn": [
     ["transitive-only", "mrpt_config", "build", "include", ["mrpt_navigation/mrpt_trajectory_follower/include/mrpt_trajectory_follower/mrpt_trajectory_follower_node.hpp:16"], ["mrpt_libros_bridge", "mrpt_maps", "mrpt_path_planning_core"]],
@@ -103,7 +109,7 @@
   },
   "mrpt_tutorials": {
    "deny": [],
-   "fingerprint": "345ccc9f51c1a59b25d3",
+   "fingerprint": "b6201ba907ecefa17406",
    "unresolved": false,
    "warn": []
   }
@@ -507,17 +513,17 @@
    "manifest": {
     "architecture_independent": null,
     "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 51]],
+    "build_type": [["ament_cmake", null, 52]],
     "children": {
      "author": 12,
      "buildtool_depend": 17,
      "depend": 19,
      "description": 6,
-     "export": 50,
+     "export": 51,
      "license": 14,
      "maintainer": 10,
      "name": 4,
-     "test_depend": 30,
+     "test_depend": 31,
      "url": 15,
      "version": 5
     },
@@ -573,150 +579,157 @@
      ],
      [
       "depend",
-      "mrpt_tps_astar_planner",
+      "mrpt_route_planner",
       null,
       {},
       25
      ],
      [
       "depend",
-      "mrpt_trajectory_follower",
+      "mrpt_tps_astar_planner",
       null,
       {},
       26
      ],
      [
       "depend",
-      "mrpt_tutorials",
+      "mrpt_trajectory_follower",
       null,
       {},
       27
+     ],
+     [
+      "depend",
+      "mrpt_tutorials",
+      null,
+      {},
+      28
      ],
      [
       "test_depend",
       "mvsim",
       null,
       {},
-      30
+      31
      ],
      [
       "test_depend",
       "ament_cmake_pytest",
       null,
       {},
-      31
+      32
      ],
      [
       "test_depend",
       "ament_cmake_ros",
       null,
       {},
-      32
+      33
      ],
      [
       "test_depend",
       "launch_testing",
       null,
       {},
-      33
+      34
      ],
      [
       "test_depend",
       "launch_testing_ros",
       null,
       {},
-      34
+      35
      ],
      [
       "test_depend",
       "rclpy",
       null,
       {},
-      35
+      36
      ],
      [
       "test_depend",
       "geometry_msgs",
       null,
       {},
-      36
+      37
      ],
      [
       "test_depend",
       "nav_msgs",
       null,
       {},
-      37
+      38
      ],
      [
       "test_depend",
       "std_msgs",
       null,
       {},
-      38
+      39
      ],
      [
       "test_depend",
       "tf2_ros_py",
       null,
       {},
-      39
+      40
      ],
      [
       "test_depend",
       "sensor_msgs",
       null,
       {},
-      40
+      41
      ],
      [
       "test_depend",
       "sensor_msgs_py",
       null,
       {},
-      41
+      42
      ],
      [
       "test_depend",
       "action_msgs",
       null,
       {},
-      42
+      43
      ],
      [
       "test_depend",
       "mrpt_nav_interfaces",
       null,
       {},
-      43
+      44
      ],
      [
       "test_depend",
       "mrpt_msgs",
       null,
       {},
-      44
+      45
      ],
      [
       "depend",
       "ament_cmake_lint_cmake",
       null,
       {},
-      46
+      47
      ],
      [
       "depend",
       "ament_cmake_xmllint",
       null,
       {},
-      47
+      48
      ],
      [
       "depend",
       "ament_lint_auto",
       null,
       {},
-      48
+      49
      ]
     ],
     "description": [[true, 6]],
@@ -1297,6 +1310,199 @@
    "path": "mrpt_navigation/mrpt_reactivenav2d",
    "refs": [["find_package", "ament_cmake", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:11", "build"], ["find_package", "rclcpp", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:12", "build"], ["find_package", "rclcpp_components", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:13", "build"], ["find_package", "nav_msgs", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:14", "build"], ["find_package", "geometry_msgs", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:15", "build"], ["find_package", "sensor_msgs", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:16", "build"], ["find_package", "mrpt_msgs", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:17", "build"], ["find_package", "tf2", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:18", "build"], ["find_package", "tf2_ros", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:19", "build"], ["find_package", "tf2_geometry_msgs", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:20", "build"], ["find_package", "visualization_msgs", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:21", "build"], ["find_package", "mrpt_nav_interfaces", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:22", "build"], ["find_package", "mrpt_libros_bridge", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:25", "build"], ["find_package", "mrpt_nav", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:28", "build"], ["find_package", "mrpt_kinematics", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:29", "build"], ["find_package", "ament_lint_auto", "mrpt_navigation/mrpt_reactivenav2d/CMakeLists.txt:112", "test"], ["include", "mrpt/config/CConfigFile.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:11", "build"], ["include", "mrpt/config/CConfigFileMemory.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:12", "build"], ["include", "mrpt/kinematics/CVehicleVelCmd_DiffDriven.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:13", "build"], ["include", "mrpt/maps/CSimplePointsMap.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:14", "build"], ["include", "mrpt/nav/reactive/CReactiveNavigationSystem.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:15", "build"], ["include", "mrpt/nav/reactive/TWaypoint.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:16", "build"], ["include", "mrpt/obs/CObservationOdometry.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:17", "build"], ["include", "mrpt/ros2bridge/point_cloud2.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:18", "build"], ["include", "mrpt/ros2bridge/pose.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:19", "build"], ["include", "mrpt/ros2bridge/time.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:20", "build"], ["include", "mrpt/system/CTimeLogger.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:21", "build"], ["include", "mrpt/system/filesystem.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:22", "build"], ["include", "mrpt/system/os.h", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:23", "build"], ["include", "geometry_msgs/msg/polygon.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:26", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:27", "build"], ["include", "mrpt_msgs/msg/waypoint.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:28", "build"], ["include", "mrpt_msgs/msg/waypoint_sequence.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:29", "build"], ["include", "mrpt_nav_interfaces/action/navigate_goal.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:30", "build"], ["include", "mrpt_nav_interfaces/action/navigate_waypoints.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:31", "build"], ["include", "nav_msgs/msg/odometry.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:35", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:36", "build"], ["include", "sensor_msgs/msg/laser_scan.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:37", "build"], ["include", "sensor_msgs/msg/point_cloud2.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:38", "build"], ["include", "std_msgs/msg/string.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:39", "build"], ["include", "tf2/LinearMath/Matrix3x3.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:40", "build"], ["include", "tf2/LinearMath/Quaternion.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:41", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:42", "build"], ["include", "tf2_ros/buffer.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:43", "build"], ["include", "tf2_ros/transform_listener.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:44", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "mrpt_navigation/mrpt_reactivenav2d/include/mrpt_reactivenav2d/mrpt_reactivenav2d_node.hpp:47", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "mrpt_navigation/mrpt_reactivenav2d/src/mrpt_reactivenav2d_node.cpp:14", "build"]]
   },
+  "mrpt_route_planner": {
+   "compiles": true,
+   "include": {
+    "mrpt_route_planner": {
+     "dirs": [],
+     "files": true
+    }
+   },
+   "interface": false,
+   "manifest": {
+    "architecture_independent": null,
+    "bad_conditions": [],
+    "build_type": [["ament_cmake", null, 39]],
+    "children": {
+     "author": 8,
+     "buildtool_depend": 13,
+     "depend": 15,
+     "description": 5,
+     "exec_depend": 30,
+     "export": 38,
+     "license": 10,
+     "maintainer": 7,
+     "name": 3,
+     "test_depend": 32,
+     "url": 11,
+     "version": 4
+    },
+    "deps": [
+     [
+      "buildtool_depend",
+      "ament_cmake",
+      null,
+      {},
+      13
+     ],
+     [
+      "depend",
+      "geometry_msgs",
+      null,
+      {},
+      15
+     ],
+     [
+      "depend",
+      "mrpt_math",
+      null,
+      {},
+      16
+     ],
+     [
+      "depend",
+      "mrpt_msgs",
+      null,
+      {},
+      17
+     ],
+     [
+      "depend",
+      "mrpt_nav_interfaces",
+      null,
+      {},
+      18
+     ],
+     [
+      "depend",
+      "mrpt_topography",
+      null,
+      {},
+      19
+     ],
+     [
+      "depend",
+      "nav_msgs",
+      null,
+      {},
+      20
+     ],
+     [
+      "depend",
+      "nlohmann-json-dev",
+      null,
+      {},
+      21
+     ],
+     [
+      "depend",
+      "rclcpp",
+      null,
+      {},
+      22
+     ],
+     [
+      "depend",
+      "rclcpp_action",
+      null,
+      {},
+      23
+     ],
+     [
+      "depend",
+      "rclcpp_components",
+      null,
+      {},
+      24
+     ],
+     [
+      "depend",
+      "tf2",
+      null,
+      {},
+      25
+     ],
+     [
+      "depend",
+      "tf2_geometry_msgs",
+      null,
+      {},
+      26
+     ],
+     [
+      "depend",
+      "tf2_ros",
+      null,
+      {},
+      27
+     ],
+     [
+      "depend",
+      "visualization_msgs",
+      null,
+      {},
+      28
+     ],
+     [
+      "exec_depend",
+      "mrpt_tps_astar_planner",
+      null,
+      {},
+      30
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      32
+     ],
+     [
+      "test_depend",
+      "ament_cmake_lint_cmake",
+      null,
+      {},
+      33
+     ],
+     [
+      "test_depend",
+      "ament_cmake_ros",
+      null,
+      {},
+      34
+     ],
+     [
+      "test_depend",
+      "ament_cmake_xmllint",
+      null,
+      {},
+      35
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      36
+     ]
+    ],
+    "description": [[true, 5]],
+    "folder": "mrpt_route_planner",
+    "format": "3",
+    "group_depend": [],
+    "license": [["BSD-3-Clause", null, false, 10]],
+    "line": 2,
+    "maintainer": [["Jose-Luis Blanco-Claraco", true, 7]],
+    "member_of_group": [],
+    "metapackage": null,
+    "name": [["mrpt_route_planner", 3]],
+    "root": "package",
+    "url": [["website", 11]],
+    "version": [["2.10.1", null, 4]]
+   },
+   "path": "mrpt_navigation/mrpt_route_planner",
+   "refs": [["find_package", "ament_cmake", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:10", "build"], ["find_package", "rclcpp", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:11", "build"], ["find_package", "rclcpp_components", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:12", "build"], ["find_package", "rclcpp_action", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:13", "build"], ["find_package", "geometry_msgs", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:14", "build"], ["find_package", "nav_msgs", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:15", "build"], ["find_package", "mrpt_msgs", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:16", "build"], ["find_package", "mrpt_nav_interfaces", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:17", "build"], ["find_package", "tf2", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:18", "build"], ["find_package", "tf2_ros", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:19", "build"], ["find_package", "tf2_geometry_msgs", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:20", "build"], ["find_package", "visualization_msgs", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:21", "build"], ["find_package", "mrpt_math", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:22", "build"], ["find_package", "mrpt_topography", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:23", "build"], ["find_package", "nlohmann_json", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:24", "build"], ["find_package", "ament_lint_auto", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:96", "test"], ["find_package", "ament_cmake_gtest", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:99", "test"], ["find_package", "ament_cmake_ros", "mrpt_navigation/mrpt_route_planner/CMakeLists.txt:111", "test"], ["include", "mrpt/math/TPoint2D.h", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/RoadAlignment.h:11", "build"], ["include", "mrpt/math/TPoint2D.h", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/RouteGraph.h:11", "build"], ["include", "mrpt/math/TPose2D.h", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/RouteGraph.h:12", "build"], ["include", "mrpt/topography/data_types.h", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/RouteGraph.h:13", "build"], ["include", "geometry_msgs/msg/point_stamped.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:15", "build"], ["include", "geometry_msgs/msg/pose_stamped.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:16", "build"], ["include", "mrpt_msgs/msg/waypoint_sequence.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:18", "build"], ["include", "mrpt_nav_interfaces/action/navigate_goal.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:19", "build"], ["include", "mrpt_nav_interfaces/action/navigate_waypoints.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:20", "build"], ["include", "mrpt_nav_interfaces/msg/georeferencing_metadata.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:21", "build"], ["include", "nav_msgs/msg/path.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:23", "build"], ["include", "rclcpp/rclcpp.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:25", "build"], ["include", "rclcpp_action/rclcpp_action.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:26", "build"], ["include", "tf2_ros/buffer.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:28", "build"], ["include", "tf2_ros/transform_broadcaster.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:29", "build"], ["include", "tf2_ros/transform_listener.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:30", "build"], ["include", "visualization_msgs/msg/marker_array.hpp", "mrpt_navigation/mrpt_route_planner/include/mrpt_route_planner/mrpt_route_planner_node.hpp:31", "build"], ["include", "mrpt/topography/conversions.h", "mrpt_navigation/mrpt_route_planner/src/RouteGraph.cpp:9", "build"], ["include", "nlohmann/json.hpp", "mrpt_navigation/mrpt_route_planner/src/RouteGraph.cpp:18", "build"], ["include", "mrpt/math/wrap2pi.h", "mrpt_navigation/mrpt_route_planner/src/mrpt_route_planner_component.cpp:9", "build"], ["include", "rclcpp_components/register_node_macro.hpp", "mrpt_navigation/mrpt_route_planner/src/mrpt_route_planner_component.cpp:14", "build"], ["include", "tf2/exceptions.hpp", "mrpt_navigation/mrpt_route_planner/src/mrpt_route_planner_component.cpp:16", "build"], ["include", "tf2_geometry_msgs/tf2_geometry_msgs.hpp", "mrpt_navigation/mrpt_route_planner/src/mrpt_route_planner_component.cpp:17", "build"], ["include", "gtest/gtest.h", "mrpt_navigation/mrpt_route_planner/test/test_node_route_planner.cpp:15", "test"], ["include", "rclcpp/rclcpp.hpp", "mrpt_navigation/mrpt_route_planner/test/test_node_route_planner.cpp:26", "test"], ["include", "rclcpp_action/rclcpp_action.hpp", "mrpt_navigation/mrpt_route_planner/test/test_node_route_planner.cpp:27", "test"], ["include", "tf2_ros/buffer.hpp", "mrpt_navigation/mrpt_route_planner/test/test_node_route_planner.cpp:28", "test"], ["include", "tf2_ros/static_transform_broadcaster.hpp", "mrpt_navigation/mrpt_route_planner/test/test_node_route_planner.cpp:29", "test"], ["include", "tf2_ros/transform_listener.hpp", "mrpt_navigation/mrpt_route_planner/test/test_node_route_planner.cpp:30", "test"], ["include", "gtest/gtest.h", "mrpt_navigation/mrpt_route_planner/test/test_road_alignment.cpp:9", "test"], ["include", "gtest/gtest.h", "mrpt_navigation/mrpt_route_planner/test/test_route_graph.cpp:9", "test"]]
+  },
   "mrpt_tps_astar_planner": {
    "compiles": true,
    "include": {
@@ -1790,14 +1996,14 @@
    "manifest": {
     "architecture_independent": null,
     "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 25]],
+    "build_type": [["ament_cmake", null, 30]],
     "children": {
      "author": 8,
      "buildtool_depend": 14,
-     "depend": 20,
+     "depend": 25,
      "description": 5,
      "exec_depend": 17,
-     "export": 24,
+     "export": 29,
      "license": 11,
      "maintainer": 7,
      "name": 3,
@@ -1834,25 +2040,60 @@
       18
      ],
      [
+      "exec_depend",
+      "mrpt_pointcloud_pipeline",
+      null,
+      {},
+      19
+     ],
+     [
+      "exec_depend",
+      "mrpt_route_planner",
+      null,
+      {},
+      20
+     ],
+     [
+      "exec_depend",
+      "mrpt_tps_astar_planner",
+      null,
+      {},
+      21
+     ],
+     [
+      "exec_depend",
+      "mrpt_trajectory_follower",
+      null,
+      {},
+      22
+     ],
+     [
+      "exec_depend",
+      "tf2_ros",
+      null,
+      {},
+      23
+     ],
+     [
       "depend",
       "ament_cmake_lint_cmake",
       null,
       {},
-      20
+      25
      ],
      [
       "depend",
       "ament_cmake_xmllint",
       null,
       {},
-      21
+      26
      ],
      [
       "depend",
       "ament_lint_auto",
       null,
       {},
-      22
+      27
      ]
     ],
     "description": [[true, 5]],
@@ -1875,7 +2116,7 @@
  },
  "problems": [],
  "repo": "mrpt_navigation",
- "updated": "2026-12-21T13:07:26Z",
+ "updated": "2026-12-24T12:34:20Z",
  "url": "https://github.com/mrpt-ros-pkg/mrpt_navigation.git",
  "version": "ros2",
  "warn": 36
