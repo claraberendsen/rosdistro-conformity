@@ -1,13 +1,13 @@
 {
- "commit": "66c38993c68a36e804a98ab76ff3b9d9c9111161",
+ "commit": "8aad25745186f81026e354578c1ffa701456427a",
  "core": false,
  "deny": 0,
  "extractor": 3,
  "findings": {
   "swri_console": {
    "deny": [],
-   "fingerprint": "01c10b19c5c48998bad7",
-   "unresolved": false,
+   "fingerprint": "39d7793be1ca59c37750",
+   "unresolved": true,
    "warn": [
     ["manifest-format", "format=\"2\"", "manifest", "older format", ["swri_console/package.xml:2"], []]
    ]
@@ -26,7 +26,7 @@
    "manifest": {
     "architecture_independent": null,
     "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 38]],
+    "build_type": [["ament_cmake", null, 46]],
     "children": {
      "author": 11,
      "build_depend": 20,
@@ -35,10 +35,11 @@
      "depend": 25,
      "description": 5,
      "exec_depend": 32,
-     "export": 37,
+     "export": 45,
      "license": 16,
      "maintainer": 14,
      "name": 3,
+     "test_depend": 40,
      "url": 15,
      "version": 4
     },
@@ -136,10 +137,52 @@
      ],
      [
       "exec_depend",
+      "rosbag2_compression_zstd",
+      null,
+      {},
+      36
+     ],
+     [
+      "exec_depend",
+      "rosbag2_storage_default_plugins",
+      null,
+      {},
+      37
+     ],
+     [
+      "exec_depend",
       "rosbag2_storage_mcap",
       null,
       {},
-      35
+      38
+     ],
+     [
+      "test_depend",
+      "ament_cmake_copyright",
+      null,
+      {},
+      40
+     ],
+     [
+      "test_depend",
+      "ament_cmake_gtest",
+      null,
+      {},
+      41
+     ],
+     [
+      "test_depend",
+      "ament_lint_auto",
+      null,
+      {},
+      42
+     ],
+     [
+      "test_depend",
+      "ament_lint_common",
+      null,
+      {},
+      43
      ]
     ],
     "description": [[true, 5]],
@@ -157,12 +200,12 @@
     "version": [["2.4.0", null, 4]]
    },
    "path": "swri_console",
-   "refs": [["find_package", "ament_cmake", "swri_console/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "swri_console/CMakeLists.txt:15", "build"], ["find_package", "rcl_interfaces", "swri_console/CMakeLists.txt:16", "build"], ["find_package", "rcutils", "swri_console/CMakeLists.txt:17", "build"], ["find_package", "rmw", "swri_console/CMakeLists.txt:18", "build"], ["find_package", "rosbag2_storage", "swri_console/CMakeLists.txt:19", "build"], ["find_package", "rosbag2_transport", "swri_console/CMakeLists.txt:20", "build"], ["find_package", "Qt5", "swri_console/CMakeLists.txt:26", "build"], ["find_package", "Qt6", "swri_console/CMakeLists.txt:30", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/bag_reader.h:38", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/console_master.h:39", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/console_master.h:40", "build"], ["include", "QtWidgets/QMainWindow", "swri_console/include/swri_console/console_window.h:36", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/log_database.h:38", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/log_database.h:39", "build"], ["include", "rclcpp/time.hpp", "swri_console/include/swri_console/log_database.h:42", "build"], ["include", "rclcpp/time.hpp", "swri_console/include/swri_console/log_database_proxy_model.h:39", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/node_click_handler.h:46", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/ros_thread.h:39", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "swri_console/include/swri_console/ros_thread.h:40", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/ros_thread.h:41", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/rosout_log_loader.h:38", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/rosout_log_loader.h:39", "build"], ["include", "rosbag2_transport/reader_writer_factory.hpp", "swri_console/src/bag_reader.cpp:38", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/console_window.cpp:35", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/src/console_window.cpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/log_database_proxy_model.cpp:39", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/node_click_handler.cpp:38", "build"], ["include", "rclcpp/logger.hpp", "swri_console/src/node_click_handler.cpp:39", "build"], ["include", "rcl_interfaces/msg/logger_level.hpp", "swri_console/src/node_click_handler.cpp:42", "build"], ["include", "rcl_interfaces/srv/get_logger_levels.hpp", "swri_console/src/node_click_handler.cpp:43", "build"], ["include", "rcl_interfaces/srv/set_logger_levels.hpp", "swri_console/src/node_click_handler.cpp:44", "build"], ["include", "rclcpp/qos.hpp", "swri_console/src/ros_thread.cpp:33", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/ros_thread.cpp:34", "build"], ["include", "rclcpp/version.h", "swri_console/src/ros_thread.cpp:35", "build"], ["include", "rclcpp/executors/single_threaded_executor.hpp", "swri_console/src/ros_thread.cpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/rosout_log_loader.cpp:36", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/src/rosout_log_loader.cpp:37", "build"], ["include", "sys/socket.h", "swri_console/src/unix_signal_handler.cpp:36", "build"]]
+   "refs": [["find_package", "ament_cmake", "swri_console/CMakeLists.txt:14", "build"], ["find_package", "rclcpp", "swri_console/CMakeLists.txt:15", "build"], ["find_package", "rcl_interfaces", "swri_console/CMakeLists.txt:16", "build"], ["find_package", "rcutils", "swri_console/CMakeLists.txt:17", "build"], ["find_package", "rmw", "swri_console/CMakeLists.txt:18", "build"], ["find_package", "rosbag2_storage", "swri_console/CMakeLists.txt:19", "build"], ["find_package", "rosbag2_transport", "swri_console/CMakeLists.txt:20", "build"], ["find_package", "Qt5", "swri_console/CMakeLists.txt:25", "build"], ["find_package", "Qt6", "swri_console/CMakeLists.txt:29", "build"], ["find_package", "ament_lint_auto", "swri_console/CMakeLists.txt:128", "test"], ["find_package", "ament_cmake_copyright", "swri_console/CMakeLists.txt:130", "test"], ["find_package", "ament_cmake_gtest", "swri_console/CMakeLists.txt:133", "test"], ["find_package", "Qt${QT_VERSION_MAJOR}", "swri_console/CMakeLists.txt:135", "test"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/bag_reader.hpp:36", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/console_master.hpp:40", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/log_database.hpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/log_database.hpp:46", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/log_database_proxy_model.hpp:50", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/node_click_handler.hpp:47", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/ros_thread.hpp:45", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/include/swri_console/ros_thread.hpp:46", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/include/swri_console/rosout_log_loader.hpp:36", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/bag_reader.cpp:45", "build"], ["include", "rosbag2_storage/serialized_bag_message.hpp", "swri_console/src/bag_reader.cpp:46", "build"], ["include", "rosbag2_storage/storage_options.hpp", "swri_console/src/bag_reader.cpp:47", "build"], ["include", "rosbag2_transport/reader_writer_factory.hpp", "swri_console/src/bag_reader.cpp:48", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/src/log_database_proxy_model.cpp:51", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/log_database_proxy_model.cpp:52", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/node_click_handler.cpp:47", "build"], ["include", "rcl_interfaces/msg/logger_level.hpp", "swri_console/src/node_click_handler.cpp:52", "build"], ["include", "rcl_interfaces/msg/set_logger_levels_result.hpp", "swri_console/src/node_click_handler.cpp:53", "build"], ["include", "rcl_interfaces/srv/get_logger_levels.hpp", "swri_console/src/node_click_handler.cpp:54", "build"], ["include", "rcl_interfaces/srv/set_logger_levels.hpp", "swri_console/src/node_click_handler.cpp:55", "build"], ["include", "rclcpp/rclcpp.hpp", "swri_console/src/ros_thread.cpp:39", "build"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/src/rosout_log_loader.cpp:53", "build"], ["include", "sys/socket.h", "swri_console/src/unix_signal_handler.cpp:36", "build"], ["include", "sys/types.h", "swri_console/src/unix_signal_handler.cpp:37", "build"], ["include", "gtest/gtest.h", "swri_console/test/test_bag_reader.cpp:30", "test"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/test/test_bag_reader.cpp:56", "test"], ["include", "rclcpp/rclcpp.hpp", "swri_console/test/test_bag_reader.cpp:57", "test"], ["include", "rosbag2_storage/storage_options.hpp", "swri_console/test/test_bag_reader.cpp:58", "test"], ["include", "rosbag2_transport/reader_writer_factory.hpp", "swri_console/test/test_bag_reader.cpp:59", "test"], ["include", "rosbag2_transport/record_options.hpp", "swri_console/test/test_bag_reader.cpp:60", "test"], ["include", "gtest/gtest.h", "swri_console/test/test_console_master.cpp:30", "test"], ["include", "rclcpp/rclcpp.hpp", "swri_console/test/test_console_master.cpp:59", "test"], ["include", "gtest/gtest.h", "swri_console/test/test_console_window.cpp:30", "test"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/test/test_console_window.cpp:79", "test"], ["include", "gtest/gtest.h", "swri_console/test/test_log_database.cpp:30", "test"], ["include", "sys/resource.h", "swri_console/test/test_log_database.cpp:47", "test"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/test/test_log_database.cpp:59", "test"], ["include", "rclcpp/rclcpp.hpp", "swri_console/test/test_log_database.cpp:60", "test"], ["include", "gtest/gtest.h", "swri_console/test/test_ros_thread.cpp:30", "test"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/test/test_ros_thread.cpp:49", "test"], ["include", "rclcpp/rclcpp.hpp", "swri_console/test/test_ros_thread.cpp:50", "test"], ["include", "gtest/gtest.h", "swri_console/test/test_rosout_log_loader.cpp:30", "test"], ["include", "rcl_interfaces/msg/log.hpp", "swri_console/test/test_rosout_log_loader.cpp:46", "test"], ["include", "rclcpp/rclcpp.hpp", "swri_console/test/test_rosout_log_loader.cpp:47", "test"], ["include", "gtest/gtest.h", "swri_console/test/test_theme.cpp:29", "test"]]
   }
  },
  "problems": [],
  "repo": "swri_console",
- "updated": "2026-12-16T02:52:17Z",
+ "updated": "2026-12-28T14:29:11Z",
  "url": "https://github.com/swri-robotics/swri_console.git",
  "version": "ros2-devel",
  "warn": 1
