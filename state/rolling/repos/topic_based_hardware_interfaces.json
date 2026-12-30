@@ -1,12 +1,12 @@
 {
- "commit": "14a8e67b9b7e60e98573a1e0253f02bcbbacf98e",
+ "commit": "fc54837b211804703a7e5a6756dc313bf2fc0e5e",
  "core": false,
  "deny": 0,
  "extractor": 3,
  "findings": {
   "cm_topic_hardware_component": {
    "deny": [],
-   "fingerprint": "975c05286e3f27e89695",
+   "fingerprint": "5c87933711204ead3ce5",
    "unresolved": true,
    "warn": [
     ["transitive-only", "pluginlib", "build", "include", ["topic_based_hardware_interfaces/cm_topic_hardware_component/src/cm_topic_hardware_component.cpp:101"], ["hardware_interface", "rclcpp"]],
@@ -15,7 +15,7 @@
   },
   "joint_command_topic_hardware_interface": {
    "deny": [],
-   "fingerprint": "b572d055ceb0d5e67bae",
+   "fingerprint": "f13cf484d4adf7c4b5e0",
    "unresolved": true,
    "warn": [
     ["transitive-only", "pluginlib", "build", "include", ["topic_based_hardware_interfaces/joint_command_topic_hardware_interface/src/joint_command_topic_hardware_interface.cpp:254"], ["hardware_interface", "rclcpp", "realtime_tools"]],
@@ -24,13 +24,13 @@
   },
   "joint_state_topic_hardware_interface": {
    "deny": [],
-   "fingerprint": "22040531999ae197a46a",
+   "fingerprint": "0ad71960297fe37dfbd3",
    "unresolved": true,
    "warn": [
     ["transitive-only", "pluginlib", "build", "include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/src/joint_state_topic_hardware_interface.cpp:239"], ["hardware_interface", "rclcpp"]],
     ["transitive-only", "rclcpp_action", "test", "find_package, include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/CMakeLists.txt:75", "topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/rrr/jtc_client_position.cpp:22"], ["controller_manager", "forward_command_controller", "hardware_interface", "joint_state_broadcaster", "joint_trajectory_controller", "robot_state_publisher"]],
     ["transitive-only", "rclcpp_lifecycle", "test", "include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/joint_state_topic_hardware_interface_test.cpp:31"], ["controller_manager", "forward_command_controller", "hardware_interface", "joint_state_broadcaster", "joint_trajectory_controller"]],
-    ["transitive-only", "std_msgs", "test", "include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/gripper/test_gripper.cpp:23"], ["control_msgs", "controller_manager", "forward_command_controller", "hardware_interface", "joint_state_broadcaster", "joint_trajectory_controller", "robot_state_publisher", "sensor_msgs"]]
+    ["transitive-only", "std_msgs", "test", "include", ["topic_based_hardware_interfaces/joint_state_topic_hardware_interface/test/gripper/test_gripper.cpp:23"], ["control_msgs", "controller_manager", "controller_manager_testing", "forward_command_controller", "hardware_interface", "joint_state_broadcaster", "joint_trajectory_controller", "robot_state_publisher", "sensor_msgs"]]
    ]
   }
  },
@@ -265,14 +265,14 @@
    "manifest": {
     "architecture_independent": null,
     "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 49]],
+    "build_type": [["ament_cmake", null, 51]],
     "children": {
      "author": 14,
      "build_depend": 24,
      "buildtool_depend": 23,
      "depend": 26,
      "description": 5,
-     "export": 48,
+     "export": 50,
      "license": 17,
      "maintainer": 9,
      "name": 3,
@@ -353,87 +353,94 @@
      ],
      [
       "test_depend",
-      "forward_command_controller",
-      null,
-      {},
-      35
-     ],
-     [
-      "test_depend",
-      "joint_state_broadcaster",
-      null,
+      "controller_manager_testing",
+      "$ROS_DISTRO >= lyrical",
       {},
       36
      ],
      [
       "test_depend",
-      "joint_trajectory_controller",
+      "forward_command_controller",
       null,
       {},
       37
      ],
      [
       "test_depend",
-      "launch_ros",
+      "joint_state_broadcaster",
       null,
       {},
       38
      ],
      [
       "test_depend",
-      "launch_testing_ament_cmake",
+      "joint_trajectory_controller",
       null,
       {},
       39
      ],
      [
       "test_depend",
-      "launch_testing",
+      "launch_ros",
       null,
       {},
       40
      ],
      [
       "test_depend",
-      "launch",
+      "launch_testing_ament_cmake",
       null,
       {},
       41
      ],
      [
       "test_depend",
-      "rclpy",
+      "launch_testing",
       null,
       {},
       42
      ],
      [
       "test_depend",
-      "robot_state_publisher",
+      "launch",
       null,
       {},
       43
      ],
      [
       "test_depend",
-      "ros2_control_test_assets",
+      "rclpy",
       null,
       {},
       44
      ],
      [
       "test_depend",
-      "topic_tools",
+      "robot_state_publisher",
       null,
       {},
       45
      ],
      [
       "test_depend",
-      "xacro",
+      "ros2_control_test_assets",
       null,
       {},
       46
+     ],
+     [
+      "test_depend",
+      "topic_tools",
+      null,
+      {},
+      47
+     ],
+     [
+      "test_depend",
+      "xacro",
+      null,
+      {},
+      48
      ]
     ],
     "description": [[true, 5]],
@@ -456,7 +463,7 @@
  },
  "problems": [],
  "repo": "topic_based_hardware_interfaces",
- "updated": "2026-12-29T13:48:00Z",
+ "updated": "2026-12-30T12:55:59Z",
  "url": "https://github.com/ros-controls/topic_based_hardware_interfaces.git",
  "version": "main",
  "warn": 8
