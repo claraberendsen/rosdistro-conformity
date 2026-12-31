@@ -1,12 +1,12 @@
 {
- "commit": "8ee6164a547b7bb6b427b422f0a0e87c221b81ba",
+ "commit": "4f82e037b2189cffaeacb76a373a1143bd2d1d63",
  "core": false,
  "deny": 68,
  "extractor": 3,
  "findings": {
   "tobas": {
    "deny": [],
-   "fingerprint": "49b90af8e908d34fe0b3",
+   "fingerprint": "7a24ea6aa360daedd62c",
    "unresolved": false,
    "warn": []
   },
@@ -149,7 +149,7 @@
   },
   "tobas_core": {
    "deny": [],
-   "fingerprint": "2e53f006550d773ee946",
+   "fingerprint": "1297b645fd7373b629cc",
    "unresolved": false,
    "warn": []
   },
@@ -777,15 +777,15 @@
   },
   "tobas_landing_detection": {
    "deny": [],
-   "fingerprint": "d003db99410d9052b676",
+   "fingerprint": "3b4b518a927277bfdadc",
    "unresolved": true,
    "warn": [
-    ["transitive-only", "tobas_constants", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:4"], ["tobas_msgs_adapter", "tobas_node"]],
-    ["transitive-only", "tobas_kdl", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:6"], ["tobas_msgs_adapter"]],
-    ["transitive-only", "tobas_kdl_msgs_adapter", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:11", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:12"], ["tobas_msgs_adapter"]],
-    ["transitive-only", "tobas_msgs", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:13"], ["tobas_msgs_adapter", "tobas_node"]],
-    ["transitive-only", "tobas_ros2_tools", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:8"], ["tobas_node"]],
-    ["transitive-only", "tobas_std_tools", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:9"], ["tobas_dsp", "tobas_msgs_adapter", "tobas_node"]]
+    ["transitive-only", "rclcpp", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:8", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:9"], ["tobas_drone_msgs_adapter", "tobas_node"]],
+    ["transitive-only", "tobas_constants", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:11"], ["tobas_drone_msgs_adapter", "tobas_msgs_adapter", "tobas_node"]],
+    ["transitive-only", "tobas_kdl", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:13"], ["tobas_drone_msgs_adapter", "tobas_msgs_adapter"]],
+    ["transitive-only", "tobas_kdl_msgs_adapter", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:18", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:19"], ["tobas_drone_msgs_adapter", "tobas_msgs_adapter"]],
+    ["transitive-only", "tobas_msgs", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:20"], ["tobas_msgs_adapter", "tobas_node"]],
+    ["transitive-only", "tobas_std_tools", "build", "include", ["tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:15"], ["tobas_drone_msgs_adapter", "tobas_dsp", "tobas_msgs_adapter", "tobas_node"]]
    ]
   },
   "tobas_linux": {
@@ -9393,12 +9393,12 @@
    "manifest": {
     "architecture_independent": null,
     "bad_conditions": [],
-    "build_type": [["ament_cmake", null, 16]],
+    "build_type": [["ament_cmake", null, 17]],
     "children": {
      "buildtool_depend": 9,
      "depend": 11,
      "description": 5,
-     "export": 15,
+     "export": 16,
      "license": 7,
      "maintainer": 6,
      "name": 3,
@@ -9432,6 +9432,13 @@
       null,
       {},
       13
+     ],
+     [
+      "depend",
+      "tobas_drone_msgs_adapter",
+      null,
+      {},
+      14
      ]
     ],
     "description": [[true, 5]],
@@ -9449,7 +9456,7 @@
     "version": [["2.16.11", null, 4]]
    },
    "path": "tobas/tobas_core/tobas_landing_detection",
-   "refs": [["find_package", "ament_cmake", "tobas/tobas_core/tobas_landing_detection/CMakeLists.txt:16", "build"], ["find_package", "${dependency}", "tobas/tobas_core/tobas_landing_detection/CMakeLists.txt:19", "build"], ["include", "tobas_constants/ros_interface.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:4", "build"], ["include", "tobas_dsp/low_pass_filter.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:5", "build"], ["include", "tobas_kdl/tree_mass_holder.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:6", "build"], ["include", "tobas_node/node.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:7", "build"], ["include", "tobas_ros2_tools/time.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:8", "build"], ["include", "tobas_std_tools/universal_constants.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:9", "build"], ["include", "tobas_kdl_msgs_adapter/tree.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:11", "build"], ["include", "tobas_kdl_msgs_adapter/wrench_stamped.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:12", "build"], ["include", "tobas_msgs/msg/landed_state.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:13", "build"]]
+   "refs": [["find_package", "ament_cmake", "tobas/tobas_core/tobas_landing_detection/CMakeLists.txt:16", "build"], ["find_package", "${dependency}", "tobas/tobas_core/tobas_landing_detection/CMakeLists.txt:19", "build"], ["include", "rclcpp/duration.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:8", "build"], ["include", "rclcpp/time.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:9", "build"], ["include", "tobas_constants/ros_interface.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:11", "build"], ["include", "tobas_dsp/low_pass_filter.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:12", "build"], ["include", "tobas_kdl/tree_mass_holder.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:13", "build"], ["include", "tobas_node/node.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:14", "build"], ["include", "tobas_std_tools/universal_constants.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:15", "build"], ["include", "tobas_drone_msgs_adapter/drone.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:17", "build"], ["include", "tobas_kdl_msgs_adapter/tree.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:18", "build"], ["include", "tobas_kdl_msgs_adapter/wrench_stamped.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:19", "build"], ["include", "tobas_msgs/msg/landed_state.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:20", "build"], ["include", "tobas_msgs_adapter/odometry_with_covariance_stamped.hpp", "tobas/tobas_core/tobas_landing_detection/nodes/landing_detector.cpp:21", "build"]]
   },
   "tobas_linux": {
    "compiles": true,
@@ -15106,7 +15113,7 @@
  },
  "problems": [],
  "repo": "tobas",
- "updated": "2026-12-29T13:39:23Z",
+ "updated": "2026-12-31T13:13:16Z",
  "url": "https://github.com/TobasFlightControl/tobas.git",
  "version": "jazzy",
  "warn": 319
