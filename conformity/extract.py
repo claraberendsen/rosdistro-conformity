@@ -21,6 +21,7 @@ Per package:
               includes of the package's own headers and code in vendored directories or
               nested packages are left out.
 """
+import posixpath
 import re
 import sys
 from pathlib import Path
@@ -118,8 +119,8 @@ class Node:
         return [c for c in self.children if c.tag == tag]
 
 
-def read_xml(path):
-    """The element tree of an XML file, with line numbers (ElementTree has none)."""
+def read_xml_string(xml_data):
+    """The element tree of an XML string or bytes payload, with line numbers."""
     parser = expat.ParserCreate()
     stack, root = [], []
 
@@ -139,21 +140,27 @@ def read_xml(path):
     parser.StartElementHandler, parser.EndElementHandler = start, end
     parser.CharacterDataHandler = text
     try:
-        parser.Parse(Path(path).read_bytes(), True)
+        parser.Parse(xml_data, True)
     except expat.ExpatError as e:
         raise ManifestError(f'invalid XML: {e}') from None
+    if not root:
+        raise ManifestError('invalid XML: empty document')
     return root[0]
 
 
-def parse_manifest(pkg_dir, repo_root=None):
-    """(name, info) with the REP 149 facts of <pkg_dir>/package.xml.
+def read_xml(path):
+    """The element tree of an XML file, with line numbers (ElementTree has none)."""
+    return read_xml_string(Path(path).read_bytes())
 
-    Files are only read under repo_root (default: pkg_dir), symlinks followed.
+
+def parse_manifest_xml(xml_data, folder, license_exists=None):
+    """(name, info) with the REP 149 facts of a package.xml payload.
+
+    *folder* is the package directory's basename (or None if unknown/repo-root).
+    *license_exists*, if provided, is called with each non-empty ``file`` attribute on
+    ``<license>`` and returns whether that license file exists inside the repository.
     """
-    real = Path(repo_root or pkg_dir).resolve()
-    if not inside(pkg_dir / 'package.xml', real):
-        raise ManifestError('package.xml is a symlink out of the repository')
-    root = read_xml(pkg_dir / 'package.xml')
+    root = read_xml_string(xml_data)
     names = root.find('name') if root.tag == 'package' else []
     if not names or not names[0].text:
         raise ManifestError('no <name>')
@@ -167,22 +174,24 @@ def parse_manifest(pkg_dir, repo_root=None):
                 bad_conditions.append([node.tag, node.attrs['condition'], err, node.line])
         return c
 
+    def has_license_file(lic):
+        lic_file = lic.attrs.get('file')
+        return bool(lic_file) and bool(license_exists and license_exists(lic_file))
+
     export = (root.find('export') or [None])[0]
     exports = export.children if export is not None else []
     manifest = {
         'root': root.tag,
         'format': root.attrs.get('format'),
         'line': root.line,
-        'folder': pkg_dir.name,
+        'folder': folder,
         'children': {t: l for t, l in reversed([(c.tag, c.line) for c in root.children])},
         'name': [[n.text, n.line] for n in names],
         'version': [[v.text, v.attrs.get('compatibility'), v.line] for v in root.find('version')],
         'description': [[bool(d.text or d.children), d.line] for d in root.find('description')],
         'maintainer': [[m.text, valid_email(m.attrs.get('email')), m.line]
                        for m in root.find('maintainer')],
-        'license': [[lic.text, lic.attrs.get('file'),
-                     bool(lic.attrs.get('file')) and inside(pkg_dir / lic.attrs['file'], real)
-                     and (pkg_dir / lic.attrs['file']).is_file(), lic.line]
+        'license': [[lic.text, lic.attrs.get('file'), has_license_file(lic), lic.line]
                     for lic in root.find('license')],
         'url': [[u.attrs.get('type'), u.line] for u in root.find('url')],
         'deps': [[c.tag, c.text, cond(c), {k: v for k, v in c.attrs.items() if k in VERSION_ATTRS}, c.line]
@@ -195,6 +204,22 @@ def parse_manifest(pkg_dir, repo_root=None):
     }
     manifest['bad_conditions'] = bad_conditions
     return names[0].text, {'manifest': manifest}
+
+
+def parse_manifest(pkg_dir, repo_root=None):
+    """(name, info) with the REP 149 facts of <pkg_dir>/package.xml.
+
+    Files are only read under repo_root (default: pkg_dir), symlinks followed.
+    """
+    pkg_dir = Path(pkg_dir)
+    real = Path(repo_root or pkg_dir).resolve()
+    if not inside(pkg_dir / 'package.xml', real):
+        raise ManifestError('package.xml is a symlink out of the repository')
+    return parse_manifest_xml(
+        (pkg_dir / 'package.xml').read_bytes(),
+        folder=pkg_dir.name,
+        license_exists=lambda f: inside(pkg_dir / f, real) and (pkg_dir / f).is_file(),
+    )
 
 
 def strip_cmake_comments(text):
@@ -223,6 +248,108 @@ def only_builds_tests(text, testing):
     """
     lines = [text.count('\n', 0, m.start(1)) + 1 for m in CMAKE_TARGET.finditer(text)]
     return bool(lines) and all(line in testing for line in lines)
+
+
+def parse_cmake_references(cmake_text, rel_prefix=''):
+    """(refs, test_only) extracted from a package's CMakeLists.txt contents."""
+    text = strip_cmake_comments(cmake_text)
+    testing = test_lines(text)
+    test_only = only_builds_tests(text, testing)
+    where_file = f'{rel_prefix}/CMakeLists.txt' if rel_prefix else 'CMakeLists.txt'
+    refs = []
+    for m in FIND_PACKAGE.finditer(text):
+        line = text.count('\n', 0, m.start()) + 1
+        refs.append(['find_package', m.group(1), f'{where_file}:{line}',
+                     'test' if test_only or line in testing else 'build'])
+    return refs, test_only
+
+
+def include_layout_from_paths(rel_paths):
+    """{top: {"dirs": [...], "files": bool}} from package-relative POSIX file paths."""
+    tops = {}
+    for raw in rel_paths:
+        rel = raw.replace('\\', '/').strip('/')
+        if not rel.startswith('include/'):
+            continue
+        parts = rel.split('/')
+        if len(parts) == 3:
+            entry = tops.setdefault(parts[1], {'dirs': set(), 'files': False})
+            entry['files'] = True
+        elif len(parts) >= 4:
+            entry = tops.setdefault(parts[1], {'dirs': set(), 'files': False})
+            entry['dirs'].add(parts[2])
+    return {
+        top: {'dirs': sorted(entry['dirs']), 'files': entry['files']}
+        for top, entry in sorted(tops.items())
+    }
+
+
+def has_interface_dir_from_paths(rel_paths):
+    """True if any package-relative POSIX path lives under msg/, srv/, or action/."""
+    prefixes = tuple(f'{d}/' for d in INTERFACE_DIRS)
+    return any(raw.replace('\\', '/').strip('/').startswith(prefixes) for raw in rel_paths)
+
+
+def cpp_source_paths(owned_files):
+    """Sorted non-vendored package-relative C/C++ file paths from a package's owned files."""
+    out = []
+    for raw in owned_files:
+        rel = raw.replace('\\', '/').strip('/')
+        if not rel:
+            continue
+        _, ext = posixpath.splitext(rel)
+        if ext not in CPP_SUFFIXES:
+            continue
+        parts = rel.split('/')
+        if set(parts[:-1]) & VENDORED_DIRS:
+            continue
+        out.append(rel)
+    return sorted(set(out), key=lambda p: tuple(p.split('/')))
+
+
+def has_cpp_sources(cpp_paths):
+    """True if any path in *cpp_paths* is a compiled C/C++ source file (not just headers)."""
+    return any(posixpath.splitext(p)[1] in SOURCE_SUFFIXES for p in cpp_paths)
+
+
+def local_include_roots_from_paths(pkg_all_rel_paths):
+    """Package-relative roots ('' and every '**/include' dir) for own-header filtering."""
+    roots = {''}
+    for raw in pkg_all_rel_paths:
+        rel = raw.replace('\\', '/').strip('/')
+        parts = rel.split('/')
+        for idx, part in enumerate(parts[:-1]):
+            if part == 'include':
+                roots.add('/'.join(parts[:idx + 1]))
+    return sorted(roots)
+
+
+def _resolve_rel_header(root, inc_path):
+    if inc_path.startswith('/'):
+        return None
+    joined = f'{root}/{inc_path}' if root else inc_path
+    norm = posixpath.normpath(joined)
+    if norm == '..' or norm.startswith('../'):
+        return None
+    return norm
+
+
+def extract_cpp_includes(rel_path, text, pkg_all_rel_set, local_roots,
+                         test_only=False, rel_prefix=''):
+    """External #include references from one package-relative C/C++ file."""
+    parts = rel_path.split('/')
+    src_parent = '/'.join(parts[:-1])
+    kind = 'test' if test_only or (set(parts[:-1]) & TEST_DIRS) else 'build'
+    where_file = f'{rel_prefix}/{rel_path}' if rel_prefix else rel_path
+    roots = [src_parent] + list(local_roots)
+    refs = []
+    for m in INCLUDE.finditer(text):
+        inc_path = m.group(1)
+        if any(_resolve_rel_header(root, inc_path) in pkg_all_rel_set for root in roots):
+            continue  # the package's own header
+        line = text.count('\n', 0, m.start(1)) + 1
+        refs.append(['include', inc_path, f'{where_file}:{line}', kind])
+    return refs
 
 
 def include_layout(pkg_dir, repo_root=None):
@@ -254,13 +381,9 @@ def references(pkg_dir, rel_dir, repo_root=None):
     test_only = False
     cmake = pkg_dir / 'CMakeLists.txt'
     if cmake.is_file() and inside(cmake, real):
-        text = strip_cmake_comments(cmake.read_text(errors='replace'))
-        testing = test_lines(text)
-        test_only = only_builds_tests(text, testing)
-        for m in FIND_PACKAGE.finditer(text):
-            line = text.count('\n', 0, m.start()) + 1
-            refs.append(['find_package', m.group(1), f'{rel_dir}/CMakeLists.txt:{line}',
-                         'test' if test_only or line in testing else 'build'])
+        cmake_refs, test_only = parse_cmake_references(
+            cmake.read_text(errors='replace'), rel_prefix=rel_dir)
+        refs.extend(cmake_refs)
     # Headers the package ships itself: its root and every include/ directory in it
     local_roots = [pkg_dir] + [d for d in pkg_dir.rglob('include')
                                if d.is_dir() and inside(d, real)]
